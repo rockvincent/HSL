@@ -1,0 +1,1028 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter id="File_Upload">
+  <title>Chargement de fichier</title>
+
+  <section condition="TITLE=Services Liés au Cash Management: Téléversement de Fichiers; PERM=se_uload_access"
+           id="FU" role="TOPIC">
+    <title><xi:include href="../entities_fr.xml" xpointer="ent_File_Upload"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+    <para role="TEXT">La fonction de chargement de fichier prévoit des options
+    de chargement de fichiers dans le portail et d’affichage des fichiers qui
+    ont déjà été chargés. Des fichiers peuvent être chargés comme références,
+    approbations ou instructions au format électronique pour des transactions
+    ou documents officiels (factures, etc.).</para>
+
+    <section role="ITEM">
+      <title>Chargement de fichier - Navigation</title>
+
+      <para role="TEXT">Pour accéder à la fonction de chargement de fichiers,
+      sur la barre d’outils , sélectionner <emphasis>Services de
+      trésorerie</emphasis> &gt; <emphasis>Chargement de
+      fichier</emphasis>.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Chargement de fichier générique - Options</title>
+
+      <para role="TEXT">, le <emphasis role="bold">Chargement de fichier
+      générique</emphasis> la fonction permet d’accéder au module de transfert
+      de fonds mis à disposition par le portail Trésorerie. Le menu de
+      navigation de gauche propose un certain nombre d’options de chargement
+      de fichier.</para>
+
+      <para role="TEXT">Les options suivantes sont disponibles pour le
+      chargement de fichier.</para>
+
+      <para role="TEXT"><variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Chargement de
+            fichier</guimenuitem></term>
+
+            <listitem>
+              <para>Charger un ou plusieurs fichiers en vue d’une utilisation
+              par la banque.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Modifier des
+            transactions</guimenuitem></term>
+
+            <listitem>
+              <para>Passer en revue, compléter et soumettre les
+              enregistrements de chargement de fichier créés et sauvegardés
+              par un utilisateur, qui n'ont pas été soumis.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Récupérer des éléments non
+            signés</guimenuitem></term>
+
+            <listitem>
+              <para>Passer en revue et soumettre des dossiers de chargement
+              créés par un utilisateur qui n'a pu les soumettre faute
+              d’habilitation suffisante.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Demande de
+            chargement</guimenuitem></term>
+
+            <listitem>
+              <para>Fonction permettant d’afficher une liste de produits
+              initiés par la société, afin de pouvoir visualiser leurs détails
+              et éventuellement en imprimer une copie papier.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section condition="TITLE=Téléversement de Fichier Générique - Chargement de fichier;ACCESS=SE_UL_01"
+             id="CS_FU_Upload" role="ITEM">
+      <title>Chargement de fichier générique - Chargement de fichier</title>
+
+      <para role="TEXT">Tandis que d’autres fonctions dans le portail
+      permettent de charger des types de fichiers spécifiques, l’option de
+      chargement de fichier est une option générique , permettant de charger
+      l’ensemble des types de fichiers valables. Lorsque cette option est
+      sélectionnée dans le menu de navigation latéral de la <emphasis>Services
+      de trésorerie</emphasis> &gt; <emphasis> Chargement de
+      fichier</emphasis> page, le système demande des détails sur le fichier à
+      télécharger.</para>
+
+      <para role="TEXT">Le formulaire affiché par l’ <guimenuitem>Chargement
+      de fichier</guimenuitem> option de chargement d’un nouveau fichier est
+      le suivant:</para>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire - Détails généraux</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce
+                chargement de fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                la demande</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date du jour</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel role="bold">
+                Entité</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer l’entité pour laquelle ce
+                fichier doit être téléchargé. Cliquez sur l’icône Loupe pour
+                afficher et sélectionnez à partir d’une liste d’Entités
+                valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Sélectionner le type de fichier
+                depuis le menu déroulant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Compte</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer le compte qui doit être
+                associé au fichier. Cliquer sur l’icône Loupe pour afficher et
+                faire un choix dans une liste de comptes
+                valides.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire - Détails banque</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Nom de la
+                Banque</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Sélectionner le nom de la banque
+                dans le menu déroulant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guimenu moreinfo="none">Référence de
+                l’émetteur</guimenu></entry>
+
+                <entry valign="top"><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></entry>
+
+                <entry valign="top"><para>Chaîne multi-usage à utiliser comme
+                référence pour les données de cette section, par l’émetteur.
+                34caractères maximum.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire - Message au format libre</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Message
+                au format libre</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Texte de votre message à l’attention
+                de la banque. Cliquer sur le bouton situé à droite de ce
+                champ, pour sélectionner des phrases prédéfinies à insérer
+                dans ce message. Jusqu’à 100 lignes de 65caractères
+                chacune.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire - Détails du chargement de fichier</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><emphasis role="bold"> Fichier à
+                téléverser</emphasis></entry>
+
+                <entry valign="top"/>
+
+                <entry valign="top"><para>Un tableau s’affiche qui répertorie
+                tous les fichiers sélectionnés à téléverser, le cas
+                échéant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><emphasis role="bold"> Type de fichier
+                (sans titre)</emphasis></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Une icône représentant le type de
+                fichier à téléverser.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Titre</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cette colonne indique le titre de
+                tous les documents qui ont été téléversés si des fichiers ont
+                été ajoutés.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none"> Nom du
+                fichier</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cette colonne indique le nom de
+                fichier de tous les documents qui ont été téléversés si des
+                fichiers ont été ajoutés.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Ajouter
+                un fichier </guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquez sur ce bouton pour
+                téléverser un nouveau fichier à partir d’un disque dur local.
+                Le système demandera le titre et l’emplacement du document à
+                téléverser.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire - Boutons d’action</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Nom</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Sauvegarder</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour
+                sauvegarder la demande de chargement de fichier en cours. La
+                demande de remise de fonds sera sauvegardée sous le statut
+                d'«Ébauche» et pourra être mise à jour et finalisée à une date
+                ultérieure.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Soumettre</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette option permet de soumettre la
+                demande de paiement de facture de en vue de la soumettre à la
+                banque. Si d’autres autorisations sont nécessaires, celles-ci
+                seront retenues sous le statut «non signée» jusqu’à soumission
+                par un utilisateur autorisant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Annuler</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquez sur ce bouton pour annuler
+                la création de la demande de paiement de factures en cours et
+                pour effacer tous les détails.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Aide</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Ce bouton affiche une fonction
+                d’aide en ligne qui décrit les champs associés à la demande de
+                paiement de la facture .</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Chargement de fichier - Modifier des transactions</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée dans le menu de
+      navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Chargement de fichier</emphasis> page, elle permet de
+      compléter une demande de chargement de fichier entamée et sauvegardée
+      par un utilisateur.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+      visualiser une liste de demandes de chargement de fichiers établies et
+      sauvegardées par des utilisateurs de la banque, sans les avoir encore
+      soumises aux clients, soit parce que l’utilisateur à l'origine de la
+      saisie n’a pas tenté de les soumettre, soit parce qu’il ne disposait pas
+      de privilèges suffisants. Cliquer sur le <emphasis role="bold">Options
+      de recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée dans le menu de
+      navigation latéral, vous pourrez visualiser une liste d'enregistrements
+      non signés (non autorisés).</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Chargement de fichier - Récupérer des éléments non signés</title>
+
+      <para role="TEXT">Une fois cette option sélectionnée dans le menu de
+      navigation latéral, un utilisateur pourra soumettre et autoriser des
+      demandes de chargement de fichier entamées par un utilisateur n'ayant
+      pas pu les soumettre .</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+      visualiser une liste de demandes de chargement de fichier établies et
+      sauvegardées par des utilisateurs de la banque, n'ayant pu les soumettre
+      aux clients parce qu'ils ne disposaient pas de privilèges suffisants.
+      Les enregistrements simplement sauvegardés sans tentative de soumission
+      ne sont pas inclus. Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.</para>
+
+      <para role="TEXT">Cliquer sur le lien <emphasis role="bold">Identifiant
+      Système</emphasis> colonne de l’entrée nécessaire pour l’ouvrir dans un
+      mode non modifiable, afin de consulter les données et d’effectuer la
+      soumission.</para>
+
+      <para role="TEXT">Si l’autorisation est suffisante dans le profil des
+      utilisateurs , plusieurs dossiers peuvent être soumis en une seule
+      opération directement à partir de la liste. Chaque enregistrement de la
+      liste présente une case qui est cochée en cas de sélection. Un bouton à
+      la fin de la page soumet tous les enregistrements sélectionnés.</para>
+
+      <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+      liste d’enregistrements qui ont été correctement transmis aux clients,
+      ainsi qu’une liste d’enregistrements dont la validation a de nouveau
+      échoué. La liste actualisée des enregistrements non signés est également
+      affichée à ce moment.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Chargement de fichier - Demande de chargement</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée dans le menu de
+      navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Chargement de fichier</emphasis> page, une liste de tous
+      les fichiers téléchargés s’affiche. Ces derniers ne peuvent qu’être
+      visualisés.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Il s’agit de <emphasis role="bold">Identifiant
+      système, Entité, Type de fichier, Numéro de compte </emphasis>, ou
+      <guilabel moreinfo="none">Dates de dernière modification</guilabel> . La
+      liste n'est affichée que lorsque vous avez saisi les critères de
+      recherche et cliqué sur le <emphasis role="bold">Recherche</emphasis>
+      bouton . Pour afficher tous les enregistrements, saisissez un astérisque
+      dans n’importe quel champ de critère.</para>
+
+      <para role="TEXT">Les colonnes retournées dans la liste de dépôts à
+      terme sont les suivantes:<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>L’entité associée au
+                fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                fichier </guilabel> </para></entry>
+
+                <entry valign="top"><para>Le type de fichier
+                téléchargé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Numéro de
+                compte </guilabel> </para></entry>
+
+                <entry valign="top"><para>Le numéro du compte associé au
+                fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom du
+                fichier </guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nom attribué au fichier une fois
+                qu’il a été téléchargé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                dernière modification</guilabel> </para></entry>
+
+                <entry valign="top"><para>La date à laquelle le fichier a été
+                modifié, avant de le télécharger.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Statut</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le statut du fichier.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Chaque enregistrement est représenté avec une ou
+      plusieurs des icônes d’action suivantes à gauche de l’entrée, selon son
+      statut:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Symbole</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_popup.gif"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquez ici pour ouvrir une fenêtre
+              contextuelle affichant les détails des données principales
+              actuels du dossier.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_file.gif"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer ici pour afficher une liste de
+              tous les événements associés à l'enregistrement, détaillant
+              l’historique complet du fichier. Pour chaque événement du
+              fichier, la liste indique le <guilabel moreinfo="none">Date de
+              publication</guilabel>, le <guilabel
+              moreinfo="none">Type</guilabel> de l’événement, le <guilabel
+              moreinfo="none">Statut</guilabel>, le <guilabel
+              moreinfo="none">Devise</guilabel> et la transaction <guilabel
+              moreinfo="none">Montant</guilabel> (par exemple, le montant du
+              bon de commande) et les entités de l’entrée et les utilisateurs
+              superviseurs.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_trash.gif"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquez pour supprimer la
+              transaction.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Services Liés au Cash Management: Contacter l'Assistance Technique;ACCESS=CH_01"
+             id="CH" role="TOPIC">
+      <title>Contacter le service de dépannage</title>
+
+      <para role="TEXT">, le <emphasis role="bold">Contacter le service de
+      dépannage</emphasis> permet à l’utilisateur d’envoyer un courrier
+      électronique au service de dépannage de la banque, en vue de
+      renseignements ou d’assistance.</para>
+
+      <section role="ITEM">
+        <title>Contacter le service de dépannage - Navigation</title>
+
+        <para role="TEXT">Pour accéder à la <emphasis role="bold">Contacter le
+        service de dépannage</emphasis> fonction, dans la barre d’outils,
+        sélectionner <emphasis>Services de trésorerie </emphasis> &gt;
+        <emphasis>Chargement de fichier</emphasis>. Puis, sélectionner
+        <emphasis>Contacter le service de dépannage</emphasis> dans le menu de
+        navigation de gauche.</para>
+
+        <note>
+          <para role="TEXT">Vous pourrez également utiliser le
+          <emphasis>Contacter le service de dépannage</emphasis> lien sur le
+          coin supérieur droit de la bannière du portail pour accéder à cette
+          page.</para>
+        </note>
+      </section>
+
+      <section role="ITEM">
+        <title>Contacter le service de dépannage - Envoyer un courrier
+        électronique</title>
+
+        <para>Après avoir sélectionné l’option Contacter le service de
+        dépannage depuis la <emphasis>Services de trésorerie</emphasis> &gt;
+        <emphasis>Chargement de fichier</emphasis> page, un formulaire
+        s’affichera pour demander les détails du courrier électronique à
+        envoyer.</para>
+
+        <para role="TEXT">Le formulaire affiché par l’ <guimenuitem>Contacter
+        le service de dépannage</guimenuitem> option pour l’envoi de courrier
+        électronique, se présente comme suit:</para>
+
+        <section role="ITEM">
+          <title>Nouveau formulaire - Détails généraux</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel role="bold">
+                  Entité</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer l’entité au nom de
+                  laquelle ce message est envoyé. Cliquez sur l’icône Loupe
+                  pour afficher et sélectionnez à partir d’une liste d’Entités
+                  valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Sujet</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner le sujet depuis le
+                  menu déroulant.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Message
+                  au format libre</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Saisir le message requis à envoyer
+                  au service de dépannage. Il peut s’agir d’un message au
+                  format libre, ou d'un message standard (le cas échéant) peut
+                  être envoyé en sélectionnant l’icône de fichier vers à
+                  droite de la boîte de messagerie.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+
+          <para>Après avoir saisi les détails du message, cliquer sur le
+          <emphasis role="bold">Soumettre</emphasis> bouton en bas de l’écran
+          pour envoyer le message au service de dépannage.</para>
+        </section>
+      </section>
+    </section>
+
+    <section condition="TITLE=Services Liés au Cash Management: Demande de message;ACCESS=MI_01"
+             id="MI" role="TOPIC">
+      <title>Demande de message</title>
+
+      <para>Après avoir sélectionné l’option <emphasis role="bold">Demande de
+      message</emphasis> depuis la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Chargement de fichier</emphasis> page, la liste de tous
+      les messages envoyés des entités autorisées, s’affichera.</para>
+
+      <para>Cliquer sur le lien <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher une liste de champs de critères
+      de recherche pouvant servir de filtres. Il s’agit de <guilabel
+      moreinfo="none">Identifiant Système</guilabel> , ou <guilabel
+      moreinfo="none">Entité</guilabel> . La liste n’est affichée que lorsque
+      vous avez saisi les critères de recherche et <emphasis
+      role="bold">Recherche</emphasis> cliqué dessus. Pour afficher tous les
+      enregistrements, saisissez un astérisque dans n’importe quel champ de
+      critère.</para>
+
+      <para role="TEXT">Les colonnes renvoyées comportent les informations
+      suivantes:</para>
+
+      <section role="ITEM">
+        <title>Demande de message - Liste de transactions</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le numéro de référence unique généré
+                par <xi:include href="..//entities_fr.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel role="bold">
+                Entité</guilabel></entry>
+
+                <entry valign="top"><para>L’entité au nom de laquelle ce
+                message a été envoyé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Sujet</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le sujet de ce
+                message</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entrée</guilabel> </para></entry>
+
+                <entry valign="top"><para>La date d’envoi du
+                message</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para role="TEXT">Chaque enregistrement est représenté avec une ou
+        plusieurs des icônes d’action suivantes à gauche de l’entrée, selon
+        son statut:</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Symbole</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_popup.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquez ici pour ouvrir une fenêtre
+                contextuelle affichant les détails des données principales
+                actuels du dossier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_file.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquer ici pour afficher une liste
+                de tous les événements associés à l'enregistrement, détaillant
+                l’historique complet du fichier. Pour chaque événement du
+                fichier, la liste indique le <guilabel moreinfo="none">Date de
+                publication</guilabel>, le <guilabel
+                moreinfo="none">Type</guilabel> de l’événement, le <guilabel
+                moreinfo="none">Statut</guilabel>, le <guilabel
+                moreinfo="none">Devise</guilabel> et la transaction <guilabel
+                moreinfo="none">Montant</guilabel> (par exemple, le montant du
+                bon de commande ) et les entités de l’entrée et les
+                utilisateurs superviseurs .</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+  </section>
+</chapter>

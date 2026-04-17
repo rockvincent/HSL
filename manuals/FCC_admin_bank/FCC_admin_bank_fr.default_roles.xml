@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title>Annexe - Rôles par Défaut</title>
+
+  <para>Certains rôles par défaut sont configurés dans le système à son
+  installation initiale. Ils correspondent à la plupart des besoins d'une
+  banque et servent d'exemples de rôles.</para>
+
+  <section>
+    <title>Rôles Admin</title>
+
+    <para>Trois rôles par défaut sont fournis et automatiquement octroyés aux
+    administrateurs comme suit. Ces rôles ne doivent jamais être
+    supprimés.</para>
+
+    <itemizedlist>
+      <listitem>
+        <para><literal moreinfo="none">sy_admin_user</literal> est octroyé à
+        l'administateur du client quand un client est créé.</para>
+
+        <para>Dans la configuration par défaut, ce rôle est limité au droit de
+        configurer pour soi-même n'importe lequel des rôles donnés par
+        l'administrateur de la banque qui a créé l'entreprise. Dans une
+        première étape et avant de pouvoir par exemple créer ses colègues, cet
+        utilisateur devra typiquement octroyer à son propre profil le droit de
+        créer de utilisateurs.</para>
+      </listitem>
+
+      <listitem>
+        <para><literal moreinfo="none">sy_bank_admin_user</literal> est
+        octroyé à l'administrateur de la banque lorsqu'une banque est
+        créée.</para>
+
+        <para>Le même principe que précédemment s'applique pour cet
+        utilisateur au sens où il ne peut initialement manipuler que ses
+        propres permissions. Dans une configuration classique, cet utilisateur
+        recevra toutes les permissions requises pour créer des utilisateurs
+        middle-office de la banque et même aussi des clients ainsi que leur
+        octroyer des permissions.</para>
+      </listitem>
+
+      <listitem>
+        <para><literal moreinfo="none">sy_bank_group_admin_user</literal>
+        octroyé à l'administrateur du groupe de banques à l'installation du
+        <xi:include href="../entities_en.xml" xpointer="ent_appli"
+        xmlns:xi="http://www.w3.org/2001/XInclude" />.</para>
+
+        <para>Le même principe que précédemmment s'applique pour cette
+        permission initiale minimale. Outre les permissions usuelles
+        d'administration de banque, il s'octroiera à lui-même la permission de
+        créer des banques filles. Noter que ce rôle est très spécifique et ne
+        doit être octroyé à aucun autre utilisateur.</para>
+      </listitem>
+    </itemizedlist>
+  </section>
+
+  <section>
+    <title>Rôles par Défaut</title>
+
+    <para>Voir la rubrique des Rôles dans le Guide d'Administration Technique
+    pour la définition des rôles par défaut.</para>
+  </section>
+</chapter>

@@ -1,0 +1,590 @@
+{
+	"screen": "eventIquiryModel",
+	"eventDetails": {
+		"releaseDate": {
+			"name": "releaseDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"tnxStatCode": [
+						"04"
+					]
+				}
+			]
+		},
+		"companyName": {
+			"name": "companyName",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"01"
+					],
+					"subTnxTypeCode": [],
+					"tnxStatCode": [
+						"04"
+					]
+				}
+			]
+		},
+		"customerReleaseDate": {
+			"name": "customerReleaseDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"tnxStatCode": [
+						"02",
+						"03"
+					]
+				}
+			]
+		},
+		"applicantEntity": {
+			"name": "applicantEntity",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"hideFields": [
+				"fullAddress",
+				"address1",
+				"address2",
+				"address3",
+				"address4",
+				"country"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"13",
+						"01"
+					],
+					"subTnxTypeCode": [],
+					"tnxStatCode": [
+						"04"
+					]
+				}
+			]
+		},
+		"customerReference": {
+	      "name": "customerReference",
+	      "type": "input-text",
+	      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+	      "styleClass": [
+	        "margin-side"
+	      ],
+	      "maxlength": 16,
+	      "rendered": true,
+	      "persistance": false,
+	      "applicableScreens": [
+	        {
+	         "isMaster": true,
+			 "screen": "eventEnquiry",
+			 "productCode": "SE",
+			 "tnxTypeCode": [],
+			 "subTnxTypeCode": [],
+			 "tnxStatCode": ["04"]
+	        }
+	      ]
+	    },
+		"transactionType": {
+			"name": "transactionType",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"translate": true,
+			"translateValue": "N002_",
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			],
+			"clubbedHeaderText": "transactionType",
+			"clubbedList": [
+				"transactionType",
+				"subTransactionType"
+			]
+		},
+		"subTransactionType": {
+			"name": "subTransactionType",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"translate": true,
+			"translateValue": "LIST_N003_",
+			"clubbed": true,
+			"dynamicCriteria": {
+				"dependControl": "transactionType",
+				"dependSection": "eventDetails",
+				"notRequiredValue": "01",
+				"presentSection": "eventDetails"
+			}
+		},
+		"channelsId": {
+			"name": "channelsId",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13"
+					]
+				}
+			]
+		},
+		"bankReferenceView": {
+			"name": "bankReferenceView",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"issuingBankName": {
+			"name": "issuingBankName",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": [],
+					"tnxStatCode": [
+						"04"
+					]
+				}
+			]
+		},
+		"subProdCode": {
+			"name": "subProdCode",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"translate": true,
+			"translateValue": "N047_",
+			"clubbedHeaderText": "subProdCode",
+			"clubbedList": [
+				"subProdCode",
+				"otherSubProductText"
+			],
+			"dynamicCriteria": {
+				"dependControl": "subProdCode",
+				"dependSection": "eventDetails",
+				"requiredValues": [
+					"SEEML",
+					"CTCHP",
+					"ULOAD",
+					"ADVNO",
+					"OTHER"
+				],
+				"presentSection": "eventDetails"
+			},
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": [],
+					"tnxStatCode": [
+						"04"
+					]
+				}
+			]
+		},
+		"applicationDate": {
+			"name": "applicationDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": [],
+					"tnxStatCode": [
+						"04"
+					]
+				}
+			]
+		},
+		"returnComments": {
+			"name": "returnComments",
+			"type": "input-text",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"id": "eventDetailsComponent"
+	},	
+	"bankMessageEvents": {
+		"applicableSections": [
+			{
+				"isMaster": false,
+				"screen": "eventEnquiry",
+				"productCode": "SE",
+				"tnxTypeCode": [],
+				"tnxStatCode": [
+					"04"
+				],
+				"subTnxTypeCode": [],
+				"parent": true
+			}
+		],
+		"boReleaseDate": {
+			"name": "boReleaseDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"reportingStatus": {
+			"name": "reportingStatus",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"translate": true,
+			"translateValue": "N005_",
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"bankComments": {
+			"name": "bankComments",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 16500,
+			"rendered": true,
+			"fullWidthView": false,
+			"halfWidthView": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"id": "bankMessageComponent"
+	},
+	"feesAndCharges": {
+		"applicableSections": [
+			{
+			
+				"screen": "eventEnquiry",
+				"productCode": "SE",
+				"combination": [
+					{
+						"productCode": "SE",
+						"subProductCode": ["SEEML"],
+						"tnxStatCode": "04",
+						"combinationType": "ProductCodeSubProductCodeTnxStatCode"
+					},
+					{
+						"productCode": "SE",
+						"subProductCode": ["ADVNO", "OTHER"],
+						"tnxStatCode": "04",
+						"tnxTypeCode": "13",
+						"combinationType": "ProductCodeSubProductCodeTnxStatCodeAndTnxTypeCode"
+					},
+					{
+						"productCode": "SE",
+						"subProductCode": ["ADVNO", "OTHER"],
+						"tnxStatCode": "04",
+						"tnxTypeCode": "15",
+						"combinationType": "ProductCodeSubProductCodeTnxStatCodeAndTnxTypeCode"
+					}
+				],
+				"parent": true
+			}
+		],
+		"feesAndCharges": {
+			"name": "feesAndCharges",
+			"columns": [],
+			"label": "hideControl",
+			"defaultValue": "specialPayment",
+			"isResponseArray": true,
+			"type": "fees-and-charges",
+			"rendered": true,
+			"data": [],
+			"layoutClass": "p-col-12"
+		},
+		"id": "additionalInfoTableComponent"
+	},
+	"bankInstructionsHeader": {
+		"applicableSections": [
+			{
+				"screen": "eventEnquiry",
+				"productCode": "SE",
+				"tnxTypeCode": [
+					"13"
+				],
+				"subTnxTypeCode": []
+			}
+		],
+		"customerInstructions": {
+			"name": "customerInstructions",
+			"type": "narrative-textarea",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"fullWidthView": true,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SE",
+					"tnxTypeCode": [
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"additionallnstruction": {
+			"name": "additionallnstruction",
+			"type": "narrative-textarea",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"rendered": false,
+			"fullWidthView": true,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "EL",
+					"tnxTypeCode": [
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"id": "instToBankComponent"
+	},
+	"customerAttachments": {
+		"applicableSections": [
+			{
+				"screen": "eventEnquiry",
+				"productCode": "SE",
+				"tnxTypeCode": [
+					"13"
+				],
+				"subTnxTypeCode": []
+			}
+		],
+		"fileUploadTable": {
+			"name": "fileUploadTable",
+			"columns": [],
+			"label": "hideControl",
+			"defaultValue": "specialPayment",
+			"type": "input-table",
+			"rendered": true,
+			"data": [],
+			"styleClass": [
+				"fileUploadTable"
+			],
+			"layoutClass": "p-col-12"
+		},
+		"attachments": {
+			"name": "attachments",
+			"rendered": false,
+			"type": "json-obj",
+			"previewScreen": false
+		},
+		"id": "CustomerAttachmentDetailsComponent"
+	},
+	"lineBreakForMaster": {
+		"applicableSections": [
+			{
+				"screen": "eventEnquiry",
+				"productCode": "SE",
+				"tnxTypeCode": [
+					"13",
+					"15"
+				],
+				"subTnxTypeCode": []
+			}
+		],
+		"lineBreakForMaster": {
+			"name": "lineBreakForMaster",
+			"type": "summary-text",
+			"rendered": true
+		},
+		"id": "notePopUpDetailsComponent"
+	}
+}

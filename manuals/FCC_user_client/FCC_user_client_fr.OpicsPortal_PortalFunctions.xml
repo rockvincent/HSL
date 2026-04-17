@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title>Fonctions du portail</title>
+
+  <para>Le présent chapitre décrit les fonctions courantes du portail Opics.
+  Pour chaque type de transaction (ou produit), le portail comporte un module
+  permettant d’initier, d’amender et de contrôler les transactions pour le
+  compte de votre société. Ces modules offrent un ensemble de fonctions
+  semblables, comme le décrit le présent chapitre.</para>
+
+  <para>Pour les fonctionnalités de base communes à tous les modules, tels que
+  la terminologie de base et le comportement des listes, consulter la liste
+  <emphasis>À propos de ce guide</emphasis> et <emphasis>Mise en
+  route</emphasis> .</para>
+
+  <section>
+    <title>Portlets</title>
+
+    <para>La fonction <emphasis>Transactions en attente récentes</emphasis>
+    dans le <emphasis>portlet</emphasis> Événements commerciaux sur votre
+    <emphasis>P</emphasis><emphasis>age d’accueil</emphasis> indique les
+    événements récents dans tous les modules. Ce portlet est fourni par le
+    <emphasis>Calendrier commercial</emphasis> module.</para>
+  </section>
+
+  <section>
+    <title>Validation et soumission</title>
+
+    <para>Plusieurs types de validation sont effectués lorsque vous renseignez
+    un formulaire de saisie.</para>
+
+    <para>Premièrement, chaque champ est validé une fois qu’il a été
+    renseigné. Toutes les erreurs susceptibles d’être détectées par validation
+    locale du champ sont signalées par un message contextuel apparaissant dès
+    lors que le curseur quitte le champ.</para>
+
+    <para>Lorsque vous avez renseigné un formulaire et que vous cliquez sur
+    <emphasis>Demande</emphasis> ou <emphasis>Soumettre</emphasis>, un
+    contrôle du formulaire est effectué pour vérifier que tous les champs
+    obligatoires sont renseignés. Dans le cas contraire, un message d’erreur
+    apparaîtra et le premier champ obligatoire non renseigné sera mis en
+    surbrillance.</para>
+
+    <para>Une fois que tous les champs obligatoires sont renseignés,
+    <emphasis>Demande</emphasis> ou <emphasis>Soumettre</emphasis> envoie le
+    formulaire au logiciel services administratifs pour une validation plus
+    approfondie. En cas de détection d’erreurs, une boîte de dialogue
+    comportant le texte suivant apparaîtra: <emphasis>«Une erreur de
+    validation s’est produite»</emphasis> et un lien
+    <emphasis>Plus&gt;</emphasis> s’affichera également.</para>
+
+    <para>Cliquer <emphasis>Plus&gt;</emphasis> pour afficher une liste des
+    erreurs. Les premières lignes peuvent être des messages d’erreur généraux,
+    tels que <emphasis>«Échec d’exécution de la demande»</emphasis> et
+    <emphasis>«Échec de validation...»</emphasis>. Suivent alors les messages
+    d’erreur proprement dits.</para>
+
+    <para>À certaines étapes de renseignement d’un formulaire, vous pourrez
+    cliquer sur un bouton (par exemple, <emphasis>Recherche</emphasis> sur
+    certains formulaires) entraînant une action pour laquelle des données
+    doivent être envoyées au logiciel services administratifs. Une fois
+    encore, la boîte de dialogue apparaîtra en cas de détection
+    d’erreurs.</para>
+
+    <para>Si vous avez cliqué <emphasis>Demande</emphasis> ou
+    <emphasis>Soumettre</emphasis> et qu’aucune erreur n’a été détectée, le
+    logiciel services administratifs attribuera une référence bancaire à votre
+    transaction. Vous serez redirigé sur la page
+    <emphasis>transaction</emphasis><emphasis>Initiation</emphasis> de type,
+    affichant le message <emphasis>«Votre
+    </emphasis><emphasis>transaction</emphasis><emphasis>- type conjointement
+    au numéro de référence bancaire a été correctement
+    soumis»</emphasis>.</para>
+
+    <tip>
+      <para><emphasis/>Veillez à prendre note du numéro de référence
+      bancaire.</para>
+    </tip>
+  </section>
+
+  <section>
+    <title>Menu principal</title>
+
+    <para>Le menu principal, situé sur le côté gauche, fournit une liste des
+    modules et fonctionnalités du portail Opics. Les éléments de ce menu
+    varient en fonction des modules autorisés pour votre compte.</para>
+  </section>
+
+  <section>
+    <title>Fonctions du module</title>
+
+    <para>Pour entrer dans le sous-menu d’un module, cliquez sur le module
+    correspondant dans le <emphasis>M</emphasis><emphasis>enu
+    principal</emphasis> sur votre <emphasis>P</emphasis><emphasis>age
+    d’accueil</emphasis>. Dans le menu de chaque module figurent des fonctions
+    répertoriées dans la présente section.</para>
+
+    <para>Toutes les fonctions de ces modules gèrent uniquement les
+    transactions du type traité par le module en cours. Dans de nombreux cas,
+    le nom de la fonction ou de l’ensemble de fonctions est suivi du nom du
+    type d’actif géré par le module. Par exemple, dans le module Change,
+    l’élément de menu «Recherche» indiqué ici est <emphasis>Demande de
+    change</emphasis>.</para>
+
+    <para>S’il est nécessaire d’inclure le type de transaction, nous
+    l’appelons <emphasis>type commercial</emphasis>. Ainsi, dans le module
+    Dépôt à terme,
+    <emphasis>transaction</emphasis><emphasis>-</emphasis><emphasis>type</emphasis>
+    est Dépôt à terme. Les différentes fonctions sont décrites dans le reste
+    du présent chapitre.</para>
+
+    <section>
+      <title>Fonctions communes</title>
+
+      <para><emphasis>Initiation</emphasis>: Fournit un ensemble de fonctions
+      permettant de créer une demande d’initiation d’une transaction et de la
+      soumettre à la banque.</para>
+
+      <para><emphasis>Message à l’attention de la banque</emphasis>: Fournit
+      un ensemble de fonctions permettant d’amender une transaction et de
+      gérer des instructions permanentes pour vos transactions.</para>
+
+      <para><emphasis>Non contrôlée</emphasis>: Fonction permettant d’afficher
+      une liste des transactions en attente de votre société, autrement dit,
+      celles présentant le statut Ébauche ou Non contrôlée. Vous pourrez
+      ouvrir les transactions afin de les modifier ou de les soumettre.</para>
+
+      <para><emphasis>Demande</emphasis>: Fonction permettant d’afficher une
+      liste des fichiers de votre société, afin que vous puissiez voir les
+      détails et éventuellement les imprimer sur papier.</para>
+
+      <para><emphasis>Maintenance</emphasis>: Fournit un ensemble de fonctions
+      permettant d’effectuer des tâches de maintenance, y compris la
+      suppression des opérations obsolètes.</para>
+    </section>
+
+    <section>
+      <title>Opérations</title>
+
+      <para>La plupart des fonctions affichent un formulaire, ainsi que des
+      boutons sur lesquels vous cliquez pour achever les transactions.
+      Certains des boutons communs sont énumérés ci-après.</para>
+
+      <informaltable frame="all">
+        <tgroup cols="2">
+          <colspec colname="column-1" colwidth="2668*"/>
+
+          <colspec colname="column-2" colwidth="6080*"/>
+
+          <thead>
+            <row>
+              <entry>Bouton</entry>
+
+              <entry>Opération</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry colsep="1" rowsep="1"><para>
+              <guibutton>Demande</guibutton> </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Initier une transaction avec
+              la banque en demandant des informations.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para>
+              <guibutton>Effacer</guibutton> </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Efface tous les champs du
+              formulaire</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para>
+              <guibutton>Recherche</guibutton> </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Exécute une consultation
+              basée sur les critères de recherche spécifiés dans le
+              formulaire. Affiche le résultat si les critères correspondent.
+              Sinon, affiche un message indiquant qu’aucun résultat n’a été
+              trouvé.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para>
+              <guibutton>Sauvegarder</guibutton> </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Stocke la transaction sous
+              forme d’ébauche, afin que vous ou tout autre utilisateur
+              puissiez continuer à travailler sur celle-ci ultérieurement.
+              Aucune validation n’est effectuée. Elle n’est pas envoyée à la
+              banque.</para> <para>Non présents sur <emphasis>Non
+              contrôlée</emphasis> formulaires, car ils ne peuvent être
+              modifiés.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para>
+              <guibutton>Soumettre</guibutton> </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Envoie la transaction à la
+              banque. Le formulaire est validé, tel que décrit à la section
+              <emphasis>Validation</emphasis><emphasis> et
+              soumission</emphasis>.</para> <para>Si vous n’avez pas les
+              autorisations requises (par exemple, pour gérer le montant
+              demandé), la transaction n’est pas envoyée et un message
+              d’erreur s’affiche. Son statut passe à <emphasis>Non
+              contrôlée</emphasis>.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para>
+              <guibutton>Modèle</guibutton> </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Enregistre la transaction
+              sous forme de modèle, afin qu’elle serve de base à de nouvelles
+              transactions pour vous ou tout autre utilisateur. Comme aucune
+              validation n’est effectuée, la transaction n’est pas envoyée à
+              la banque.</para> <para>Présent dans <emphasis>Nouveau
+              </emphasis><emphasis>transaction</emphasis><emphasis>Initiation</emphasis>
+              formulaires.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para>
+              <guibutton>Annuler</guibutton> </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Abandonne la transaction et
+              quitte le formulaire sans l’enregistrer et retourne au
+              <emphasis>Menu principal</emphasis> du module.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para> <guibutton>Aide</guibutton>
+              </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Lance une nouvelle fenêtre
+              affichant l’aide en ligne.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para> <guibutton>Supprimer les
+              opérations sélectionnées</guibutton> </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Supprime la transaction
+              sélectionnée de la base de données.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section>
+    <title>Initier des transactions</title>
+
+    <para>Le menu Initiation présente des fonctions permettant de créer une
+    transaction et de la soumettre à la banque.</para>
+
+    <section>
+      <title>From Scratch</title>
+
+      <para>Vous pouvez créer une transaction à partir de zéro et
+      éventuellement l’envoyer à la banque. Vous pourrez également
+      l’enregistrer sous forme de modèle, à partir duquel de telles
+      initiations pourront être créées.</para>
+
+      <para>Cette fonction affiche le nouveau formulaire
+      <emphasis>transaction</emphasis><emphasis>Initiation</emphasis> (par
+      exemple, nouveau prêt) de saisie. Ce formulaire sert à créer votre
+      initiation et à la valider, à l’enregistrer sous forme d’ébauche, à
+      l’enregistrer sous forme de modèle, ou à la soumettre à la banque (sous
+      réserve de disposer des autorisations requises).</para>
+
+      <para>Le formulaire de saisie est différent pour chaque type de
+      transaction. Pour une description détaillée de ces formulaires de
+      saisie, se reporter aux chapitres pour chaque type de
+      transaction.</para>
+    </section>
+
+    <section>
+      <title>Récupérer la version préliminaire</title>
+
+      <para>Vous pourrez continuer à travailler sur une transaction que vous
+      ou tout autre utilisateur avez déjà commencée et enregistrée. Cette
+      fonction affiche une liste de transactions Ébauche ou non contrôlées
+      créées par des utilisateurs de votre société.</para>
+
+      <para>Cliquez dans la colonne <emphasis>Identifiant Système</emphasis>
+      colonne permettant d’ouvrir l’initiation dans un nouveau
+      <emphasis>transaction</emphasis><emphasis>Initiation</emphasis>
+      formulaire de saisie pour effectuer des modifications, puis la valider
+      de nouveau, l’enregistrer sous forme d’ébauche ou la soumettre à la
+      banque (sous réserve de disposer des autorisations requises).</para>
+    </section>
+  </section>
+
+  <section>
+    <title>Message à l’attention de la banque</title>
+
+    <para>Ce menu présente les fonctions suivantes.</para>
+
+    <section>
+      <title>Instructions permanentes</title>
+
+      <para>Vous pourrez afficher et modifier les instructions permanentes
+      pour vos transactions.</para>
+    </section>
+
+    <section>
+      <title>À partir du type de transaction existant</title>
+
+      <para>Vous pourrez voir et modifier des transactions existantes et les
+      soumettre à la banque, par exemple, modifier la date de valeur de vos
+      transactions de change ou fractionner le montant d’une opération de
+      change en particulier. Voici la description détaillée de la modification
+      d’une transaction.</para>
+    </section>
+  </section>
+
+  <section>
+    <title>Demande et maintenance</title>
+
+    <para>La présente section porte sur les fonctions de demande et de
+    maintenance du portail.</para>
+
+    <para>Tout d’abord, nous décrivons le champ <emphasis>Format de
+    sortie</emphasis> , commun à plusieurs de ces fonctions.</para>
+
+    <section>
+      <title>Format de sortie</title>
+
+      <para>Certaines fonctions de cette partie du menu présentent une
+      fonctionnalité vous permettant de choisir la destination et le format
+      des listes qu’elles affichent.</para>
+
+      <para>En dessous des champs de critères de recherche se trouve un champ
+      <emphasis>Format de sortie</emphasis> champ, dans lequel vous
+      sélectionnez la destination et le format dans une liste
+      déroulante:</para>
+
+      <itemizedlist>
+        <listitem>
+          <para>Écran (par défaut)</para>
+
+          <para>Affiche la liste sur la même page Web, dans le format de liste
+          normale.</para>
+        </listitem>
+
+        <listitem>
+          <para>CSV</para>
+
+          <para>Télécharge le rapport sur votre ordinateur sous forme de
+          fichier CSV.</para>
+        </listitem>
+
+        <listitem>
+          <para>Tableur</para>
+
+          <para>Télécharge le rapport sur votre ordinateur sous forme de
+          fichier compatible Microsoft Excel.</para>
+        </listitem>
+      </itemizedlist>
+
+      <para>Normalement vous devez utiliser l’option <emphasis>CSV</emphasis>
+      ou <emphasis>Format
+      de</emphasis><emphasis>la</emphasis><emphasis>feuille de
+      calcul</emphasis> pour exporter la liste sous forme de rapport, ce qui
+      vous permet de l’utiliser ou de la personnaliser dans vos outils de
+      productivité de bureau. Lorsque vous cliquez
+      <emphasis>Recherche</emphasis>, le navigateur affiche
+      <emphasis>Télécharger un fichier</emphasis> l’invite vous permettant de
+      décider d’enregistrer le fichier ou de l’ouvrir. Son ouverture lance
+      <emphasis>Excel</emphasis> si ce dernier est disponible sur votre poste
+      de travail.</para>
+    </section>
+  </section>
+
+  <section>
+    <title>Demande</title>
+
+    <para>Vous pourrez vérifier le statut, les détails et l’historique des
+    transactions. Cette fonction affiche une liste de fichiers (c’est-à-dire
+    l’ensemble des événements dans une transaction) que votre société a
+    initiés.</para>
+  </section>
+
+  <section>
+    <title>Maintenance</title>
+
+    <para>Les fonctions de cette partie du menu permettent d’effectuer
+    diverses tâches de maintenance.</para>
+
+    <section>
+      <title>Définir une entité</title>
+
+      <para>Présent seulement si votre société présente des entités. Attribuer
+      une entité à un fichier (c’est-à-dire l’ensemble des transactions sur
+      une opération) qui en est actuellement dépourvu.</para>
+
+      <para>Cette fonction affiche une liste des transactions n’ayant aucune
+      entité d’attribuée. Cliquez dans la colonne <emphasis>Identifiant
+      Système</emphasis> colonne pour ouvrir un formulaire à partir duquel
+      vous pourrez attribuer une entité. Toutes les transactions du fichier
+      sélectionné sont mises à jour.</para>
+
+      <para>Aucune autorisation particulière n’est requise pour cette
+      action.</para>
+    </section>
+
+    <section>
+      <title>Définir une référence</title>
+
+      <para>Présent uniquement si votre société possède des références
+      clients.</para>
+
+      <para>Cette fonction affiche une liste des transactions dépourvues de
+      référence attribuée. Cliquez dans la colonne <emphasis>Identifiant
+      Système</emphasis> colonne pour ouvrir un formulaire à partir duquel
+      vous pouvez attribuer une référence. Toutes les transactions du fichier
+      sélectionné sont mises à jour.</para>
+
+      <para>Aucune autorisation particulière n’est requise pour cette
+      action.</para>
+    </section>
+
+    <section>
+      <title>Non contrôlée</title>
+
+      <para>Supprimer les transactions Ébauche ou Non signées, qui sont
+      obsolètes et ne seront jamais soumises.</para>
+
+      <para>Cette fonction affiche une liste des transactions sous le statut
+      d’Ébauche ou non contrôlée.</para>
+
+      <para>Cliquer sur les lignes pour les sélectionner (cliquer n’importe où
+      dans la ligne – elle est mise en surbrillance), puis cliquer sur
+      <emphasis>Supprimer</emphasis> les transactions sélectionnées à la fin
+      de la liste pour les supprimer. Le système vérifiera que vous disposez
+      des autorisations requises.</para>
+
+      <caution>
+        <para><emphasis/>Les dossiers supprimés sont physiquement effacés du
+        système. Il faut donc le faire en faisant très attention!</para>
+      </caution>
+    </section>
+  </section>
+</chapter>

@@ -1,0 +1,126 @@
+@import '../../../../../../../styles/variables.scss';
+
+.dynamic-dialog {
+    padding: 0 1.5em;
+
+    .dynamic-dialog-title {
+        display: flex;
+        justify-content: space-between;
+        //border-bottom: 0.01em solid $GREY-13;
+        padding: 0.5em 0;
+        height: 1.25em;
+        margin: 0 0 0.25em;
+
+        .dynamic-dialog-status {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+
+
+            .dynamic-dialog-status-color {
+                height: 0.5em;
+                width: 0.5em;
+                border-radius: 0.5em;
+            }
+
+            .dynamic-dialog-status-title {
+                margin-left: 0.5em;
+                margin-right: 0.5em;
+                color: $GREY-08;
+                font-weight: bold;
+                font-size: 0.75em;
+            }
+        }
+    }
+}
+
+.min-width {
+    min-width: 28em;
+    margin-bottom: 2em;
+}
+
+.max-width{
+    max-width: 48em;
+}
+.option-content{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 3em;
+}
+
+.option-card{
+    width: 11em;
+    height: 9em;
+    box-shadow: none;
+    cursor: pointer;
+    justify-content: center;
+    border-radius: 4px;
+    border: 0.5px solid rgba(0, 0, 0, 0.20);
+    background: rgba(250, 250, 250, 0.60);
+}
+
+.option-card:hover {
+    background-color: $PURPLE-01;
+    outline: none;
+  }
+  .option-card:focus {
+    outline: none;
+    background-color: $PURPLE-01;
+  }
+
+.card-content{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.close-icon{
+    margin-bottom: -3.1em;
+    margin-right: 2em;
+}
+[dir="rtl"] .close-icon{
+    margin-bottom: -3.1em !important;
+    margin-left: 2em;
+}
+
+.icon-image{
+    height: 2.5em;
+    margin-bottom: 1.5em;
+}
+
+.description{
+    margin-bottom: 2em;
+    display: block !important;
+    font-weight: 500;
+    color: $GREY-05;
+    font-family: Roboto;
+    font-size: 20px;
+    font-style: normal;
+}
+
+.align-title {
+    margin-top: 0.625em;
+    margin-left: -0.5em;
+}
+
+.dialog-content-parent::-webkit-scrollbar {
+    width: 0.3125em;
+    height: 0.0625em;
+}
+
+.dialog-content-parent::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 0.0625em $GRAY-TROLLEYGREY-01;
+    border-radius: 0.3125em;
+}
+
+.dialog-content-parent::-webkit-scrollbar-thumb {
+    background: $GREY-22 !important;
+    border-radius: 0.3125em;
+}
+
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+    .max-width{
+        max-width: 34em;
+    }
+  }

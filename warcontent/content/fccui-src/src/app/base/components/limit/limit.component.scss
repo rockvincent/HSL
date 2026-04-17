@@ -1,0 +1,163 @@
+@import './../../../../styles/variables.scss';
+
+table {
+    width: 100%;
+}
+.dataTable{
+  overflow: auto;
+}
+
+.mat-header-cell {
+  color: $BLACK;
+  word-wrap: initial;
+  padding: 0 1.5em;
+  white-space: nowrap;
+  overflow: hidden;
+  font-weight: 700;
+  font-size: 12.25px;
+}
+
+.mat-mdc-header-cell {
+  color: $BLACK;
+  word-wrap: initial;
+  padding: 0 1.5em;
+  white-space: nowrap;
+  overflow: hidden;
+  font-weight: 700;
+  font-size: 12.25px;
+}
+
+.mat-cell {
+  color: $CHARCOAL-F100;
+  padding:1.2em;
+  margin-left: 1em;
+}
+
+
+table > tbody > mat-row:nth-child(1) > mat-cell.mat-cell.cdk-cell.cdk-column-LimitName.mat-column-LimitName{
+  margin-left: 0;
+}
+.mat-focus-indicator {
+  color: $VIOLET-F100;
+}
+:host ::ng-deep .mat-table > thead > mat-header-row {
+  background-color: $VIOLET-14;
+}
+
+:host ::ng-deep .mat-mdc-table > thead > .mat-mdc-header-row {
+  background-color: $VIOLET-14;
+}
+
+.mat-row:nth-child(2n) {
+  background-color: $VIOLET-14;
+}
+
+.mat-mdc-row:nth-child(2n) {
+  background-color: $VIOLET-14;
+}
+
+:host ::ng-deep .mat-form-field-wrapper{
+  width: 15em;
+}
+
+:host ::ng-deep .searchText .mat-form-field-flex{
+  border: 1px solid $VIOLET-F100 !important;
+  border-radius: 25px;
+  background-color: transparent;
+}
+:host ::ng-deep .searchText .mat-form-field-underline{
+  display: none;
+}
+:host ::ng-deep .search-box .material-icons {
+  font-family: "Material Icons";
+  position: absolute;
+  cursor: pointer;
+  bottom: 25%;
+  right: 5%;
+}
+:host ::ng-deep #limitSearchIcon{
+  cursor: default; 
+}
+:host ::ng-deep .mat-form-field-infix {
+  padding-left: 1em;
+}
+:host ::ng-deep .mat-form-field {
+  font-size: 14px;
+}
+:host ::ng-deep .mat-icon {
+  color: $VIOLET-F100;
+}
+:host ::ng-deep input.mat-input-element {
+  margin-top: -0.0625em;
+  margin-left: -0.3em;
+  margin-right: -0.8em;
+}
+
+td.mat-cell.cdk-cell.cdk-column-LimitAmount.mat-column-LimitAmount {
+    text-align: right;
+}
+td.mat-cell.cdk-cell.cdk-column-Utilisation.mat-column-Utilisation{
+    text-align: right;
+}
+td.mat-cell.cdk-cell.cdk-column-AvailableLimit.mat-column-AvailableLimit {
+    text-align: right;
+}
+
+td.mat-mdc-cell.cdk-cell.cdk-column-LimitAmount.mat-column-LimitAmount {
+  text-align: right;
+}
+td.mat-mdc-cell.cdk-cell.cdk-column-Utilisation.mat-column-Utilisation{
+  text-align: right;
+}
+td.mat-mdc-cell.cdk-cell.cdk-column-AvailableLimit.mat-column-AvailableLimit {
+  text-align: right;
+}
+
+td.mat-mdc-cell.cdk-cell.cdk-column-LimitName.mat-column-LimitName {
+  white-space: nowrap;
+}
+
+.mat-mdc-cell {
+  font-size: 12.25px;
+}
+
+th.mat-mdc-header-cell.cdk-header-cell.cdk-column-LimitCurrency.mat-column-LimitCurrency {
+  white-space: pre-wrap;
+}
+
+.mat-column-LimitCurrency span {
+  padding-left: 8px !important;
+}
+
+td.mat-mdc-cell.cdk-cell.cdk-column-ProductCode.mat-column-ProductCode {
+  white-space: nowrap;
+}
+
+th.mat-mdc-header-cell.cdk-header-cell.cdk-column-UtilisationCurrency.mat-column-UtilisationCurrency {
+  white-space: pre-wrap;
+}
+
+th.mat-mdc-header-cell.cdk-header-cell.cdk-column-AvailableLimitCurrency.mat-column-AvailableLimitCurrency {
+  white-space: pre-wrap;
+}
+
+
+.entityDiv {
+  z-index: 1;
+}
+th.mat-header-cell.cdk-header-cell.cdk-column-LimitAmount.mat-column-LimitAmount.ng-star-inserted.mat-table-sticky.mat-table-sticky-border-elem-top, th.mat-header-cell.cdk-header-cell.cdk-column-Utilisation.mat-column-Utilisation.ng-star-inserted.mat-table-sticky.mat-table-sticky-border-elem-top, th.mat-header-cell.cdk-header-cell.cdk-column-AvailableLimit.mat-column-AvailableLimit.ng-star-inserted.mat-table-sticky.mat-table-sticky-border-elem-top {
+    text-align: right;
+}
+
+th.mat-mdc-header-cell.cdk-header-cell.cdk-column-LimitAmount.mat-column-LimitAmount.ng-star-inserted.mat-table-sticky.mat-table-sticky-border-elem-top, th.mat-header-cell.cdk-header-cell.cdk-column-Utilisation.mat-column-Utilisation.ng-star-inserted.mat-table-sticky.mat-table-sticky-border-elem-top, th.mat-header-cell.cdk-header-cell.cdk-column-AvailableLimit.mat-column-AvailableLimit.ng-star-inserted.mat-table-sticky.mat-table-sticky-border-elem-top {
+  text-align: right;
+}
+
+.wrapperDiv{
+  display: flex;
+  justify-content: space-between;
+}
+.noEntityWrapperDiv{
+  display: flex;
+  justify-content: flex-end;
+}

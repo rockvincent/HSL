@@ -1,0 +1,2197 @@
+{
+	"screen": "batchDetailsModel",
+	"eventDetails": {
+ 		"releaseDate": {
+			"name": "releaseDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"tnxStatCode": [
+						"04"
+					]
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"tnxStatCode": [
+						"04"
+					]
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"tnxStatCode": [
+						"04"
+					]
+				}
+			]
+		},
+		"companyName": {
+			"name": "companyName",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"applicantEntity": {
+			"name": "applicantEntity",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"productCode": {
+			"name": "productCode",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": false,
+			"translate": true,
+			"translateValue": "",
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"purposeUI": {
+			"name": "purposeUI",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"translate": true,
+			"translateValue": "purposeUI_",
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"transactionType": {
+			"name": "transactionType",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": false,
+			"translate": true,
+			"translateValue": "N002_",
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			],
+			"clubbedHeaderText": "transactionType",
+			"clubbedList": [
+				"transactionType",
+				"subTransactionType"
+			]
+		},
+		"subTransactionType": {
+			"name": "subTransactionType",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"translate": true,
+			"translateValue": "LIST_N003_",
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			],
+			"clubbed": true,
+			"dynamicCriteria": {
+				"dependControl": "transactionType",
+				"dependSection": "eventDetails",
+				"notRequiredValue": "01",
+				"presentSection": "eventDetails"
+			}
+		},
+		"otherSubProductText": {
+			"name": "otherSubProductText",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"otherSubProductStyle"
+			],
+			"maxlength": 32,
+			"clubbed": true,
+			"dynamicCriteria": {
+				"dependControl": "financingType",
+				"dependSection": "eventDetails",
+				"requiredValues": [
+					"IOTHF",
+					"EOTHF"
+				],
+				"presentSection": "eventDetails"
+			}
+		},
+		"channelsId": {
+			"name": "channelsId",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"customerRef": {
+			"name": "customerRef",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"15"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"15"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"beneficiaryReferenceView": {
+			"name": "beneficiaryReference",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"bankReferenceView": {
+			"name": "bankReferenceView",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"withRecourse": {
+			"name": "withRecourse",
+			"type": "text",
+			"layoutClass": "p-col-3 p-md-3 p-lg-3 p-sm-3",
+			"styleClass": [
+				"subheader-title"
+			],
+			"rendered": false,
+			"translate": true,
+			"translateValue": "withRecourse_",
+			"dynamicCriteria": {
+				"dependControl": "withRecourse",
+				"dependSection": "eventDetails",
+				"hideIfEmpty": true,
+				"presentSection": "eventDetails"
+			}
+		},
+		"trustReceipt": {
+			"name": "trustReceipt",
+			"type": "text",
+			"layoutClass": "p-col-3 p-md-3 p-lg-3 p-sm-3",
+			"styleClass": [
+				"subheader-title"
+			],
+			"rendered": false,
+			"translate": true,
+			"translateValue": "trustReceipt_",
+			"dynamicCriteria": {
+				"dependControl": "trustReceipt",
+				"dependSection": "eventDetails",
+				"hideIfEmpty": true,
+				"presentSection": "eventDetails"
+			}
+		},
+		"amendmentNo": {
+			"name": "amendmentNo",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": false,
+			"dynamicCriteria": {
+                "dependControl": "reportingStatus",
+                "dependSection": "bankMessageEvents",
+                "requiredValues": [
+					"08",
+					"31"
+				],
+                "presentSection": "eventDetails"
+            },
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": ["03"],
+					"tnxStatCode": ["04"],
+					"reportingStatus": [
+						"08",
+						"31"
+					]
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"03",
+						"15"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"03",
+						"15"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"amendmentNarrative": {
+			"name": "amendmentNarrative",
+			"type": "narrative-textarea",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"fullWidthView": true,
+			"applicableScreens": [
+				
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"03",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"03"
+					],
+					"subTnxTypeCode": []
+				}		
+			]
+		},	"amendmentReqNo": {
+			"name": "amendmentReqNo",
+			"type": "input-text",
+			"rendered": true,
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxStatCode": [
+						"01",
+						"02"
+					],
+					"reportingStatus": [
+						"01"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxStatCode": [
+						"01",
+						"02"
+					],
+					"reportingStatus": [
+						"01"
+					],
+					"subTnxTypeCode": []
+				}
+				]
+		},
+	
+		"amendmentRequestDate": {
+			"name": "amendmentRequestDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": false,
+			"dynamicCriteria": {
+                "dependControl": "reportingStatus",
+                "dependSection": "bankMessageEvents",
+                "requiredValues": [
+					"08",
+					"31"
+				],
+                "presentSection": "eventDetails"
+                },
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": ["03"],
+					"reportingStatus": [
+						"08",
+						"31"
+					]
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxStatCode": [
+						"01",
+						"02"
+					],
+					"reportingStatus": [
+						"01"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxStatCode": [
+						"01",
+						"02"
+					],
+					"reportingStatus": [
+						"01"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"issuingBankName": {
+			"name": "issuingBankName",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"expiryType": {
+			"name": "expiryType",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"translate": true,
+			"translateValue": "expiryType_",
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"issueDate": {
+			"name": "issueDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"tnxStatCode": [
+						"04"
+					]
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"tnxStatCode": [
+						"04"
+					]
+				}
+			]
+		},
+		"bgExpDateTypeCode": {
+			"name": "bgExpDateTypeCode",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"translate": true,
+			"translateValue": "bgExpDateTypeCode_",
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"applicationDate": {
+			"name": "applicationDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"expiryDate": {
+			"name": "expiryDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"bgApproxExpiryDate": {
+			"name": "bgApproxExpiryDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"bgProjectedExpiryDate": {
+			"name": "bgProjectedExpiryDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"bgIssDateTypeCode": {
+			"name": "bgIssDateTypeCode",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"translate": true,
+			"translateValue": "bgIssDateTypeCode_",
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"issDate": {
+			"name": "issDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"placeOfExpiry": {
+			"name": "placeOfExpiry",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"lcCurrency": {
+			"name": "lcCurrency",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": false,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"13",
+						"03"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"13",
+						"03"
+					],
+					"subTnxTypeCode": []
+				}
+			],
+			"clubbedHeaderText": "lcheader",
+			"clubbedList": [
+				"lcCurrency",
+				"lcAmount"
+			]
+		},
+		"lcAmount": {
+			"name": "lcAmount",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"13",
+						"03"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"13",
+						"03"
+					],
+					"subTnxTypeCode": []
+				}
+			],
+			"clubbed": true,
+			"clubbedHeaderText": "lcAvailableAmt",
+			"clubbedList": [
+				"lcCurrency",
+				"lcAmount"
+			]
+		},
+		"bgCurrency": {
+			"name": "bgCurrency",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01"
+					],
+					"subTnxTypeCode": []
+				}
+			],
+			"clubbedHeaderText": "bgAmt",
+			"clubbedList": [
+				"bgCurrency",
+				"bgAmount"
+			]
+		},
+		"bgAmount": {
+			"name": "bgAmount",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"feildType": "amount",
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01"
+					],
+					"subTnxTypeCode": []
+				}
+			],
+			"clubbed": true
+		},
+		"extendedDate": {
+			"name": "extendedDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [
+						"20"
+					]
+				}
+			]
+		},
+		"claimReferenceBG": {
+			"name": "claimReferenceBG",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"dynamicCriteria": {
+				"dependControl": "reportingStatus",
+				"dependSection": "bankMessageEvents",
+				"requiredValues": [
+					"86",
+					"84",
+					"87",
+					"88"
+				],
+				"presentSection": "eventDetails"
+			}
+		},
+		"eventReference": {
+			"name": "eventReference",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [],
+					"productStatCode": [
+						"84",
+						"04",
+						"05",
+						"15"
+					]
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [],
+					"productStatCode": [
+						"84",
+						"04",
+						"05",
+						"15"
+					]
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [],
+					"productStatCode": [
+						"84",
+						"04",
+						"05",
+						"15"
+					]
+				}
+			]
+		},
+		"claimPresentationDateBG": {
+			"name": "claimPresentationDateBG",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"dynamicCriteria": {
+				"dependControl": "reportingStatus",
+				"dependSection": "bankMessageEvents",
+				"requiredValues": [
+					"86",
+					"84",
+					"87",
+					"88"
+				],
+				"presentSection": "eventDetails"
+			}
+		},
+		"claimCurrencyCodeBG": {
+			"name": "claimCurrencyCodeBG",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"clubbedHeaderText": "claimCurrencyCode",
+			"dynamicCriteria": {
+				"dependControl": "reportingStatus",
+				"dependSection": "bankMessageEvents",
+				"requiredValues": [
+					"86",
+					"84",
+					"87",
+					"88"
+				],
+				"presentSection": "eventDetails"
+			}
+		},
+		"claimAmountBG": {
+			"name": "claimAmountBG",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"feildType": "amount",
+			"dynamicCriteria": {
+				"dependControl": "reportingStatus",
+				"dependSection": "bankMessageEvents",
+				"requiredValues": [
+					"86",
+					"84",
+					"87",
+					"88"
+				],
+				"presentSection": "eventDetails"
+			},
+			"clubbedHeaderText": "claimAmount",
+			"clubbedList": [
+				"claimCurrencyCodeBG",
+				"claimAmountBG"
+			],
+			"clubbed": true
+		},
+		"returnComments": {
+			"name": "returnComments",
+			"type": "input-text",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"id": "eventDetailsComponent"
+	},
+	"bankMessageEvents": {
+		"boReleaseDate": {
+			"name": "boReleaseDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"reportingStatus": {
+			"name": "reportingStatus",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"translate": true,
+			"translateValue": "N005_",
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"bankReferenceView": {
+			"name": "bankReferenceView",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			],
+			"dynamicCriteria": {
+				"dependSection": "eventDetails",
+				"parentCondition": true,
+				"presentSection": "eventDetails"
+			}
+		},
+		"imp_bill_ref_id": {
+			"name": "imp_bill_ref_id",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 20,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"returnComments": {
+			"name": "returnComments",
+			"type": "input-text",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"actionRequired": {
+			"name": "actionRequired",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"translate": true,
+			"translateValue": "N042_",
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"documentRef": {
+			"name": "documentRef",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"12"
+					]
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"12"
+					]
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"productStatCode": [
+						"12"
+					]
+				}
+			]
+		},
+		"docCurCode": {
+			"name": "docCurCode",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": false,
+			"feildType": "amount",
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"15"
+					],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [],
+					"ignoreActionReqCode": [
+						"05",
+						"07",
+						"03"
+					]
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"15"
+					],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [],
+					"ignoreActionReqCode": [
+						"05",
+						"07",
+						"03"
+					]
+				}
+			],
+			"dynamicCriteria": {
+				"dependControl": "reportingStatus",
+				"dependSection": "bankMessageEvents",
+				"requiredValues": [
+					"12",
+					"05",
+					"69"
+				],
+				"presentSection": "bankMessageEvents"
+			},
+			"clubbed": true
+		},
+		"docAmount": {
+			"name": "docAmount",
+			"type": "input-text",
+			"feildType": "amount",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"15"
+					],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [],
+					"ignoreActionReqCode": [
+						"05",
+						"07",
+						"03"
+					]
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"15"
+					],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [],
+					"ignoreActionReqCode": [
+						"05",
+						"07",
+						"03"
+					]
+				}
+			],
+			"dynamicCriteria": {
+				"dependControl": "reportingStatus",
+				"dependSection": "bankMessageEvents",
+				"requiredValues": [
+					"12",
+					"05",
+					"69"
+				],
+				"presentSection": "bankMessageEvents"
+			},
+			"clubbedHeaderText": "docAmount",
+			"clubbedList": [
+				"docCurCode",
+				"docAmount"
+			]
+		},
+		"bgDocumentCurrency": {
+			"name": "bgDocumentCurrency",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"feildType": "amount",
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": [],
+					"ignoreActionReqCode": [
+						"05",
+						"07",
+						"03"
+					]
+				}
+			],
+			"dynamicCriteria": {
+				"dependControl": "reportingStatus",
+				"dependSection": "bankMessageEvents",
+				"requiredValues": [
+					"12",
+					"04",
+					"05",
+					"13",
+					"15",
+					"14"
+				],
+				"presentSection": "bankMessageEvents"
+			},
+			"clubbed": true
+		},
+		"bgDocumentAmount": {
+			"name": "bgDocumentAmount",
+			"type": "input-text",
+			"feildType": "amount",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": [],
+					"ignoreActionReqCode": [
+						"05",
+						"07",
+						"03"
+					]
+				}
+			],
+			"dynamicCriteria": {
+				"dependControl": "reportingStatus",
+				"dependSection": "bankMessageEvents",
+				"requiredValues": [
+					"12",
+					"04",
+					"05",
+					"13",
+					"15",
+					"14"
+				],
+				"presentSection": "bankMessageEvents"
+			},
+			"clubbedHeaderText": "documentAmount",
+			"clubbedList": [
+				"bgDocumentCurrency",
+				"bgDocumentAmount"
+			]
+		},
+		"maturityDate": {
+			"name": "maturityDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"15"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"15"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": true,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"15"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"lastAnswerDate": {
+			"name": "lastAnswerDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"15"
+					],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"12",
+						"26"
+					]
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"15"
+					],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"12",
+						"26"
+					]
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"15"
+					],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"12",
+						"26"
+					]
+				}
+			]
+		},
+		"claimReference": {
+			"name": "claimReference",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"05",
+						"07",
+						"03"
+					],
+					"productStatCode": [
+						"85",
+						"84",
+						"23",
+						"A9",
+						"04",
+						"05",
+						"12",
+						"15",
+						"18",
+						"24",
+						"26",
+						"33",
+						"34"
+					]
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"05",
+						"07",
+						"03"
+					],
+					"productStatCode": [
+						"85"
+					]
+				}
+			]
+		},
+		"claimPresentationDate": {
+			"name": "claimPresentationDate",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"05",
+						"07",
+						"03"
+					],
+					"productStatCode": [
+						"85",
+						"A9",
+						"04",
+						"05",
+						"12",
+						"15",
+						"18",
+						"23",
+						"24",
+						"26",
+						"33",
+						"34",
+						"84"
+					]
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"05",
+						"07",
+						"03"
+					],
+					"productStatCode": [
+						"85"
+					]
+				}
+			]
+		},
+		"claimCurrencyCode": {
+			"name": "claimCurrencyCode",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": false,
+			"clubbedHeaderText": "claimCurrencyCode",
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"05",
+						"07",
+						"03"
+					],
+					"productStatCode": [
+						"84",
+						"85",
+						"A9",
+						"04",
+						"05",
+						"12",
+						"15",
+						"18",
+						"23",
+						"24",
+						"26",
+						"33",
+						"34"
+					]
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"05",
+						"07",
+						"03"
+					],
+					"productStatCode": [
+						"84",
+						"85"
+					]
+				}
+			]
+		},
+		"claimAmount": {
+			"name": "claimAmount",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"rendered": false,
+			"feildType": "amount",
+			"applicableScreens": [
+				{
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"05",
+						"07",
+						"03"
+					],
+					"productStatCode": [
+						"84",
+						"85",
+						"A9",
+						"04",
+						"05",
+						"12",
+						"15",
+						"18",
+						"23",
+						"24",
+						"26",
+						"33",
+						"34"
+					]
+				},
+				{
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [],
+					"subTnxTypeCode": [],
+					"actionRequiredCode": [
+						"05",
+						"07",
+						"03"
+					],
+					"productStatCode": [
+						"84",
+						"85"
+					]
+				}
+			],
+			"clubbedHeaderText": "claimAmount",
+			"clubbedList": [
+				"claimCurrencyCode",
+				"claimAmount"
+			],
+			"clubbed": true
+		},
+		"bankComments": {
+			"name": "bankComments",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 16500,
+			"rendered": true,
+			"fullWidthView": false,
+			"halfWidthView":true,
+			"applicableScreens": [
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "LC",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "SI",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"15",
+						"13"
+					],
+					"subTnxTypeCode": []
+				},
+				{
+					"isMaster": false,
+					"screen": "eventEnquiry",
+					"productCode": "BG",
+					"tnxTypeCode": [
+						"01",
+						"03",
+						"13",
+						"15"
+					],
+					"subTnxTypeCode": []
+				}
+			]
+		},
+		"id": "bankMessageComponent"
+	},
+	"bankAttachments": {
+		"bankAttachmentTable": {
+			"name": "bankAttachmentTable",
+			"columns": [],
+			"label": "hideControl",
+			"showLabel": false,
+			"type": "input-table",
+			"rendered": true,
+			"data": [],
+			"styleClass": [
+				"fileUploadTable"
+			],
+			"layoutClass": "p-col-12"
+		},
+		"id": "bankAttachmentDetailsComponent"
+	}
+}
+	

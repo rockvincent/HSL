@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <listdef page="5" hideSearch="true" source="GenericInputSource" category="fcm"
+	parentNodePath="allTabsList/data" customInterfaceService="paymentsListing" customComponentName="getAllTab"
+	ordered="y" default_order="initiationDate" default_order_type="d" module="C"
+	filterParam="DRAFT,PENDINGMYAPPROVAL,PENDINGAPPROVAL,PENDINGSUBMIT,PENDINGMYVERIFICATION,VERIFIERREJECTED,PENDINGSEND,REJECTED,SENTTOBANK,DEBITED,DEBITFAILED,PAID,RETURNED,STOPPED,REVERSALFORAUTH,DELETED,MIXED,PARTIALLYREJECTED,INPROCESS,CANCELLED,CANCELAPPROVE,CANCELREQUESTED,INPROCESS,PROCESSED,FAILED,TECHNICALRETURN,WAREHOUSED,STALE,PRINTED,PENDINGREPAIR" 
+	actionListName="LIST_WIDGET_ACTIONS_PAYMENTS_STATUS_WIDGET">
+
+	<column name="initiationDate" align="left" width="18%"  loca_key="initiationDate"/>
+	<column name="debtor@debtorIdentification" align="left" width="12%" loca_key="clientCode" isColumnSortDisabled="y" />
+	<column name="methodOfPayment" align="left" width="10%" loca_key="package"/>
+	<column name="controlSum" align="left" width="12%" loca_key="totalAmt" />
+	<column name="controlTotal" align="left" width="12%" loca_key="batchCount" isColumnSortDisabled="y" />
+	<column name="batchStatus" align="left" width="12%"  loca_key="status" showColorCodeColumn="batchStatus"/>
+	
+	<column name="debtor@name" align="left" loca_key="" hidden="y"/>
+	<column name="fileName" align="left" width="12%" isColumnSortDisabled="y" hidden="y" loca_key="fileName" columnFilterType="input-multiselect"/>
+	<column name="debtorAccount@currency" align="left" hidden="y"/>
+	<column name="isBatchPayment" align="left" loca_key="" hidden="y"/>
+	<column name="paymentReferenceNumber" align="left" loca_key="paymentBatchReferenceId" hidden="y"/>
+	<column name="paymentReference" align="left" width="12%" loca_key="" hidden="y"/>
+	
+	<column name="pageUrl" hidden="y">
+	<script>
+			value ="cash-dashboard";
+			value;
+    </script>		
+	</column>
+	
+	<column name="action" align="right" width="5%" loca_key="ACTIONS" hidden="y">
+		<url fcmAction="y" actionName="ACTIONS_LIST">
+	    	   	<parameter name="PAYMENTS_STATUS" column="batchStatus"/>
+	    	   	<parameter name="PAYMENT_REFERENCE_NUMBER" column="paymentReferenceNumber"/>
+	    </url>
+	</column> 
+</listdef>

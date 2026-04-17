@@ -1,0 +1,1298 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter id="Liquidity">
+  <title>Liquidité</title>
+
+  <section condition="TITLE=Cash Services: Liquidity;PERM=access_liquidity_mc"
+           id="LIQ" role="TOPIC">
+    <title><xi:include href="../entities_en.xml" xpointer="ent_Liquidity"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+    <para role="TEXT">La fonction de Liquidité permet à l'utilisateur
+    d'organiser d'organiser des transferts d'argent en centralisant sa
+    trésorerie (organisation horizontale ou verticale) et d'optimiser
+    l'utilité des fonds.</para>
+
+    <section role="ITEM">
+      <title>Liquidité - Navigation</title>
+
+      <para role="TEXT">Pour accéder à la fonction <emphasis
+      role="bold">Liquidité</emphasis>, dans la barre d’outils, sélectionner
+      <emphasis>Services des Liquidités</emphasis> &gt;
+      <emphasis>Liquidité</emphasis>.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Liquidité - Options</title>
+
+      <para role="TEXT">Un menu à gauche de l'écran, permet à l'utilisateur de
+      voir les options de la fonction <emphasis
+      role="bold">Liquidité</emphasis>.</para>
+
+      <para role="TEXT">Les fonctions sont les suivantes :</para>
+
+      <para role="TEXT"><variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Structure
+            centrale</guimenuitem></term>
+
+            <listitem>
+              <para role="TEXT">Pour accéder ou éditer une structure centrale
+              liée au Back Office, et créer de nouvelle structure
+              centrale.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section condition="TITLE=Liquidity: Pooling Structures;PERM=access_liquidity_mc;ACCESS=LIQ_01"
+             role="TOPIC">
+      <title>Liquidité - Structure Centrale</title>
+
+      <para role="TEXT">Pour accéder à la liste des structures centrales du
+      système, veuillez sélectionner l'option <guisubmenu>Structure
+      centrale</guisubmenu> option à partir du menu sur la gauche de l'écran
+      après avoir sélectionné <emphasis>Services des Liquidités</emphasis>
+      &gt; <emphasis>Liquidité</emphasis> page.</para>
+
+      <para role="TEXT">Un certain nombre de détails peuvent être fournis au
+      travers du permier écran affiché. Un certain nombre de champs de
+      recherche peuvent être renseignés afin de limiter la recherche des
+      informations requises. Entrer les critères de recherche et cliquer sur
+      le bouton <emphasis role="bold">Rechercher</emphasis>. Pour afficher
+      tous les enregistrements, saisissez un astérisque dans n’importe quel
+      champ.</para>
+
+      <para role="TEXT">Les critères de recherche sont les suivantes.</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                <entry valign="top"><para role="TEXT">Type</para></entry>
+
+                <entry valign="top"><para
+                role="TEXT">Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Code</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Entrer le code donné
+                pour la structure centrale recherchée. Le code peut être une
+                donnée provenant du Back Office. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Description</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Entrer la description de
+                la structure centrale recherchée.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Date d'effectivité</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Sélectionner la date
+                d'effectivité de la structure centrale recherchée.
+                </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Statut</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Sélectionner le statut
+                de la structure centrale basé sur les opérations en
+                attente.</para><note>
+                    <para>Ce champ ne s'affiche que si la fonctionnalité
+                    maker-checker est permise.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Utilisateur "maker"</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Entrer l'identifiant de
+                l'utilisateur ayant créer la transaction.</para><note>
+                    <para>Ce champ ne s'affiche que si la fonctionnalité
+                    maker-checker est permise.</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Les colonnes renvoyées sont les suivantes:.</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                <entry valign="top"><para
+                role="TEXT">Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Code</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Affiche le code donné
+                pour la structure centrale. Le code peut être une donnée
+                provenant du Back Office</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Description</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Affiche la description
+                de la structure centrale. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Date d'effectivité</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Affiche la date
+                d'effectivité de la structure centrale.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Statut</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Indique le statut de la
+                structure centrale basé sur les opérations en
+                attente.</para><note>
+                    <para>Cette colonne ne s'affiche que si la fonctionnalité
+                    maker-checker est permise.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Utilisateur "maker"</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Affiche l'identifiant de
+                l'utilisateur ayant créer la transaction.</para><note>
+                    <para>Cette colonne ne s'affiche que si la fonctionnalité
+                    maker-checker est permise.</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>L'utilisateur peut éditer une structure en cliquant
+      sur l'icône <guiicon moreinfo="none">Editer</guiicon> <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                       width="4mm"/>
+          </imageobject>
+        </inlinemediaobject>dans la colonne de droite, ou la supprimer en
+      cliquant sur l'icône <guibutton moreinfo="none">Supprimer</guibutton>
+      <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                       width="4mm"/>
+          </imageobject>
+        </inlinemediaobject>. Pour plus de détails sur l'édition des
+      structures centrales, l'utilisateur peut se référer à la section
+      <emphasis>Modification d'une Structure centrale</emphasis>.
+      L'utilisateur peut voir une structure en cliquant sur l'icône
+      <guiicon>Voir</guiicon> <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_popup.gif" width="4mm"/>
+          </imageobject>
+        </inlinemediaobject>.</para>
+
+      <para role="TEXT">L'utilisateur peut copier une structure centrale à
+      partir une structure existante en cliquant sur l'icône
+      <guiicon>Copier</guiicon> <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_copy.gif" width="5mm"/>
+          </imageobject>
+        </inlinemediaobject>. Pour plus de détails, l'utilisateur peut se
+      référer à la section <emphasis>Copie d'une structure</emphasis> du
+      document.</para>
+
+      <para role="TEXT">L'utilisateur peut annuler une structure centrale en
+      cliquant sur l'icône <guibutton>Annuler</guibutton> <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_makerchecker_cancel.gif"
+                       width="4mm"/>
+          </imageobject>
+        </inlinemediaobject> ou approuver en cliquant sur l'icône
+      <guiicon>Action</guiicon> <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_makerchecker_action.gif"
+                       width="4mm"/>
+          </imageobject>
+        </inlinemediaobject>. Ces icônes sont disponibles si la fonction
+      maker-checker est permise pour ce profile.</para>
+
+      <section condition="TITLE=Modify Pooling Structure;PERM=access_liquidity_mc"
+               role="TOPIC">
+        <title>Modifier une structure centrale</title>
+
+        <para role="TEXT">Le processus d'édition d'une structure concerne les
+        détails de la structure et le solde du groupe. La liste des soldes du
+        groupes peut contenir des sous-groupes et comptes et est accessible au
+        travers du système de cascade.</para>
+
+        <section role="ITEM">
+          <title>Détails de la structure</title>
+
+          <para>Cette section affiche les détails de l'identification et des
+          périodes de validités de la structure centrale. Le tableau ci-après
+          décrit les différents champs.</para>
+
+          <para role="TEXT"><informaltable role="TEXT">
+              <tgroup cols="3">
+                <colspec colname="c1" colwidth="2.0*"/>
+
+                <colspec colname="c2" colwidth="1.0*"/>
+
+                <colspec colname="c3" colwidth="6.0*"/>
+
+                <thead>
+                  <row>
+                    <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                    <entry valign="top"><para role="TEXT">Type</para></entry>
+
+                    <entry valign="top"><para
+                    role="TEXT">Description</para></entry>
+                  </row>
+                </thead>
+
+                <tbody>
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Code de la structure</guilabel>
+                    </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le code
+                    unique d'identification de la structure centrale. Cette
+                    information peut provenir du Back Office. Ce champ est
+                    modifiable.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none"> Description de la structure</guilabel>
+                    </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la
+                    description du code d'identification de la structure
+                    centrale. Ce champ est modifiable.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Date d'effectivité</guilabel>
+                    </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_arrow.gif"
+                                     role="CHAR_ARROW" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche les date de
+                    validité de la structure centrale. Ce champ est
+                    modifiable. L'utilisateur peut cliquer sur la date pour
+                    modifier ce champ.</para></entry>
+                  </row>
+                </tbody>
+              </tgroup>
+            </informaltable></para>
+        </section>
+
+        <section role="ITEM">
+          <title>Liste des Soldes Globaux des Groupes</title>
+
+          <para>Cette section liste les soldes des groupes pour une structure
+          centrale. L'utilisateur peut définir les règles pour les transferts
+          de fonds entre les comptes. Les colonnes renvoyées sont les
+          suivantes:</para>
+
+          <para role="TEXT"><informaltable role="TEXT">
+              <tgroup cols="2">
+                <colspec colname="c1" colwidth="2.0*"/>
+
+                <colspec colname="c2" colwidth="8.0*"/>
+
+                <thead>
+                  <row>
+                    <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                    <entry valign="top"><para
+                    role="TEXT">Description</para></entry>
+                  </row>
+                </thead>
+
+                <tbody>
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Code</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le code
+                    unique d'identification du groupe.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Description</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la
+                    description du groupe.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Récurrence</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la fréquence
+                    de la centralisation appliquée au groupe.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Nature du solde</guilabel> </para></entry>
+
+                    <entry valign="top"><para>Affiche la date considérée pour
+                    le groupe basé sur la valeur ou le compte.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Devise</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la devise
+                    par défaut du groupe.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Minimum</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le montant
+                    minimum retenu sur le compte. Tout montant qui excede
+                    cette valeur est considérée pour une centralisation et
+                    peut être transférer automatiquement à un autre compte lié
+                    si certaines conditions sont respectées.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Arrondissement</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la valeur
+                    considéré comme arrondi pour les transactions de
+                    centralisation. Par exemple, si l'utilisateur veut
+                    transférer un dénominateur de cent, il peut entrer la
+                    donner 100 dans le champ. Une fois que le seuil est
+                    atteint, le système considère la prochaine condition et
+                    transfère des multiples de cent uniquement. Tout solde qui
+                    n'atteint pas un multiple de cent est retenu jusqu'à ce
+                    que le solde atteingne un multiple de cent et que la
+                    centralisation s'applique. </para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Ordre</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche l'ordre dans
+                    lequel le système devrait considérer une
+                    centralisation.</para></entry>
+                  </row>
+                </tbody>
+              </tgroup>
+            </informaltable></para>
+
+          <para role="TEXT">L'utilisateur peut ajouter un groupe en cliquant
+          sur le bouton <guibutton>Ajouter un Groupe</guibutton> en bas de
+          l'écran. La fenêtre <guilabel>Ajouter un groupe</guilabel>
+          apparaitra.</para>
+
+          <para role="TEXT">L'utilisateur peut éditer un élément existant en
+          cliquant l'icône <guiicon moreinfo="none">Editer</guiicon>
+          <inlinemediaobject>
+              <imageobject>
+                <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                           width="4mm"/>
+              </imageobject>
+            </inlinemediaobject>dans la colonne de droite, ou le supprimer en
+          cliquant sur l'icône <guibutton
+          moreinfo="none">Supprimer</guibutton> <inlinemediaobject>
+              <imageobject>
+                <imagedata fileref="../images/icon_trash.gif"
+                           role="ICON_TRASH" width="4mm"/>
+              </imageobject>
+            </inlinemediaobject>. Su cliquant sur éditer, la fenêtre
+          <guilabel>Editer un Groupe</guilabel> popup apparaitra.</para>
+
+          <important>
+            <para role="TEXT">Une fois les données modifiées pour la structure
+            centrale, l'utilisateur peut utiliser le bouton d'action en bas de
+            page pour exécuter l'une des actions décrite ci-après. Pour chaque
+            option, une fenêtre apparaitra pour demander confirmation du
+            choix.</para>
+
+            <informaltable role="TEXT">
+              <tgroup cols="2">
+                <colspec colname="c1" colwidth="2.0*"/>
+
+                <colspec colname="c3" colwidth="6.0*"/>
+
+                <thead>
+                  <row>
+                    <entry nameend="c2" namest="c1"
+                    valign="top"><para>Opération</para></entry>
+
+                    <entry valign="top"><para>Description</para></entry>
+                  </row>
+                </thead>
+
+                <tbody>
+                  <row>
+                    <entry valign="middle"><para> <guiicon
+                    moreinfo="none">Soumettre</guiicon> </para></entry>
+
+                    <entry valign="top"><para>Sauvegarde de la structure
+                    centrale. <note role="TEXT">
+                        <para>Cliquer sur <emphasis
+                        role="bold">Soumettre</emphasis> une fois que les
+                        changements ont été effectués. Changer de page ne
+                        sauvegardera pas les données même si le bouton
+                        <emphasis role="bold">OK</emphasis> a été sélectionné
+                        dans l'une des fenêtre et que les données apparaissent
+                        sur la forme.</para>
+                      </note></para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="middle"><para> <guiicon
+                    moreinfo="none">Annuler</guiicon> </para></entry>
+
+                    <entry valign="top"><para>Retour au menu Fonctionnalités
+                    Système.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="middle"><para> <guiicon
+                    moreinfo="none">Aide</guiicon> </para></entry>
+
+                    <entry valign="top"><para>Ouvre une fenêtre qui affiche
+                    l'aide en ligne.</para></entry>
+                  </row>
+                </tbody>
+              </tgroup>
+            </informaltable>
+          </important>
+
+          <para role="TEXT">Le tableau ci-dessous indique les champs
+          disponibles. Les informations du tableau concerne les formes en cas
+          d'ajout ou de modification d'une structure centrale.<informaltable
+              role="TEXT">
+              <tgroup cols="3">
+                <colspec colname="c1" colwidth="2.0*"/>
+
+                <colspec colname="c2" colwidth="1.0*"/>
+
+                <colspec colname="c3" colwidth="6.0*"/>
+
+                <thead>
+                  <row>
+                    <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                    <entry valign="top"><para role="TEXT">Type</para></entry>
+
+                    <entry valign="top"><para
+                    role="TEXT">Description</para></entry>
+                  </row>
+                </thead>
+
+                <tbody>
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Code</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le code
+                    unique d'identification du groupe. Ce champ est
+                    modifiable.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Description</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la
+                    description du groupe. Ce champ est
+                    modifiable.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Récurrence</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_arrow.gif"
+                                     role="CHAR_ARROW" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la fréquence
+                    de la centralisation appliquée au groupe. L'utilisateur
+                    peut cliquer sur le champ déroulant et sélectionner soit
+                    Hebdomadaire ou Quotidien-étoile. </para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Nature du solde</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_arrow.gif"
+                                     role="CHAR_ARROW" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la date
+                    considérée pour le groupe basé sur la valeur ou le compte.
+                    L'utilisateur peut cliquer sur le champ déroulant et
+                    sélectionner la valeur requise.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para> <guilabel
+                    moreinfo="none">Devise</guilabel></para></entry>
+
+                    <entry valign="top"><para> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_action.gif"
+                                     role="CHAR_ACTION" width="3mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para>Affiche la devise du groupe.
+                    Cliquer sur l'icône Loupe <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/icon_glass.gif"
+                                     width="4mm"/>
+                        </imageobject>
+                      </inlinemediaobject> pour afficher et sélectionner une
+                    devise parmi une liste de code de devise.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Minimum</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le montant
+                    minimum retenu sur le compte. Tout montant qui excede
+                    cette valeur est considérée pour une centralisation et
+                    peut être transférer automatiquement à un autre compte lié
+                    si certaines conditions sont respectées. Ce champ est
+                    modifiable.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Arrondissement</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la valeur
+                    considéré comme arrondi pour les transactions de
+                    centralisation. Par exemple, si l'utilisateur veut
+                    transférer un dénominateur de cent, il peut entrer la
+                    donner 100 dans le champ. Une fois que le seuil est
+                    atteint, le système considère la prochaine condition et
+                    transfère des multiples de cent uniquement. Tout solde qui
+                    n'atteint pas un multiple de cent est retenu jusqu'à ce
+                    que le solde atteingne un multiple de cent et que la
+                    centralisation s'applique. Ce champ est
+                    modifiable.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Ordre</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche l'ordre dans
+                    lequel le système devrait considérer une centralisation.
+                    Ce champ est modifiable et la valeur
+                    unique.</para></entry>
+                  </row>
+                </tbody>
+              </tgroup>
+            </informaltable></para>
+
+          <para><emphasis>Liste des sous-solde du groupe</emphasis></para>
+
+          <para>Il s'agit d'une liste de sous-groupe appartenant au groupe. Le
+          tableau ci-dessous décrit les colonnes qui apparaissent sur la
+          page.</para>
+
+          <para role="TEXT"><informaltable role="TEXT">
+              <tgroup cols="2">
+                <colspec colname="c1" colwidth="2.0*"/>
+
+                <colspec colname="c2" colwidth="8.0*"/>
+
+                <thead>
+                  <row>
+                    <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                    <entry valign="top"><para
+                    role="TEXT">Description</para></entry>
+                  </row>
+                </thead>
+
+                <tbody>
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Code</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le code
+                    unique d'identification du sous-groupe.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Description</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la
+                    description du sous-groupe.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Pivot</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le statut du
+                    pivot pour le sous-groupe. Les valeurs sont Oui et
+                    Non.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Nature</guilabel> </para></entry>
+
+                    <entry valign="top"><para>Affiche la nature du
+                    sous-groupe. Les valeurs possibles sont : Fourchette,
+                    Objectif and Zéro.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Solde visé</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le solde qui
+                    devrait être maintenu si le compte est lié à un
+                    sous-groupe.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Objectif bas</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le solde
+                    minimum qui devrait être maintenu dans le compte lié dans
+                    lequel les transferts vers la structure centrale ne sont
+                    pas autorisés.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Objectif élevé</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le solde
+                    maximum qui devrait être maintenu dans le compte lié dans
+                    lequel les transferts vers la structure centrale prennent
+                    effet. </para></entry>
+                  </row>
+                </tbody>
+              </tgroup>
+            </informaltable></para>
+
+          <para role="TEXT">L'utilisateur peut ajouter un sous-groupe en
+          cliquant sur le bouton <guibutton>Ajouter un sous-groupe</guibutton>
+          en bas de l'écran. La fenêtre <guilabel>Ajouter un
+          sous-groupe</guilabel> apparaitra.</para>
+
+          <para role="TEXT">L'utilisateur peut éditer un élément existant en
+          cliquant sur l'icône <guiicon moreinfo="none">Editer</guiicon>
+          <inlinemediaobject>
+              <imageobject>
+                <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                           width="4mm"/>
+              </imageobject>
+            </inlinemediaobject> dans la colonne de droite, ou le supprimer en
+          cliquant sur l'icône <guibutton
+          moreinfo="none">Supprimer</guibutton> <inlinemediaobject>
+              <imageobject>
+                <imagedata fileref="../images/icon_trash.gif"
+                           role="ICON_TRASH" width="4mm"/>
+              </imageobject>
+            </inlinemediaobject>. En cliquant éditer, la fenêtre
+          <guilabel>Modifier un sous-groupe</guilabel> apparaitra.</para>
+
+          <para role="TEXT">Cliquer <guibutton>Ok</guibutton> pour sauvegarder
+          les données entrées ou cliquer sur <guibutton>Annuler</guibutton>
+          pour quitter la page.</para>
+
+          <para role="TEXT">Les lignes ci-dessous décrivent les champs
+          visibles sur la page.</para>
+
+          <para role="TEXT"><informaltable role="TEXT">
+              <tgroup cols="3">
+                <colspec colname="c1" colwidth="2.0*"/>
+
+                <colspec colname="c2" colwidth="1.0*"/>
+
+                <colspec colname="c3" colwidth="6.0*"/>
+
+                <thead>
+                  <row>
+                    <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                    <entry valign="top"><para role="TEXT">Type</para></entry>
+
+                    <entry valign="top"><para
+                    role="TEXT">Description</para></entry>
+                  </row>
+                </thead>
+
+                <tbody>
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Code sous-groupe</guilabel>
+                    </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le code
+                    unique d'identification du sous-groupe. Ce champ est
+                    modifiable.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Description</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la
+                    description du sous-groupe. Ce champ est
+                    modifiable</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Pivot</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_arrow.gif"
+                                     role="CHAR_ARROW" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le statut du
+                    pivot pour le sous-groupe. Les valeurs sont Oui et Non.
+                    </para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Nature</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_arrow.gif"
+                                     role="CHAR_ARROW" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la nature du
+                    sous-groupe. Les valeurs possibles sont : Fourchette,
+                    Objectif and Zéro. L'utilisateur peut cliquer sur le champ
+                    déroulant pour sélectionner la valeur requise.
+                    </para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Solde visé</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le solde qui
+                    devrait être maintenu si le compte est lié à un
+                    sous-groupe. Cette option n'est pas dispomible quand le
+                    solde est de zéro. Ce champ est modifiable.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Ob jectif bas </guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la valeur
+                    considéré comme arrondi pour les transactions de
+                    centralisation. Par exemple, si l'utilisateur veut
+                    transférer un dénominateur de cent, il peut entrer la
+                    donner 100 dans le champ. Une fois que le seuil est
+                    atteint, le système considère la prochaine condition et
+                    transfère des multiples de cent uniquement. Tout solde qui
+                    n'atteint pas un multiple de cent est retenu jusqu'à ce
+                    que le solde atteingne un multiple de cent et que la
+                    centralisation s'applique. Cette option n'est pas
+                    disponible quand le solde ou le solde visé est de zéro. Ce
+                    champ est modifiable.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Objectif élevé</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche l'ordre dans
+                    lequel le système devrait considérer une centralisation.
+                    Cette option n'est pas disponible quand le solde ou le
+                    solde visé est de zéro. Ce champ est
+                    modifiable.</para></entry>
+                  </row>
+                </tbody>
+              </tgroup>
+            </informaltable></para>
+
+          <para><emphasis>Liste des Comptes</emphasis></para>
+
+          <para>Il s'agit de la liste des comptes liée au groupe. Le tableau
+          ci-dessous décrit les colonnes présentes sur la page.</para>
+
+          <para role="TEXT"><informaltable role="TEXT">
+              <tgroup cols="2">
+                <colspec colname="c1" colwidth="2.0*"/>
+
+                <colspec colname="c2" colwidth="8.0*"/>
+
+                <thead>
+                  <row>
+                    <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                    <entry valign="top"><para
+                    role="TEXT">Description</para></entry>
+                  </row>
+                </thead>
+
+                <tbody>
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Numéro de compte</guilabel>
+                    </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le numéro de
+                    compte lié au sous-groupe.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Description</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la
+                    description du compte lié au sous-groupe.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Pivot du sous-groupe</guilabel>
+                    </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le statut du
+                    pivot du compte. Les valeurs possibles sont Oui ou Non, et
+                    peuvent varié de la valeur du pivot du sous-groupe.
+                    </para></entry>
+                  </row>
+                </tbody>
+              </tgroup>
+            </informaltable></para>
+
+          <para role="TEXT">L'utilisateur peut ajouter un compte en cliquant
+          sur le bouton <guibutton>Ajouter un compte</guibutton> en bas de
+          l'écran. La fenêtre <guibutton>Ajouter un Compte</guibutton>
+          apparaitra.</para>
+
+          <para role="TEXT">L'utilisateur peut modifier un élément en cliquant
+          sur l'icône <guiicon moreinfo="none">Editer</guiicon>
+          <inlinemediaobject>
+              <imageobject>
+                <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                           width="4mm"/>
+              </imageobject>
+            </inlinemediaobject> dans la colonne de droite, ou suppriment en
+          cliquant sur l'icône <guibutton
+          moreinfo="none">Supprimer</guibutton> <inlinemediaobject>
+              <imageobject>
+                <imagedata fileref="../images/icon_trash.gif"
+                           role="ICON_TRASH" width="4mm"/>
+              </imageobject>
+            </inlinemediaobject>. En cliquant éditer, la fenêtre
+          <guilabel>Modifier un Compte</guilabel> apparaitra. Ci-dessous, la
+          description des champ présents.</para>
+
+          <para role="TEXT">Cliquer sur <guibutton>Ok</guibutton> pour
+          sauvegarder les données entrées ou cliquer sur
+          <guibutton>Annuler</guibutton> pour ne pas enregistrer les
+          données.</para>
+
+          <para role="TEXT"><informaltable role="TEXT">
+              <tgroup cols="3">
+                <colspec colname="c1" colwidth="2.0*"/>
+
+                <colspec colname="c2" colwidth="1.0*"/>
+
+                <colspec colname="c3" colwidth="6.0*"/>
+
+                <thead>
+                  <row>
+                    <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                    <entry valign="top"><para role="TEXT">Type</para></entry>
+
+                    <entry valign="top"><para
+                    role="TEXT">Description</para></entry>
+                  </row>
+                </thead>
+
+                <tbody>
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Numéro de compte</guilabel>
+                    </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le numéro de
+                    compte lié au sous-groupe. Ce champ est
+                    modifiable.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Description</guilabel> </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche la
+                    description du compte lié au sous-groupe. Ce champ est
+                    modifiable</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para role="TEXT"> <guilabel
+                    moreinfo="none">Pivot du sous-groupe</guilabel>
+                    </para></entry>
+
+                    <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_arrow.gif"
+                                     role="CHAR_ARROW" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para role="TEXT">Affiche le statut du
+                    pivot du compte. Les valeurs possibles sont Oui ou Non.
+                    </para></entry>
+                  </row>
+                </tbody>
+              </tgroup>
+            </informaltable></para>
+
+          <para>Cliquer sur <guibutton>Ok</guibutton> pour sauvegarder les
+          données entrées ou cliquer sur <guibutton>Annuler</guibutton> pour
+          ne pas enregistrer les données.</para>
+        </section>
+      </section>
+
+      <section condition="TITLE=Copy Pooling Structure From Existing Structure;PERM=access_liquidity_mc"
+               role="TOPIC">
+        <title>Copie d'une structure centrale à partir d'une structure
+        existante</title>
+
+        <para role="TEXT">La structure centrale d'un groupe peut être copiée
+        pour créer une nouvelle structure centrale. Les sous-groupes et
+        comptes qui existent dans la structure sont également copiés.</para>
+
+        <para>Cette section affiche les détails sur l'identification et
+        période de validités de la structure. Le tableau ci-dessous décrit les
+        champs de la page.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para role="TEXT">Type</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Copie à partir de</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Affiche le code de la
+                  structure centrale qui a été copié.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Code de la structure</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Entrer le code pour la
+                  structure centrale créée par copie. Il s'agit d'une valeur
+                  unique</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Description</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Entrer la description
+                  du code de la strcuture.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Date d'effectivité</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Sélectionner les dates
+                  pendant lesquelles la structure devrait être effective.
+                  L'utilisateur peut cliquer les dates à sélectionner.
+                  </para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para role="TEXT"/>
+      </section>
+    </section>
+  </section>
+</chapter>

@@ -1,0 +1,1967 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Services Commerciaux: Garantie pour Absence de Connaissement;PERM=sg_access"
+         id="SG" role="TOPIC">
+  <title><xi:include href="../entities_fr.xml" xpointer="ent_Shipping_G"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+  <para role="TEXT">Une Garantie d’Expédition (Shipping Guarantee, SG) est une
+  promesse faite par une banque à l’armateur ou à l’agent maritime d’un navire
+  de remettre les marchandises à l’importateur dans l’attente de la réception
+  du Connaissement original. Cela aide l’importateur à dédouaner les
+  marchandises achetées en accord avec une Lettre de Crédit ou une simple
+  remise documentaire tout en attendant que les documents d’expédition soient
+  présentés. Par conséquent, cela peut par exemple épargner au client des
+  frais de stockage imposés par les autorités portuaires et dus à l’arrivée
+  tardive des documents d’expédition ou de délais dans le dédouanement des
+  marchandises. Des Lettres d’Indemnité peuvent également être gérées grâce à
+  ce module.</para>
+
+  <para role="TEXT">La fonction <xi:include href="../entities_fr.xml"
+  xpointer="ent_Shipping_G" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+  module de <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> vous permet, au nom de votre
+  entreprise (qui correspond à la fois à l’importateur et au donneur d’ordre),
+  d’initier de nouvelles demandes de Garantie d’Expédition, de les envoyer à
+  la banque émettrice de votre choix, puis de suivre ces transactions en
+  envoyant à la banque et en recevant de la banque des mises à jour relatives
+  à ces dossiers.</para>
+
+  <section role="ITEM">
+    <title>Terminologie</title>
+
+    <para role="TEXT">Dans cette section du guide d’aide, les termes
+    «<emphasis role="bold">SG</emphasis>» et <emphasis role="bold">«Garantie
+    d’Expédition</emphasis>» sont utilisés indifféremment. Les termes
+    «<emphasis role="bold">enregistrer</emphasis>» et «<emphasis
+    role="bold">transaction</emphasis>» se rapportent tous deux aux saisies
+    effectuées dans le système relatives à la fonction examinée.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Garantie d’Expédition - Navigation</title>
+
+    <para role="TEXT">Pour accéder à la fonction Garantie d’Expédition, dans
+    la barre d’outils, sélectionner <emphasis>Services commerciaux</emphasis>
+    &gt; <emphasis>Garantie d’Expédition</emphasis>.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Fonctions Garantie d’Expédition</title>
+
+    <para role="TEXT">Le menu de ce module présente les groupes de fonctions
+    suivants. Elles sont toutes présentées essentiellement telles que décrites
+    dans le chapitre <emphasis>Fonctions</emphasis>, mais <guimenuitem>Initier
+    SG</guimenuitem> et <guimenuitem>Mettre à jour SG</guimenuitem> diffèrent
+    à certains égards de la fonction <guimenuitem>Initier</guimenuitem> et
+    <guimenuitem>Amendement</guimenuitem> décrites dans ce chapitre. Il n’y a
+    aucun <guimenuitem>Message à l’attention de la banque</guimenuitem> - vous
+    utilisez <guimenuitem>Mettre à jour SG</guimenuitem> pour envoyer un
+    message à format libre à la banque.</para>
+
+    <variablelist role="TEXT">
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Initiation SG</guimenuitem></term>
+
+        <listitem>
+          <para>Saisir les détails d’une nouvelle Garantie d’Expédition, en
+          l’associant éventuellement à une lettre de crédit existante, puis la
+          soumettre à la Banque Émettrice de votre choix.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Mettre à jour
+        SG</guimenuitem></term>
+
+        <listitem>
+          <para>Mettre à jour les détails d’une Garantie d’Expédition
+          existante ou déclencher le rachat de la garantie, et la soumettre à
+          la Banque Émettrice.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">SG en attente</guimenuitem></term>
+
+        <listitem>
+          <para>Consulter tous les dossiers de Garanties d’Expédition
+          existantes qui ne sont pas encore achevées.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Demande SG</guimenuitem></term>
+
+        <listitem>
+          <para>Afficher les listes des dossiers de Garanties d’Expédition
+          existants, en fonction de critères de recherche spécifiques.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Maintenance SG</guimenuitem></term>
+
+        <listitem>
+          <para>Tenir à jour les SG Non contrôlées, Purgées et Rejetées</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+
+  <section condition="TITLE=Initiation SG;PERM=sg_access;ACCESS=SG_01"
+           role="TOPIC">
+    <title>Garantie d’Expédition - Initiation SG</title>
+
+    <para role="TEXT">Cette section porte sur les <guisubmenu>Initiation
+    SG</guisubmenu> parties du menu et les formulaires qu’il utilise.</para>
+
+    <section role="ITEM">
+      <title>Options Initiation SG</title>
+
+      <para role="TEXT">Cette partie du menu comporte plusieurs options,
+      présentant différentes manières de demander une Garantie
+      d’Expédition.<variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">From
+            Scratch</guimenuitem></term>
+
+            <listitem>
+              <para>Créer une nouvelle Garantie d’Expédition à partir de zéro
+              (from scratch).</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">À partir d’une LC
+            existante</guimenuitem></term>
+
+            <listitem>
+              <para>Créer une nouvelle Garantie d’Expédition en utilisant une
+              Lettre de Crédit existante comme base.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Copie à partir d’une
+            SG</guimenuitem></term>
+
+            <listitem>
+              <para>Créer une nouvelle Garantie d’expédition en utilisant
+              comme base une garantie existante.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Modifier des
+            transactions</guimenuitem></term>
+
+            <listitem>
+              <para>Examiner, remplir et soumettre les dossiers de Garantie
+              d’Expédition que vous ou un autre utilisateur avez créés et
+              sauvegardés, mais pas soumis.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Récupérer les éléments non
+            contrôlés</guimenuitem></term>
+
+            <listitem>
+              <para>Examiner et soumettre les dossiers de Garantie
+              d’Expédition que vous ou un autre utilisateur avez créés mais
+              qui n’ont pas été soumis en raison d’une insuffisance
+              d’habilitation.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Initiation SG - From Scratch</title>
+
+      <para role="TEXT">Le formulaire de saisie pour la création d’une
+      nouvelle demande de Garantie d’Expédition à partir de zéro se présente
+      comme suit :</para>
+
+      <section role="ITEM">
+        <title>Formulaire From Scratch - Détails généraux</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette
+                Garantie d’Expédition.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                Client</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom, pour une utilisation dans votre
+                société, pour la Garantie d’Expédition en cours de création.
+                34 caractères maximum.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                la demande</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date à laquelle la création de la
+                demande de Garantie d’Expédition a été entamée dans
+                <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/>. La date par
+                défaut est le jour ouvrable en cours.</para><para>Ne pas
+                confondre avec la Date d’Émission de la SG, qui sera ajoutée
+                par la Banque Émettrice lorsqu’elle approuvera la
+                garantie.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’échéance</guilabel></para></entry>
+
+                <entry valign="top"><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></entry>
+
+                <entry valign="top"><para>Date de validité de la
+                SG.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu
+                moreinfo="none">Informations relatives au demandeur</guimenu>
+                </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Nom et adresse du demandeur et,
+                éventuellement, de l’entité (au sein de la société candidate)
+                faisant la demande. Les différents champs sont décrits
+                ci-dessous. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel>
+                Entité</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Entité faisant la demande. Ce champ
+                n’apparaît que si votre entreprise possède des entités
+                définies et que vous êtes rattaché à une ou plusieurs entités.
+                Si vous êtes rattaché à plus d’une entité, cliquez sur l’icône
+                de loupe pour en sélectionner une. Si vous êtes rattaché à une
+                seule entité, le champ est prédéfini sur cette entité et ne
+                peut pas être modifié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Nom</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom du demandeur. 35 caractères
+                maximum pour le nom. Par défaut, le nom de votre entreprise.
+                </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Adresse</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> (ligne 1)</para></entry>
+
+                <entry valign="top"><para>Adresse du demandeur. Maximum de 3
+                lignes de 35 caractères chacune. Par défaut, l’adresse de
+                votre entreprise. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Détails du
+                Bénéficiaire (Compagnie de Transport)</guimenu></para></entry>
+
+                <entry valign="top"/>
+
+                <entry valign="top"><para>Nom et adresse du bénéficiaire
+                (l’expéditeur). Les différents champs sont décrits ci-dessous.
+                Vous pouvez cliquer sur l’icône de la loupe pour définir ces
+                champs à partir d’une liste de clients maintenue par votre
+                entreprise. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Nom</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom du bénéficiaire (l’expéditeur).
+                35 caractères maximum. Ce champ est
+                obligatoire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Adresse</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> (ligne 1)</para></entry>
+
+                <entry valign="top"><para>Adresse du bénéficiaire
+                (l’expéditeur). Maximum de 3 lignes de 35 caractères chacune.
+                Ce champ est obligatoire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Référence</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Chaîne polyvalente à utiliser à
+                titre de référence pour le bénéficiaire (l’expéditeur). 34
+                caractères maximum.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guimenu moreinfo="none">Banque
+                émettrice</guimenu></para></entry>
+
+                <entry valign="top"/>
+
+                <entry valign="top"><para>Nom et numéro de référence de la
+                Banque Émettrice de la Garantie</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Nom de la
+                Banque</guilabel></para></entry>
+
+                <entry valign="top"><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></entry>
+
+                <entry valign="top"><para>Banque Émettrice, c’est-à-dire la
+                banque à laquelle vous souhaitez envoyer votre demande de
+                Garantie d’Expédition. La liste déroulante affiche une liste
+                de banques dont votre entreprise est cliente.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Référence
+                de l’émetteur</guilabel></para></entry>
+
+                <entry valign="top"><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></entry>
+
+                <entry valign="top"><para>La référence (chaîne polyvalente
+                qui, par exemple, peut identifier la ligne de responsabilité)
+                sous laquelle la transaction doit être enregistrée. La liste
+                déroulante affiche les références définies pour la banque
+                émettrice sélectionnée ci-dessus.</para> <note>
+                    <para>Les références indiquées sont définies par la
+                    banque. Si la banque ne souhaite pas définir et utiliser
+                    les références par banque, un champ non spécifique à la
+                    banque <guilabel moreinfo="none">Référence</guilabel>
+                    apparaît dans la section <guilabel
+                    moreinfo="none">Informations relatives au
+                    demandeur</guilabel> .</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire From Scratch - Détails du montant</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Garantie/Montant Facture</guilabel>
+                </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Code de la devise (trois caractères
+                alphabétiques) et montant (15 caractères maximum, séparateurs
+                compris) de la Garantie d’Expédition. Cliquez sur l’icône de
+                la loupe pour définir le code de la devise. Cliquez sur
+                l’icône de loupe pour définir la devise.</para><para>Ce
+                montant représente généralement la valeur approximative des
+                marchandises. Ce champ est obligatoire.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire From Scratch - Informations relatives à la
+        garantie</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Numéro de
+                Connaissement/LTA</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Saisir le numéro de référence du
+                Connaissement, de la Lettre de Transport Aérien, ou de tout
+                document similaire contre lequel la garantie est émise.
+                Jusqu’à 20 caractères. Ce champ est
+                obligatoire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Mode
+                </guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Mode de transport des marchandises.
+                La liste déroulante indique les valeurs possibles
+                :</para><programlisting format="linespecific">MARITIME AÉRIEN FERROVIAIRE AUTRE</programlisting></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                d’expédition</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Facultatif) Nom du navire, du cargo
+                ou de l’avion à bord duquel les marchandises seront
+                transportées. Jusqu’à 65 caractères. </para><para>Si plusieurs
+                transporteurs ou (par exemple) dates sont concernés, saisir
+                cette information dans <guilabel>Description des
+                marchandises</guilabel> .</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire From Scratch - Description des marchandises</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Description des marchandises</guilabel>
+                </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Description des marchandises
+                couvertes par la contre-garantie. Jusqu’à 100 lignes de
+                65 caractères chacune. Vous pourrez utiliser le bouton en haut
+                à droite de ce champ pour sélectionner des expressions
+                prédéfinies à insérer dans l’énoncé. Des détails tels que le
+                marquage, la description du colis et le contenu peuvent être
+                fournis dans ce champ.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire From Scratch - Instructions réservées la
+        banque</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Compte
+                principal</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro du compte que vous souhaitez
+                que la Banque Émettrice débite concernant tout montant de
+                dépôt de couverture utilisé comme sécurité supplémentaire pour
+                le respect des obligations du donneur d’ordre. Cliquez sur
+                l’icône de loupe pour sélectionner le compte.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Compte de
+                frais</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro du compte que vous souhaitez
+                que la Banque Émettrice débite au titre de tous les frais et
+                commissions afférents à la transaction. Cliquez sur l’icône de
+                loupe pour sélectionner le compte. Ce champ est
+                obligatoire.</para><para>L’usage précis de ces deux champs de
+                comptes peut être modifié par la banque émettrice selon ses
+                besoins. La banque doit en informer votre société (son
+                client).</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Autres
+                informations</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Toute information supplémentaire qui
+                ne rentrerait dans aucun des énoncés ci-dessus. Cliquez sur le
+                bouton à droite de ce champ, pour sélectionner des expressions
+                prédéfinies à insérer dans ce champ. Maximum de 100 lignes de
+                65 caractères chacune.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire From Scratch - Informations relatives au
+        téléversement de fichier</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Ajouter
+                un fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Champ de texte et bouton Parcourir,
+                qui peuvent éventuellement être utilisés pour joindre un
+                fichier depuis un disque dur local pour donner des détails
+                supplémentaires concernant cette demande de garantie
+                d’expédition. L’exemple typique serait une image scannée de la
+                lettre de garantie remise par la Société d’Expédition, à
+                contresigner par la banque; ou bien une description plus
+                détaillée des marchandises concernées.</para><note>
+                    <para>Par défaut, la taille maximale autorisée pour un
+                    fichier joint est de 5 Mo. Cela peut être modifié par la
+                    banque.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Titre</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Titre du fichier téléversé. Jusqu’à
+                255 caractères. (affiché après un clic sur <emphasis
+                role="bold">Ajouter un fichier</emphasis> )</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Champ de texte et bouton
+                <guibutton>Parcourir</guibutton> , pour joindre le fichier
+                depuis le disque dur local. (affiché après un clic sur
+                <emphasis role="bold">Ajouter un fichier</emphasis>
+                )</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Initiation SG -  À Partir d’une LC Existante</title>
+
+      <para role="TEXT">Créer une demande de Garantie d’Expédition à partir
+      d’une Lettre de Crédit existante. Cette option affiche une liste des
+      Lettres de Crédit existantes de votre société, dans laquelle
+      sélectionner des éléments pour une demande de financement. Pour
+      consulter cette liste, entrez des critères de recherche dans le
+      <guilabel moreinfo="none">Identifiant Système</guilabel>, <emphasis
+      role="bold">Entité</emphasis>, <guilabel moreinfo="none">Référence
+      bancaire, Bénéficiaire</guilabel> ou <guilabel
+      moreinfo="none">Devise</guilabel> .</para>
+
+      <para role="TEXT">Cette option est utile lorsque le Connaissement
+      pertinent ou tout autre document de ce type tel que décrit dans les
+      termes de la Lettre de Crédit sous-jacente n’est pas encore disponible
+      pour être remis à la Société d’Expédition.</para>
+
+      <para role="TEXT">Les colonnes retournées dans la liste de transactions
+      de lettre de crédit existantes sont les suivantes :<informaltable
+          role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>L’Entité associée à la
+                transaction.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Réf.
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le type d’enregistrement. (Nouveau,
+                etc.)</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Bénéficiaire</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le bénéficiaire de la
+                LC.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">DEV.</guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise de la LC.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le montant de la LC.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’émission</guilabel> </para></entry>
+
+                <entry valign="top"><para>Date à laquelle la LC a été
+                émise.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’échéance</guilabel></para></entry>
+
+                <entry valign="top"><para>Date de validité de la
+                LC.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Cliquez dans la colonne <guilabel
+      moreinfo="none">Identifiant Système</guilabel> colonne pour ouvrir un
+      nouveau formulaire Garantie d’Expédition, complété selon les détails
+      relatifs à la Lettre de Crédit sélectionnée. Certains des renseignements
+      concernant la transaction sont donnés par défaut, entre autres, le nom
+      de la banque émettrice, la devise et le montant de la lettre de crédit
+      sous-jacente. Un lien est créé entre cette demande de garantie et la LC
+      initiale, ce qui améliore les fonctionnalités de rapports et de demande
+      disponibles.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Initiation SG - Copie de la SG</title>
+
+      <para role="TEXT">Créer une demande de Garantie d’Expédition à partir
+      d’une Garantie d’Expédition créée précédemment. Cette option affiche une
+      liste de Garantie d’Expédition précédemment soumise et approuvée dans
+      laquelle sélectionner des éléments pour en créer une nouvelle.</para>
+
+      <para>Cliquez sur le bouton <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs qui peuvent être
+      utilisés pour filtrer la liste. Ce sont les <guilabel
+      moreinfo="none">Identifiant Système</guilabel>, <emphasis
+      role="bold">Entité</emphasis>, <guilabel moreinfo="none">Référence
+      bancaire, Bénéficiaire</guilabel> ou <guilabel
+      moreinfo="none">Devise</guilabel> . La liste n’est affichée que lorsque
+      vous avez saisi les critères de recherche et cliqué sur le bouton
+      <emphasis role="bold">Recherche</emphasis> . Cette option est utile
+      lorsque le Connaissement pertinent ou tout autre document de ce type tel
+      que décrit dans les termes de la Lettre de Crédit sous-jacente n’est pas
+      encore disponible pour être remis à la Société d’Expédition.</para>
+
+      <para role="TEXT">Les colonnes retournées dans la liste de transactions
+      de lettre de crédit existantes sont les suivantes :<informaltable
+          role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>L’Entité associée à la
+                transaction.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Réf.
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le type d’enregistrement. (Nouveau,
+                etc.)</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Bénéficiaire</guilabel> </para></entry>
+
+                <entry valign="top"><para>Bénéficiaire de la
+                SG.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Devise</guilabel> </para></entry>
+
+                <entry valign="top"><para>Devise de la SG.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para>Montant de la SG.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’émission</guilabel> </para></entry>
+
+                <entry valign="top"><para>Date d’émission de la
+                SG.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’échéance</guilabel></para></entry>
+
+                <entry valign="top"><para>Date de validité de la
+                LC.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Cliquez dans la colonne <guilabel
+      moreinfo="none">Identifiant Système</guilabel> colonne pour ouvrir un
+      nouveau formulaire Garantie d’Expédition, complété selon les détails
+      relatifs à la Garantie d’Expédition sélectionnée. Remplir le formulaire
+      et cliquer sur le <emphasis role="bold">Soumettre</emphasis> bouton pour
+      envoyer la nouvelle demande à la banque.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Initiation SG - Modifier Transactions</title>
+
+      <para role="TEXT">Cette option permet de terminer les dossiers Garanties
+      d’Expédition que vous ou un autre utilisateur avez déjà commencés et
+      sauvegardés.</para>
+
+      <para role="TEXT">Lorsqu’elle est sélectionnée, cette option présente
+      une liste de dossiers de Garantie d’Expédition préparés et sauvegardés
+      par des utilisateurs dans votre banque, sans pour autant qu’ils aient
+      été soumis aux clients, soit parce que l’agent de saisie n’a pas tenté
+      de les soumettre, soit parce qu’il ne disposait pas de privilèges
+      suffisants.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <emphasis
+      role="bold">Identifiant Système</emphasis> pour ouvrir un message afin
+      de faire d’autres modifications.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Initiation SG - Récupérer les éléments non contrôlés</title>
+
+      <para role="TEXT">Cette option permet à un dossier Garantie d’Expédition
+      que vous ou tout autre utilisateur avez déjà commencé mais que vous
+      n’avez pas pu soumettre, d’être soumis par un utilisateur
+      autorisé.</para>
+
+      <para role="TEXT">Lorsqu’elle est sélectionnée, cette option présente
+      une liste de dossiers Garanties d’Expédition préparés et sauvegardés par
+      des utilisateurs dans votre banque mais qui n’ont pas été soumis avec
+      succès aux clients parce que l’utilisateur ne disposait pas de
+      privilèges suffisants. Les enregistrements simplement enregistrés sans
+      tentative d’envoi ne sont pas inclus.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <guilabel
+      moreinfo="none">Identifiant Système</guilabel><guilabel moreinfo="none">
+      </guilabel>colonne pour ouvrir l’enregistrement dans un mode non
+      modifiable, afin d’examiner les données et d’exécuter l’envoi.</para>
+
+      <para role="TEXT">Si vous avez une autorisation suffisante dans votre
+      profil, vous pouvez envoyer plusieurs enregistrements en une seule
+      opération directement à partir de la liste. Chaque enregistrement dans
+      la liste a une case que vous devez cocher pour le sélectionner. Un
+      bouton à la fin de la page envoie tous les enregistrements
+      sélectionnés.</para>
+
+      <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+      liste d’enregistrements qui ont été correctement transmis aux clients,
+      ainsi qu’une liste d’enregistrements dont la validation a de nouveau
+      échoué. La liste actualisée des enregistrements non signés est également
+      affichée à ce moment.</para>
+    </section>
+  </section>
+
+  <section condition="TITLE=Mise à Jour SG;PERM=sg_access;ACCESS=SG_02"
+           role="TOPIC">
+    <title>Mettre à jour SG</title>
+
+    <para role="TEXT">Cette section porte sur les <guisubmenu>Mettre à jour
+    SG</guisubmenu> parties du menu et les formulaires qu’il utilise.</para>
+
+    <section role="ITEM">
+      <title>Mettre à jour Options SG</title>
+
+      <para role="TEXT">Cette partie du menu comporte plusieurs options
+      proposant différentes manières d’envoyer et d’actualiser des messages de
+      mise à jour concernant une Garantie d’Expédition existante à la Banque
+      Émettrice.</para>
+
+      <para role="TEXT">Une des utilisations typiques de cette fonction est de
+      demander à la Banque Émettrice de modifier le montant d’origine de la
+      Garantie d’Expédition ou d’indiquer qu’elle peut être annulée lors du
+      chargement de la lettre de rachat appropriée.<variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">À partir d’une SG
+            Existante</guimenuitem></term>
+
+            <listitem>
+              <para>Mettre à jour et envoyer un message à la banque à partir
+              d’une Garantie d’Expédition existante.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Demande du client à
+            valider</guimenuitem></term>
+
+            <listitem>
+              <para>Examiner et demander l’intervention des clients pour les
+              dossiers SG que vous ou un autre utilisateur avez déjà créés et
+              sauvegardés, mais pas encore soumis.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Modifier des
+            transactions</guimenuitem></term>
+
+            <listitem>
+              <para>Examiner, remplir et soumettre les dossiers de Garantie
+              d’Expédition mis à jour que vous ou un autre utilisateur avez
+              créés et sauvegardés, mais pas soumis.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Récupérer les éléments non
+            contrôlés</guimenuitem></term>
+
+            <listitem>
+              <para>Examiner et soumettre les dossiers de Garantie
+              d’Expédition mis à jour que vous ou un autre utilisateur avez
+              créés mais qui n’ont pas été soumis en raison d’une insuffisance
+              d’habilitation.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Mettre à jour SG - À Partir d’une SG Existante</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée, un message de
+      mise à jour peut être créé à partir d’une Garantie d’Expédition que vous
+      ou un autre utilisateur de votre société avez demandée précédemment et
+      dont l’initiation a effectivement été reçue par la banque.</para>
+
+      <para role="TEXT">Cette fonction affiche une liste de Garanties
+      d’Expédition existantes, c’est-à-dire des demandes de Garantie
+      d’Expédition ayant effectivement été reçues par la Banque Émettrice. La
+      liste peut être recherchée en saisissant les critères de recherche dans
+      le champ <guilabel moreinfo="none">Identifiant Système</guilabel>,
+      <emphasis role="bold">Entité</emphasis>, <guilabel
+      moreinfo="none">Référence bancaire, Bénéficiaire</guilabel> ou <guilabel
+      moreinfo="none">Devise</guilabel> .</para>
+
+      <para role="TEXT">La liste n’est pas affichée jusqu’à ce que vous ayez
+      entré les critères de recherche et cliqué <emphasis
+      role="bold">Recherche</emphasis>. Pour afficher tous les dossiers,
+      saisissez un astérisque dans n’importe quel champ de recherche.</para>
+
+      <para role="TEXT">Les colonnes retournées dans la liste des Garanties
+      d’Expédition sont les suivantes :<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>L’Entité associée à la
+                transaction.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Réf.
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le type d’enregistrement. (Nouveau,
+                etc.)</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Bénéficiaire</guilabel> </para></entry>
+
+                <entry valign="top"><para>Bénéficiaire de la
+                SG.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para>Montant de la SG.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’émission</guilabel> </para></entry>
+
+                <entry valign="top"><para>Date d’émission de la
+                SG.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Cliquez sur le champ identifiant système pour
+      sélectionner l’entrée requise.</para>
+
+      <section role="ITEM">
+        <title>Formulaire À Partir d’une SG Existante - Détails
+        généraux</title>
+
+        <para role="TEXT">Le formulaire de saisie vous permettant de saisir
+        les détails du message à format libre est le suivant. Il ressemble
+        beaucoup <guimenuitem moreinfo="none">Message à l’attention de la
+        banque</guimenuitem> au <xi:include href="../entities_fr.xml"
+        xpointer="ent_Import_LC" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+        module</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                complets de la transaction</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Bouton à droite de la ligne de
+                titre Détails généraux.) Ouvrir une fenêtre contextuelle pour
+                afficher toutes les informations relatives à la Garantie
+                d’Expédition actuelle.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique ayant été
+                généré par <xi:include href="../entities_fr.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette
+                Garantie d’Expédition lors de sa création.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Référence attribuée par le back
+                office de la Banque Émettrice à cette Garantie d’Expédition
+                une fois que la banque a accusé réception de la demande
+                initiale de SG.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’émission</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date d’Émission de la Garantie
+                d’Expédition.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’échéance</guilabel></para></entry>
+
+                <entry valign="top"><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></entry>
+
+                <entry valign="top"><para>Date de Validité de la Garantie
+                d’Expédition.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire À Partir d’une SG Existante - Message À Format
+        Libre</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Message à
+                format libre</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Texte de votre message à l’attention
+                de la banque. Cliquer sur le bouton à droite de ce champ pour
+                sélectionner des phrases prédéfinies à insérer dans le
+                message. Jusqu’à 100 lignes de 65 caractères
+                chacune.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire À Partir d’une SG Existante - Détails
+        Téléversement</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Ajouter un
+                fichier</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Champ de texte et bouton Parcourir,
+                qui éventuellement peuvent être utilisés pour joindre un
+                fichier depuis un disque dur local pour donner des détails
+                supplémentaires concernant cette mise à jour.</para> <note>
+                    <para>Par défaut, la taille maximale autorisée pour un
+                    fichier joint est de 5 Mo. Cela peut être modifié par la
+                    banque.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Titre</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Titre du fichier téléversé. Jusqu’à
+                255 caractères. (affiché après un clic sur <emphasis
+                role="bold">Ajouter un fichier</emphasis> )</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Champ de texte et bouton
+                <guibutton>Parcourir</guibutton> , pour joindre le fichier
+                depuis le disque dur local. (affiché après un clic sur
+                <emphasis role="bold">Ajouter un fichier</emphasis>
+                )</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Mettre à jour SG - Demande du client à valider</title>
+
+      <para role="TEXT">Cette option permet de consulter la demande du client
+      à valider pour les dossiers Garantie d’Expédition.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, une liste de
+      dossiers Garantie d’Expédition avec des détails nécessitant les
+      informations manquantes d’un client apparaîtra à l’écran.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <emphasis
+      role="bold">Identifiant Système</emphasis> pour ouvrir un message afin
+      de faire d’autres modifications.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Mettre à jour SG - Modifier Transactions</title>
+
+      <para role="TEXT">Cette option permet de terminer les dossiers Garanties
+      d’Expédition mis à jour que vous ou un autre utilisateur avez déjà
+      commencés et sauvegardés.</para>
+
+      <para role="TEXT">Lorsqu’elle est sélectionnée, cette option présente
+      une liste de dossiers de Garantie d’Expédition mis à jour préparés et
+      sauvegardés par des utilisateurs dans votre banque, sans pour autant
+      qu’ils aient été soumis aux clients, soit parce que l’agent de saisie
+      n’a pas tenté de les soumettre, soit parce qu’il ne disposait pas de
+      privilèges suffisants.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <emphasis
+      role="bold">Identifiant Système</emphasis> pour ouvrir un message afin
+      de faire d’autres modifications.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Mettre à jour SG - Récupérer les éléments non contrôlés</title>
+
+      <para role="TEXT">Cette option permet aux dossiers Garantie d’Expédition
+      mis à jour que vous ou tout autre utilisateur avez déjà commencé mais
+      que vous n’avez pas pu soumettre, d’être soumis par un utilisateur
+      autorisé.</para>
+
+      <para role="TEXT">Lorsqu’elle est sélectionnée, cette option présente
+      une liste de dossiers Garanties d’Expédition mis à jour préparés et
+      enregistrés par des utilisateurs dans votre banque mais qui n’ont pas
+      été soumis avec succès aux clients parce que l’utilisateur ne disposait
+      pas de privilèges suffisants. Les enregistrements simplement enregistrés
+      sans tentative d’envoi ne sont pas inclus.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <guilabel
+      moreinfo="none">Identifiant Système</guilabel><guilabel moreinfo="none">
+      </guilabel>colonne pour ouvrir l’enregistrement dans un mode non
+      modifiable, afin d’examiner les données et d’exécuter l’envoi.</para>
+
+      <para role="TEXT">Si vous avez une autorisation suffisante dans votre
+      profil, vous pouvez envoyer plusieurs enregistrements en une seule
+      opération directement à partir de la liste. Chaque enregistrement dans
+      la liste a une case que vous devez cocher pour le sélectionner. Un
+      bouton à la fin de la page envoie tous les enregistrements
+      sélectionnés.</para>
+
+      <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+      liste d’enregistrements qui ont été correctement transmis aux clients,
+      ainsi qu’une liste d’enregistrements dont la validation a de nouveau
+      échoué. La liste actualisée des enregistrements non signés est également
+      affichée à ce moment.</para>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <title>SG en attente</title>
+
+    <para role="TEXT">Cette fonction affiche une liste de dossiers Garantie
+    d’Expédition qui n’ont pas été approuvés par la banque. Ceux-ci peuvent
+    être modifiés ou soumis conformément aux exigences de tout utilisateur
+    dûment habilité.</para>
+
+    <para role="TEXT">La liste peut être recherchée en saisissant les critères
+    de recherche dans le champ <emphasis role="bold">Entité, Identifiant
+    Système, Nom du Bénéficiaire </emphasis>ou <guilabel
+    moreinfo="none">Devise</guilabel> .</para>
+
+    <para role="TEXT">Pour afficher tous les dossiers, saisissez un astérisque
+    dans n’importe quel champ de recherche.</para>
+
+    <para role="TEXT">Les colonnes retournées dans la liste des Garanties
+    d’Expédition sont les suivantes :</para>
+
+    <para role="TEXT"><informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+              Système</guilabel> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+              quand il a été initié.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Entité</guilabel></para></entry>
+
+              <entry valign="top"><para>L’Entité associée à la
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Type</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le type d’enregistrement. (Nouveau,
+              etc.)</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Statut</guilabel></para></entry>
+
+              <entry valign="top"><para>Statut de la SG. (incomplètes,
+              ébauches, etc.).</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel moreinfo="none">Nom du
+              bénéficiaire</guilabel></para></entry>
+
+              <entry valign="top"><para>Nom du bénéficiaire de la
+              SG.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">DEV.</guilabel></para></entry>
+
+              <entry valign="top"><para>Devise de la SG.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Montant</guilabel> </para></entry>
+
+              <entry valign="top"><para>Montant de la SG.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Entrée</guilabel> </para></entry>
+
+              <entry valign="top"><para>Date de la dernière modification de la
+              SG.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Utilisateurs</guilabel> </para></entry>
+
+              <entry valign="top"><para>Utilisateurs associés (approbateurs,
+              auteurs, etc.)</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>Pour modifier le dossier, cliquer sur l’icône Modifier
+    <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_edit.gif"/>
+        </imageobject>
+      </inlinemediaobject> à gauche de la liste. Seuls les enregistrements qui
+    n’ont pas été envoyés à la banque (autorisés) peuvent être édités. Tous
+    les autres enregistrements peuvent être consultés uniquement.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Demande SG</title>
+
+    <para role="TEXT">Cette fonction affiche une liste de tous les dossiers
+    Garantie d’Expédition qui ont été approuvés par la banque. Le cas échéant,
+    elles peuvent être lues ou imprimées.</para>
+
+    <para role="TEXT">La liste peut être recherchée en saisissant les critères
+    de recherche dans le champ <guilabel moreinfo="none">Entité, Identifiant
+    Système</guilabel>, <emphasis role="bold">Référence Banque, Notre
+    Référence, Nom du Bénéficiaire</emphasis> ou <guilabel
+    moreinfo="none">Devise</guilabel> .</para>
+
+    <para role="TEXT">La liste n’est pas affichée jusqu’à ce que vous ayez
+    entré les critères de recherche et cliqué <emphasis
+    role="bold">Recherche</emphasis>. Pour afficher tous les dossiers,
+    saisissez un astérisque dans n’importe quel champ de recherche.</para>
+
+    <para role="TEXT">Les colonnes retournées dans la liste des dépôts à terme
+    sont les suivantes :<informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+              Système</guilabel> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+              quand il a été initié.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Entité</guilabel></para></entry>
+
+              <entry valign="top"><para>L’Entité associée à la
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Réf.
+              bancaire</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le type d’enregistrement. (Nouveau,
+              etc.)</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Nos
+              références</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le numéro unique utilisé par le client
+              pour cette SG.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Nom du
+              bénéficiaire</guilabel> </para></entry>
+
+              <entry valign="top"><para>Bénéficiaire de cette
+              SG.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">DEV.</guilabel> </para></entry>
+
+              <entry valign="top"><para>Devise de la SG.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Montant</guilabel> </para></entry>
+
+              <entry valign="top"><para>Montant de la SG.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Date
+              d’émission</guilabel> </para></entry>
+
+              <entry valign="top"><para>Date d’émission de la
+              SG.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Statut</guilabel> </para></entry>
+
+              <entry valign="top"><para>Statut de la SG. (incomplètes,
+              ébauches, etc.).</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT">Pour consulter les détails du dossier, cliquer sur les
+    boutons <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_popup.gif"/>
+        </imageobject>
+      </inlinemediaobject> Visualiser à gauche de chaque article de la
+    liste.</para>
+  </section>
+
+  <section condition="TITLE=Maintenance SG;PERM=sg_access;ACCESS=SG_17"
+           role="TOPIC">
+    <title>Maintenance SG</title>
+
+    <para role="TEXT">Cette fonction est utilisée afin de tenir à jour les
+    dossiers Garantie d’Expédition créés, mais qui ne sont plus requis dans le
+    système.</para>
+
+    <section role="ITEM">
+      <title>Maintenance SG - Options</title>
+
+      <para role="TEXT">La fonction Maintenance SG permet d’accéder aux
+      options de Maintenance SG grâce aux liens sur le côté gauche du menu de
+      navigation.</para>
+
+      <para>Les options suivantes sont disponibles pour la Maintenance
+      SG :</para>
+
+      <para role="TEXT"><variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Définir une
+            entité</guimenuitem></term>
+
+            <listitem>
+              <para>Associer une entité à la SG.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Définir une
+            référence</guimenuitem></term>
+
+            <listitem>
+              <para>Associer une référence à la SG.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">SG non
+            contrôlées</guimenuitem></term>
+
+            <listitem>
+              <para>Lister et éventuellement supprimer les transactions de SG
+              non contrôlées (non autorisées).</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">SG Purgées</guimenuitem></term>
+
+            <listitem>
+              <para>Lister et éventuellement supprimer les transactions de SG
+              ayant été marquées comme <type>Effacées</type> par l’équipe des
+              Services commerciaux de la banque émettrice.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">SG
+            Rejetées</guimenuitem></term>
+
+            <listitem>
+              <para>Répertorier et éventuellement supprimer les transactions
+              refusées.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance SG - Définir Entité</title>
+
+      <para>Lister toutes les Garanties d’Expédition et associer une Entité.
+      Cliquez sur le bouton <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs qui peuvent être
+      utilisés pour filtrer la liste. Ne remplissez que les champs requis pour
+      le filtre.</para>
+
+      <para role="TEXT">Cliquer <guimenu>Définir une entité</guimenu> puis
+      sélectionner <guilabel>Identifiant Système</guilabel>. Vous pouvez
+      désormais associer une entité à la SG en cliquant sur l’icône de
+      recherche <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_glass.gif"/>
+          </imageobject>
+        </inlinemediaobject> à partir du champ Entité. Cliquez sur le bouton
+      <guibutton>Soumettre</guibutton> pour terminer les modifications.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance SG - Définir Référence</title>
+
+      <para role="TEXT">Attribuer une référence client à un dossier de SG qui
+      n’en a actuellement aucune.</para>
+
+      <para role="TEXT">Lorsque vous sélectionnez cette option, une liste
+      d’enregistrements qui n’ont pas de référence attribuée vous est
+      présentée. Cliquez dans la colonne <emphasis role="bold">Identifiant
+      Système</emphasis> pour ouvrir un formulaire qui permet d’attribuer une
+      référence à l’enregistrement.</para>
+
+      <para role="TEXT">À noter que cette action n’est pas validée par rapport
+      à la matrice de compétence. Toutes les transactions de fichiers actuels
+      sont mises à jour.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance SG - SG Non contrôlées</title>
+
+      <para>Lister et éventuellement supprimer les transactions de Garantie
+      d’Expédition non contrôlées (non autorisées).</para>
+
+      <para>Lorsque vous sélectionnez cette option, une liste
+      d’enregistrements qui n’ont pas été contrôlés (non autorisés) vous est
+      présentée. Vous ne pouvez initier d’autres amendements ou messages sur
+      une telle transaction et ne pouvez utiliser ses données qu’à des fins de
+      demande.</para>
+
+      <para>Vous pouvez supprimer un ou plusieurs enregistrements en une seule
+      opération en cochant la case à gauche de l’entrée, puis en cliquant sur
+      le bouton <emphasis role="bold">Supprimer les opérations
+      sélectionnées</emphasis> en bas de la page.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance SG - SG Purgées</title>
+
+      <para>Lister et éventuellement supprimer les transactions de Garantie
+      d’Expédition ayant été marquées comme <type>Effacées</type> par l’équipe
+      des Services commerciaux de la banque émettrice. Vous ne pouvez initier
+      d’autres amendements ou messages sur une telle transaction et ne pouvez
+      utiliser ses données qu’à des fins de demande.</para>
+
+      <para>Vous pouvez supprimer un ou plusieurs enregistrements en une seule
+      opération en cochant la case à gauche de l’entrée, puis en cliquant sur
+      le bouton <emphasis role="bold">Supprimer les opérations
+      sélectionnées</emphasis> en bas de la page.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance SG - SG Rejetées</title>
+
+      <para role="TEXT">Répertorier et éventuellement supprimer les
+      transactions refusées.</para>
+
+      <para role="TEXT">Lorsque vous sélectionnez cette option, une liste de
+      dossiers de Garantie d’Expédition ayant été soumis mais qui ont été
+      refusés par la banque et qui se voient affecter le statut « Non traité »
+      apparaît à l’écran. Vous ne pouvez initier d’autres amendements ou
+      messages sur une telle transaction et ne pouvez utiliser ses données
+      qu’à des fins de demande.</para>
+
+      <para>Vous pouvez supprimer un ou plusieurs enregistrements en une seule
+      opération en cochant la case à gauche de l’entrée, puis en cliquant sur
+      le bouton <emphasis role="bold">Supprimer les opérations
+      sélectionnées</emphasis> en bas de la page.</para>
+    </section>
+  </section>
+</section>

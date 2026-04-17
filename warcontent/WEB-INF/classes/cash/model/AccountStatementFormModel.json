@@ -1,0 +1,319 @@
+{
+	"screen": "CustomerSystemFeaturesScreen",
+	"accountStatement": {
+		"accountStatementText": {
+			"name": "accountStatementText",
+			"type": "text",
+			"rendered": true,
+			"layoutClass": "p-col-10 p-md-9 p-lg-10 p-sm-12 padding_zero form-header-account-details",
+			"styleClass": [
+				"mainSubHeader form-header-account-details"
+			],
+			"groupChildren": [
+				
+				"accountType",
+				"accountNumber",
+				"space1",
+				"accountName",
+				"status"
+			]
+		},
+		"btnAccountSummary": {
+	      "itemId": "btnAccountSummary",
+	      "name": "btnAccountSummary",
+	      "type": "rounded-button",
+	      "styleClass": [
+	        "browseButton","accnt-summary-btn"
+	      ],
+	      "rendered": true
+	    },
+		"accountType": {
+			"name": "accountType",
+			"type": "input-dropdown-filter",
+			"options": [],
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper filter_dropdown_msg padding-bottom-zero padding-top-zero",
+			"styleClass": [
+				"applicant_bene_entity_class"
+			],
+			"previewValueAttr": "shortName",
+			"rendered": true,
+			"previewScreen": true,
+			"grouphead": "paymentDetailsText",
+			"dropdownFilterClass": "dropdownFilterStyleClass",
+			"changeEventFlag": true
+		},
+		"accountTypeCode": {
+			"name": "accountTypeCode",
+			"type": "input-text",
+			"rendered": false,
+			"showLabel": false,
+			"previewScreen": false,
+			"hidden" : true
+		},
+		"accountNumber": {
+			"name": "accountNumber",
+			"type": "input-dropdown-filter",
+			"options": [],
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper filter_dropdown_msg account-number padding-top-zero padding-bottom-zero",
+			"styleClass": [
+				"applicant_bene_entity_class"
+			],
+			"previewValueAttr": "shortName",
+			"rendered": true,
+			"previewScreen": true,
+			"grouphead": "accountDetailsText",
+			"changeEventFlag": true
+		},
+		"accountName": {
+			"name": "accountName",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"accountNickname": {
+			"name": "accountNickname",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountStatement",
+		        "hideIfEmpty" : true,
+		        "presentSection": "accountStatement"
+		      }
+		},
+		"status": {
+			"name": "status",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true,
+			"styleClass": [
+			    "text-camelcase"
+			  ]
+		},
+		"accountCurrency": {
+			"name": "accountCurrency",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"ledgerBalance": {
+			"name": "ledgerBalance",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"availableBalance": {
+			"name": "availableBalance",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"bankLabel": {
+			"name": "bankLabel",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"linkedEntityDetails":{
+			"name": "linkedEntityDetails",
+			"type": "text",
+			"rendered": false,
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 p-xs-12 padding_zero",
+			"styleClass": [
+				"mainSubHeader additional-info"
+			],
+			"groupChildren": [
+				"entity",
+				"entityShortName",
+				"accountEntityName"
+			]
+		},
+		"entity": {
+			  "name": "entity",
+			  "columns": ["entityShortName","accountEntityName"],
+			  "columnsHeaderData": ["entityShortName","accountEntityName"],
+			  "label": "hideControl",
+			  "type": "edit-table",
+			  "isListData" : true,
+	          "tableHeader": "entity",
+			  "rendered": false,
+			  "data": [],
+			  "previewScreenViewAction" : true,
+			  "styleClass": [
+			    "paymentsTable"
+			  ],
+			  "layoutClass": "p-col-12 p-xl-12"
+		},
+		"entityShortName": {
+			"name": "entityShortName",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"accountEntityName": {
+			"name": "accountEntityName",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding account-number",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"statementLongerPeriodToggle": {
+	      "name": "statementLongerPeriodToggle",
+	      "type": "input-switch",
+	      "defaultValue": "N",
+	      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero longerPeriodToggle",
+	      "styleClass": [
+	        "appl-detail-header"
+	      ],  
+	      "rendered": false
+    	},
+		"statementPeriod": {
+			"name": "statementPeriod",
+			"type": "input-dropdown",
+			"options": {
+		    },
+			"layoutClass": "p-xl-4 p-col-4 p-md-6 p-lg-4 p-sm-12 p-xs-12 leftwrapper filter_dropdown_msg padding-bottom-zero",
+			"styleClass": [
+				"statement-period-class"
+			],
+			"previewValueAttr": "shortName",
+			"rendered": false,
+			"previewScreen": true
+		},
+		"statementLongerPeriod": {
+			"name": "statementLongerPeriod",
+			"type": "input-dropdown",
+			"options": {
+		    },
+			"layoutClass": "p-xl-4 p-col-4 p-md-6 p-lg-4 p-sm-12 p-xs-12 leftwrapper filter_dropdown_msg",
+			"styleClass": [
+				"statement-period-class"
+			],
+			"previewValueAttr": "shortName",
+			"rendered": false,
+			"previewScreen": true
+		},
+		"statementLongerPeriodFormat": {
+			"name": "statementLongerPeriodFormat",
+			"type": "input-dropdown",
+			"options": {
+		    },
+			"layoutClass": "p-xl-4 p-col-4 p-md-6 p-lg-4 p-sm-12 p-xs-12 leftwrapper filter_dropdown_msg",
+			"styleClass": [
+				"statement-period-class"
+			],
+			"previewValueAttr": "shortName",
+			"rendered": false,
+			"previewScreen": true
+		},
+		"btnDownloadStatementLongerPeriod": {
+	      "itemId": "btnDownloadStatementLongerPeriod",
+	      "name": "btnDownloadStatementLongerPeriod",
+	      "type": "rounded-button",
+	      "layoutClass": "p-xl-4 p-col-4 p-md-6 p-lg-4 p-sm-12 p-xs-12 leftwrapper filter_dropdown_msg",
+	      "styleClass": ["primaryButton", "longerPeriodButton"
+	      ],
+	      "rendered": false
+	    },
+		"accountNumberSelectionNote": {
+		  "name": "accountNumberSelectionNote",
+	      "rendered" : false,
+	      "showLabel": false,
+	      "previewScreen" : false,
+	      "type": "text-value",
+	      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding accountNumberSelectionNoteClass",
+	      "styleClass": [
+				"accountNumberSelectionNoteClass"
+			]
+		},
+		"statementDateRangePicker": {
+			  "name": "statementDateRangePicker",
+			  "type": "input-date-range",
+			  "grouphead": "transferDetail",
+			  "disableMinDate": true,
+			  "enableMaxDate": true,
+			  "displayInfoIcon": true,
+			  "layoutClass": "p-xl-4 p-col-4 p-md-6 p-lg-4 p-sm-12 p-xs-12",
+			  "styleClass": ["margin-side"],
+			  "rendered": false,
+			  "required": false
+
+		},
+		"statementTable": {
+			  "name": "statementTable",
+			  "columns": [],
+			  "label": "hideControl",
+			  "type": "edit-table",
+	          "tableHeader": "paymentsTableText",
+			  "rendered": false,
+			  "data": [],
+			  "previewScreenViewAction" : true,
+			  "styleClass": [
+			    "paymentsTable"
+			  ],
+			  "layoutClass": "p-col-12 p-xl-12",
+			  "loadListDef" : true
+		},
+		"statementNote": {
+	      "name": "statementNote",
+	      "type": "text",
+	      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 p-xs-12 leftwrapper padding_zero",
+	      "styleClass": [
+	        "noteStyle"
+	      ],
+	      "rendered": true,
+	      "previewScreen": false
+	    },
+		"statementNoteMessage": {
+	      	 "name": "statementNoteMessage",
+	         "type": "text",
+	         "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 p-xs-12 leftwrapper padding_zero",
+	         "styleClass": [
+	         "noteMessageStyle"
+	         ],
+	         "rendered": true,
+	         "previewScreen": false
+	    },
+	    "statementBankAdvice": {
+	      "name": "statementBankAdvice",
+	      "type": "text",
+	      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 p-xs-12 leftwrapper padding_zero",
+	      "styleClass": [
+	        "statementBankAdviceStyle"
+	      ],
+	      "rendered": true,
+	      "previewScreen": false
+	    },
+		"statementBankAdviceMessage": {
+	      	 "name": "statementBankAdviceMessage",
+	         "type": "text",
+	         "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 p-xs-12 leftwrapper padding_zero",
+	         "styleClass": [
+	         "noteMessageStyle"
+	         ],
+	         "rendered": true,
+	         "previewScreen": false
+	    },
+		
+		"id": "accountStatementComponent",
+		"helpId": "GD"
+	}
+}

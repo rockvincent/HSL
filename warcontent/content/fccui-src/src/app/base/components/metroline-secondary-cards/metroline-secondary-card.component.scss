@@ -1,0 +1,169 @@
+@import '../../../../styles/variables.scss';
+
+.mat-icons-step {
+  margin-left: -11px !important;
+  margin-top: -9px !important;
+}
+
+div {
+  display: inline-block;
+}
+
+
+.step-card-header-text {
+  width: 100%;
+}
+
+.card-img {
+  position: absolute;
+  top: 30%;
+  border-radius: 100%;
+}
+.mat-icon-flag {
+  position: relative !important;
+  padding-top:5px !important;
+}
+.amber-icon{
+  background-color: #FFFBE5!important;
+  border: 1px solid #FF6A40;
+}
+.alert_error{
+  width: 35px;
+  height: 35px;
+  background-color: red;
+  border: none;
+}
+
+.mat-icon-secondary{
+  margin-top: 3px;
+  margin-left: -0.5px;
+}
+
+.checked-icon{
+  background-color: $GRASS-G100 !important;
+  border: 1px solid $GRASS-G100;
+}
+
+.card-img-block {
+  width: 25%;
+}
+
+.card-data {
+  padding: 2%;
+  width: 75%;
+}
+
+.step-group {
+  width: 75%;
+}
+
+div.emptyDivStep{
+  border-bottom: 1px solid $VIOLET-07;
+  width: 25%;
+  position: relative;
+  bottom: 3em;
+  left: 75%;
+}
+div.emptyDiv{
+  position: relative;
+  bottom: 3em; 
+}
+
+div.boxItem {
+  display: flex;
+  position: relative;
+}
+
+.pt-10 {
+  padding-top: 10px;
+}
+
+.more_horiz-icon{
+  background-color: $GREEN-01 !important;
+}
+
+.error_outline-icon{
+  background-color: $RED-20 !important;
+}
+.hideArrows{
+  visibility:hidden;
+}
+
+// .step{
+//   margin-top: 20px;
+// }
+
+// .stepClass{
+//   margin-right:10%;
+// }
+.steps-card {
+  width: 20%;
+}
+
+.stepHeaderClass {
+  text-align: end;
+  font-size: 12px;
+}
+
+.stepHeaderTitleClass {
+  // text-align: end;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.stepHeaderStatusTitleClass {
+  text-align: end;
+  font-weight: bold;
+  font-style: italic;
+  font-size: 12px;
+}
+
+.stepHeaderAuthorClass {
+  text-align: end;
+  font-size: 12px;
+  color: $FUCHSIA-A01 !important;
+}
+
+.metroline-cards-steps {
+  // background-color: #FBFAFF;
+  // padding-top: 1em;
+  // padding-bottom: 1em;
+  // padding-left: 2.5em;
+  margin-top: 3em;
+  // padding-right: 10px;
+}
+.alignLastCard{
+  position: absolute;
+}
+.metorline-direction-button-left {
+  float: left;
+  margin-top: 2%;
+  width: 5%;
+}
+
+.metorline-direction-button-right {
+  float: right;
+  width: 5%;
+  margin-top: 2%;
+}
+
+.metroline-cards-status-step{
+  margin-top: -3em !important;
+}
+
+.status-card-data{
+  width: 50% !important;
+}
+
+.status-card-data-single {
+  text-align: center;
+  width: 40% !important;
+}
+[dir="rtl"] {
+  div.emptyDivStep {
+    right: 75%; 
+  }
+  :host ::ng-deep .mat-icons-step {
+    margin-right: -11px !important;
+  }
+}

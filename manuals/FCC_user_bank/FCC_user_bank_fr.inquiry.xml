@@ -1,0 +1,447 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title>Module de demande</title>
+
+  <para>Cet élément de menu offre un accès facile au mode de demande pour
+  l’ensemble des transactions de vos clients dans tous les modules de
+  <xi:include href="../entities_en.xml" xpointer="ent_appli"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+
+  <para>Les fonctionnalités sont organisées de la même façon que les fonctions
+  de demande fournies aux clients de la banque et décrites dans le
+  <emphasis>Manuel d’instructions client</emphasis>. Vous pouvez effectuer une
+  recherche pour tous les produits et tous les événements de leur cycle de vie
+  par le biais de ce module.</para>
+
+  <section>
+    <title>Fonctions</title>
+
+    <para>Ce module vous permet d’effectuer les opérations suivantes :</para>
+
+    <variablelist>
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Encours</guimenuitem></term>
+
+        <listitem>
+          <para>Affiche une liste de toutes les demandes des clients en
+          attente d’une vérification, et leurs historiques.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Rejetée</guimenuitem></term>
+
+        <listitem>
+          <para>Affiche une liste de demandes de clients que votre banque a
+          rejetées.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+
+    <para>D’autres fonctions dans ce menu Administration commerciale sont
+    décrites dans d’autres modules de ce livre.</para>
+  </section>
+
+  <section>
+    <title>Encours</title>
+
+    <para>Afficher une liste des enregistrements existants.</para>
+
+    <para>Lorsque cette option est sélectionnée, une liste des enregistrements
+    existants apparaît à l’écran.</para>
+
+    <para>Vous pouvez effectuer une recherche dans la liste en saisissant des
+    critères de recherche dans les champs <guilabel
+    moreinfo="none">Identifiant système</guilabel>, <guilabel
+    role="bold">Référence bancaire</guilabel>, <guilabel
+    moreinfo="none">Société</guilabel> (ayant envoyé la demande), et/ou
+    <guilabel moreinfo="none">Produit</guilabel> . (Le produit peut être tout
+    produit dans <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>.)</para>
+
+    <para>La liste ne s’affiche pas tant que vous n’avez pas saisi les
+    critères de recherche et cliqué sur <emphasis
+    role="bold">Recherche</emphasis>. Pour afficher tous les enregistrements,
+    saisissez un astérisque dans n’importe quel champ de critère.</para>
+
+    <para>Il existe également un champ <guilabel moreinfo="none">Format de
+    sortie</guilabel> dans lequel vous choisissez de saisir la liste sur
+    l’écran d’un fichier CSV. Le nom par défaut du fichier CSV créé est
+    <filename moreinfo="none">inquiry.xxx</filename>.</para>
+
+    <para>Les colonnes retournées dans la liste d’enregistrements existants
+    sont les suivantes :</para>
+
+    <informaltable>
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="2.4*"/>
+
+        <colspec colname="c2" colwidth="7.5*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para>Champ</para></entry>
+
+            <entry valign="top"><para>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+            système</guilabel> </para></entry>
+
+            <entry valign="top"><para>Numéro de référence unique généré par
+            <xi:include href="../entities_en.xml" xpointer="ent_appli"
+            xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette
+            transaction, quand il a été initié.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Référence
+            bancaire</guilabel> </para></entry>
+
+            <entry valign="top"><para>Référence qui a été attribuée par le
+            back-office de votre banque à cette transaction. </para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Société</guilabel> </para></entry>
+
+            <entry valign="top"><para>Nom abrégé de la société qui a initié la
+            transaction.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Devise</guilabel> </para></entry>
+
+            <entry valign="top"><para>Le code de devise de la
+            transaction.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Montant</guilabel> </para></entry>
+
+            <entry valign="top"><para>Enregistrement du montant principal de
+            la transaction (pas nécessairement le même que le montant actuel
+            échu).</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Date de
+            création</guilabel> </para></entry>
+
+            <entry valign="top"><para>Date de création de l’enregistrement. Il
+            s’agit de la date d’émission du produit.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Statut</guilabel> </para></entry>
+
+            <entry valign="top"><para>Statut actuel de la transaction. Les
+            valeurs possibles sont les suivantes :</para><itemizedlist>
+                <listitem>
+                  <para><type>Nouveau</type> indique le statut de tout produit
+                  après son initiation réussie.</para>
+                </listitem>
+
+                <listitem>
+                  <para><type>Amendé</type> représente généralement le statut
+                  d’une Lettre de Crédit ou d’une garantie bancaire après
+                  application d’un amendement.</para>
+                </listitem>
+
+                <listitem>
+                  <para><type>Mis à jour</type> est le statut générique donné
+                  habituellement par la banque à la suite d’une transaction
+                  par message à format libre initiée par le client.</para>
+                </listitem>
+
+                <listitem>
+                  <para>D’autres statuts sont disponibles pour la banque et
+                  peuvent être utilisés par ses services commerciaux
+                  lorsqu’est généré un message de rapports. Les chapitres
+                  pertinents offrent des informations supplémentaires sur ces
+                  codes de statut des produits personnalisés. Ainsi, le statut
+                  d’un enregistrement de transaction peut être
+                  <type>Accepté</type>, <type>Réglé</type>,
+                  <type>Annulé</type>, <type>Étendu</type> ou
+                  <type>Effacé</type>.</para>
+                </listitem>
+              </itemizedlist></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT">Chaque dossier est représenté avec deux icônes
+    d’action:</para>
+
+    <informaltable role="TEXT">
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="2.0*"/>
+
+        <colspec colname="c2" colwidth="8.0*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para>Symbole</para></entry>
+
+            <entry valign="top"><para>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="top"><para> <inlinemediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/icon_popup.gif"
+                             role="ICON_POPUP" width="4.5mm"/>
+                </imageobject>
+              </inlinemediaobject> </para></entry>
+
+            <entry valign="top"><para>Cliquez pour ouvrir une fenêtre
+            contextuelle affichant les détails des données principales
+            actuelles de l’enregistrement.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <inlinemediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/icon_folder.gif"
+                             role="ICON_FOLDER" width="4mm"/>
+                </imageobject>
+              </inlinemediaobject> </para></entry>
+
+            <entry valign="top"><para>(Historique)<guiicon/> Affiche une liste
+            de tous les événements associés à l’enregistrement, avec
+            l’historique détaillé complet du fichier. Pour chaque événement
+            dans la vie du fichier, la liste affiche la <guilabel
+            moreinfo="none">Date de soumission</guilabel> (date à laquelle
+            l’événement associé a été envoyé à la banque, ou la date à
+            laquelle il a été envoyé par la banque si ce dernier n’est pas
+            défini comme cela est typique pour une banque ), le <guilabel
+            moreinfo="none">Type</guilabel> de l’événement, le <guilabel
+            moreinfo="none">Statut</guilabel> de l’accusé de réception comme
+            réponse de la banque, la<guilabel
+            moreinfo="none">Devise</guilabel> et le <guilabel
+            moreinfo="none">Montant</guilabel> de la transaction (par exemple,
+            le montant total de la Lettre de crédit pour une initiation,
+            l’augmentation d’un amendement, etc.), et les identités de
+            l’entrée et les utilisateurs superviseurs. Cliquer sur la date
+            permet d’afficher les informations complètes de la
+            Transaction.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para>Sur la page Historique, vous pouvez cliquer sur la colonne <emphasis
+    role="bold">Date de soumission</emphasis> pour ouvrir une fenêtre
+    contextuelle affichant les informations complètes de chaque événement.
+    Dans la fenêtre contextuelle, la section <guilabel moreinfo="none">Détails
+    de l’événement</guilabel> indique les principaux détails de l’événement.
+    Elle affiche des instructions supplémentaires et le fichier joint fourni
+    par le client ainsi que les commentaires de la banque et les pièces
+    jointes de la banque fournies dans le cadre du reporting.</para>
+
+    <para>Voici quelques exemples de différents types de transactions :</para>
+
+    <itemizedlist>
+      <listitem>
+        <para>Pour une soumission, un récapitulatif des détails du nouvel
+        enregistrement, tels que le système et les numéros de référence, le
+        montant et les dates, sont affichés. Le système affiche également
+        l’ensemble des données soumises par le client pour initier ce
+        fichier.</para>
+      </listitem>
+
+      <listitem>
+        <para>Pour un amendement, seules les informations structurées
+        relatives à l’amendement lui-même sont présentées, comme
+        l’augmentation du montant, une nouvelle date d’expiration ou de
+        tolérance.</para>
+      </listitem>
+
+      <listitem>
+        <para>Pour un message de rapports de la banque au client, seuls un
+        rappel du code de produit et le type de transaction
+        (<type>Reporting</type>) s’affichent avec les champs instructions et
+        commentaires.</para>
+      </listitem>
+    </itemizedlist>
+
+    <para>Lorsque l’en-tête <guilabel moreinfo="none">Détails de
+    l’événement</guilabel> dans la fenêtre contextuelle affiche <guilabel
+    moreinfo="none">Date/Heure de soumission</guilabel>, elle fait référence à
+    l’horodatage de la publication de l’événement de la transaction validée
+    par le client à la banque (dans le fuseau horaire de ce client).</para>
+
+    <para>Avec l’en-tête <guilabel moreinfo="none">Message de la
+    banque</guilabel> , le champ <guilabel
+    moreinfo="none">Date/Heure</guilabel> fait référence à l’horodatage de la
+    soumission du message des rapports par la banque au client (affiché dans
+    le fuseau horaire de la banque).</para>
+
+    <para role="TEXT">Vous pouvez également exporter le rapport d’historique
+    comme fichier externe au format <type>CSV</type> en sélectionnant
+    <emphasis role="bold"><literal><literal>CSV</literal></literal></emphasis>
+    dans la zone de liste <guilabel moreinfo="none">Format de
+    sortie</guilabel> et en cliquant sur l’icône <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_end.gif" role="ICON_END"
+                     width="4mm"/>
+        </imageobject>
+      </inlinemediaobject>. Le nom du fichier téléchargé est
+    <literal>l’Identifiant système</literal> de la transaction avec une
+    extension <filename>.csv</filename> – par exemple, si une Lettre de Crédit
+    d’importation renferme l’identifiant système LC0110001008., le nom de
+    fichier est <filename moreinfo="none">LC0110001008.csv</filename>.</para>
+  </section>
+
+  <section>
+    <title>Rejetée</title>
+
+    <para>Affiche une liste de demandes de clients que votre banque a
+    rejetées.</para>
+
+    <para>Lorsque vous sélectionnez cette option, une liste de demandes
+    clients rejetées par votre banque vous est présentée.</para>
+
+    <para>Vous pouvez effectuer une recherche dans la liste en saisissant les
+    critères de recherche dans les champs<guilabel moreinfo="none">
+    </guilabel>Identifiant système<guilabel moreinfo="none">,
+    </guilabel>Société (qui a envoyé la demande), et/ou<guilabel
+    moreinfo="none"> </guilabel>Produit. (Le produit peut être tout produit
+    dans <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>.)</para>
+
+    <para>La liste ne s’affiche pas tant que vous n’avez pas saisi les
+    critères de recherche et cliqué sur <emphasis
+    role="bold">Recherche</emphasis>. Pour afficher tous les enregistrements,
+    saisissez un astérisque dans n’importe quel champ de critère.</para>
+
+    <para>Il existe également un champ <guilabel moreinfo="none">Format de
+    sortie</guilabel> dans lequel vous choisissez de saisir la liste sur
+    l’écran d’un fichier CSV. Le nom par défaut du fichier CSV créé est
+    <filename moreinfo="none">inquiry.xxx</filename>.</para>
+
+    <para>Les colonnes renvoyées dans la liste des demandes rejetées sont les
+    suivantes :</para>
+
+    <informaltable>
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="2.4*"/>
+
+        <colspec colname="c2" colwidth="7.5*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para>Champ</para></entry>
+
+            <entry valign="top"><para>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+            système</guilabel> </para></entry>
+
+            <entry valign="top"><para>Numéro de référence unique généré par
+            <xi:include href="../entities_en.xml" xpointer="ent_appli"
+            xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette
+            transaction, quand il a été initié.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Société</guilabel> </para></entry>
+
+            <entry valign="top"><para>Nom abrégé de la société qui a initié la
+            transaction.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Devise</guilabel> </para></entry>
+
+            <entry valign="top"><para>Le code de devise de la
+            transaction.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Montant</guilabel> </para></entry>
+
+            <entry valign="top"><para>Montant principal de l’enregistrement de
+            la transaction.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Date</guilabel> </para></entry>
+
+            <entry valign="top"><para>Date à laquelle l’enregistrement a été
+            rejeté.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT">Chaque enregistrement est représenté avec une icône
+    d’action:</para>
+
+    <informaltable>
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="1.8*"/>
+
+        <colspec colname="c2" colwidth="8.1*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para>Symbole</para></entry>
+
+            <entry valign="top"><para>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="top"><para> <inlinemediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/icon_folder.gif"
+                             role="ICON_FOLDER" width="4mm"/>
+                </imageobject>
+              </inlinemediaobject> </para></entry>
+
+            <entry valign="top"><para>(Historique)<guiicon/> Affiche une liste
+            de tous les événements associés à l’enregistrement, avec
+            l’historique détaillé complet du fichier. Pour chaque événement
+            dans la vie du fichier, la liste affiche la <guilabel
+            moreinfo="none">Date de soumission</guilabel> (date à laquelle
+            l’événement associé a été envoyé à la banque, ou la date à
+            laquelle il a été envoyé par la banque si ce dernier n’est pas
+            défini comme cela est typique pour une banque ), le <guilabel
+            moreinfo="none">Type</guilabel> de l’événement, le <guilabel
+            moreinfo="none">Statut</guilabel> de l’accusé de réception comme
+            réponse de la banque, la<guilabel
+            moreinfo="none">Devise</guilabel> et le <guilabel
+            moreinfo="none">Montant</guilabel> de la transaction (par exemple,
+            le montant total de la Lettre de crédit pour une initiation,
+            l’augmentation d’un amendement, etc.), et les identités de
+            l’entrée et les utilisateurs superviseurs et de la soumission .
+            Cliquer sur la date permet d’afficher les informations complètes
+            de la Transaction.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+</chapter>

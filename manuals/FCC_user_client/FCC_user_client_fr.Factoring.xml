@@ -1,0 +1,756 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+ <section condition="TITLE=Services Commerciaux: Affacturage;PERM=fa_access" id="FA" role="TOPIC">
+  <title><xi:include href="../entities_fr.xml" xpointer="ent_Factoring" xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+  <para role="TEXT">Les factures et notes de crédit peuvent être téléversées vers le serveur, reliées, ou mises en interface avec un produit appelé Facteur Pro. Ces informations peuvent ensuite être accessibles à <xi:include href="../entities_fr.xml" xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+
+  <para role="TEXT">L’affacturage vous permet d’initier dans Factor Pro des demandes de paiement anticipé contre des notes de crédit, puis de les soumettre.</para>
+
+  <para role="TEXT">Vous pouvez également accéder à la liste de toutes les transactions en attente actuellement, y compris l’affacturage, qui ont été soumises à la banque sans avoir été confirmées. Les transactions existantes peuvent être consultées via la fonction de recherche dédiée.</para>
+
+  <para role="TEXT">La liste des transactions non soumises à la banque et celles que l’utilisateur souhaite purger ainsi que les anciens dossiers de transaction effacés par la banque émettrice peut être supprimée du système via le menu Maintenance FA.</para>
+
+  <section role="ITEM">
+    <title>Terminologie</title>
+
+    <para role="TEXT">Dans cette section du guide d’aide, les termes «<emphasis role="bold">FA</emphasis>", "<emphasis role="bold">Demandes de paiement anticipé</emphasis> » et « <emphasis role="bold">Affacturage</emphasis> » sont utilisés indifféremment. Les termes « <emphasis role="bold">enregistrer</emphasis> » et « <emphasis role="bold">transaction</emphasis> » se rapportent tous deux aux saisies effectuées dans le système relatives à la fonction examinée.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Fonctions d’affacturage</title>
+
+    <para role="TEXT">Le menu de ce module présente les groupes de fonctions suivants.</para>
+
+    <variablelist role="TEXT">
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Demande de paiement anticipé</guimenuitem></term>
+
+        <listitem>
+          <para>Entrez les détails d’une nouvelle demande de paiements anticipés.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Recherche Factor Pro</guimenuitem></term>
+
+        <listitem>
+          <para>Affiche la disponibilité client, le débiteur, l’analyse des factures en souffrance et les détails des transactions clients téléversées à partir de Factor Pro.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">FA en instance</guimenuitem></term>
+
+        <listitem>
+          <para>Affiche une liste des demandes de paiement anticipé qui n’ont pas été acquittées.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Recherche FA</guimenuitem></term>
+
+        <listitem>
+          <para>Répertorie toutes les demandes de paiement anticipé approuvées.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Maintenance FA</guimenuitem></term>
+
+        <listitem>
+          <para>Maintient les demandes de paiement anticipé non contrôlées, effacées et rejetées </para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+
+  <section condition="TITLE=Affacturage: Formulaire de Demande de Paiement Anticipé;PERM=fa_access;ACCESS=FA_01" role="TOPIC">
+    <title>Demande de paiement anticipé</title>
+
+    <para role="TEXT">Cette section porte sur les <emphasis role="bold">Demande de paiement anticipé</emphasis> parties du menu et les formulaires qu’il utilise. L’écran initial de cette fonction affiche une liste des types de comptes qui peuvent être sélectionnés pour les demandes de paiements anticipés. Pour consulter cette liste, entrez des critères de recherche dans le <emphasis role="bold">Entité</emphasis>,
+    <guilabel moreinfo="none">Code client, Type de compte</guilabel> ou
+    <guilabel moreinfo="none">Devise de l’avance</guilabel> . Pour afficher tous les dossiers, saisissez un astérisque dans n’importe quel champ de recherche. Ces informations ont été téléversées vers le portail via l’interface de téléversement de Factor Pro.</para>
+
+    <para role="TEXT">Les colonnes renvoyées dans la liste d’articles sont les suivantes :<informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Code client</guilabel> </para></entry>
+
+              <entry valign="top"><para>Les codes clients disponibles</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Type de compte</guilabel> </para></entry>
+
+              <entry valign="top"><para>Les types de comptes disponibles au client.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Devise de l’avance </guilabel> </para></entry>
+
+              <entry valign="top"><para>La devise du compte.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT">Cliquer sur le lien <emphasis role="bold">Code client</emphasis> champ pour sélectionner le compte requis pour la demande de l’avance.</para>
+
+    <section role="ITEM">
+      <title>Formulaire de demande de paiement anticipé</title>
+
+      <para>Une fois le type de compte sélectionné, le formulaire de demande de paiement anticipé s’affiche. Les champs figurant sur ce formulaire sont décrits dans les sections suivantes.</para>
+
+      <section role="ITEM">
+        <title>Formulaire de demande de paiement anticipé - Détails généraux</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Entité</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif" role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>L’entité Société associée au type de compte sélectionné.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Code client</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif" role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le code client associé au type de compte sélectionné.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Type de compte</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif" role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le nom du type de compte sélectionné.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Devise de l’avance</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif" role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le code de devise associé au type de compte sélectionné.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Montant de prélèvement disponible</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif" role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le montant total de prélèvement disponible tel que celui figurant sur la date affichée.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Dernier montant disponible</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif" role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquez sur le bouton « Récupérer » pour afficher le dernier montant disponible de prélèvement.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Demande de montant maximum</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_check.gif" role="CHAR_CHECK" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cochez cette case pour prélever le montant maximum disponible.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Montant requis</guimenu> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif" role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Entrez le montant de prélèvement nécessaire, si le montant maximum n’est pas requis.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para>Remarque : Les autorisations seront vérifiées pour s’assurer que l’utilisateur est habilité à prélever le montant demandé.</para>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Demande de paiement anticipé - Retirer la traite</title>
+
+      <para role="TEXT">Cette option permet de compléter des dossiers de demande de paiement anticipé que vous ou un autre utilisateur avez déjà commencé et enregistré.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez visualiser une liste des dossiers de demandes de paiement anticipé préparés et sauvegardés par les utilisateurs dans votre banque, mais pas encore soumis aux clients parce que l’utilisateur n’a pas essayé de les soumettre ou qu’il ne dispose pas de privilèges suffisants.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <emphasis role="bold">Identifiant Système</emphasis> pour ouvrir un message afin de faire d’autres modifications.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Demande de paiement anticipé - À valider</title>
+
+      <para role="TEXT">Cette option permet de soumettre et d’autoriser des dossiers de demandes de paiement anticipé que vous ou un autre utilisateur avez déjà commencés sans avoir pu les soumettre.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez visualiser une liste de dossiers de demandes de paiement anticipé préparés et sauvegardés par les utilisateurs dans votre banque, mais pas encore soumis avec succès aux clients parce que l’utilisateur ne disposait pas de privilèges suffisants. Les enregistrements simplement enregistrés sans tentative d’envoi ne sont pas inclus.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <guilabel moreinfo="none">Identifiant Système</guilabel><guilabel moreinfo="none"> </guilabel>colonne pour ouvrir l’enregistrement dans un mode non modifiable, afin d’examiner les données et d’exécuter l’envoi.</para>
+
+      <para role="TEXT">Si vous avez une autorisation suffisante dans votre profil, vous pouvez envoyer plusieurs enregistrements en une seule opération directement à partir de la liste. Chaque enregistrement dans la liste a une case que vous devez cocher pour le sélectionner. Un bouton à la fin de la page envoie tous les enregistrements sélectionnés.</para>
+
+      <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une liste d’enregistrements qui ont été correctement transmis aux clients, ainsi qu’une liste d’enregistrements dont la validation a de nouveau échoué. La liste actualisée des enregistrements non signés est également affichée à ce moment.</para>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <title>Recherche Factor Pro</title>
+
+    <para role="TEXT">La fonction Recherche Factor Pro permet de visualiser les détails concernant des factures et les notes de crédit dans Factor Pro depuis
+    <xi:include href="../entities_fr.xml" xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+
+    <section role="ITEM">
+      <title>Recherche Factor Pro - Informations sur la disponibilité du client</title>
+
+      <para role="TEXT">Cette option permet d’afficher une liste des clients disponibles et leurs informations de compte. La liste peut être recherchée en saisissant les critères de recherche dans le champ <emphasis role="bold">Entité</emphasis>,
+      <guilabel moreinfo="none">Code client, Type de compte</guilabel> ou
+      <guilabel moreinfo="none">Devise de l’avance</guilabel> . Pour afficher tous les dossiers, saisissez un astérisque dans n’importe quel champ de recherche. Ces informations ont été téléversées vers le portail via l’interface de téléversement de Factor Pro.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste d’articles sont les suivantes :<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Code client</guilabel> </para></entry>
+
+                <entry valign="top"><para>Les codes clients disponibles</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de compte</guilabel> </para></entry>
+
+                <entry valign="top"><para>Les types de comptes disponibles au client.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Devise de l’avance </guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise du compte.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Recherche Factor Pro - Paiement du débiteur</title>
+
+      <para role="TEXT">Cette option permet d’afficher une liste de paiements de débiteurs et de téléverser leurs détails vers le portail via l’interface de téléversement Factor Pro. La liste peut être recherchée en saisissant les critères de recherche dans le champ
+      <emphasis role="bold">Entité</emphasis>, <guilabel moreinfo="none">Code client, Type de compte, Nom du débiteur, Code débiteur, Nom Factor, Code Factor</guilabel> ou <guilabel moreinfo="none">Devise de facturation</guilabel> . Pour afficher tous les dossiers, saisissez un astérisque dans n’importe quel champ de recherche.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste d’articles sont les suivantes :<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Code client</guilabel> </para></entry>
+
+                <entry valign="top"><para>Les codes clients disponibles</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de compte</guilabel> </para></entry>
+
+                <entry valign="top"><para>Les types de comptes disponibles au client.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom du débiteur</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nom du débiteur.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Code débiteur</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le code désigné du débiteur.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom Factor</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nom Factor.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Code Factor</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le code désigné Factor.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Devise de facturation </guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise de la facture</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Recherche Factor Pro - Recherche de facture</title>
+
+      <para role="TEXT">Cette option permet d’afficher une liste de paiements de factures et de téléverser leurs détails sur le portail via l’interface de téléversement Factor Pro. La liste peut être recherchée en saisissant les critères de recherche dans le champ
+      <emphasis role="bold">Entité</emphasis>, <guilabel moreinfo="none">Code client, Type de compte, Nom du débiteur, Code débiteur, Nom Factor, Code Factor</guilabel> ou <guilabel moreinfo="none">Devise de facturation</guilabel> . Pour afficher tous les dossiers, saisissez un astérisque dans n’importe quel champ de recherche.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste d’articles sont les suivantes :<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Code client</guilabel> </para></entry>
+
+                <entry valign="top"><para>Les codes clients disponibles</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de compte</guilabel> </para></entry>
+
+                <entry valign="top"><para>Les types de comptes disponibles au client.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom du débiteur</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nom du débiteur.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Code débiteur</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le code désigné du débiteur.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom Factor</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nom Factor.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Code Factor</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le code désigné Factor.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Devise de facturation </guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise de la facture</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Recherche Factor Pro - Analyse des factures en souffrance</title>
+
+      <para role="TEXT">Cette option permet d’afficher une liste des clients avec des factures en souffrance et leurs informations de compte. La liste peut être recherchée en saisissant les critères de recherche dans le champ <emphasis role="bold">Entité</emphasis>, <guilabel moreinfo="none">Code client, Type de compte</guilabel> ou <guilabel moreinfo="none">Devise de l’avance</guilabel> . Pour afficher tous les dossiers, saisissez un astérisque dans n’importe quel champ de recherche. Ces informations ont été téléversées vers le portail via l’interface de téléversement de Factor Pro.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste d’articles sont les suivantes :<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Code client</guilabel> </para></entry>
+
+                <entry valign="top"><para>Les codes clients disponibles</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de compte</guilabel> </para></entry>
+
+                <entry valign="top"><para>Les types de comptes disponibles au client.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Devise de l’avance </guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise du compte.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Recherche Factor Pro - Transactions client</title>
+
+      <para role="TEXT">Cette option permet d’afficher une liste des transactions de clients disponibles et leurs informations de compte. La liste peut être recherchée en saisissant les critères de recherche dans le champ <emphasis role="bold">Entité</emphasis>,
+      <guilabel moreinfo="none">Code client, Type de compte</guilabel> ou
+      <guilabel moreinfo="none">Devise de l’avance</guilabel> . Pour afficher tous les dossiers, saisissez un astérisque dans n’importe quel champ de recherche. Ces informations ont été téléversées vers le portail via l’interface de téléversement de Factor Pro.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste d’articles sont les suivantes :<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Code client</guilabel> </para></entry>
+
+                <entry valign="top"><para>Les codes clients disponibles</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de compte</guilabel> </para></entry>
+
+                <entry valign="top"><para>Les types de comptes disponibles au client.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Devise de l’avance </guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise du compte.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <title>FA en instance</title>
+
+    <para role="TEXT">Cette fonction affiche une liste de tous les dossiers de demandes de paiement anticipé qui n’ont pas été approuvés par la banque. Ceux-ci peuvent être modifiés ou soumis conformément aux exigences de tout utilisateur dûment habilité.</para>
+
+    <para role="TEXT">La liste peut être recherchée en saisissant les critères de recherche dans le champ <emphasis role="bold">Entité, ID système </emphasis>ou <guilabel moreinfo="none">DEV.</guilabel> . Pour afficher tous les dossiers, saisissez un astérisque dans n’importe quel champ de recherche.</para>
+
+    <para role="TEXT">Il existe également un champ dans lequel vous pouvez sélectionner un <guilabel moreinfo="none">Format de sortie</guilabel> pour les résultats :</para>
+
+    <itemizedlist role="TEXT">
+      <listitem>
+        <para><type>Écran</type> (par défaut) renvoie la liste des dossiers correspondants sur la même page avec les caractéristiques de tri habituelles.</para>
+      </listitem>
+
+      <listitem>
+        <para><type>CSV</type> télécharge le rapport dans votre machine en tant que fichier à valeurs séparées par une virgule.</para>
+      </listitem>
+
+      <listitem>
+        <para><type>Tableur</type> télécharge le rapport dans votre machine en tant que <productname class="trade">fichier compatible avec</productname> Microsoft Excel.</para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT">Normalement vous devez utiliser l’option <guilabel>CSV</guilabel> ou
+    <guilabel>Tableur</guilabel> si vous souhaitez exporter la liste comme rapport pour l’utiliser ou la personnaliser davantage dans vos outils de productivité de bureau. Lorsque le navigateur affiche l’invite <literal moreinfo="none">Télécharger un fichier</literal> l’invite, vous pouvez choisir d’enregistrer le fichier (dont le nom par défaut est <filename moreinfo="none">pendingIP.xxx</filename>) ou l’ouvrir directement, ce qui lancera <productname>Excel</productname> si ce dernier est disponible sur votre poste de travail.</para>
+
+    <para role="TEXT">Les colonnes renvoyées dans la liste du système sont les suivantes :</para>
+
+    <para role="TEXT"><informaltable>
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_fr.xml" xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier, quand il a été initié.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Entité</guilabel> </para></entry>
+
+              <entry valign="top"><para>L’Entité associée à la transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Type</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le type d’enregistrement. (Nouveau, etc.)</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Statut</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le statut de FA. (incomplètes, ébauches, etc.).</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">DEV.</guilabel> </para></entry>
+
+              <entry valign="top"><para>La devise de FA.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Montant</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le montant de FA.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Entrée</guilabel> </para></entry>
+
+              <entry valign="top"><para>L’utilisateur qui a créé le FA.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>Pour modifier l’enregistrement, cliquez sur le bouton de modification sur la gauche de la liste. Seuls les enregistrements qui n’ont pas été envoyés à la banque (autorisés) peuvent être édités. Tous les autres enregistrements peuvent être consultés uniquement.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Recherche FA</title>
+
+    <para role="TEXT">Cette fonction affiche une liste de tous les dossiers du système qui n’ont pas été approuvés par la banque. Le cas échéant, elles peuvent être lues ou imprimées. La liste peut être recherchée en saisissant les critères de recherche dans le champ
+    <guilabel moreinfo="none">Identifiant Système</guilabel>, <emphasis role="bold">Entité, Notre réf.</emphasis> ou <guilabel moreinfo="none">DEV.</guilabel> .</para>
+
+    <para role="TEXT">Il existe également un champ dans lequel vous pouvez sélectionner un <guilabel moreinfo="none">Format de sortie</guilabel> pour les résultats :</para>
+
+    <itemizedlist role="TEXT">
+      <listitem>
+        <para><type>Écran</type> (par défaut) renvoie la liste des dossiers correspondants sur la même page avec les caractéristiques de tri habituelles.</para>
+      </listitem>
+
+      <listitem>
+        <para><type>CSV</type> télécharge la liste sur votre appareil au format de fichier de valeurs séparées par des virgules.</para>
+      </listitem>
+
+      <listitem>
+        <para><literal>Tableur</literal> télécharge la liste sur votre appareil au format de fichier de tableur.</para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT">Normalement vous devez utiliser l’option <guilabel>CSV</guilabel>
+ si vous voulez exporter la liste sous forme de rapport pour l’utiliser ou le personnaliser à l’aide de vos outils de productivité de bureau.  Lorsque le navigateur affiche l’invite <literal moreinfo="none">Télécharger un fichier</literal> l’invite, vous pouvez choisir d’enregistrer le fichier (dont le nom par défaut est <filename moreinfo="none">pendingEL.xxx</filename>) ou l’ouvrir directement, ce qui lancera <productname>Excel</productname> si ce dernier est disponible sur votre poste de travail.</para>
+
+    <para role="TEXT">La liste n’est pas affichée jusqu’à ce que vous ayez entré les critères de recherche et cliqué <emphasis role="bold">Recherche</emphasis>. Pour afficher tous les dossiers, saisissez un astérisque dans n’importe quel champ de recherche.</para>
+
+    <para role="TEXT">Les colonnes renvoyées dans la liste de dossiers d’affacturage sont les suivantes :<informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_fr.xml" xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier, quand il a été initié.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Entité</guilabel> </para></entry>
+
+              <entry valign="top"><para>L’Entité associée à la transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Notre réf.</guilabel> </para></entry>
+
+              <entry valign="top"><para>L’ID de référence spécifique aux banques pour ce FA.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">DEV.</guilabel> </para></entry>
+
+              <entry valign="top"><para>La devise de FA.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Montant</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le montant de FA.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Date d’émission</guilabel> </para></entry>
+
+              <entry valign="top"><para>La date d’émission du FA.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Statut</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le statut de FA. (incomplètes, ébauches, etc.).</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para>Pour afficher les détails de l’enregistrement, cliquez sur le bouton à gauche de chaque entrée.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Maintenance FA</title>
+
+    <para role="TEXT">Cette fonction permet de tenir les dossiers d’affacturage qui ont été créés, mais qui ne sont plus nécessaires dans le système.</para>
+
+    <section role="ITEM">
+      <title>Maintenance FA - FA non contrôlées</title>
+
+      <para>Répertorie et éventuellement supprime les transactions d’affacturage non signées (non contrôlées).</para>
+
+      <para>Lorsque vous sélectionnez cette option, une liste d’enregistrements qui n’ont pas été contrôlés (non autorisés) vous est présentée. Vous ne pouvez initier d’autres amendements ou messages sur une telle transaction et ne pouvez utiliser ses données qu’à des fins de demande.</para>
+
+      <para>Vous pouvez supprimer un ou plusieurs enregistrements en une seule opération en cochant la case à gauche de l’entrée, puis en cliquant sur le bouton
+      <emphasis role="bold">Supprimer les opérations sélectionnées</emphasis> en bas de la page.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance FA - FA effacées</title>
+
+      <para>Répertorie et éventuellement supprime les transactions d’affacturage marquées <type>Effacées</type> par l’équipe des Services commerciaux de la banque émettrice. Vous ne pouvez initier d’autres amendements ou messages sur une telle transaction et ne pouvez utiliser ses données qu’à des fins de demande.</para>
+
+      <para>Vous pouvez supprimer un ou plusieurs enregistrements en une seule opération en cochant la case à gauche de l’entrée, puis en cliquant sur le bouton
+      <emphasis role="bold">Supprimer les opérations sélectionnées</emphasis> en bas de la page.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance FA - FA rejetées</title>
+
+      <para role="TEXT">Répertorier et éventuellement supprimer les transactions refusées.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez visualiser une liste de dossiers d’affacturage qui ont été soumis, mais rejetés par la banque et qui ont reçu le statut « Rejeté ». Vous ne pouvez initier d’autres amendements ou messages sur une telle transaction et ne pouvez utiliser ses données qu’à des fins de demande.</para>
+
+      <para role="TEXT">Vous pouvez supprimer un ou plusieurs enregistrements en une seule opération en cochant la case à gauche de l’entrée, puis en cliquant sur le bouton <emphasis role="bold">Supprimer les opérations sélectionnées</emphasis> en bas de la page.</para>
+    </section>
+  </section>
+</section>

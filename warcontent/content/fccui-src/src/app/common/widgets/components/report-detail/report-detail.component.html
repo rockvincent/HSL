@@ -1,0 +1,44 @@
+
+<div class="p-lg-12" *ngIf="!hideShowCard" [@enterAnimation]="hideShowCard">
+    <p-card class="{{classCheck}}">
+      <p-header [ngClass]="(checkCustomise == true) ? 'showWidgetIcons':'hideWidgetIcons'">
+        <em tabindex="0" (keyup.enter)="deleteCards()"  class="pi pi-trash" role="button" aria-label="Delete" title="Delete" (click)="deleteCards()"></em>
+      </p-header>
+      <h1 class="headerTitle">
+        <span tabindex= "{{(checkCustomise == true) ? '-1' : '0' }}">{{ 'preferredReportDetail' | translate }}</span>
+        <a href="#" id="currentDateEvent" *ngIf="hasReportAccess" onclick="return false;" (click)="getAllReports()" tabindex= "{{(checkCustomise == true) ? '-1' : '0' }}"
+        [ngStyle]="{'float': setDirections()}" [attr.title]="'ShowALLReports' | translate"
+          ><mat-icon id="reportPreference" svgIcon="report_preference"></mat-icon></a>
+
+      </h1>
+     <p-table *ngIf="hasReportAccess" class="fcc-ui-table" [value]="slicedList">
+      <ng-template pTemplate="header" let-columns>
+        <tr class="p-col-12 "  tabindex= "{{(checkCustomise == true) ? '-1' : '0' }}">
+            <th scope="col" class="p-col-4 rateHeaderCcy commonContrastStyle">{{ 'name' | translate }}</th>
+            <th scope="col" class="p-col-8 rateHeaderCcy commonContrastStyle">{{ 'description' | translate }}</th>
+        </tr>
+      </ng-template>
+      <ng-template pTemplate="body" let-rec>
+        <tr *ngIf="hasReportAccess" class="p-col-12 pointer-class focus"
+        (click)="onRowClick(rec)"
+        tabindex= "{{(checkCustomise == true) ? '-1' : '0' }}">
+          <td class="p-col-4" >{{rec.reportName}}</td>
+          <td class="p-col-8" >{{rec.reportDescription}}</td>
+        </tr>
+      </ng-template>
+    </p-table>
+
+    <div *ngIf="!hasReportAccess">{{ "noRecordsFound" | translate }}</div>
+
+      <!--
+      <fcc-common-transactions-listdef [inputParams]="inputParams" (rowSelectEventListdef)="getDataOnRowClick($event)"></fcc-common-transactions-listdef>
+        -->
+        <div  *ngIf="hasReportAccess">
+          <p class="view-all-links pointer-class focus">
+            <a (click)="onClickViewAllReports()" href="#" [routerLink]="[]" tabindex= "{{(checkCustomise == true) ? '-1' : '0' }}">
+              {{ 'viewAllReports' | translate }}
+            </a>
+          </p>
+        </div>
+    </p-card>
+  </div>

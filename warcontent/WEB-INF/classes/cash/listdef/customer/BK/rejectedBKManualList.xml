@@ -1,0 +1,460 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" default_order="inp_dttm" default_order_type="d" page="20" data_key="tnx_id">
+
+	<!-- columns -->
+<!-- 	<column name="action" width="3em"> -->
+<!-- 		<url action="y"> -->
+<!-- 			<parameter name="REFERENCE_ID" column="ref_id"/> -->
+<!-- 			<parameter name="TRANSACTION_ID" column="tnx_id"/> -->
+<!-- 			<parameter name="TRANSACTION_STAT_CODE" column="tnx_stat_code"/> -->
+<!-- 			<parameter name="PRODUCT_CODE" column="product_code"/> -->
+<!-- 			<parameter name="OPTION_CODE" binding_code="OPTION_FULLORSUMMARY"/> -->
+<!-- 			<parameter name="TRANSACTION_TYPE_CODE" column="tnx_type_code"/> -->
+<!-- 			<parameter name="SCREEN" column="product_code"/> -->
+<!-- 		</url> -->
+<!-- 	</column> -->
+	<batch type="submit">
+		<parameter name="SCREEN" value="BK_SCREEN"/>
+		<parameter name="OPERATION_CODE" binding_code="OPERATION_MULTIPLE_SUBMIT"/>
+		<parameter name="OPTION_CODE" binding_code="OPTION_REBUILD_LIST_PENDING"/>
+		<parameter name="TRANSACTION_TYPE_CODE" business_code="N002_NEW"/>
+		<parameter name="PRODUCT_CODE" column="product_code"/>
+		<parameter name="MODE_CODE" binding_code="MODE_UNSIGNED"/>
+		<parameter name="REFERENCE_ID" column="ref_id"/>
+		<parameter name="TRANSACTION_ID" column="tnx_id"/>
+	</batch>
+	<column name="ref_id" align="left" width="12em" loca_key="REFERENCEID"/>
+	<column name="entity" align="left" width="11em" loca_key="ENTITY" columnFilterType="input-multiselect"/>
+	<column name="MainBank@abbv_name" align="left" width="10em" loca_key="BANK_NAME" columnFilterType="input-multiselect"/>
+<!-- 	<column name="applicant_name" align="left" width="30%" loca_key="ENTITY_NAME_APPLICANT"/> -->
+<!-- 	<column name="account_name" align="left" width="12em" loca_key="ACCOUNTNUMBER"/> -->
+	<column name="product_code" hidden="y" showCode="y"/>
+	<column name="bk_type" align="left" width="10em" loca_key="PRODUCT_GROUP" columnFilterType="input-multiselect"/>
+	<column name="sub_product_code" align="left" width="10em" loca_key="PRODUCT_TYPE" columnFilterType="input-multiselect"
+				showCode="y" isCodeField="y" codeId="N047"/>
+	<column name="applicant_act_name" align="left" width="11em" loca_key="DEBIT_ACCOUNT" columnFilterType="input-multiselect"/>
+	<column name="value_date" align="left" width="9em" loca_key="TRANSFER_DATE"/>
+	<column name="cust_ref_id" align="left" width="12em" loca_key="BULK_CUSTOMER_REFERENCE"/>
+	<column name="bo_ref_id" align="left" width="12em" loca_key="BO_REFERENCEID"/>
+	<column name="record_number" align="left" width="7em" loca_key="NO_OF_RECORDS"/>
+	<column name="cur_code" align="left" width="8em" loca_key="CURCODE" columnFilterType="input-multiselect"/>
+	<column name="amt" align="right" width="10em" loca_key="AMOUNT"/>
+	<column name="tnx_id" hidden="y"/>
+	<column name="tnx_stat_code" hidden="y"/>
+	<column name="tnx_type_code" hidden="y" showCode="y"/>
+	<column name="prod_stat_code" align="left" width="10em" loca_key="STATUS" sort="n" columnFilterType="input-multiselect">
+		<script>
+			if (value.equals(""))
+			{
+				var tnxStatCode = row.getColumnValue("tnx_stat_code");
+				var prodStatCode = row.getColumnValue("prod_stat_code");
+				var subTnxStatCode = row.getColumnValue("sub_tnx_stat_code");
+				var productCode = row.getColumnValue("product_code");
+				var tnxTypeCode = row.getColumnValue("tnx_type_code");
+				
+				if(("04").equals(""+tnxStatCode+"") &amp;&amp; !("").equals(""+prodStatCode+""))
+				{
+					if(("FX").equals(""+productCode+"") &amp;&amp; !("").equals(""+tnxTypeCode+""))
+					{
+					  	value = com.misys.portal.common.localization.Localization.getDecode(language,"N002",""+tnxTypeCode+"");
+					}
+					else
+					{
+					  	value = com.misys.portal.common.localization.Localization.getDecode(language,"N005",""+prodStatCode+"");
+					}
+				}
+				else if(("IO").equals(""+productCode+"") &amp;&amp; !("").equals(""+prodStatCode+""))
+				{
+					value = com.misys.portal.common.localization.Localization.getDecode(language,"N005",""+prodStatCode+"");
+				}
+				else if("05".equals(""+tnxStatCode+"") || "06".equals(""+tnxStatCode+""))
+				{
+					value = com.misys.portal.common.localization.Localization.getDecode(language,"N015","05");
+				}
+				else if(("99").equals(""+subTnxStatCode+"")|| ("").equals(""+subTnxStatCode+""))
+				{
+				  	value = com.misys.portal.common.localization.Localization.getDecode(language,"N004",""+tnxStatCode+""); 
+				}
+				else
+				{
+					value = com.misys.portal.common.localization.Localization.getDecode(language,"N015",""+subTnxStatCode+""); 
+				}
+			}
+			value;
+		</script>
+	</column>
+	<column name="appl_date" align="left" width="9em" showAsDefault="n" loca_key="APPLICATION_DATE"/>
+	<column name="full name" align="left" width="10em" showAsDefault="n" loca_key="USER_NAME" isColumnSortDisabled="y" isClubbedField="y" clubbedFieldsList="Inputter@first_name, Inputter@last_name"/>
+	<column name="Inputter@last_name" hidden="y"/>
+	<column name="Inputter@first_name" hidden="y"/>
+	
+	<column name="tnx_id" hidden="y"/>
+	<column name="tnx_stat_code" hidden="y"/>
+	<column name="sub_tnx_stat_code" hidden="y"/>
+	<column name="prod_stat_code" hidden="y"/>
+	<column name="tnx_val_date" hidden="y"/>
+	<column name="inp_dttm" hidden="y"/>
+	<column name="action" align="right" width="13em" loca_key="ACTIONS">
+		<url action="y">
+			<parameter name="PRODUCT_CODE" column="product_code" />
+			<parameter name="SUB_PRODUCT_CODE"
+				column="sub_product_code" />
+			<parameter name="TRANSACTION_TYPE_CODE"
+				column="tnx_type_code" />
+			<parameter name="TRANSACTION_STAT_CODE"
+				business_code="N004_INCOMPLETE" />
+			<parameter name="ACTION_FILTER" value="VD" />
+			<parameter name="ACTION_FILTER_REJECTDELETE" value="REJECT_DEL"/>
+		</url>
+	</column>
+	<column name="amt" hidden="y"/>
+	<!-- parameters -->
+	<parameter
+		name="inp_dttm"
+		type="AvailableTimeFrames"
+		loca_key="TIME_FRAMES"
+		input="y"
+		default="blank"/>
+	<parameter
+		name="ref_id"
+		size="20"
+		max_length="20"
+		loca_key="REFERENCEID"
+		input="y"
+		default="">
+	</parameter>
+	<parameter
+		name="entity"
+		size="35"
+		max_length="35"
+		loca_key="ENTITY"
+		input="y"
+		default=""
+		multiple="y"
+		type="Entity"/>
+	<parameter 
+		name="bank_abbv_name" 
+		loca_key="BANK_NAME" 
+		size="20"
+		max_length="65" 
+		input="y"
+		multiple="y"
+		type='Bank'
+		default=""/>
+	<parameter
+		name="bk_type"
+		size="5"
+		max_length="5"
+		loca_key="PRODUCT_GROUP"
+		input="y"
+		multiple="y"
+		default=""
+		showCode="y"
+		isCodeField="y"
+		codeId="C820"/>
+	<parameter 
+		name="APPLICANT_ACT_NO" 
+		loca_key="DEBIT_ACCOUNT" 
+		size="20"
+		max_length="99"
+		multiple="y"
+		input="y"
+		default="" />
+	<parameter
+		name="transfer_date"
+		type="range"
+		loca_key="TRANSFER_DATE"
+		input="y"
+		default="blank"/>
+	<parameter
+		name="BULK_CUSTOMER_REFERENCE"
+		size="20"
+		max_length="20"
+		loca_key="BULK_CUSTOMER_REFERENCE"
+		input="y"
+		default=""/>
+	<parameter
+		name="bo_ref_id"
+		size="20"
+		max_length="20"
+		loca_key="BO_REFERENCEID"
+		input="y"
+		default=""/>
+	<parameter
+		name="NO_OF_RECORDS"
+		size="10"
+		max_length="10"
+		loca_key="NO_OF_RECORDS"
+		input="y"
+		type = "NoOfRecords"
+		default=""/>
+	<parameter
+		name="cur_code"
+		input="y"
+		size="3"
+		max_length="3"
+		loca_key="CURCODE"
+		multiple="y"
+		default = ""
+		type="Currency"/>
+	<parameter 
+		name="TRANS_AMT" 
+		type="AmountRange" 
+		loca_key="AMOUNT" 
+		range_from_label="AMOUNT_FROM" 
+		range_to_label="AMOUNT_TO"
+		default="blank" 
+		search_column="2"/>
+	<parameter
+		name="prod_stat_code"
+		size="12"
+		max_length="20"
+		loca_key="STATUS"
+		type="AvaliableProductStatus"
+		input="y"
+		multiple="y"
+		default=""
+		multiple_values="01,06"/>
+	<parameter
+		name="APPLICATION_DATE"
+		type="range"
+		loca_key="APPLICATION_DATE"
+		input="y"
+		default="blank"/>
+		
+	<!-- candidates -->	
+	<candidate name="bulk">
+		<filter>
+			<criteria>
+			<column name="ref_id"/>
+			<operator type="like"/>
+			<value type="parameter">
+				ref_id
+			</value>
+		</criteria>
+			<criteria>
+				<column name="entity"/>
+				<operator type="in"/>
+				<value type="parameter">
+					entity
+				</value>
+		</criteria>
+		<criteria>
+				<column name="MainBank@abbv_name"/>
+				<operator type="in"/>
+				<value type="parameter">
+					bank_abbv_name
+				</value>
+		</criteria>
+		<criteria>
+				<column name="bk_type"/>
+				<operator type="in"/>
+				<value type="parameter">
+					bk_type
+				</value>
+		</criteria>
+		<criteria>
+				<column name="applicant_act_name"/>
+				<operator type="in"/>
+				<value type="parameter">
+					APPLICANT_ACT_NO
+				</value>
+		</criteria>
+		<criteria>
+			<column name="value_date"/>
+			<operator type="supOrEqual"/>
+			<value type="parameter">
+				transfer_date@from
+			</value>
+		</criteria>
+		<criteria>
+			<column name="value_date"/>
+			<operator type="infOrEqual"/>
+			<value type="parameter">
+				transfer_date@to
+			</value>
+		</criteria>
+		<criteria>
+			<column name="tnx_val_date"/>
+			<operator type="supOrEqual"/>
+			<value type="parameter">
+				tnx_val_date@from
+			</value>
+		</criteria>
+		<criteria>
+				<column name="inp_dttm"/>
+				<operator type="supOrEqual"/>
+				<value type="parameter">
+					inp_dttm@from
+				</value>
+			</criteria>
+			<criteria>
+				<column name="inp_dttm"/>
+				<operator type="infOrEqual"/>
+				<value type="parameter">
+					inp_dttm@to
+				</value>
+			</criteria>
+		<criteria>
+			<column name="tnx_val_date"/>
+			<operator type="infOrEqual"/>
+			<value type="parameter">
+				tnx_val_date@to
+			</value>
+		</criteria>
+		<criteria>
+			<column name="cust_ref_id"/>
+			<operator type="like"/>
+			<value type="parameter">
+				BULK_CUSTOMER_REFERENCE
+			</value>
+		</criteria>
+		<criteria>
+			<column name="bo_ref_id"/>
+			<operator type="like"/>
+			<value type="parameter">
+				bo_ref_id
+			</value>
+		</criteria>
+		<criteria>
+			<column name="record_number"/>
+			<operator type="like"/>
+			<value type="parameter">
+				NO_OF_RECORDS
+			</value>
+		</criteria>
+		<criteria>
+			<column name="cur_code"/>
+			<operator type="in"/>
+			<value type="parameter">
+				cur_code
+			</value>
+		</criteria>
+		<criteria>
+			<column name="tnx_amt" />
+			<operator type="supOrEqual" />
+			<value type="parameter">
+				TRANS_AMT@fromAmount
+			</value>
+		</criteria>
+		<criteria>
+			<column name="tnx_amt" />
+			<operator type="infOrEqual" />
+			<value type="parameter">
+				TRANS_AMT@toAmount
+			</value>
+		</criteria>	
+		<criteria>
+			<column name="sub_tnx_stat_code"/>
+			<operator type="in"/>
+			<value type="parameter">
+				sub_tnx_stat_code
+			</value>
+		</criteria>
+		<criteria>
+			<column name="appl_date"/>
+			<operator type="supOrEqual"/>
+			<value type="parameter">
+				APPLICATION_DATE@from
+			</value>
+		</criteria>
+		<criteria>
+			<column name="appl_date"/>
+			<operator type="infOrEqual"/>
+			<value type="parameter">
+				APPLICATION_DATE@to
+			</value>
+		</criteria>
+		<criteria>
+			<column name="prod_stat_code"/>
+			<operator type="in"/>
+			<value type="parameter">
+				prod_stat_code
+			</value>
+		</criteria>
+			<criteria>
+				<column name="prod_stat_code"/>
+				<operator type="in"/>
+				<value type="vector">
+					<value type="code">
+						N005_REJECTED
+					</value>
+					<value type="string">
+						06
+					</value>
+				</value>
+			</criteria>
+			<criteria>
+				<column name="tnx_type_code"/>
+				<operator type="equal"/>
+				<value type="code">
+					N002_NEW
+				</value>
+			</criteria>
+			<criteria>
+				<column name="tnx_stat_code"/>
+				<operator type="in"/>
+				<value type="vector">
+					<value type="code">
+						N004_ACKNOWLEDGED
+					</value>
+					<value type="code">
+						N004_CANCEL
+					</value>
+					<value type="code">
+						N004_INCOMPLETE_BANK
+					</value>
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+	<filter and="y">
+		<criteria>
+			<column name="sub_product_code"/>
+			<operator type="not in"/>
+			<value type="vector">
+				<value type="code">
+					N047_BK_LOAN_REPRICING
+				</value>
+				<value type="code">
+					N047_BK_FEE_PAYMENT
+				</value>
+				<value type="code">
+					N047_IN_BULK_FINANCING
+				</value>
+				<value type="code">
+					N047_IP_BULK_FINANCING
+				</value>
+				<value type="code">
+					N047_IP_BULK_REPAYMENT
+				</value>
+				<value type="code">
+					N047_IN_BULK_REPAYMENT
+				</value>
+			</value>
+		</criteria>
+	<filter or="y">
+		<criteria>
+			<column name="sub_tnx_stat_code" />
+			<operator type="equal" />
+			<value type="code">
+				N015_REJECTED
+			</value>
+		</criteria>
+		<criteria>
+			<column name="sub_tnx_stat_code" />
+			<operator type="equal" />
+			<value type="code">
+				N015_CANCELLED
+			</value>
+		</criteria>
+		<criteria>
+			<column name="sub_tnx_stat_code" />
+			<operator type="equal" />
+			<value type="code">
+				N015_SENDING_FAILED
+			</value>
+		</criteria>
+	</filter>
+	</filter>
+</listdef>

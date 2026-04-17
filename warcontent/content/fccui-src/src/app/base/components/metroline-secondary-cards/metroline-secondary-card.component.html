@@ -1,0 +1,76 @@
+<div class="metroline-cards-steps" [ngStyle]="{'width': getRightWidth()}" *ngIf="showSteps && showSteps.length > 0">
+  <div [ngClass]="{ hideArrows: (showSteps[0].index === allSteps[0].index), 
+    'metorline-direction-button-left': langDir !== 'rtl', 
+    'metorline-direction-button-right': langDir === 'rtl' }">
+    <button mat-mini-fab [disabled]="showSteps[0].index === allSteps[0].index" (click)="goBack();">
+      <mat-icon class="mat-icons-step">
+        {{ langDir !== 'rtl' ? 'keyboard_arrow_left' : 'keyboard_arrow_right' }}
+      </mat-icon>
+    </button>
+  </div>
+  <div *ngFor="let step of showSteps;let j = index;" [ngStyle]="{'width': getCardWidth()}">
+    <div class="boxItem pt-10" *ngIf="step && step.type != 'status'">
+      <mat-card class="card-data">
+        <mat-card-content>
+          <div class="step-card-header-text">
+            <div class="card-img-block">
+              <button class="card-img"
+                [ngClass]="{'checked-icon' : step.icon==='success_icon', 'amber-icon': step.icon==='return_icon',
+                'alert_error': step.icon === 'alert_error'}">
+                <mat-icon class="mat-icon-secondary" svgIcon={{step.icon}}></mat-icon>
+              </button>
+              <mat-icon *ngIf="step.showActionReqFlag" class="mat-icon-flag">flag</mat-icon>
+            </div>
+            <div class="step-group">
+              <div class="step-group-title">
+                <div class="stepHeaderTitleClass">
+                  {{step.name | translate}}
+                </div><br>
+                <div class="stepHeaderAuthorClass" *ngIf="step.author">
+                  {{step.author}}
+                </div><br>
+                <!-- <div class="stepHeaderClass" *ngIf="step.amdDate">
+                  {{step.amdDate | date: 'dd/MM/yyyy hh:mm a'}}
+                </div> -->
+                <div class="stepHeaderClass">
+                  {{step.inpDttm }}
+                </div><br>
+                <div class="stepHeaderTitleClass" *ngIf="step.showActionReqFlag">
+                  {{step.actionReqLabel}}
+                </div>
+              </div>
+            </div>
+          </div>
+        </mat-card-content>
+      </mat-card>
+    </div>
+    <div class="boxItem" *ngIf="step && step.type === 'status'">
+      <div class="step-card-header-text metroline-cards-status-step" *ngIf="j !== 0">
+        <mat-card class="card-data status-card-data" >
+          <div class="stepHeaderStatusTitleClass">
+            {{step.name | translate}}
+          </div>
+        </mat-card>
+      </div>
+      <div class="step-card-header-text" *ngIf="j === 0">
+        <mat-card class="card-data status-card-data-single" >
+          <div class="stepHeaderStatusTitleClass">
+            {{step.name | translate}}
+          </div>
+        </mat-card>
+      </div>
+    </div>
+    <div [ngClass]="{'emptyDivStep' : step && step.index && step.index !== selectedEvent.steps.length, 
+    'emptyDiv': step && step.index && step.index === selectedEvent.steps.length}">
+    </div>
+  </div>
+  <div [ngClass]="{ hideArrows: (showSteps[showSteps.length-1].index === allSteps.length),
+      'metorline-direction-button-right': langDir !== 'rtl', 
+      'metorline-direction-button-left': langDir === 'rtl' }">
+    <button mat-mini-fab (click)="goForward();" [disabled]="showSteps[showSteps.length-1].index === allSteps.length">
+      <mat-icon class="mat-icons-step">
+        {{ langDir !== 'rtl' ? 'keyboard_arrow_right' : 'keyboard_arrow_left' }}
+      </mat-icon>
+    </button>
+  </div>
+</div>

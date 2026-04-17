@@ -1,0 +1,115 @@
+{
+	"productcode": "N001_LI",
+	"buttons": [
+		{
+			"buttonName": "initiateLIButton",
+			"permission": "li_save",
+			"buttonClass": "primaryButton",
+			"routerLink": "productScreen?productCode=LI&tnxTypeCode=01&mode=INITIATE"
+		}
+	],
+	"tabs": [
+		{
+			"tabName": "live",
+			"listdefName": "/trade/listdef/customer/LI/customerLiveLIList",
+			"permission": "li_access",
+			"index": 0,
+			"selected": "true"
+		},
+		{
+			"tabName": "draft",
+			"listdefName": "/trade/listdef/customer/LI/customerDraftLIList",
+			"permission": "li_access",
+			"index": 1,
+			"selected": "",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission":"li_save",
+			        "localizationKey": "discard"
+		      	}
+			]
+		},
+		{
+			"tabName": "uaPendingActions",
+			"listdefName": "/trade/listdef/customer/LI/openPendingActionLIList",
+			"permission": "li_save",
+			"index": 2,
+			"selected": ""
+		},
+		{
+			"tabName": "uaPendingApproval",
+			"listdefName": "/trade/listdef/customer/LI/customerPendingClientLIList",
+			"permission": "li_access",
+			"index": 3,
+			"selected": "true",
+			"commentsRequired": "true",
+			"buttonList": [
+			{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "secondaryButton deleteHard",
+			        "permission":"li_unsigned_maintain",
+			        "localizationKey": "discard"
+		      	},
+				{
+			        "name": "return",
+			        "type": "submit",
+			        "styleClass": "secondaryButton rejectButton",
+			        "permission":"li_approve",
+			        "localizationKey": "return"
+		      	},
+		      	{
+			        "name": "approve",
+			        "type": "submit",
+			        "styleClass": "primaryButton approveButton",
+			        "permission":"li_approve",
+			        "localizationKey": "approve"
+		      	}
+			]
+		},
+		{
+			"tabName": "uaPendingBankApproval",
+			"listdefName": "/trade/listdef/customer/LI/customerPendingBankLIList",
+			"permission": "li_access",
+			"index": 4,
+			"selected": ""
+		},
+		{
+			"tabName": "rejected",
+			"listdefName": "/trade/listdef/customer/LI/customerRejectedLIList",
+			"permission": "li_access",
+			"index": 5,
+			"selected": "false",
+			"commentsRequired": "false",
+            "buttonList": [
+				{
+			        "name": "deleteClear",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission":"li_rejected_maintain",
+			        "localizationKey": "deleteClear"
+		      	}
+			]
+		},
+		{
+			"tabName": "closed",
+			"listdefName": "/trade/listdef/customer/LI/customerOthersLIList",
+			"permission": "li_access",
+			"index": 6,
+			"selected": "",
+			"commentsRequired": "false",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission":"li_purged_maintain",
+			        "localizationKey": "discard"
+		      	}
+			]
+		}
+	]
+}

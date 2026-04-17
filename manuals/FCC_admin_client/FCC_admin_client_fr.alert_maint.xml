@@ -1,0 +1,1376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=Services: Alert Maintenance;PERM=sy_alert_save;ACCESS=SY_ALERT"
+         role="TOPIC">
+  <?xxe-sn 5d3n5gcyj0t 796n4wbk0nmj?>
+
+  <title><?xxe-sn 5d3n5gcyj0t 796n4wbk0nmk?>Maintenance Alertes</title>
+
+  <section condition="TITLE=Administration: Alerts Maintenance;PERM=sy_alert_access"
+           id="AM" role="TOPIC">
+    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nml?>
+
+    <title><?xxe-sn 5d3n5gcyj0t 796n4wbk0nmm?>Maintenance Alertes</title>
+
+    <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nmn?><xi:include
+    href="../entities_fr.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> peut envoyer des courriels
+    aux utilisateurs spécifiés pour les alerter lorsque votre société reçoit
+    des notifications de la banque; par exemple lorsque la banque a accepté la
+    demande de lettre de crédit d’importation de votre société, ou a notifié
+    votre société en tant qu’exportatrice d’une nouvelle lettre de crédit
+    d’export. Des alertes peuvent aussi être envoyées à certaines étapes clés,
+    par exemple une date d’échéance ou date limite d’expédition.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nmo?>En tant
+    qu’administrateur d’une société cliente, vous utiliserez le module
+    <application moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nmp?>Alertes</application>
+    afin de spécifier, pour un produit et une date de transaction ou une date
+    repère donnés, les utilisateurs qui sont censés recevoir des alertes. Vous
+    pouvez spécifier qu’une alerte soit envoyée à l’utilisateur ayant joué un
+    rôle spécifique dans la gestion de la transaction: saisie, contrôle ou
+    sortie. Dans ce cas, l’adresse électronique et la langue à utiliser
+    (anglais ou français) proviennent des données de l’utilisateur présentes
+    dans le système. Autrement, vous pouvez saisir une adresse électronique et
+    sélectionner la langue de manière claire. Vous ne pouvez pas saisir de
+    termes pour le courriel. La formulation standardisée est utilisée.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nmq?>L’ensemble d’actions
+    pour lesquelles les alertes peuvent être envoyées est configuré par la
+    banque dans un dossier de configuration système.</para>
+
+    <note role="TEXT">
+      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nmr?>
+
+      <para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nms?>Des types personnalisés
+      supplémentaires d’alertes (par exemple par SMS) peuvent également être
+      disponibles et configurés dans ce module.</para>
+    </note>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nmt?>
+
+      <title><?xxe-sn 5d3n5gcyj0t 796n4wbk0nmu?>Maintenance Alertes -
+      Navigation</title>
+
+      <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nmv?>Pour naviguer vers
+      la fonction Maintenance Alertes, à partir de la barre d’outils,
+      sélectionnez <emphasis><?xxe-sn 5d3n5gcyj0t 796n4wbk0nmw?>Administration</emphasis>
+      &gt; <emphasis><?xxe-sn 5d3n5gcyj0t 796n4wbk0nmx?>Maintenance
+      Alertes</emphasis>.</para>
+
+      <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nmy?>Sinon, selon la
+      fonction Administration déjà sélectionnée, il peut y avoir un lien vers
+      la fonction Maintenance Alertes sur le côté gauche du menu de
+      navigation.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nmz?>
+
+      <title><?xxe-sn 5d3n5gcyj0t 796n4wbk0nn0?>Options Maintenance
+      Alertes</title>
+
+      <para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nn1?>Après la sélection
+      <emphasis><?xxe-sn 5d3n5gcyj0t 796n4wbk0nn2?>Administration</emphasis>
+      &gt; <emphasis><?xxe-sn 5d3n5gcyj0t 796n4wbk0nn3?>Maintenance
+      Alertes</emphasis> à partir de la barre d’outils, un certain nombre
+      d’options sont fournies pour Maintenance Alertes sur le côté gauche du
+      menu de navigation. Celles-ci sont les suivantes:</para>
+
+      <variablelist role="TEXT">
+        <?xxe-sn 5d3n5gcyj0t 796n4wbk0nn4?>
+
+        <varlistentry>
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0nn5?>
+
+          <term><?xxe-sn 5d3n5gcyj0t 796n4wbk0nn6?><guimenuitem
+          moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nn7?>Soumission</guimenuitem>:</term>
+
+          <listitem>
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0nn8?>
+
+            <para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nn9?>Définir les alertes
+            devant être envoyées lorsque les notifications sont reçues de la
+            part de la banque.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0nna?>
+
+          <term><?xxe-sn 5d3n5gcyj0t 796n4wbk0nnb?><guimenuitem
+          moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nnc?>Calendrier</guimenuitem>:</term>
+
+          <listitem>
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0nnd?>
+
+            <para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nne?>Définir les alertes
+            devant être envoyées à l’occasion de dates repères spécifiques,
+            une fois qu’elles sont passées, ou lorsqu’elles approchent.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nnf?>
+
+      <title><?xxe-sn 5d3n5gcyj0t 796n4wbk0nng?>Maintenance Alertes -
+      Soumission</title>
+
+      <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nnh?>Définir les alertes
+      devant être envoyées lorsque les notifications sont reçues de la part de
+      la banque. Lorsque cette option est sélectionnée, les renseignements
+      concernant votre société s’affichent en haut de la page, accompagnés
+      d’une liste d’Alertes en cours définies pour cette société.</para>
+
+      <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nni?>La liste des
+      Alertes en cours contient les colonnes suivantes: (Le caractère
+      générique «*» peut être utilisé pour définir toutes les options)
+      <informaltable role="TEXT">
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0nnj?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0nnk?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nnl?></colspec>
+
+            <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nnm?></colspec>
+
+            <thead>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0nnn?>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nno?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nnp?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nnq?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nnr?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nns?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0nnt?>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nnu?>
+
+                <entry><?xxe-sn 5d3n5gcyj0t 796n4wbk0nnv?><para><?xxe-sn 5g3qcbh8z4z nz18ij6eklmf?><guilabel
+                moreinfo="none"><?xxe-sn 5g3qcbh8z4z nz18ij6eklmg?>
+                Entité</guilabel></para></entry>
+
+                <entry><?xxe-sn 5d3n5gcyj0t 796n4wbk0nnx?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nny?>Entité
+                au sein de votre société pour laquelle cette contrepartie
+                banque est disponible. </para><note>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nnz?>
+
+                    <para><?xxe-sn 5d3n5gcyj0t 796n4wbk0no0?>Ce champ est
+                    présent si votre société possède des entités.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0no1?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0no2?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0no3?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0no4?>Produit</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0no5?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0no6?>Produits
+                pour lesquels l’alerte doit être envoyée. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0no7?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0no8?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0no9?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0noa?>Sous-produit</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nob?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0noc?>Sous-produit
+                pour le produit sélectionné.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nod?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0noe?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nof?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nog?>Type</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0noh?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0noi?>Types
+                de transactions pour lesquelles l’alerte doit être envoyée.
+                </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0noj?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nok?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nol?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nom?>Statut
+                Produit</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0non?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0noo?>Statut
+                de la transaction de produits quand une alerte doit être
+                envoyée.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nop?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0noq?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nor?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nos?>Montant</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0not?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nou?>devise
+                et montant plus important ou moins important que les
+                conditions qui déclencheront une alerte.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nov?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0now?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nox?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0noy?>Adresse
+                électronique</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0noz?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0np0?>Personne
+                devant recevoir l’alerte. </para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0np1?>Vous pouvez
+      modifier une entrée en cliquant sur l’icône <guiicon
+      moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0np2?>Modifier</guiicon>
+      <inlinemediaobject>
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0np3?>
+
+          <imageobject>
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0np4?>
+
+            <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                       width="4mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0np5?></imagedata>
+          </imageobject>
+        </inlinemediaobject> dans la colonne de droite, ou la supprimer en
+      cliquant sur l’icône <guibutton moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0np6?>Supprimer</guibutton>
+      <inlinemediaobject>
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0np7?>
+
+          <imageobject>
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0np8?>
+
+            <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                       width="4mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0np9?></imagedata>
+          </imageobject>
+        </inlinemediaobject> .</para>
+
+      <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npa?>Cliquez sur le
+      bouton <guibutton moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npb?>Ajouter
+      Alerte </guibutton>en bas de la liste afin d’ajouter une nouvelle
+      alerte. Les écrans d’alerte et de nouvelle alerte sont les mêmes, sauf
+      que les champs de l’écran de modification d’alerte sont
+      préremplis.</para>
+
+      <section role="Item">
+        <?xxe-sn 5d3n5gcyj0t 796n4wbk0npc?>
+
+        <title><?xxe-sn 5d3n5gcyj0t 796n4wbk0npd?>Formulaire Ajouter
+        Alerte</title>
+
+        <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npe?>Lorsqu’une alerte
+        en cours est modifiée, ou qu’une nouvelle est ajoutée, le
+        sous-formulaire suivant apparaît à l’écran. Après avoir saisi les
+        informations, cliquez sur <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npf?>Sauvegarder</emphasis>
+        au bas du formulaire.</para>
+
+        <note role="TEXT">
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0npg?>
+
+          <para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nph?>Attention à ne pas oublier
+          de cliquer <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npi?>Sauvegarder</emphasis>
+          une fois les modifications effectuées. Si vous sortez simplement de
+          la page, vos modifications seront perdues, même si vous avez cliqué
+          sur <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npj?>OK</emphasis>
+          dans le ou les sous-formulaires où vous avez effectué les
+          modifications et que celles-ci sont affichées dans la liste contenue
+          dans le formulaire.</para>
+        </note>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0npk?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0npl?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npm?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npn?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npo?></colspec>
+
+            <thead>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0npp?>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0npq?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npr?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nps?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npt?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0npu?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npv?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0npw?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0npx?>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0npy?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0npz?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nq0?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nq1?>Produit</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nq2?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nq3?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nq4?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nq5?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nq6?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nq7?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nq8?>Produits
+                pour lesquels l’alerte doit être envoyée. Sélectionner à
+                partir de la liste déroulante. Sélectionnez des caractères
+                jokers pour inclure tous les produits.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nq9?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqa?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqb?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqc?>Sous-produit</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqd?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqe?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nqf?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nqg?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqh?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqi?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqj?>Sous-produits
+                du produit sélectionné, pour lesquels l’alerte doit être
+                envoyée. Sélectionner à partir de la liste déroulante.
+                Sélectionnez un caractère joker pour inclure tous les
+                sous-produits. </para><note>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nqk?>
+
+                    <para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nql?>Cette liste
+                    déroulante ne s’affiche que pour les produits
+                    concernés)</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nqm?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqn?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqo?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqp?>Type</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqq?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqr?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nqs?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nqt?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqu?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqv?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqw?>Types
+                de transactions pour lesquelles l’alerte doit être envoyée.
+                Sélectionnez à partir de la liste déroulante:
+                <literal><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqx?>Nouveau</literal>,
+                <literal><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqy?>Amender</literal>,
+                <literal><?xxe-sn 5d3n5gcyj0t 796n4wbk0nqz?>Message</literal>,
+                <literal><?xxe-sn 5d3n5gcyj0t 796n4wbk0nr0?>Rapports</literal>.
+                Sélectionnee un caractère joker pour inclure tous les
+                types.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nr1?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nr2?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nr3?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nr4?>Statut
+                Produit</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nr5?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nr6?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nr7?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nr8?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nr9?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nra?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrb?>Statut
+                actuel du produit pour lequel l’alerte doit être envoyée.
+                Sélectionner à partir de la liste déroulante (par exemple,
+                Rejetée, En attente, Nouvelle, etc.) Sélectionnez un caractère
+                joker pour inclure tous les statuts.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nrc?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrd?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nre?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrf?>Entité</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrg?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrh?><inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nri?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nrj?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrk?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nrl?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nrm?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrn?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nro?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrp?>Entité
+                pour laquelle l’alerte doit être envoyée. Cliquez sur l’icône
+                Loupe pour sélectionner. Champ obligatoire si présent.
+                Sélectionnez un caractère joker pour inclure toutes les
+                entités.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nrq?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrr?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrs?>
+                <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrt?><guilabel><?xxe-sn 5d3n5gcyj0t 796n4wbk0nru?>Montant</guilabel></emphasis>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrv?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrw?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nrx?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nry?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nrz?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ns0?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0ns1?>Sélectionnez:
+                <literal><?xxe-sn 5d3n5gcyj0t 796n4wbk0ns2?>Moins
+                que</literal>, ou <literal><?xxe-sn 5d3n5gcyj0t 796n4wbk0ns3?>Plus
+                que</literal>, ainsi que la devise et le montant afin de
+                déterminer les conditions selon lesquelles une alerte doit
+                être envoyée. Sélectionnez l’astérisque si vous souhaitez
+                envoyer une alerte quel que soit le montant</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0ns4?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ns5?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0ns6?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ns7?>Destinataire</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ns8?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0ns9?><inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nsa?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nsb?>
+
+                      <imagedata fileref="../images/char_radio.gif"
+                                 role="CHAR_RADIO" width="3mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsc?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsd?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nse?>Sélectionnez
+                le destinataire de l’alerte. Options
+                disponibles:<programlisting format="linespecific"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsf?><guilabel
+                      moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsg?>Agent de Saisie</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsh?>Agent Contrôleur</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsi?>Agent Responsable</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsj?>Destinataire Personnalisé</guilabel> -(Lorsque la langue, la localisation et l’adresse électronique sont disponibles)
+<guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsk?>Personne à contacter</guilabel> - (Lorsque les champs Personne à contacter sélectionnée et Courriel sont disponibles)
+</programlisting></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nsl?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsm?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsn?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nso?>Langue/Localisation</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsp?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsq?><inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nsr?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nss?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nst?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsu?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsv?>Sélectionnez
+                les destinataires Langue/Localisation à partir de la liste
+                déroulante. Disponible uniquement si le Destinataire
+                personnalisé est sélectionné comme
+                Destinataire.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nsw?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsx?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsy?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nsz?>Adresse
+                électronique</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nt0?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nt1?><inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nt2?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nt3?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nt4?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nt5?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nt6?>Saisissez
+                l’adresse électronique des destinataires. Disponible
+                uniquement si le Destinataire personnalisé est sélectionné
+                comme Destinataire.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nt7?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nt8?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nt9?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nta?>Personne
+                à contacter </guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ntb?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0ntc?><inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0ntd?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nte?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ntf?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ntg?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nth?>Nom
+                de la Personne à contacter. Disponible uniquement si la
+                Personne à contacter est sélectionnée comme
+                Destinataire.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nti?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ntj?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0ntk?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ntl?>Adresse
+                électronique de Contact </guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ntm?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0ntn?><inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nto?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0ntp?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ntq?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ntr?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nts?>Adresse
+                électronique de la Personne à contacter. Disponible uniquement
+                si la Personne à contacter est sélectionnée comme
+                Destinataire.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0ntx?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nty?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0ntz?>
+                <guibutton moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nu0?>Ok</guibutton>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nu1?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nu2?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nu3?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nu4?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nu5?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nu6?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nu7?>Cliquez
+                pour ajouter la nouvelle alerte à la liste.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nu8?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nu9?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nua?>
+                <guibutton moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nub?>Annuler</guibutton>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nuc?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nud?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nue?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nuf?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nug?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nuh?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nui?>Cliquez
+                pour abandonner la création de l’alerte et fermer le
+                sous-formulaire.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nuj?>Dans la liste
+        d’alertes en cours contenue dans le formulaire ci-dessus, vous pouvez
+        modifier une alerte en cliquant sur le <guiicon
+        moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nuk?>Modifier</guiicon>
+        <inlinemediaobject>
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0nul?>
+
+            <imageobject>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0num?>
+
+              <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                         width="4mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nun?></imagedata>
+            </imageobject>
+          </inlinemediaobject> dans la colonne de droite, ou la supprimer en
+        cliquant sur l’icône <guibutton moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nuo?>Supprimer</guibutton>
+        <inlinemediaobject>
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0nup?>
+
+            <imageobject>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0nuq?>
+
+              <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                         width="4mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nur?></imagedata>
+            </imageobject>
+          </inlinemediaobject> .</para>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5d3n5gcyj0t 796n4wbk0nus?>
+
+        <title><?xxe-sn 5d3n5gcyj0t 796n4wbk0nut?>Formulaire Ajouter Alerte -
+        Boutons d’action</title>
+
+        <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nuu?>Les opérations
+        pouvant être effectuées à partir de ce formulaire sont listées
+        ci-dessous. Elles apparaissent au bas de la page. Pour chacune d’elle,
+        une fenêtre contextuelle apparaîtra pour confirmer le choix
+        effectué.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0nuv?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0nuw?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nux?></colspec>
+
+            <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nuy?></colspec>
+
+            <thead>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0nuz?>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nv0?>
+
+                <entry namest="c1" valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nv1?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nv2?>Opération</para></entry>
+
+                <entry nameend="c2" valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nv3?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nv4?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0nv5?>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nv6?>
+
+                <entry valign="middle"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nv7?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nv8?>
+                <guiicon moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nv9?>Sauvegarder</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nva?><para><?xxe-sn 5fo4zh5jvtv nz18ij6eklj5?>Sauvegarder
+                la définition de la nouvelle alerte. <note role="TEXT">
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nvb?>
+
+                    <para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvc?>N’oubliez pas de
+                    cliquer <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvd?>Sauvegarder</emphasis>
+                    une fois les modifications effectuées. Sortir de la page
+                    vous fera perdre les modifications, même si les <emphasis
+                    role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nve?>OK</emphasis>
+                    dans le ou les sous-formulaires où les modifications ont
+                    été effectuées a été cliqué et que celles-ci sont
+                    affichées dans la liste contenue dans le
+                    formulaire.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nvf?>
+
+                <entry valign="middle"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvg?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvh?>
+                <guiicon moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvi?>Annuler</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvj?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvk?>Quittez
+                la page actuelle et retournez au menu
+                Administration.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nvl?>
+
+                <entry valign="middle"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvm?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvn?>
+                <guiicon moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvo?>Aide</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvp?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvq?>Ouvrir
+                une fenêtre contextuelle affichant les pages d’aide en
+                ligne.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nvr?>
+
+      <title><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvs?>Maintenance Alertes -
+      Calendrier</title>
+
+      <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvt?>Définir les alertes
+      devant être envoyées à l’occasion de dates repères spécifiques, une fois
+      qu’elles sont passées, ou lorsqu’elles approchent. Lorsque cette option
+      est sélectionnée, les renseignements concernant votre société
+      s’affichent en haut de la page, accompagnés d’une liste d’Alertes du
+      calendrier en cours définies pour cette société.</para>
+
+      <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvu?>La liste des
+      Alertes en cours contient les colonnes suivantes: (Le caractère
+      générique «*» peut être utilisé pour définir toutes les options)
+      <informaltable role="TEXT">
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0nvv?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0nvw?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvx?></colspec>
+
+            <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nvy?></colspec>
+
+            <thead>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0nvz?>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nw0?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nw1?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nw2?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nw3?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nw4?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0nw5?>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nw6?>
+
+                <entry><?xxe-sn 5d3n5gcyj0t 796n4wbk0nw7?><para><?xxe-sn 5g3qcbh8z4z nz18ij6eklmh?><guilabel
+                moreinfo="none"><?xxe-sn 5g3qcbh8z4z nz18ij6eklmi?>
+                Entité</guilabel></para></entry>
+
+                <entry><?xxe-sn 5d3n5gcyj0t 796n4wbk0nw9?><para><?xxe-sn 5fo4zh5jvtv nz18ij6eklja?>Entité
+                au sein de votre société pour laquelle cette contrepartie
+                banque est disponible. (Ce champ est présent si votre société
+                possède des entités.)</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nwa?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwb?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwc?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwd?>Produit</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwe?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwf?>Produits
+                pour lesquels l’alerte doit être envoyée. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nwg?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwh?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwi?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwj?>Date</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwk?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwl?>Description
+                de la date d’alerte relative à la transaction. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nwm?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwn?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwo?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwp?>Adresse
+                électronique</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwq?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwr?>Adresse
+                électronique ou personne devant recevoir l’alerte.
+                </para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nws?>Vous pouvez
+      modifier une entrée en cliquant sur l’icône <guiicon
+      moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwt?>Modifier</guiicon>
+      <inlinemediaobject>
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0nwu?>
+
+          <imageobject>
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0nwv?>
+
+            <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                       width="4mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nww?></imagedata>
+          </imageobject>
+        </inlinemediaobject> dans la colonne de droite, ou la supprimer en
+      cliquant sur l’icône <guibutton moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nwx?>Supprimer</guibutton>
+      <inlinemediaobject>
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0nwy?>
+
+          <imageobject>
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0nwz?>
+
+            <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                       width="4mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nx0?></imagedata>
+          </imageobject>
+        </inlinemediaobject> .</para>
+
+      <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nx1?>Cliquez sur le
+      bouton <guibutton moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nx2?>Ajouter
+      Alerte </guibutton>en bas de la liste afin d’ajouter une nouvelle
+      alerte. Les écrans d’alerte et de nouvelle alerte sont les mêmes, sauf
+      que les champs de l’écran de modification d’alerte sont
+      préremplis.</para>
+
+      <section role="ITEM">
+        <?xxe-sn 5d3n5gcyj0t 796n4wbk0nx3?>
+
+        <title><?xxe-sn 5d3n5gcyj0t 796n4wbk0nx4?>Formulaire
+        Calendrier</title>
+
+        <para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nx5?>Lorsque cette option est
+        sélectionnée, les renseignements concernant votre société s’affichent
+        en haut de la page, accompagnés d’une liste d’Alertes du calendrier
+        affichée avec le formulaire suivant. Après avoir saisi les
+        informations, cliquez sur <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nx6?>Sauvegarder</emphasis>
+        au bas du formulaire.</para>
+
+        <para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nx7?>Lorsqu’une alerte en cours
+        est modifiée, ou qu’une nouvelle est ajoutée, le sous-formulaire
+        suivant apparaît à l’écran. Après avoir saisi les informations,
+        cliquez sur <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nx8?>Sauvegarder</emphasis>
+        au bas du formulaire.</para>
+
+        <note role="TEXT">
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0nx9?>
+
+          <para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxa?>Attention à ne pas oublier
+          de cliquer <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxb?>Sauvegarder</emphasis>
+          une fois les modifications effectuées. Si vous sortez simplement de
+          la page, vos modifications seront perdues, même si vous avez cliqué
+          sur <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxc?>OK</emphasis>
+          dans le ou les sous-formulaires où vous avez effectué les
+          modifications et que celles-ci sont affichées dans la liste contenue
+          dans le formulaire.</para>
+        </note>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0nxd?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0nxe?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxf?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxg?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxh?></colspec>
+
+            <thead>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0nxi?>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nxj?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxk?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxl?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxm?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxn?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxo?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxp?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0nxq?>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nxr?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxs?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxt?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxu?>Produit</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxv?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxw?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nxx?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nxy?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nxz?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ny0?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0ny1?>Produits
+                pour lesquels l’alerte doit être envoyée. Sélectionner à
+                partir de la liste déroulante. Sélectionnez des caractères
+                jokers pour inclure tous les produits.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0ny2?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ny3?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0ny4?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ny5?>Date</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0ny6?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0ny7?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0ny8?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0ny9?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nya?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyb?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyc?>Date
+                repère, relative à celle à laquelle l’alerte doit être
+                envoyée. Sélectionner à partir de la liste déroulante. Les
+                dates disponibles dépendent de celles <emphasis
+                role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyd?>Produit</emphasis>
+                sélectionnées.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nye?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyf?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyg?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyh?>Entité</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyi?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyj?><inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nyk?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nyl?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nym?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nyn?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nyo?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyp?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyq?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyr?>Entité
+                pour laquelle l’alerte doit être envoyée. Cliquez sur l’icône
+                Loupe pour sélectionner. Champ obligatoire si présent.
+                Sélectionnez un caractère joker pour inclure toutes les
+                entités.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nys?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyt?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyu?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyv?>Décalage
+                (nb. jours)</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyw?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nyx?><inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nyy?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nyz?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nz0?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nz1?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nz2?>Nombre
+                de jours avant ou après <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nz3?>Date</emphasis>,
+                à laquelle l’alerte doit être envoyée. Document vierge à
+                envoyer à la date même. Obligatoire si vous avez sélectionné
+                <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nz4?>Avant</emphasis>
+                ou <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nz5?>Après</emphasis>.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nz6?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nz7?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nz8?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nz9?>Avant/Après</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nza?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzb?><inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nzc?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nzd?>
+
+                      <imagedata fileref="../images/char_radio.gif"
+                                 role="CHAR_RADIO" width="3mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nze?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzf?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzg?>Deux
+                boutons d’options vous permettant d’afficher si la valeur en
+                <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzh?>Décalage</emphasis>
+                est en jours avant ou après la date dans <emphasis
+                role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzi?>Date</emphasis>.
+                Obligatoire si vous avez saisi une valeur dans <emphasis
+                role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzj?>Décalage</emphasis>.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0nzk?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzl?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzm?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzn?>Destinataire</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzo?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzp?><inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0nzq?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0nzr?>
+
+                      <imagedata fileref="../images/char_radio.gif"
+                                 role="CHAR_RADIO" width="3mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzs?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzt?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzu?>Sélectionnez
+                le destinataire de l’alerte. Options
+                disponibles:<programlisting format="linespecific"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzv?><guilabel
+                      moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzw?>Agent de Saisie</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzx?>Agent Contrôleur</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzy?>Agent Responsable</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0nzz?>Destinataire Personnalisé</guilabel> - (Lorsque la langue, la localisation et l’adresse électronique sont disponibles)
+</programlisting></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0o00?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o01?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o02?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o03?>Langue/Localisation</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o04?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o05?><inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0o06?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0o07?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o08?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o09?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0a?>Sélectionnez
+                les destinataires Langue/Localisation à partir de la liste
+                déroulante. Disponible uniquement si le Destinataire
+                personnalisé est sélectionné comme
+                Destinataire.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0o0b?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0c?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0d?>
+                <guilabel moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0e?>Adresse
+                électronique</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0f?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0g?><inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0o0h?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0o0i?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0j?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0k?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0l?>Saisissez
+                l’adresse électronique des destinataires. Disponible
+                uniquement si le Destinataire personnalisé est sélectionné
+                comme Destinataire.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0o0q?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0r?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0s?>
+                <guibutton moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0t?>Ok</guibutton>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0u?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0v?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0o0w?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0o0x?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0y?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o0z?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o10?>Cliquez
+                pour ajouter la nouvelle alerte à la liste.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0o11?>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o12?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o13?>
+                <guibutton moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o14?>Annuler</guibutton>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o15?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o16?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0o17?>
+
+                    <imageobject>
+                      <?xxe-sn 5d3n5gcyj0t 796n4wbk0o18?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o19?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1a?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1b?>Cliquez
+                pour abandonner la création de l’alerte et fermer le
+                sous-formulaire.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1c?>Dans la liste
+        d’alertes en cours contenue dans le formulaire ci-dessus, vous pouvez
+        modifier une alerte en cliquant sur le <guiicon
+        moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1d?>Modifier</guiicon>
+        <inlinemediaobject>
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0o1e?>
+
+            <imageobject>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0o1f?>
+
+              <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                         width="4mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1g?></imagedata>
+            </imageobject>
+          </inlinemediaobject> dans la colonne de droite, ou la supprimer en
+        cliquant sur l’icône <guibutton moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1h?>Supprimer</guibutton>
+        <inlinemediaobject>
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0o1i?>
+
+            <imageobject>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0o1j?>
+
+              <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                         width="4mm"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1k?></imagedata>
+            </imageobject>
+          </inlinemediaobject> .</para>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5d3n5gcyj0t 796n4wbk0o1l?>
+
+        <title><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1m?>Formulaire Calendrier -
+        Boutons d’action</title>
+
+        <para role="TEXT"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1n?>Les opérations
+        pouvant être effectuées à partir de ce formulaire sont listées
+        ci-dessous. Elles apparaissent au bas de la page. Pour chacune d’elle,
+        une fenêtre contextuelle apparaîtra pour confirmer le choix
+        effectué.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5d3n5gcyj0t 796n4wbk0o1o?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5d3n5gcyj0t 796n4wbk0o1p?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1q?></colspec>
+
+            <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1r?></colspec>
+
+            <thead>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0o1s?>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0o1t?>
+
+                <entry namest="c1" valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1u?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1v?>Opération</para></entry>
+
+                <entry nameend="c2" valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1w?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o1x?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d3n5gcyj0t 796n4wbk0o1y?>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0o1z?>
+
+                <entry valign="middle"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o20?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o21?>
+                <guiicon moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o22?>Sauvegarder</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o23?><para><?xxe-sn 5fo4zh5jvtv nz18ij6ekljb?>Sauvegarder
+                la définition de la nouvelle alerte. <note role="TEXT">
+                    <?xxe-sn 5d3n5gcyj0t 796n4wbk0o24?>
+
+                    <para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o25?>N’oubliez pas de
+                    cliquer <emphasis role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o26?>Sauvegarder</emphasis>
+                    une fois les modifications effectuées. Sortir de la page
+                    vous fera perdre les modifications, même si les <emphasis
+                    role="bold"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o27?>OK</emphasis>
+                    dans le ou les sous-formulaires où les modifications ont
+                    été effectuées a été cliqué et que celles-ci sont
+                    affichées dans la liste contenue dans le
+                    formulaire.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0o28?>
+
+                <entry valign="middle"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o29?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o2a?>
+                <guiicon moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o2b?>Annuler</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o2c?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o2d?>Quittez
+                la page actuelle et retournez au menu
+                Administration.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3n5gcyj0t 796n4wbk0o2e?>
+
+                <entry valign="middle"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o2f?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o2g?>
+                <guiicon moreinfo="none"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o2h?>Aide</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3n5gcyj0t 796n4wbk0o2i?><para><?xxe-sn 5d3n5gcyj0t 796n4wbk0o2j?>Ouvrir
+                une fenêtre contextuelle affichant les pages d’aide en
+                ligne.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+  </section>
+</chapter>
+<?xxe-revisions
+#3 2024-09-18T08:27:06Z msiripur
+#2 2024-09-10T13:41:44Z anpande2
+1sPEAAABg494AEGDjxQAAiAYbndzsQMjOaMTFRMOYyFjgcQKkzkBAUMEcxWTDkMgM4GYBAD+H4GP
+brFrrm6BYkxcgakW626Bqi2bEQ==
+
+#1 2024-07-26T11:49:06Z anpande2
+1sPEAAABg44bAHSDkBgABz4owqAtwqBvMHOVDwEFE5ErIwVDDBM5Y4GsNJMFQ5cqkwUTDJM5Y/cO
+QwQzMgECUwRDCSM0UwSDCSM0QwRTlUeTBXNMQ5V+AJUSkTCKOYQWhzqqgaw3qqJxFpdyijZjOt4t
+Qak2N0E4gdVQqryWFg==
+?>

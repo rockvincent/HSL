@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title>Utilisation des rapports</title>
+
+  <info/>
+
+  <para>Le présent chapitre porte sur les procédures d’affichage des rapports
+  et de mise en œuvre d’actions appropriées pour tous les modules à l’aide du
+  portail Opics. Il indique également comment effectuer des demandes, afficher
+  les transactions en attente et exécuter des rapports dans tous les
+  modules.</para>
+
+  <section>
+    <title>À propos des rapports</title>
+
+    <para>Le portail Opics vous permet de consulter tous les accusés de
+    réception et notifications envoyées par la banque, ou les listes
+    consolidées des transactions en attente ou des enregistrements
+    existants.</para>
+
+    <para>Dans le portail <emphasis>Page d’accueil</emphasis>, cliquez sur
+    <emphasis>Rapports</emphasis><emphasis/>et sélectionner dans le groupe de
+    fonctions suivant. Certaines de ces fonctions sont semblables aux
+    fonctions En attente, Demande et Maintenance, telles que décrites dans le
+    chapitre <emphasis>Fonctions du portail</emphasis>, mais elles indiquent
+    les transactions de tous les produits.</para>
+
+    <itemizedlist>
+      <listitem>
+        <para><emphasis role="bold">Examen des rapports</emphasis>: Pour
+        examiner tous les messages relatifs aux transactions envoyés par la
+        banque, que ce soient les accusés de réception pour les transactions
+        initiées par le client, les nouveaux événements rapportés par les
+        services administratifs de la banque sur un enregistrement existant,
+        ou les nouvelles notifications. Les détails de chaque événement de
+        transaction peuvent également être extraits de la liste.</para>
+      </listitem>
+
+      <listitem>
+        <para><emphasis role="bold">Transactions en attente</emphasis>: Comme
+        décrit au chapitre
+        <emphasis>Portail</emphasis><emphasis>Fonctions</emphasis>, mais
+        montrent les transactions pour tous les produits.</para>
+      </listitem>
+
+      <listitem>
+        <para><emphasis role="bold">Demande du client à valider</emphasis> :
+        Pour exécuter cette fonction, les utilisateurs doivent disposer des
+        autorisations requises.</para>
+      </listitem>
+
+      <listitem>
+        <para><emphasis role="bold">Demande</emphasis>: Comme décrit au
+        chapitre <emphasis>Portail</emphasis><emphasis>Fonctions</emphasis>,
+        mais montrent les transactions pour tous les produits.</para>
+      </listitem>
+
+      <listitem>
+        <para><emphasis role="bold">Exécution de rapport</emphasis>: Permet
+        d’exécuter un rapport conçu par un administrateur autorisé.</para>
+      </listitem>
+    </itemizedlist>
+
+    <para>Les sections suivantes indiquent en détail la procédure à suivre
+    pour utiliser ces fonctions et les rapports.</para>
+  </section>
+
+  <section>
+    <title>Examen des rapports</title>
+
+    <para>Vous pourrez afficher une liste de tous les messages relatifs aux
+    transactions envoyés par la banque, pour tous les produits dans le portail
+    Opics. Dans le portail <emphasis>Page d’accueil</emphasis>, cliquez sur
+    <emphasis>Rapports </emphasis>et sélectionner <emphasis>Examen des
+    rapports</emphasis>.</para>
+
+    <para>Indiquer les renseignements suivants, puis cliquer sur
+    <emphasis>Recherche</emphasis> pour afficher les détails de
+    transaction:</para>
+
+    <itemizedlist>
+      <listitem>
+        <para>Indiquer le <emphasis>Identifiant Système</emphasis> et
+        <emphasis>Réf. banque</emphasis> numéro.</para>
+      </listitem>
+
+      <listitem>
+        <para>Indiquer la période considérée pour le rapport depuis
+        <emphasis>Du</emphasis> et <emphasis>Au</emphasis> .</para>
+      </listitem>
+
+      <listitem>
+        <para>Sélectionnez <emphasis>Produit</emphasis> pour laquelle le
+        rapport est extrait et préciser le <emphasis>Format de
+        sortie</emphasis> pour le rapport.</para>
+      </listitem>
+
+      <listitem>
+        <para>Cliquer <emphasis>Recherche</emphasis> pour afficher des
+        rapports.</para>
+      </listitem>
+    </itemizedlist>
+
+    <section>
+      <title>Résultat</title>
+
+      <para>Le résultat affiche les informations suivantes sur le
+      rapport :</para>
+
+      <informaltable frame="all">
+        <tgroup cols="2">
+          <colspec colname="column-1" colwidth="2668*"/>
+
+          <colspec colname="column-2" colwidth="6080*"/>
+
+          <thead>
+            <row>
+              <entry>Champ</entry>
+
+              <entry>Description</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry colsep="1" rowsep="1">
+                <para>
+                  <guilabel>Identifiant Système</guilabel>
+                </para>
+              </entry>
+
+              <entry colsep="1" rowsep="1">
+                <para>Indique un numéro de référence unique établi pour la
+                transaction.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1">
+                <para>
+                  <guilabel>Réf. banque</guilabel>
+                </para>
+              </entry>
+
+              <entry colsep="1" rowsep="1">
+                <para>Identifie le numéro de référence bancaire interne
+                attribué à la transaction par les services administratifs de
+                la banque.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1">
+                <para>
+                  <guilabel>Type</guilabel>
+                </para>
+              </entry>
+
+              <entry colsep="1" rowsep="1">
+                <para>Indique le type de transaction.</para>
+
+                <para>Les types de transaction valables sont :</para>
+
+                <itemizedlist>
+                  <listitem>
+                    <para><guibutton>Nouveau</guibutton> (pour une initiation
+                    d’une nouvelle transaction)</para>
+                  </listitem>
+
+                  <listitem>
+                    <para><guibutton>Amender</guibutton> (pour un amendement
+                    d’une transaction existante)</para>
+                  </listitem>
+
+                  <listitem>
+                    <para><guibutton>Message</guibutton> (pour l’un quelconque
+                    des messages à format libre / de mise à jour disponibles
+                    avec tous les produits)</para>
+                  </listitem>
+
+                  <listitem>
+                    <para><guibutton>Rapports</guibutton> (si l’événement de
+                    transaction n’est pas initié par le client et correspond,
+                    par conséquent, à un message de mise à jour initié et
+                    envoyé par la banque au sujet d’un enregistrement de
+                    transaction donné)</para>
+                  </listitem>
+                </itemizedlist>
+              </entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1">
+                <para>
+                  <guilabel>Contrepartie</guilabel>
+                </para>
+              </entry>
+
+              <entry colsep="1" rowsep="1">
+                <para>Identifie le nom du bénéficiaire dans la
+                transaction.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1">
+                <para>
+                  <guilabel>Devise</guilabel>
+                </para>
+              </entry>
+
+              <entry colsep="1" rowsep="1">
+                <para>Indique un code de devise à trois chiffres pour
+                l’enregistrement de la transaction.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1">
+                <para>
+                  <guilabel>Montant</guilabel>
+                </para>
+              </entry>
+
+              <entry colsep="1" rowsep="1">
+                <para>Indique le montant de la transaction, soit le montant
+                engagé dans l’événement en cours.</para>
+
+                <para>Cette colonne comporte donc :</para>
+
+                <itemizedlist>
+                  <listitem>
+                    <para>Le montant total de la transaction à sa création
+                    (autrement dit, pour un type de transaction
+                    Nouvelle)</para>
+                  </listitem>
+
+                  <listitem>
+                    <para>Uniquement l’augmentation ou la réduction du montant
+                    pour une transaction modifiée</para>
+                  </listitem>
+
+                  <listitem>
+                    <para>Une valeur non renseignée dans tous les autres cas,
+                    puisqu’aucun montant n’est associé à d’autres types
+                    d’événements</para>
+                  </listitem>
+                </itemizedlist>
+              </entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1">
+                <para>
+                  <guilabel>Communiquer</guilabel>
+                </para>
+              </entry>
+
+              <entry colsep="1" rowsep="1">
+                <para>Désigne la date à laquelle le client a initialement émis
+                l’événement de la transaction à la banque.</para>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para>Cliquer sur l’icône d’action d’un événement de transaction pour
+      afficher plus d’informations sur la transaction. Ce qui ouvre une
+      fenêtre contextuelle présentant les informations suivantes :</para>
+
+      <itemizedlist>
+        <listitem>
+          <para>Le haut de page présente les informations récapitulatives
+          propres à l’événement et est commun aux différents produits. Il est
+          composé d’une première section récapitulant les détails de
+          l’événement (par exemple, dates, références et montant).</para>
+        </listitem>
+
+        <listitem>
+          <para>Une deuxième section facultative affiche des détails
+          supplémentaires, tels que la date de la demande et le nom de la
+          banque émettrice, fournis par l’utilisateur à l’origine de la saisie
+          lors de la préparation de l’événement de la transaction. C’est ici
+          que le texte à format libre ou un fichier joint facultatif sont
+          indiqués si l’événement de la transaction était un message à format
+          libre / de mise à jour.</para>
+        </listitem>
+
+        <listitem>
+          <para>Enfin, une troisième section affiche les détails du message de
+          rapport réel créé par la banque et le statut du produit mis à jour
+          pour la transaction après cet événement, ainsi que tout commentaire
+          y afférent ou toute pièce jointe de la banque. Elle affiche des
+          informations relatives au contrat, telles que le type de contrat,
+          les modalités d’expiration, la devise, le montant, etc.</para>
+        </listitem>
+      </itemizedlist>
+
+      <para>La fonction <emphasis>Statut du rapport</emphasis> indique, dans
+      la fenêtre contextuelle, si la banque a accusé réception de l’événement
+      avec succès et la mise à jour de son statut qui en résulte.</para>
+
+      <para>Les valeurs possibles du statut du produit ont déjà fait l’objet
+      d’une explication dans les chapitres portant sur les fonctions de
+      demande pour les différents produits. Pour rappel, il s’agit de ce qui
+      suit :</para>
+
+      <itemizedlist>
+        <listitem>
+          <para>Rejeté indique que la banque n’a pas approuvé l’événement
+          correspondant</para>
+        </listitem>
+
+        <listitem>
+          <para>Nouveau indique le statut de tout produit après son initiation
+          réussie</para>
+        </listitem>
+
+        <listitem>
+          <para>Amendé s’applique uniquement à une transaction dont
+          l’amendement est réussi</para>
+        </listitem>
+
+        <listitem>
+          <para>Mis à jour est le statut générique donné habituellement par la
+          banque à la suite d’une transaction par message à format
+          libre</para>
+        </listitem>
+
+        <listitem>
+          <para>Effacé est défini par la banque pour aviser de la résiliation
+          technique d’un enregistrement donné</para>
+        </listitem>
+
+        <listitem>
+          <para>La banque peut librement recourir à d’autres statuts auxquels
+          elle donne, en définitive, sa propre interprétation (Accepté, Réglé,
+          Annulé et Étendu)</para>
+        </listitem>
+      </itemizedlist>
+
+      <para>Le reste de la page au-delà du séparateur horizontal présente les
+      informations détaillées les plus récemment mises à jour concernant
+      l’enregistrement de la transaction tel que validé par la banque dans ses
+      rapports. Cette partie est spécifique à chaque produit.</para>
+
+      <para>Vous pourrez également imprimer le contenu complet de la fenêtre
+      contextuelle ou l’exporter vers un fichier PDF pour référence.</para>
+
+      <note>
+        <para>: Reportez-vous aux chapitres correspondants sur les modules de
+        chaque produit pour de plus amples informations sur les noms utilisés
+        pour décrire chaque champ.</para>
+      </note>
+    </section>
+  </section>
+
+  <section>
+    <title>Transactions en attente</title>
+
+    <para>Pour les transactions en attente, le portail indique également que
+    leur statut est incomplet, et vous pourrez sélectionner une transaction et
+    la soumettre à la banque pour son achèvement.</para>
+
+    <para>Dans le module <emphasis>Rapports</emphasis> , cliquer
+    <emphasis>Transactions en attente </emphasis>pour consulter le statut des
+    transactions ou pour soumettre une transaction incomplète.</para>
+
+    <para>Pour de plus amples informations sur les transactions en attente, se
+    reporter au chapitre <emphasis>Fonctions du portail</emphasis> de ce
+    document.</para>
+  </section>
+
+  <section>
+    <title>Demandes du client à valider</title>
+
+    <para>Vous pourrez valider des demandes de clients relatives aux
+    transactions si les privilèges d’administration appropriés sont configurés
+    pour votre compte.</para>
+
+    <para>Dans le module <emphasis>Rapports</emphasis> , cliquer
+    <emphasis>Demandes du client à valider </emphasis>pour afficher la liste
+    des enregistrements de transaction de la demande du client.</para>
+
+    <note>
+      <para>: Contacter l’administrateur système de votre organisation au
+      sujet de ces autorisations.</para>
+    </note>
+  </section>
+
+  <section>
+    <title>Faire une demande</title>
+
+    <para>Le portail Opics vous aide à soumettre des demandes pour tous les
+    types de transactions.</para>
+
+    <para>Dans le module <emphasis>Rapports</emphasis> , cliquer
+    <emphasis>Demande</emphasis><emphasis>, </emphasis>spécifier les champs
+    requis, puis cliquer <emphasis>Recherche</emphasis> pour afficher les
+    détails d’une transaction pour un module du portail en particulier.</para>
+
+    <para>Pour obtenir des informations générales sur les recherches, se
+    reporter au chapitre <emphasis>Fonctions du portail</emphasis> ou pour des
+    informations sur la manière d’effectuer des recherches sur chaque module,
+    se reporter à la section correspondante du présent document.</para>
+  </section>
+
+  <section>
+    <title>Exécution de rapports</title>
+
+    <para>Vous pourrez exécuter des rapports dans le portail Opics. Dans le
+    module <emphasis>Rapports</emphasis> , cliquer <emphasis>Exécution du
+    rapport, </emphasis>indiquer le <emphasis>Nom Rapport</emphasis>, puis
+    cliquer <emphasis>Recherche</emphasis> pour afficher le rapport.</para>
+
+    <para>Vous pouvez cliquer sur le nom du rapport pour afficher le rapport
+    sélectionné. Le rapport peut comporter une zone de critères, ce qui vous
+    permettra de configurer les critères de recherche. Vous pouvez également
+    sélectionner le format de sortie : écran, export CSV, export de feuille de
+    calcul (Excel) ou export PDF.</para>
+
+    <para>Cliquer <emphasis>Recherche</emphasis> pour exécuter le
+    rapport.</para>
+
+    <note>
+      <para>: Pour exécuter des rapports, votre compte doit disposer des
+      autorisations et permissions requises.</para>
+    </note>
+  </section>
+</chapter>

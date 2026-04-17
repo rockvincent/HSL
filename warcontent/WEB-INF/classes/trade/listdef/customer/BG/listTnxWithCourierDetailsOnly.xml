@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" huge="n" forceDisplaySearch='y' default_order="tnx_id" page="100">
+    <column name="tnx_id" hidden="y"/>
+    <column name="courier_partner" hidden="y"/>
+    <column name="courier_partner_waybill_no" hidden="y"/>
+    <column name="ref_id" hidden="y"/>
+    <column name="tnx_type_code" hidden="y"/>
+<!--     <column name="imp_bill_ref_id" hidden="y"/> -->
+    <column name="bo_tnx_id" hidden="y"/>
+	<parameter name="ref_id" size="20" loca_key="CHANNEL_REFERENCE" input="y" default="" />
+    <candidate name="issued_undertaking">
+        <filter>
+            <criteria>
+                <column name="ref_id"/>
+                <operator type="equal"/>
+                <value type="parameter">
+                    ref_id
+                </value>
+            </criteria>
+            <criteria>
+                <column name="courier_partner"/>
+                <operator type="isNotNull"/>
+            </criteria>
+            <criteria>
+                <column name="courier_partner_waybill_no"/>
+                <operator type="isNotNull"/>
+            </criteria>
+        </filter>
+    </candidate>
+</listdef>

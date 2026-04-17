@@ -1,0 +1,138 @@
+{
+	"productcode": "N001_BK",
+	"colFilterIconDisabled" : false,
+	"buttons": [
+	    {
+			"buttonName": "templateButton",
+			"permission": "bk_save",
+			"buttonClass": "secondaryButton",
+			"routerLink": "productListing?productCode=BK&option=TEMPLATE&category=CASH"
+		},
+		{
+			"buttonName": "bkUploadFileButton",
+			"permission": "bk_access",
+			"buttonClass": "secondaryButton bkUploadFileButton",
+			"routerLink": "productScreen?productCode=SE&subProductCode=BKUPL&tnxTypeCode=01&mode=INITIATE&category=CASH"
+		},
+		{
+			"buttonName": "initiateCashBKButton",
+			"permission": "bk_save",
+			"buttonClass": "primaryButton",
+			"routerLink": "productScreen?productCode=BK&tnxTypeCode=01&mode=INITIATE&category=CASH"
+		}
+	],
+	"tabs": [
+		{
+			"tabName": "bkDraft",
+			"listdefName": "/cash/listdef/customer/BK/draftBKManualList",
+			"permission": "bk_save",
+			"index": 0,
+			"selected": "true",
+			"severalSubmit": "bk_save",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "secondaryButton deleteButton",
+			        "permission":"bk_unsigned_maintain",
+			        "localizationKey": "delete"
+		      	}
+			]
+		},
+		{
+			"tabName": "bkPendingApproval",
+			"listdefName": "/cash/listdef/customer/BK/pendingApprovalBKManualList",
+			"permission": "bk_access",
+			"index": 1,
+			"selected": "true",
+			"severalSubmit": "cash_ft_approve",
+			"commentsRequired": "true",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "secondaryButton deleteButton",
+			        "permission":"bk_unsigned_maintain",
+			        "localizationKey": "delete"
+		      	},
+				{
+			        "name": "return",
+			        "type": "submit",
+			        "styleClass": "secondaryButton rejectButton",
+			        "permission":"cash_ft_approve",
+			        "localizationKey": "return"
+		      	},
+		      	{
+			        "name": "approve",
+			        "type": "submit",
+			        "styleClass": "primaryButton approveButton",
+			        "permission":"cash_ft_approve",
+			        "localizationKey": "approve"
+		      	}
+			]
+			
+		},
+		{
+			"tabName": "bkPendingAtBank",
+			"listdefName": "/cash/listdef/customer/BK/sentToBankBKManualList",
+			"permission": "bk_access",
+			"index": 2,
+			"selected": ""
+		},
+		{
+			"tabName": "bkApproved",
+			"listdefName": "/cash/listdef/customer/BK/approvedBKManualList",
+			"permission": "bk_access",
+			"index": 3,
+			"selected": ""
+		},
+		{
+			"tabName": "bkFutureDated",
+			"listdefName": "/cash/listdef/customer/BK/futureDatedBKManualList",
+			"permission": "bk_postdated_transaction_cancel",
+			"index": 4,
+			"selected": "",
+			"severalSubmit": "bk_postdated_transaction_cancel",
+			"commentsRequired": "false",
+			"buttonList": [
+				{
+			        "name": "cancelTransaction",
+			        "type": "submit",
+			        "styleClass": "primaryButton approveButton",
+			        "permission":"bk_postdated_transaction_cancel",
+			        "localizationKey": "multiCancelTransactions"
+		      	}
+			]
+		},
+		{
+			"tabName": "bkRejected",
+			"listdefName": "/cash/listdef/customer/BK/rejectedBKManualList",
+			"permission": "bk_access",
+			"index": 5,
+			"selected": "",
+			"severalSubmit": "bk_access",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "secondaryButton deleteButton",
+			        "permission":"bk_rejected_maintain",
+			        "localizationKey": "delete"
+		      	}
+			]
+		},
+		{
+			"tabName": "bkFileUpload",
+			"listdefName" : "/cash/listdef/customer/BK/fileUploadBKManualListFlexi",
+			"configBasedListDefName": {
+				"BulkUploadCSVFlexiMode" : "/cash/listdef/customer/BK/fileUploadBKManualListFlexi",
+				"BulkUploadCSVStandardMode" : "/cash/listdef/customer/BK/fileUploadBKManualListStandard",
+				"BulkUploadCSVCustomMode" : "/cash/listdef/customer/BK/fileUploadBKManualListFlexi"			
+			},
+			"permission": "bk_access",
+			"index": 6,
+			"selected": ""	
+		
+		}
+	]
+}

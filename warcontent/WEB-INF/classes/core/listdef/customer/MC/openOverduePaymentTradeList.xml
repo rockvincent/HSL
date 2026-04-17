@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" default_order="maturity_date" default_order_type="a" page="100" >
+	
+	<!-- columns -->
+	<column name="product_code" align="left" width="13%" loca_key="PRODUCT_CODE"  columnFilterType="input-multiselect" showCode="y" secondaryFilter="y"  isCodeField="y" codeId="N001" />
+	<column name="ref_id" align="left"  width="13%" loca_key="REFERENCEID"  columnFilterType="input-multiselect"/>
+	<column name="cust_ref_id" align="left" width="14%" loca_key="customerRef" columnFilterType="input-multiselect" />
+	<column name="bo_ref_id" align="left" width="14%" loca_key="BO_REF"  columnFilterType="input-multiselect"/>
+	<column name="imp_bill_ref_id" align="left" width="14%" loca_key="imp_bill_ref_id"  columnFilterType="input-multiselect" displayProperty="BILL_REFERENCE_ENABLED"/>
+	<column name="bo_tnx_id" align="left" width="14%" loca_key="bo_tnx_id"  columnFilterType="input-multiselect" hideProperty="BILL_REFERENCE_ENABLED"/>
+	<column name="tnx_type_code" align="left" width="13%" hidden="y" loca_key="TRANSACTION_TYPE_CODE" showCode="y" isCodeField="y" codeId="N002"/>
+	<column name="entity" width="13%" align="left" loca_key="ENTITY"  columnFilterType="input-multiselect"/>
+	<column name="counterparty_name" width="14%" align="left" loca_key="COUNTERPARTY"  columnFilterType="input-multiselect"/>
+	<column name="cur_code" width="8%" align="left" hidden="y" />
+	<column name="tnx_cur_code" align="left" width="8%" loca_key="CURCODE"  columnFilterType="input-multiselect" >
+		<script>
+			value = row.getColumnValue("tnx_cur_code");
+			if("".equals(""+value+""))
+			{
+				value = row.getColumnValue("cur_code");
+			}
+			value;
+		</script>
+	</column>
+	<column name="amt" width="8%" align="right" loca_key="AMOUNT" showAsDefault="n"/>
+	<column name="tnx_amt" width="8%" align="right" loca_key="eventAmount"  columnFilterType="input-multiselect">
+		<script>
+			value = row.getColumnValue("tnx_amt");
+			if("".equals(""+value+""))
+			{
+				value = row.getColumnValue("amt");
+			}
+			value;
+		</script>
+	</column>
+	<column name="liab_amt" align="right" width="14%" loca_key="outstandingAmount" hidden="y"/>
+	<column name="maturity_date" width="14%" align="left" loca_key="MATURITYDATE"  columnFilterType="input-multiselect"/>
+	<column name="bo_release_dttm" align="left"  width="10%"  loca_key="boReleaseDateValue" />
+	<column name="prod_stat_code" align="left" width="15%" loca_key="status" showCode="y" isCodeField="y" codeId="N005"  columnFilterType="input-multiselect">
+		<script>
+			value = value = row.getColumnValue("prod_stat_code");
+		</script>
+	</column>
+		<column name="action" align="right" width="14%" loca_key="ACTIONS">
+		<url action="y">
+			<parameter name="PRODUCT_STAT_CODE" column="prod_stat_code"/>
+			<parameter name="PRODUCT_CODE" column="product_code"/>
+			<parameter name="TRANSACTION_TYPE_CODE" column="tnx_type_code"/>
+			<parameter name="TRANSACTION_STAT_CODE" column="tnx_stat_code"/>
+			<parameter name="SUB_PRODUCT_CODE" column="sub_product_code"/>
+			<parameter name="ACTION_FILTER_VCRD" value="VCRD"/>
+		</url>
+	</column> 
+	
+	<column name="inp_dttm" align="center"  loca_key="INP_DTTM" hidden="y"/>
+	<column name="tnx_id" hidden="y">
+		<!-- JavaScript Pass back -->
+		<js-pass-back keyName="column">
+			<array-element index="0" name="mode" binding_code="MODE_UNSIGNED"/>
+			<array-element index="1" column="tnx_type_code"/>
+			<array-element index="2" column="sub_tnx_type_code"/>
+			<array-element index="3" column="ref_id"/>
+			<array-element index="4" column="tnx_id"/>
+			<array-element index="5" column="product_code"/>
+		</js-pass-back>
+	</column>
+	<column name="child_product_code" hidden="y"/>
+	<column name="sub_tnx_type_code" hidden="y"/>
+	<column name="tnx_stat_code" hidden="y"/>
+	<column name="fscm_program_code" hidden="y"/>
+	<column name="seller_name" hidden="y"/>
+	<column name="buyer_name" hidden="y"/>
+	<column name="amd_no" hidden="y"/>
+	<column name="sub_tnx_type_code_val" hidden="y">
+		<script>
+			value = row.getColumnValue("sub_tnx_type_code");
+			value;
+		</script>
+	</column>
+	<column name="tnx_type_code_val" hidden="y">
+		<script>
+			value = row.getColumnValue("tnx_type_code");
+			value;
+		</script>
+	</column>
+	<column name="sub_product_code" hidden="y">
+		<script>
+			value = row.getColumnValue("sub_product_code");
+			value;
+		</script>
+	</column>
+	<column name="company_name" hidden="y"/>
+	<batch type="submit">
+		<parameter name="SCREEN" value="CURRENT"/>
+		<parameter name="OPERATION_CODE" binding_code="OPERATION_MULTIPLE_SUBMIT"/>
+		<parameter name="OPTION_CODE" binding_code="OPTION_REBUILD_LIST_PENDING"/>
+		<parameter name="PRODUCT_CODE" column="product_code"/>
+		<parameter name="REFERENCE_ID" column="ref_id"/>
+		<parameter name="TRANSACTION_ID" column="tnx_id"/>
+	</batch>
+
+
+	<!-- parameters -->
+	<parameter
+		name="tnx_val_date"
+		type="AvailableTimeFrames"
+		loca_key="TIME_FRAMES"
+		input="y"
+		default="blank"/>
+	<parameter
+		name="ref_id"
+		size="20"
+		max_length="20"
+		loca_key="REFERENCEID"
+		default=""
+		input="y"/>
+	<parameter
+		name="cust_ref_id"
+		size="20"
+		max_length="35"
+		loca_key="customerRef"
+		input="y"
+		default=""/>
+	<parameter
+		name="bo_ref_id"
+		size="64"
+		loca_key="BO_REF"
+		input="y"
+		default=""
+		/>
+	<parameter
+		name="tnx_type_code"
+		size="12"
+		max_length="20"
+		loca_key="TRANSACTION_TYPE_CODE"
+		input="y"
+		default=""
+		multiple="y"
+		type="tnx_type_code">
+	</parameter>
+	<parameter
+		name="entity"
+		size="35"
+		max_length="35"
+		loca_key="entity_applicant_name"
+		input="y"
+		default=""
+		multiple="y"
+		type="Entity"/>
+	<parameter
+		name="counterparty_name"
+		loca_key="COUNTERPARTY"
+		size="35"
+		max_length="35"
+		input="y"
+		config_maxLength=""
+		default=""
+		multiple="y"
+		type="counterparty_name"/>
+	<parameter
+		name="parameter1"
+		type="AvailableProducts"
+		size=""
+		max_length=""
+		multiple="y"
+		loca_key="parameter1"
+		input="y"
+		/>
+	<parameter
+		name="cur_code"
+		loca_key="CURCODE"
+		size="3"
+		max_length="3"
+		multiple="y"
+		input="y"
+		type="Currency"/>
+	<parameter
+		name="prod_stat_code"
+		size="12"
+		max_length="20"
+		loca_key="PRODUCT_STAT_CODE"
+		input="y"
+		default=""
+		multiple="y"
+		isCodeField="y" 
+		codeId="N005">
+	</parameter>
+	<parameter
+		name="maturity_date"
+		type="range"
+		input="y"
+		range_from_label="MATURITY_DATE_FROM"
+		range_to_label="MATURITY_DATE_TO"
+		loca_key="MATURITYDATE"
+		default="blank"/>
+
+	<!-- candidates -->	
+	<candidate name="parameter1">
+	<filter>
+		<criteria>
+			<column name="ref_id"/>
+			<operator type="like"/>
+			<value type="parameter">
+				ref_id
+			</value>
+		</criteria>
+		<criteria>
+				<column name="prod_stat_code"/>
+				<operator type="in"/>
+				<value type="parameter">
+					prod_stat_code
+				</value>
+			</criteria>
+		<criteria>
+			<column name="entity"/>
+			<operator type="in"/>
+			<value type="parameter">
+				entity
+			</value>
+		</criteria>
+		<criteria>
+			<column name="cust_ref_id"/>
+			<operator type="like"/>
+			<value type="parameter">
+			cust_ref_id
+			</value>
+		</criteria>
+		<criteria>
+			<column name="bo_ref_id"/>
+			<operator type="like"/>
+			<value type="parameter">
+				bo_ref_id
+			</value>
+		</criteria>
+		<criteria>
+			<column name="counterparty_name"/>
+			<operator type="like"/>
+			<value type="parameter">
+				counterparty_name
+			</value>
+		</criteria>
+		<criteria>
+			<column name="cur_code"/>
+			<operator type="in"/>
+			<value type="parameter">
+				cur_code
+			</value>
+		</criteria>
+		<criteria>
+			<column name="maturity_date" />
+			<operator type="supOrEqual" />
+			<value type="parameter">
+				maturity_date@from
+			</value>
+		</criteria>
+		<criteria>
+			<column name="maturity_date" />
+			<operator type="infOrEqual" />
+			<value type="parameter">
+				maturity_date@to
+			</value>
+		</criteria>
+	</filter>
+	<filter>
+		<criteria>
+				<column name="ref_id"/>
+				<operator type="like"/>
+				<value type="parameter">
+					ref_id
+				</value>
+		</criteria>
+		<criteria>
+				<column name="prod_stat_code"/>
+				<operator type="in"/>
+				<value type="parameter">
+					prod_stat_code
+				</value>
+			</criteria>
+		<criteria>
+			<column name="entity"/>
+			<operator type="in"/>
+			<value type="parameter">
+				entity
+			</value>
+		</criteria>
+		<criteria>
+			<column name="cust_ref_id"/>
+			<operator type="like"/>
+			<value type="parameter">
+			cust_ref_id
+			</value>
+		</criteria>
+		<criteria>
+			<column name="bo_ref_id"/>
+			<operator type="like"/>
+			<value type="parameter">
+				bo_ref_id
+			</value>
+		</criteria>
+		<criteria>
+			<column name="counterparty_name"/>
+			<operator type="like"/>
+			<value type="parameter">
+				counterparty_name
+			</value>
+		</criteria>
+		<criteria>
+			<column name="cur_code"/>
+			<operator type="in"/>
+			<value type="parameter">
+				cur_code
+			</value>
+		</criteria>
+		<criteria>
+			<column name="prod_stat_code"/>
+			<operator type="in"/>
+				<value type="vector">
+					<value type="code">
+						N005_ACCEPTED
+					</value>
+					<value type="code">
+						N005_PART_SIGHT_PAID
+					</value>
+					<value type="code">
+						N005_FULL_SIGHT_PAID
+					</value>
+			</value>
+		</criteria>
+		<criteria>
+			<column name="product_code"/>
+				<operator type="in"/>
+				<value type="vector">
+					<value type="code">
+						N001_LC
+					</value>
+					<value type="code">
+						N001_SI
+					</value>
+					<value type="code">
+						N001_UI
+					</value>
+					<value type="code">
+						N001_IC
+					</value>
+					<value type="code">
+						N001_EL
+					</value>
+					<value type="code">
+						N001_EC
+					</value>
+					<value type="code">
+						N001_SR
+					</value>
+					<value type="code">
+						N001_UA
+					</value>					
+				</value>
+		</criteria>
+		<criteria>
+			<column name="maturity_date"/>
+			<operator type="isNotNull"/>
+		</criteria>
+		<criteria>
+			<column name="maturity_date"/>
+			<operator type="infOrEqual"/>
+			<value type="date">current</value>
+		</criteria>
+	</filter>
+</candidate>
+ <filter and="y">
+ 	<criteria>
+			<column name="product_code"/>
+				<operator type="in"/>
+				<value type="vector">
+					<value type="code">
+						N001_LC
+					</value>
+					<value type="code">
+						N001_SI
+					</value>
+					<value type="code">
+						N001_UI
+					</value>
+					<value type="code">
+						N001_IC
+					</value>
+					<value type="code">
+						N001_EL
+					</value>
+					<value type="code">
+						N001_EC
+					</value>
+					<value type="code">
+						N001_SR
+					</value>
+					<value type="code">
+						N001_UA
+					</value>					
+				</value>
+		</criteria>
+		<criteria>
+			<column name="prod_stat_code"/>
+			<operator type="in"/>
+				<value type="vector">
+					<value type="code">
+						N005_ACCEPTED
+					</value>
+					<value type="code">
+						N005_PART_SIGHT_PAID
+					</value>
+					<value type="code">
+						N005_FULL_SIGHT_PAID
+					</value>
+					<value type="code">
+						N005_SETTLED
+					</value>
+					<value type="code">
+						N005_PAID
+					</value>
+					<value type="code">
+						N005_PART_SETTLED
+					</value>
+			</value>
+		</criteria>
+		<criteria>
+			<column name="maturity_date"/>
+			<operator type="isNotNull"/>
+		</criteria>
+		<criteria>
+			<column name="maturity_date"/>
+			<operator type="infOrEqual"/>
+			<value type="date">current</value>
+		</criteria>
+		</filter>
+	<filter and="y">
+		<criteria>
+			<column name="maturity_date" />
+			<operator type="supOrEqual" />
+			<value type="parameter">
+				maturity_date@from
+			</value>
+		</criteria>
+		<criteria>
+			<column name="maturity_date" />
+			<operator type="infOrEqual" />
+			<value type="parameter">
+				maturity_date@to
+			</value>
+		</criteria>
+	</filter>
+</listdef>

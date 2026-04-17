@@ -1,0 +1,1130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=Administration:Maintenance des alertes;PERM=sy_alert_save;ACCESS=SY_ALERT"
+         role="TOPIC">
+  <?xxe-sn 59wuymstnm5 796n4wbk0iyp?>
+
+  <title><?xxe-sn 59wuymstnm5 796n4wbk0iyq?>Maintenance des alertes
+  (Angular)</title>
+
+  <section role="ITEM">
+    <?xxe-sn 59wuymstnm5 796n4wbk0iyr?>
+
+    <title><?xxe-sn 59wuymstnm5 796n4wbk0iys?>Aperçu</title>
+
+    <important>
+      <?xxe-sn 59x0ah4k8nh 796n4wbk0j6l?>
+
+      <para><?xxe-sn 59x0ah4k8nh 796n4wbk0j6m?>Référez-vous à cette section
+      lorsque la nouvelle maintenance des alertes (Angular) est
+      activée.</para>
+    </important>
+
+    <para role="TEXT"><?xxe-sn 59wuymstnm5 796n4wbk0iyt?><xi:include
+    href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> Peut envoyer des emails aux
+    utilisateurs spécifiés pour les alerter lorsque votre entreprise reçoit
+    des notifications de la banque; par exemple lorsque la banque a accepté la
+    demande de Lettre de Crédit à l’Importation de votre entreprise, ou a
+    conseillé votre entreprise en tant qu’exportateur sur une nouvelle Lettre
+    de Crédit à l’Exportation. Des alertes peuvent également être envoyées à
+    des étapes choisies, par exemple la date d’expiration ou la date du
+    dernier envoi.</para>
+
+    <para role="TEXT"><?xxe-sn 59wuymstnm5 796n4wbk0iyu?>En tant
+    qu’administrateur dans une entreprise cliente, vous utilisez le module
+    <application moreinfo="none"><?xxe-sn 59wuymstnm5 796n4wbk0iyv?>Alertes</application>
+    pour spécifier, pour un produit déterminé et un type de transaction ou une
+    date jalon, les utilisateurs qui doivent recevoir des alertes. Vous pouvez
+    spécifier qu’une alerte soit envoyée à l’utilisateur qui a joué un rôle
+    spécifique dans la gestion de la transaction: saisie, contrôle ou
+    libération. Dans ce cas, l’adresse e-mail et la langue à utiliser (anglais
+    ou français) sont tirées des données de l’utilisateur dans le système.
+    Sinon, vous pouvez entrer une adresse e-mail et sélectionner la langue
+    explicitement. Vous ne pouvez pas entrer de libellé pour l’e-mail. Un
+    libellé standard est utilisé.</para>
+
+    <para role="TEXT"><?xxe-sn 59wuymstnm5 796n4wbk0iyw?>L’ensemble des
+    actions pour lesquelles des alertes peuvent être envoyées est configuré
+    par la banque dans un fichier de configuration système.</para>
+
+    <note role="TEXT">
+      <?xxe-sn 59wuymstnm5 796n4wbk0iyx?>
+
+      <para role="TEXT"><?xxe-sn 59wuymstnm5 796n4wbk0iyy?>Des types
+      supplémentaires d’alertes personnalisées (par exemple, des messages SMS)
+      peuvent également être disponibles et configurés dans ce module.</para>
+    </note>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5e1v2mxm2tp 796n4wbk0iyp?>
+
+    <title><?xxe-sn 5e1v2mxm2tp 796n4wbk0iyq?>Page d’accueil de la Maintenance
+    des Alertes</title>
+
+    <para role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0iyr?>La page d’accueil de
+    la maintenance des alertes affiche une liste des alertes que vous avez
+    créées et vous offre également la possibilité de créer une nouvelle
+    alerte. Vous pouvez visualiser, modifier une alerte existante ou supprimer
+    une alerte si elle cesse de servir son objectif. <note>
+        <?xxe-sn 5e1v2mxm2tp 796n4wbk0iys?>
+
+        <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0iyt?>Vous pouvez personnaliser la
+        liste des colonnes affichées via le SDK.</para>
+      </note></para>
+
+    <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0iyu?>L’image suivante illustre la page
+    d’accueil de la maintenance des alertes :</para>
+
+    <graphic fileref="images/alerts_main_bank.png" width="165mm"><?xxe-sn 5e1v2mxm2tp 796n4wbk0iyv?></graphic>
+
+    <variablelist role="TEXT">
+      <?xxe-sn 5e1v2mxm2tp 796n4wbk0iyw?>
+
+      <varlistentry>
+        <?xxe-sn 5e1v2mxm2tp 796n4wbk0iyx?>
+
+        <term><?xxe-sn 5e1v2mxm2tp 796n4wbk0iyy?><guimenuitem
+        moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0iyz?>Créer une
+        Alerte</guimenuitem>:</term>
+
+        <listitem>
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0iz0?>
+
+          <para role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0iz1?>Créez une
+          nouvelle alerte à envoyer lorsque des notifications sont reçues de
+          la banque.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+
+    <variablelist role="TEXT">
+      <?xxe-sn 5e1v2mxm2tp 796n4wbk0iz2?>
+
+      <varlistentry>
+        <?xxe-sn 5e1v2mxm2tp 796n4wbk0iz3?>
+
+        <term><?xxe-sn 5e1v2mxm2tp 796n4wbk0iz4?><guimenuitem
+        moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0iz5?>Modèles</guimenuitem>:</term>
+
+        <listitem>
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0iz6?>
+
+          <para role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0iz7?>Utilisez cette
+          option pour créer, afficher, modifier et supprimer un modèle
+          d’alerte.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+
+    <para role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0iz8?>La liste déroulante
+    <guilabel><?xxe-sn 5e1v2mxm2tp 796n4wbk0iz9?>Sélectionner
+    Préférence</guilabel> affiche la liste des préférences de filtre
+    disponibles. Par défaut, la préférence Standard est disponible et ne peut
+    pas être supprimée. Vous pouvez créer des préférences de filtre en
+    cliquant sur <emphasis role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0iza?>Enregistrer
+    comme nouvelle vue</emphasis>. La préférence nouvellement créée sera
+    disponible dans cette liste déroulante. Vous pouvez faire de la préférence
+    la vue par défaut et également supprimer la préférence, sauf Standard, en
+    cliquant sur les icônes respectives disponibles contre la
+    préférence.</para>
+
+    <para role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0izb?>Le
+    <guilabel><?xxe-sn 5e1v2mxm2tp 796n4wbk0izc?>Filtre Avancé</guilabel> vous
+    présente diverses options de filtre comme <emphasis role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0izd?>Nom
+    de l’Alerte</emphasis>, <emphasis role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0ize?>Sélectionner
+    le Type d’Alerte</emphasis>, <emphasis role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0izf?>Nom
+    de l’Entreprise</emphasis>, <emphasis role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0izg?>Sélectionner
+    le Produit</emphasis> et <emphasis role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0izh?>Sélectionner
+    les Canaux</emphasis>. Entrez le critère de recherche pertinent et
+    appliquez le filtre pour lister toutes les alertes pertinentes. Vous
+    pouvez effectuer les actions suivantes sur le critère de
+    filtre:<itemizedlist>
+        <?xxe-sn 5e1v2mxm2tp 796n4wbk0izi?>
+
+        <listitem>
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0izj?>
+
+          <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0izk?><emphasis
+          role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0izl?>Enregistrer comme
+          nouvelle vue</emphasis>: Enregistrez le critère de filtre comme
+          nouvelle vue, qui sera affichée dans la liste déroulante
+          Sélectionner Préférence.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0izm?>
+
+          <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0izn?><emphasis
+          role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0izo?>Enregistrer</emphasis>
+          : Enregistrez le critère de filtre dans une vue existante. Vous ne
+          pouvez pas enregistrer le critère de filtre dans la préférence
+          Standard.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0izp?>
+
+          <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0izq?><emphasis
+          role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0izr?>Appliquer</emphasis>
+          : Appliquez le filtre de recherche sans enregistrer le critère dans
+          aucune préférence.</para>
+        </listitem>
+      </itemizedlist><note>
+        <?xxe-sn 5e1v2mxm2tp 796n4wbk0izs?>
+
+        <itemizedlist>
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0izt?>
+
+          <listitem>
+            <?xxe-sn 5e1v2mxm2tp 796n4wbk0izu?>
+
+            <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0izv?>Ce filtre est appliqué
+            sur le nombre total d’enregistrements.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5e1v2mxm2tp 796n4wbk0izw?>
+
+            <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0izx?>Pour supprimer tous les
+            filtres de recherche appliqués, utilisez l’icône Tout effacer
+            disponible en ligne avec la fonctionnalité de Filtre
+            Avancé.</para>
+          </listitem>
+        </itemizedlist>
+      </note></para>
+
+    <para role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0izy?>Vous pouvez effectuer
+    les actions suivantes sur les alertes listées:<itemizedlist>
+        <?xxe-sn 5e1v2mxm2tp 796n4wbk0izz?>
+
+        <listitem>
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0j00?>
+
+          <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j01?><emphasis
+          role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j02?>Recherche dans le
+          tableau</emphasis> : Entrez n’importe quel critère de recherche du
+          <guilabel><?xxe-sn 5e1v2mxm2tp 796n4wbk0j03?>Filtre
+          Avancé</guilabel> dans la boîte de recherche pour afficher la liste
+          requise d’alertes.<note>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j04?>
+
+              <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j05?>La portée de cette
+              recherche est limitée au nombre d’enregistrements listés dans
+              l’écran de liste actuel. Par exemple, si 50 enregistrements sont
+              affichés sur le nombre total d’enregistrements, alors la
+              recherche se fera uniquement sur les 50 enregistrements listés
+              et non sur le nombre total d’enregistrements. Vous pouvez
+              utiliser l’option de Filtre Avancé pour effectuer une recherche
+              complète sur le nombre total d’enregistrements.</para>
+            </note></para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0j06?>
+
+          <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j07?><emphasis
+          role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j08?>Télécharger</emphasis>
+          : Téléchargez la liste des alertes affichées sur le tableau de bord.
+          Cliquez sur l’icône de téléchargement pour lister les formats dans
+          lesquels les fichiers peuvent être téléchargés. Vous pouvez
+          télécharger les Données Actuelles ou les Données
+          Complètes.<itemizedlist>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j09?>
+
+              <listitem>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j0a?>
+
+                <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0b?>Données Actuelles :
+                Télécharge les transactions affichées à l’écran.</para>
+              </listitem>
+
+              <listitem>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j0c?>
+
+                <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0d?>Données Complètes :
+                Télécharge toutes les transactions disponibles sous un onglet
+                de statut particulier comme Brouillon, Rejeté et plus
+                encore.</para>
+              </listitem>
+            </itemizedlist></para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0j0e?>
+
+          <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0f?><emphasis
+          role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0g?>Télécharger
+          un/plusieurs avis</emphasis> : Téléchargez un ou plusieurs avis sur
+          lesquels la banque demande une action. Sélectionnez une ou plusieurs
+          transactions en cliquant sur la case à cocher avant la transaction
+          et cliquez sur l’icône de téléchargement. Si plusieurs avis sont
+          téléchargés, chaque transaction est séparée par une page blanche
+          dans le PDF téléchargé.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0j0h?>
+
+          <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0i?><emphasis
+          role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0j?>Personnaliser la
+          Colonne</emphasis> : Vous pouvez personnaliser les colonnes pour
+          répondre à votre besoin. Les personnalisations suivantes sont
+          possibles dans cette fonctionnalité:<itemizedlist>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j0k?>
+
+              <listitem>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j0l?>
+
+                <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0m?><emphasis
+                role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0n?>Réorganiser les
+                Colonnes</emphasis> : Vous pouvez réorganiser les colonnes,
+                cela signifie que les champs de haute importance peuvent être
+                affichés en premier et ainsi de suite.</para>
+              </listitem>
+
+              <listitem>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j0o?>
+
+                <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0p?><emphasis
+                role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0q?>Verrouiller les
+                colonnes</emphasis> : Vous pouvez verrouiller la position
+                d’une colonne dans la page de liste grâce à l’icône de
+                verrouillage affichée devant chaque colonne et déplacer la
+                position des autres colonnes grâce à la fonctionnalité de
+                glisser-déposer également devant chaque colonne.</para>
+              </listitem>
+            </itemizedlist></para>
+
+          <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0r?><inlinemediaobject>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j0s?>
+
+              <imageobject>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j0t?>
+
+                <imagedata fileref="images/columncust.png" width="90mm"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0u?></imagedata>
+              </imageobject>
+            </inlinemediaobject></para>
+        </listitem>
+      </itemizedlist></para>
+
+    <section role="TEXT">
+      <?xxe-sn 5e1v2mxm2tp 796n4wbk0j0v?>
+
+      <title><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0w?>Informations sur les
+      Actions</title>
+
+      <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j0x?>Cette section décrit toutes les
+      actions que vous pouvez effectuer sur les alertes.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5e1v2mxm2tp 796n4wbk0j0y?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0j0z?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j10?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j11?></colspec>
+
+          <thead>
+            <?xxe-sn 5e1v2mxm2tp 796n4wbk0j12?>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j13?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j14?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j15?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j16?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j17?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5e1v2mxm2tp 796n4wbk0j18?>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j19?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1a?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1b?><guilabel
+              role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1c?>Vue</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1d?><para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1e?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 5e1v2mxm2tp 796n4wbk0j1f?>
+
+                  <imageobject>
+                    <?xxe-sn 5e1v2mxm2tp 796n4wbk0j1g?>
+
+                    <imagedata fileref="images/view_action.png" width="5mm"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1h?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour afficher le détail d’une transaction
+              individuelle.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j1i?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1j?><para><?xxe-sn 5g3m4m1mcbn nz18ij6ekllb?><guilabel
+              moreinfo="none"><?xxe-sn 5g3m4m1mcbn nz18ij6ekllc?>Éditer</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1l?><para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1m?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 5e1v2mxm2tp 796n4wbk0j1n?>
+
+                  <imageobject>
+                    <?xxe-sn 5e1v2mxm2tp 796n4wbk0j1o?>
+
+                    <imagedata fileref="images/edit_action.png" width="5mm"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1p?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour modifier la
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j1q?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1r?><para><?xxe-sn 5g3m4m1mcbn nz18ij6eklld?><guilabel
+              moreinfo="none"><?xxe-sn 5g3m4m1mcbn nz18ij6eklle?>Supprimer</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1t?><para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1u?>Cliquez
+              sur l’icône verticale des trois points <inlinemediaobject>
+                  <?xxe-sn 5e1v2mxm2tp 796n4wbk0j1v?>
+
+                  <imageobject>
+                    <?xxe-sn 5e1v2mxm2tp 796n4wbk0j1w?>
+
+                    <imagedata fileref="images/discard_action.png" width="5mm"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1x?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> suivi de <emphasis role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j1y?>Rejeter</emphasis>
+              pour supprimer la transaction sélectionnée.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Créer des Alertes;PERM=sy_bank_alert_access;ACCESS=Alerts_TM_Bank"
+             role="TOPIC">
+      <?xxe-sn 5e1v2mxm2tp 796n4wbk0j1z?>
+
+      <title><?xxe-sn 5e1v2mxm2tp 796n4wbk0j20?>Créer des Alertes</title>
+
+      <para role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j21?>Cliquez sur l’icône
+      <emphasis role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j22?>Créer des
+      Alertes</emphasis> sur la page d’accueil pour ouvrir le formulaire de
+      création d’alertes.</para>
+
+      <section condition="TITLE=Détails Généraux;PERM=sy_bank_alert_access;ACCESS=Alerts_GD_Bank"
+               role="TOPIC">
+        <?xxe-sn 5e1v2mxm2tp 796n4wbk0j23?>
+
+        <title><?xxe-sn 5e1v2mxm2tp 796n4wbk0j24?>Détails Généraux</title>
+
+        <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j25?>Cette section répertorie tous
+        les champs relatifs à la section des détails généraux du formulaire de
+        <emphasis role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j26?>Création
+        d’alertes</emphasis>.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0j27?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5e1v2mxm2tp 796n4wbk0j28?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j29?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2a?></colspec>
+
+            <thead>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j2b?>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j2c?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2d?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2e?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2f?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2g?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j2h?>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j2i?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2j?><para><?xxe-sn 5g3m4m1mcbn nz18ij6ekllf?><guilabel
+                moreinfo="none"><?xxe-sn 5g3m4m1mcbn nz18ij6ekllg?>Type
+                d’alerte</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2l?><para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2m?>Sélectionnez
+                le type d’alerte dans la liste déroulante: <emphasis><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2n?>Alerte
+                Calendrier</emphasis> ou <emphasis><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2o?>Alerte
+                de Soumission</emphasis></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j2p?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2q?><para><?xxe-sn 5g3m4m1mcbn nz18ij6ekllh?><guilabel><?xxe-sn 5g3m4m1mcbn nz18ij6eklli?>Nom
+                de l’alerte</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2s?><para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2t?>Entrez
+                le nom de l’alerte pour en garder le suivi.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j2u?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2v?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2w?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2x?>Description
+                de l’alerte</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2y?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j2z?>Entrez la
+                description de l’alerte pour garder le suivi de la raison de
+                sa création.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j30?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j31?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j32?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j33?>Inclure
+                toutes les entreprises</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j34?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j35?>Cochez cette
+                case pour envoyer une alerte à tous les membres de la banque
+                une fois que les conditions d’alerte sont
+                remplies.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j36?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j37?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j38?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j39?>Entreprise</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3a?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3b?>Sélectionnez
+                une ou plusieurs entreprises pour lesquelles l’alerte doit
+                être envoyée.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j3c?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3d?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3e?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3f?>Entité</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3g?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3h?>Sélectionnez
+                l’entité pour laquelle l’alerte doit être envoyée.
+                Sélectionnez le caractère générique (*) pour désigner toutes
+                les entités.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j3i?>
+
+                <entry nameend="c3" namest="c1" valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3j?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3k?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3l?>Paramètres</guilabel></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j3m?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3n?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3o?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3p?>Produit</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3q?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3r?>Produits pour
+                lesquels l’alerte doit être envoyée. Sélectionnez dans la
+                liste déroulante. Sélectionnez un caractère générique pour
+                désigner tous les produits</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j3s?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3t?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3u?><guilabel><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3v?>Code
+                de sous-produit</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3w?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3x?>Sous-produits
+                du produit sélectionné, pour lesquels l’alerte doit être
+                envoyée. Sélectionnez dans la liste déroulante. Sélectionnez
+                le caractère générique pour désigner tous les
+                sous-produits.<note>
+                    <?xxe-sn 5e1v2mxm2tp 796n4wbk0j3y?>
+
+                    <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j3z?>Cette liste
+                    déroulante s’affiche uniquement pour les produits
+                    applicables.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j40?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j41?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j42?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j43?>Type
+                d’événement</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j44?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j45?>Types de
+                transactions pour lesquelles l’alerte doit être envoyée.
+                Sélectionnez le caractère générique pour désigner tous les
+                types. Les valeurs de la liste déroulante sont les suivantes :
+                <programlisting><?xxe-sn 5e1v2mxm2tp 796n4wbk0j46?>Accepter
+Modifier
+Annuler
+Conseils de recharge
+Étendre
+Demande de financement
+En gros
+Message
+Nouveau
+Purger
+Rapports
+Régler
+Transferer
+Mettre à jour</programlisting></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j47?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j48?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j49?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4a?>État du
+                produit</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4b?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4c?>État actuel du
+                produit pour lequel l’alerte doit être envoyée. Sélectionnez
+                dans la liste déroulante (par exemple, Rejeté, En attente de
+                nouveau, etc.). Sélectionnez le caractère générique pour
+                désigner tous les statuts.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j4d?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4e?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4f?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4g?>Sous-statut
+                de la Transaction</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4h?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4i?>Sous-statut de
+                transaction pour lequel l’alerte doit être déclenchée.
+                Sélectionnez les valeurs dans la liste déroulante, les options
+                disponibles sont :<programlisting><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4j?>Brouillon
+Retourné</programlisting></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j4k?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4l?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4m?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4n?>Montant</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4o?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4p?>Définissez la
+                condition de montant pour laquelle l’alerte doit être
+                déclenchée. Par exemple : Si le montant est inférieur à 100
+                dollars, cliquez sur le bouton radio « inférieur à » et
+                sélectionnez les dollars comme devise et définissez la valeur
+                du montant sur 100, puis l’alerte sera déclenchée lorsque la
+                valeur du montant descend en dessous de 100
+                dollars.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j4q?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4r?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4s?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4t?>Destinataires</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4u?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4v?>Sélectionnez
+                les destinataires des alertes, vous pouvez sélectionner les
+                destinataires dans la liste déroulante
+                disponible.<programlisting><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4w?>Destinataire personnalisée - (Lorsque la langue/les paramètres régionaux et l’adresse e-mail sélectionnés sont disponibles</programlisting></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j4x?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4y?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j4z?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j50?>Langue</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j51?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j52?>Ce champ est
+                activé lorsque le destinataire de l’alerte est sélectionné
+                comme « Destinataire personnalisé ». Vous pouvez sélectionner
+                la langue de l’alerte dans la liste déroulante.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j53?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j54?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j55?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j56?>Canaux</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j57?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j58?>Sélectionnez
+                les canaux par lesquels l’alerte sera envoyée, les valeurs
+                disponibles sont E-mail et SMS.<note>
+                    <?xxe-sn 5e1v2mxm2tp 796n4wbk0j59?>
+
+                    <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5a?>Si vous avez
+                    sélectionné « Destinataire personnalisé » comme l’un des
+                    membres du destinataire de l’alerte, vous devez saisir son
+                    adresse e-mail et/ou son numéro de téléphone.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5e1v2mxm2tp 796n4wbk0j5b?>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5c?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5d?><guilabel
+                moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5e?>Modèle</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5f?><para
+                role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5g?>Cette option
+                affiche une liste des modèles d’alerte disponibles. Vous
+                pouvez en choisir un parmi eux, qui sera envoyé aux
+                destinataires lorsque l’alerte sera déclenchée. Si aucun
+                modèle n’est sélectionné, le modèle par défaut est
+                déclenché.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+  </section>
+
+  <section condition="TITLE=Modèles;PERM=sy_bank_alert_access;ACCESS=Alerts_Bank_TM"
+           role="TOPIC">
+    <?xxe-sn 5e1v2mxm2tp 796n4wbk0j5h?>
+
+    <title><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5i?>Modèles</title>
+
+    <para role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5j?>Cliquez sur l’icône
+    <emphasis role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5k?>Modèles</emphasis>
+    sur la page d’accueil pour ouvrir le formulaire de Modèles d’Alertes. Le
+    formulaire de Modèles d’Alertes affiche une liste de modèles que
+    l’utilisateur de la banque a créés. La liste des modèles est répartie sur
+    les onglets suivants:</para>
+
+    <para role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5l?>Cliquez sur le bouton
+    <emphasis role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5m?>Créer un
+    Modèle</emphasis> pour ouvrir un nouveau formulaire de modèle. Le système
+    demandera d’entrer un nom de modèle qui pourra être utilisé ultérieurement
+    pour créer de nouvelles alertes avec des détails similaires.</para>
+
+    <section condition="TITLE=Détails Généraux;PERM=sy_bank_alert_access;ACCESS=Alerts_TM_GD_Bank"
+             role="TOPIC">
+      <?xxe-sn 5e1v2mxm2tp 796n4wbk0j5n?>
+
+      <title><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5o?>Détails Généraux</title>
+
+      <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5p?>Cette section répertorie tous
+      les champs relatifs à la section des détails généraux du formulaire
+      <emphasis role="bold"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5q?> Créer une
+      Alerte Modèle</emphasis>.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5e1v2mxm2tp 796n4wbk0j5r?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5e1v2mxm2tp 796n4wbk0j5s?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5t?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5u?></colspec>
+
+          <thead>
+            <?xxe-sn 5e1v2mxm2tp 796n4wbk0j5v?>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j5w?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5x?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5y?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j5z?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j60?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5e1v2mxm2tp 796n4wbk0j61?>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j62?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j63?><para><?xxe-sn 5g3m4m1mcbn nz18ij6ekllj?><guilabel
+              moreinfo="none"><?xxe-sn 5g3m4m1mcbn nz18ij6ekllk?>Type
+              d’alerte</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j65?><para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j66?>Sélectionnez
+              le type d’alerte dans la liste déroulante : <emphasis><?xxe-sn 5e1v2mxm2tp 796n4wbk0j67?>Alerte
+              Calendrier</emphasis> ou <emphasis><?xxe-sn 5e1v2mxm2tp 796n4wbk0j68?>Alerte
+              de Soumission</emphasis></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j69?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6a?><para><?xxe-sn 5g3m4m1mcbn nz18ij6eklll?><guilabel><?xxe-sn 5g3m4m1mcbn nz18ij6ekllm?>Nom
+              du Modèle</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6c?><para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6d?>Entrez
+              le nom du modèle pour en garder le suivi. Cela peut être utilisé
+              ultérieurement pour créer de nouvelles alertes.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j6e?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6f?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6g?><guilabel
+              moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6h?>Description
+              du Modèle</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6i?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6j?>Entrez la
+              description du modèle, pour garder le suivi de la raison pour
+              laquelle il a été créé.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j6k?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6l?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6m?><guilabel
+              moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6n?>Alerte
+              à</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6o?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6p?>Cliquez sur le
+              bouton radio correspondant pour lequel le modèle est en cours de
+              création, les options disponibles sont :<programlisting><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6q?>Banque
+Entreprise</programlisting></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j6r?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6s?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6t?><guilabel
+              moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6u?>Inclure
+              toutes les Entreprises</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6v?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6w?>Cochez cette case
+              pour envoyer une alerte à tous les membres de la banque une fois
+              que les conditions d’alerte sont remplies.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j6x?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6y?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j6z?><guilabel
+              moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j70?>Entreprise</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j71?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j72?>Sélectionnez une
+              ou plusieurs entreprises pour lesquelles l’alerte doit être
+              envoyée.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j73?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j74?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j75?><guilabel
+              moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j76?>Entité</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j77?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j78?>Sélectionnez
+              l’entité pour laquelle l’alerte doit être envoyée. Sélectionnez
+              le caractère générique (*) pour désigner toutes les
+              entités.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j79?>
+
+              <entry nameend="c3" namest="c1" valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7a?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7b?><guilabel
+              moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7c?>Paramètres</guilabel></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j7d?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7e?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7f?><guilabel
+              moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7g?>Produit</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7h?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7i?>Produits pour
+              lesquels l’alerte doit être envoyée. Sélectionnez dans la liste
+              déroulante. Sélectionnez un caractère générique pour désigner
+              tous les produits</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j7j?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7k?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7l?><guilabel
+              moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7m?>Canaux</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7n?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7o?>Sélectionnez les
+              canaux par lesquels l’alerte sera envoyée, les valeurs
+              disponibles sont E-mail et SMS.<note>
+                  <?xxe-sn 5e1v2mxm2tp 796n4wbk0j7p?>
+
+                  <itemizedlist>
+                    <?xxe-sn 5e1v2mxm2tp 796n4wbk0j7q?>
+
+                    <listitem>
+                      <?xxe-sn 5e1v2mxm2tp 796n4wbk0j7r?>
+
+                      <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7s?>Si vous avez
+                      sélectionné « Destinataire personnalisé » comme membre
+                      du destinataire de l’alerte, vous devez saisir son
+                      adresse e-mail et/ou son numéro de téléphone.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5e1v2mxm2tp 796n4wbk0j7t?>
+
+                      <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7u?>Lorsque « SMS »
+                      est sélectionné comme canal d’alerte, vous avez la
+                      possibilité de composer le message, avec des options de
+                      formatage du texte comme la police, l’alignement et les
+                      variables dynamiques. Les variables dynamiques sont
+                      disponibles en fonction du produit sélectionné pour le
+                      modèle.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5e1v2mxm2tp 796n4wbk0j7v?>
+
+                      <para><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7w?>Lorsque
+                      « E-mail » est sélectionné comme canal d’alerte, vous
+                      avez la possibilité de composer l’e-mail, avec des
+                      options de formatage du texte comme la police,
+                      l’alignement et les variables dynamiques.
+                      L’administrateur de la banque peut ajouter des variables
+                      dynamiques dans l’objet, le corps et la signature.
+                      L’administrateur de la banque peut également choisir le
+                      logo si nécessaire. Les variables dynamiques sont
+                      disponibles en fonction du produit sélectionné pour le
+                      modèle.</para>
+                    </listitem>
+                  </itemizedlist>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j7x?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7y?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j7z?><guilabel
+              moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j80?>Langue</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j81?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j82?>Ce champ est
+              activé lorsque le destinataire de l’alerte est sélectionné comme
+              « Destinataire personnalisé ». Vous pouvez sélectionner la
+              langue de l’alerte dans la liste déroulante.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5e1v2mxm2tp 796n4wbk0j83?>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j84?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j85?><guilabel
+              moreinfo="none"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j86?>Active</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j87?><para
+              role="TEXT"><?xxe-sn 5e1v2mxm2tp 796n4wbk0j88?>Cochez cette case
+              si vous souhaitez que le modèle soit disponible pour les
+              utilisateurs bancaires ou professionnels.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+</chapter>
+<?xxe-revisions
+#14 2024-09-25T06:27:33Z anpande2
+#13 2024-09-25T06:02:23Z anpande2
+1sPEAAABgp8LABqCnwgAAAwHc/cAE4NOQ9kEU8s2APcBg0/ZBQ==
+
+#12 2024-09-24T18:53:31Z anpande2
+1sPEAAABgp8IAEyCnn8ACCQZU0FOS3NfZ2Rz9mITBUMREwTgAQNjGjODDnMFgxBzBa1zGlPYRHMF
+I01Dyn8AgYV01SGBV/UpBCL0lfT2YduED/TcTM4V
+#11 2024-09-18T06:54:20Z msiripur
+1sPEAAABgp5/AHKCnk4AHDMcVGF0ZWxjTENfTENTVERVWEdlbmVyYWwgRGVHRHP2RwEBEwQBAxMG
+AQJTDwEIYwQBAlMaM4JyAQpDBFMHIxoBAkMyY9geI1xjhmtTY0PDIwCBkjeBOPUwFSMi6DrcBYNA
+HJBq3DrZAYMPh1w=
+#10 2024-09-10T14:14:03Z anpande2
+1sPEAAABgp5OAIFNgpwiABBsSmoxa2oxajJqMnJqNjRqNmJz6zUTCRMbUxQBA2MXYwgzNBMUQxYz
+gylTCZMbgxTWMwgjDpMIM5FtcwmTG4MUAQJTIJMIUzSTFIMUU4JYQygBA2MNMxSTCIM0EyhD2iBz
+CZMbgxQBAzMfkwhDgzVzKAEDcwdjF5MIUzRTtEEAgZAai2CJYNZahzmDdoQDymCFRqAK4MD7RoMa
+gYZxedRdGuDA1Fd571EDwOg6jyGHCdhJeUqZO4U6GuDA7mh54Hlh6oQReYY4Ww==
+#9 2024-08-13T14:46:59Z anpande2
+1sPEAAABgpwiABWCnCMAAAkFc7IzEyUTgelLALRwslc=
+#8 2024-08-12T13:05:44Z anpande2
+1sPEAAABgpwjACaCnBgABREJU2NlczpzgRIBARMEAQQjBhMME4KaawCZAME5lhqBOA==
+#7 2024-07-26T12:23:52Z anpande2
+1sPEAAABgpwYAKgWgpwtAIMNljKOTWpramtwamtxamtiajI4Y3FuMWVqajY4LCBWamtzYmoyMHV6
+dWh1amtleGprdnFqa3hqa3l6bDBqbDEgamxqbGpsNThia29zcmwgeSBheXptam0xbWptM202cy9t
+dWx0aXBzZ2mpbGVqcmFqbXBxbm5uMm5ubmpuYm5qbm5zc3N3Pz5zeD8+IHNqc3R0bmpuaG5ubm9v
+b29vdXhvb2PDqXRqdDR0dD50aXR0dHR0dHR0dHJ0dHRqdHh0anR6J3VqanVrdXV1MnVqdTQ3Ymox
+b2FxYjU1OXVqdXF1b2liY29oaWtqdWp1ZWpva3Z2dmp2Mmp2dnZ2dnd3d2p3M3h4d3c5eGNmbWFz
+c2Vqd2Q/PlNqd2Zqd2x4ZHB3cuKAnOKAnSxwdnd4ZW94eHh4aXhqeGvigJjigJl4eHh4anh4eDc5
+c3R1Pz5za2sza2s1a2tra2tra2tra2tra2xra25wa25vbnJzbm51bm55b2xsbXNvb29vauKAnFNN
+U+KAnWVvZeKAnEw5w6Bmdm91bG9zlTUTFUMEQydTBGMXYxcjJnMVQwRTZFOBT3MUAQJDFHMUAQNj
+cXMUAQNjT0NRcxQBAjMEUy9zFUMEQxlzFWMEMxFzFVMEYyhzFUMEIwlTCFMtcxVjBDMyQwSTCVOB
+KgEJEwvKUxgjFmMEEwQjIiMHYySTFgEBUzeTFjMgkxYBATMdkwYBAxMLMwgjBFMJU2hzFAEDUwWT
+BDMLQxYBCXMQYw5TDyMMIwkTDUOBW3MUAQJjBVMtYwlDDWMfIxAzDlMHQxEjBxM5EwemIwdjCFNy
+cxQBA3MaIxYBAUNucxQBA2MVMwljJHMUAQMjEWMRI0UBATMNEwqTRAECgxFjBEMFIw1DJHMUAQOD
+ESMJY4FBAQFTGXMUAQJDBEMUcxQBAoMEMxEzEwECQwSDICMWAQFjBEMoM0lDCZMEgwszD5MPUymD
+FhMJIyFDJIMW84MJkwyDJDOBFIMWQwSDEVMVIwSDICMWAQFjF0OBDoMWIwQTGIMWQwRzFIMWMxSD
+FiMEE2iDFhMUgxYBAUOBCxMHQwRDVYMWAQFzDlMmIwpjBEMGEwRjGoMWEwRjFIMWYwSDETMVgwSD
+ICMWAQFDJ2NIgxYBATN1kxYTFJMWIwQzSCMMYzFDBAEFQxRjdIMMM1UjDiMHU4ECkxYTBIMRUxUz
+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
+BHMFYwWTBEMUIwwjIQEBMwlTBhM7IxZzBUMdMxaDBHMUkxVTBEMFcwQTBZM0kxUBARMEgxCTFTMG
+Q4EiIxYTBFM0kyCTFVMEEwuTG5MVYwQzDyMTIzFDFoMgkxVDBDM6U1pTBCM0QwWDBXMHkyVjBHML
+kxuTFWMEMxWDMSMWcyCTFTMEExwTClMbYwZjHlMckxUzBGNLkxVDBHM0MwWDBXMHkyVTBGMLkxuT
+FVMEYyqDMSMWkyCTFQECI4FFAQGDBCM0cyBTFgEBMz4BASNeAQGDIJMVAQITgQQjFhMEkzSTIJMV
+63MkkxUBAnMVgzGTFoMgkxUBAVMPQ02TVSMWUwpzBDMtkxZjNe9zJJMVAQIjQpMWEwWDHZMWQwlz
+ByMmgwRzJJMVQwRjCXMLczCTFmMgIxYBASN5EwVDRCMWgwSTNHMgMxaTBHMkkxVjBFNDkxaTIJMV
+MwQje5MVQwUTGJMVr3MUkxW7gxCTFe+DGkMgkxuTDyMLYxMzB3MEYy5zC3MUIxaDBIMQkxUBAlMK
+AQlTfAEBUxYjCWOBNiMWcxSTFQECcwq2I1UTBBMEMyFjT0MTUzhDBENaAQFjgUeTFUMEIzRTChMH
+kyUzBGM7AQGDFCNGYwWDBXMHkyVjBDNTc1QBAhMGIwhDYCMWcwSTNHMJcwdjJoMEcySTFUMEEwQB
+ASNSUwWDBXMHkyVDBEMSYwgBBGM4Iw2kUwcTB1MaUy8zC0MLAIFqoAsZTpN2glbffeqNAJINZeq0
+QOqCEOqBCFDqgSRr6osRSOqCeDLqMSrqgQXjLIFggl/qijWIV2htlFiBc4FymnQyKoxEXPZukQJZ
+hDFZ71BZgQRtmCKBhxWyTdgnix3qhmrGiFiHDvMvgly7M/J/mXeLSOqJCoF2gmYtGoNWnB/2Aku4
+CahajWKHcoGMcZgfgx/qKYVlMercPKUQgmjqh0PWZWipdYcdFJeCa4Ue9l+haeqXgYJUVb9l6p5v
+nEPqi4ISASp6OokKO4p0jHrGgQzdlxvOokSCT6NTznW1FCmCYs6UIvwBmgZ6OpAgGGmbILA7abcA
+LWmvCmmaXLlkabEXaYEppVCUW4EWaduWJYGBNaMcp2CUEpwnaYIAihtpmDL8AY56OpgeKIBfbLk2
+bJcuiCKEWE6WdjIZ7HqIPPhlamycY/wBjyt6Op9YFBwCcjS+BTSeV4tljAGjaoxjFa4KLzRZ/IFr
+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
+o26CmQUPinnHK4G1GIcg0RetZo1rgYNL
+#6 2024-06-28T12:24:55Z anpande2
+1sPEAAABgpwtAC+CnC0AABgQc+FaIx4TnDWTHlOaWzMGYyczgW1DgYBtAIGgCuF4/ZxTnGygA5p7
+CQ==
+#5 2024-06-28T11:24:27Z anpande2
+1sPEAAABgoRCAIEogoAMABNUOnN1YjdJIFVzZXIKQ1IpYWVyczVzgZgLAQMTBEMyAQFDESMIY5YQ
+owEHUwcjBQEBYwYjB0NVAQEzBQEBQwQBA0MFUxBjxXEBATMFEwYzCTMPUwZjLHMGMwUTCBMFYxhD
+JlMFIyljiDUAmVaBg27+bUsXjD4HDQsagaIbBJQKuHDBB5UCiFOUdoczgy+Bmiq+cKCRcqMciEuO
+Fa8ah0nHJL5Y
+#4 2024-06-28T07:06:01Z anpande2
+1sPEAAABgoAMACqBtB4AABQPc5dwE4QjEwUTByMlQ+AXQ7c4MwsAl3WDeIFS32GIK+dLwzc=
+#3 2024-06-28T07:03:42Z anpande2
+1sPEAAABgbQeAEyBtBgAAyoYdHd0c5xQEwQTIgEBUxiDBGOENYMEgyIBAUMVgwQzklyDBFMiAQEj
+HFMRM/5gAOJwlTOHRXAdcLOEXXAacI0NkxyDdYYl
+#2 2024-05-30T09:03:43Z anpande2
+1sPEAAABgbQYAINBgbg5ACOBZYEwbW1tYmFzb25hLGFybXYgKHUpLG13KHMoZHU4QnVzaW4KYWxz
+gkATnRJDBCMKQ7ERQwVTIAEBEwQzLbszKmMEExFDFN8TBUMG4lMHYwRTBAEFQwYBASMFAQFjB2ME
+YwUzBDMHUzoBAmMS2hMNQwsBAiMLEywBAmMTAQFjDzMJMxYBASM6EwQTBVMNAQETCkMJAQEzBCMN
+QyaTBWOpFEM4AQJDGIMIY4UMQ4V3UxZzERMHQwtDCFMHM4M9kxZTexMFY4QBQxxThTNjRjOEB0NV
+AQUTBFMI1WMHAQIjCpOHJRMJQwpTRxMJEwdjJWOBUWOEPjOIahMHEwhTB2MNM1gzGUMvEwtzC2ML
+AIJKwDqhWJ0hjUrEToMJhxXKBJ0UgiSDeJ5VhCOCVpRmhR24e4NuqQGaQLJyhTuTQIgSwxOiNs05
+mwKuEasTiGNxnlOsc4MSxzwTfrpalQDPZ5R/lheUH4Fzjx4Ugia7e6lMdR6FDYl/8Yp+pHCNe6YO
+sDbwF50agQGEAh2FNEeECIxzW1WBgykZBc9zjQy6TLl2gVKUKopxghiEP51VmyLIc4Ijy1C+Lcg6
+kgICjxg=
+#1 2024-05-30T08:56:57Z anpande2
+1sPEAAABgbg5ABmBtwcAAAsHc4M/EwUTB0OBszwAg26BUoEP
+?>

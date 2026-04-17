@@ -1,0 +1,166 @@
+{
+	"common": [
+		{
+			"actionName": "REPEAT_PAYMENT",
+			"permissions": [
+				"fcm_repeat_payments_instrument"
+			],
+			"instrumentLevelpermissions": [
+				"fcm_repeat_payments_instrument"
+			],
+			"permissionSuffix": [],
+			"url": "#/commonProductScreen",
+			"urlQueryParams":	{
+						"option": "PAYMENTS",
+						"operation": "ADD_FEATURES",               
+						"category": "FCM",
+						"paymentReferenceNumber": {
+							"readFromTransaction": true,
+							"field": "PAYMENT_REFERENCE_NUMBER"
+						}
+			},
+			"urlScreenType": "ANGULAR",
+			"urlType": "Internal",
+			"urlLoadType": "",
+			"alternateUrl": "#/statusListing",
+			"alternateUrlQueryParams" : {
+						"option": "PAYMENTS",
+						"operation": "MODIFY_BATCH",               
+						"category": "FCM",
+						"paymentReferenceNumber": {
+							"readFromTransaction": true,
+							"field": "PAYMENT_REFERENCE_NUMBER"
+						}
+			},
+			"imagePath": "",
+			"paymentsStatus": [
+				{
+					"operation": "IS",
+					"applicableValues": [ "FCMPS_DRAFT","FCMPS_PENDING_MY_APPROVAL","FCMPS_PENDING_APPROVAL","FCMPS_PENDING_SUBMIT","FCMPS_PENDING_SEND",
+						"FCMPS_REJECTED","FCMPS_SENT_TO_BANK","FCMPS_DELETED","FCMPS_DEBITED","FCMPS_DEBIT_FAILED","FCMPS_RETURNED",
+						"FCMPS_STOPPED","FCMPS_STOP_PAYMENT_FOR_AUTH","FCMPS_STOP_PAYMENT_FAILED","FCMPS_REVERSAL_FOR_AUTH",
+						"FCMPS_REVERSAL_REQUEST_SENT","FCMPS_PAID","FCMPS_STOP_PAYMENT_SENT",
+						"FCMPS_PENDING_MY_VERIFICATION", "FCMPS_PENDING_VERIFICATION", "FCMPS_VERIFIER_REJECTED",
+						"FCMPS_PENDING_REPAIR","FCMPS_PARTIALLY_REJECTED", "FCMPS_PARTIALLY_VERIFIED","FCMPS_VERIFIED",
+						"FCMPS_CANCELLED", "FCMPS_CANCEL_APPROVE", "FCMPS_CANCEL_REQUESTED", "FCMPS_INPROCESS", "FCMPS_PROCESSED",
+						"FCMPS_FAILED", "FCMPS_TECHNICAL_RETURN", "FCMPS_WAREHOUSED", "FCMPS_STALE", "FCMPS_PRINTED","FCMPS_MIXED","FCMPS_INPROGRESS" ]
+				}
+			]
+		},
+		{
+			"actionName": "MAKE_PAYMENT",
+			"permissions": [
+				"fcm_save_payments_instrument"
+			],
+			"instrumentLevelpermissions": [
+				"fcm_save_payments_instrument"
+			],
+			"permissionSuffix": [],
+			"url": "#/commonProductScreen",
+			"urlQueryParams":	{
+						"option": "PAYMENTS",
+						"operation": "ADD_FEATURES",               
+						"category": "FCM"
+			},
+			"urlScreenType": "ANGULAR",
+			"urlType": "Internal",
+			"urlLoadType": "",
+			"alternateUrl": "#/commonProductScreen",
+			"alternateUrlQueryParams" : {
+						"option": "PAYMENTS",
+						"operation": "ADD_FEATURES",
+						"category": "FCM"
+			},
+			"imagePath": "",
+			"paymentsStatus": [
+				{
+					"operation": "IS",
+					"applicableValues": [ "FCMPS_DRAFT","FCMPS_PENDING_MY_APPROVAL","FCMPS_PENDING_APPROVAL","FCMPS_PENDING_SUBMIT","FCMPS_PENDING_SEND",
+						"FCMPS_REJECTED","FCMPS_SENT_TO_BANK","FCMPS_DELETED","FCMPS_DEBITED","FCMPS_DEBIT_FAILED","FCMPS_RETURNED",
+						"FCMPS_STOPPED","FCMPS_STOP_PAYMENT_FOR_AUTH","FCMPS_STOP_PAYMENT_FAILED","FCMPS_REVERSAL_FOR_AUTH",
+						"FCMPS_REVERSAL_REQUEST_SENT","FCMPS_PAID","FCMPS_STOP_PAYMENT_SENT",
+						"FCMPS_PENDING_MY_VERIFICATION", "FCMPS_PENDING_VERIFICATION", "FCMPS_VERIFIER_REJECTED",
+						"FCMPS_PENDING_REPAIR","FCMPS_PARTIALLY_REJECTED", "FCMPS_PARTIALLY_VERIFIED","FCMPS_VERIFIED",
+						"FCMPS_CANCELLED", "FCMPS_CANCEL_APPROVE", "FCMPS_CANCEL_REQUESTED", "FCMPS_INPROCESS", "FCMPS_PROCESSED",
+						"FCMPS_FAILED", "FCMPS_TECHNICAL_RETURN", "FCMPS_WAREHOUSED", "FCMPS_STALE", "FCMPS_PRINTED","FCMPS_MIXED","FCMPS_INPROGRESS" ]
+				}
+			]
+		},
+		{
+			"actionName": "PAYMENT_OVERVIEW",
+			"permissions": [
+				"payments_overview_menu_access"
+			],
+			"instrumentLevelpermissions": [
+				"payments_overview_menu_access"
+			],
+			"permissionSuffix": [],
+			"url": "#/tabPanelListing",
+			"urlQueryParams":	{
+						"productCode": "",
+						"widgetCode": "PAYMENTS_OVERVIEW"
+			},
+			"urlScreenType": "ANGULAR",
+			"urlType": "Internal",
+			"urlLoadType": "",
+			"alternateUrl": "#/tabPanelListing",
+			"alternateUrlQueryParams" : {
+						"productCode": "",
+						"widgetCode": "PAYMENTS_OVERVIEW"
+			},
+			"imagePath": "",
+			"paymentsStatus": [
+				{
+					"operation": "IS",
+					"applicableValues": [ "FCMPS_DRAFT","FCMPS_PENDING_MY_APPROVAL","FCMPS_PENDING_APPROVAL","FCMPS_PENDING_SUBMIT","FCMPS_PENDING_SEND",
+						"FCMPS_REJECTED","FCMPS_SENT_TO_BANK","FCMPS_DELETED","FCMPS_DEBITED","FCMPS_DEBIT_FAILED","FCMPS_RETURNED",
+						"FCMPS_STOPPED","FCMPS_STOP_PAYMENT_FOR_AUTH","FCMPS_STOP_PAYMENT_FAILED","FCMPS_REVERSAL_FOR_AUTH",
+						"FCMPS_REVERSAL_REQUEST_SENT","FCMPS_PAID","FCMPS_STOP_PAYMENT_SENT",
+						"FCMPS_PENDING_MY_VERIFICATION", "FCMPS_PENDING_VERIFICATION", "FCMPS_VERIFIER_REJECTED",
+						"FCMPS_PENDING_REPAIR","FCMPS_PARTIALLY_REJECTED", "FCMPS_PARTIALLY_VERIFIED","FCMPS_VERIFIED",
+						"FCMPS_CANCELLED", "FCMPS_CANCEL_APPROVE", "FCMPS_CANCEL_REQUESTED", "FCMPS_INPROCESS", "FCMPS_PROCESSED",
+						"FCMPS_FAILED", "FCMPS_TECHNICAL_RETURN", "FCMPS_WAREHOUSED", "FCMPS_STALE", "FCMPS_PRINTED","FCMPS_MIXED","FCMPS_INPROGRESS" ]
+				}
+			]
+		},
+		{
+			"actionName": "BATCH_REPEAT_PAYMENT",
+			"permissions": [
+				"fcm_save_payments_batch"
+			],
+			"instrumentLevelpermissions": [
+			],
+			"batchLevelpermissions": [
+				"fcm_save_payments_batch"
+			],
+			"permissionSuffix": [],
+			"url": "#/commonProductScreen",
+			"urlQueryParams":	{
+						"option": "PAYMENTS",
+						"operation": "UPDATE_FEATURES",               
+						"category": "FCM"
+			},
+			"urlScreenType": "ANGULAR",
+			"urlType": "Internal",
+			"urlLoadType": "",
+			"alternateUrl": "#/statusListing",
+			"alternateUrlQueryParams" : {
+						"option": "PAYMENTS",
+						"operation": "MODIFY_BATCH",               
+						"category": "FCM"
+			},
+			"imagePath": "",
+			"paymentsStatus": [
+				{
+					"operation": "IS",
+					"applicableValues": [
+						"FCMPS_PENDING_SEND","FCMPS_DEBITED","FCMPS_RETURNED","FCMPS_PARTIALLY_REJECTED",
+						"FCMPS_PENDING_APPROVAL","FCMPS_REJECTED","FCMPS_DELETED","FCMPS_PENDING_SUBMIT",
+						"FCMPS_PAID","FCMPS_PENDING_MY_VERIFICATION","FCMPS_MIXED","FCMPS_CANCELLED",
+						"FCMPS_PENDING_VERIFICATION","FCMPS_PENDING_MY_APPROVAL"
+					]
+				}
+			]
+		}
+	]
+}

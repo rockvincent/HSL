@@ -1,0 +1,821 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=Fonctionnalités Système - Maintenance des Données;PERM=sy_data_access;ACCESS=SY_DATA"
+         role="TOPIC">
+  <title>Module de Maintenance des Données</title>
+
+  <para>Ce module diffère de la plupart des autres modules décrits dans ce
+  manuel, en ce qu'il s'adresse à un différent type d'administrateur de la
+  banque. Il ne fait pas partie du menu des <guilabel>Fonctionnalités
+  Système</guilabel> mais du menu <guilabel>Middle Office</guilabel>. Il est
+  mis à disposition d'un plus grand nombre d'utilisateurs que les module
+  relatifs à la gestion des droits et la maintenance des clients, banques et
+  utilisateurs.</para>
+
+  <para role="TEXT">En tant qu'administrateur de la banque, vous utilisez le
+  module de <emphasis>Maintenance de Données</emphasis> pour maintenir les
+  différentes listes de données utiles à la banque - données de contreparties,
+  textes fréquemment utilisés, etc...</para>
+
+  <para role="TEXT">Voici les listes invoquées à travers des fenêtre popup
+  dans les modules transactionnels (voir le manuel <emphasis>Utilisateur -
+  Banque</emphasis>), en général en cliquant sur un icône loupe. Par exemple
+  dans le module de <emphasis>Lettres de Crédit Export</emphasis>, le
+  soumissionnaire est choisi dans une telle liste.</para>
+
+  <section role="ITEM">
+    <title>Fonctions</title>
+
+    <para>Les fonctions de Maintenance des Données font partie du menu
+    <xi:include href="../entities_en.xml" xpointer="ent_Middle_Office"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>. Elles sont les suivantes
+    :</para>
+
+    <variablelist role="TEXT">
+      <varlistentry>
+        <term><guisubmenu>Contreparties</guisubmenu></term>
+
+        <listitem>
+          <para>Gère la liste des contepartie clientes disponibles, c'est à
+          dire la lsite des entreprises avec lesquelles votre banque est en
+          relation. Elles peuvent être bénéficiaires de Lettres de Crédit,
+          Garanties Bancaires et de Virements, soumissionnaires de lettres de
+          Crédit Export (importateurs), transporteurs pour les Garanties pour
+          Défaut de Connaissement, ou Tirés pour des Remises Documentaires
+          Export.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guisubmenu>Banques</guisubmenu></term>
+
+        <listitem>
+          <para>Gère la liste des contreparties bancaires disponibles, c'est à
+          dire des banques avec lesquelles votre banque est en relation. Elles
+          peuvent être, par exemple, Banques Notificatrices pour une Lettre de
+          Crédit, Banque Emettrice pour une notification de Lettre de Crédit
+          Export, ou la Banque Présentatrice pour une Remise Export.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guisubmenu>Mentions</guisubmenu></term>
+
+        <listitem>
+          <para>Gère la liste des mentions fréquemment utilisés. Elles
+          consistent en des sections de texte prédéfinis que l'utilisateur
+          peut inclure dans les champs narratifs apparaissant dans de nombreux
+          formulaires.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+
+  <section>
+    <title>Contreparties</title>
+
+    <para>Gère la liste des contepartie clientes disponibles.</para>
+
+    <para>Quand vous choisissez cette option, vous obtenez une liste de toutes
+    les contreparties clientes disponibles. Vous rechercher dans la lsite en
+    saisissant des critères dans les champs Entité (si présent), Nom Abrégé et
+    Nom en haut de la page.</para>
+
+    <para>La liste des contreparties clientes existantes présente les colonnes
+    suivantes:</para>
+
+    <informaltable role="TEXT">
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="2.0*"/>
+
+        <colspec colname="c2" colwidth="8.0*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para>Champ</para></entry>
+
+            <entry valign="top"><para>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Nom
+            Abrégé</guilabel> </para></entry>
+
+            <entry valign="top"><para>Nom Abrégé de la contrepartie,
+            identifiant l'entreprise de façon unique dans votre entreprise. Il
+            est utilisé comme clé de référence de l'enregistrement est n'est
+            généralement pas affiché dans les transactions.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Nom</guilabel> </para></entry>
+
+            <entry valign="top"><para>Nom de la contrepartie (le plus souvent
+            une raison sociale) tel qu'il est affiché dans une
+            transaction.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT">Vous pouvez modifier un enregistrement en cliquant sur
+    l'icône <guiicon moreinfo="none">Editer</guiicon> <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"/>
+        </imageobject>
+      </inlinemediaobject> dans la colonne de droite, le visualiser en
+    lecture-seule en cliquant sur l'icône <guilabel>Visualiser</guilabel>
+    <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_popup.gif" role="ICON_POPUP"
+                     width="4.5mm"/>
+        </imageobject>
+      </inlinemediaobject> ou le supprimer en cliquant sur l'icône <guibutton
+    moreinfo="none">Supprimer</guibutton> <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                     width="4mm"/>
+        </imageobject>
+      </inlinemediaobject>.</para>
+
+    <para role="TEXT">Cliquez sur le bouton <guilabel>Ajouter</guilabel> au
+    pied de la liste pour ajouter une nouvelle contrepartie.</para>
+
+    <section role="ITEM">
+      <title>Formulaire Countreparties</title>
+
+      <para role="TEXT"><guiicon moreinfo="none">Editer</guiicon> and
+      <guibutton moreinfo="none">Ajouter</guibutton> affichent le même
+      formulaire mais dans le cas de <guilabel>Ajouter</guilabel>, le
+      formulaire est vide tandis que dans le cas de
+      <guilabel>Editer</guilabel>, il est prérenseigné avec les détails
+      actuels de la contrepartie. Après saisie des données, cliquez sur
+      <guilabel>Sauvegarder</guilabel> au pied du formulaire. La liste mise à
+      jour devient disponible pour vos utilisateur immédiatement.</para>
+
+      <para>Le formulaire est comme suit :</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="3.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="5.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Nom
+              Abrégé</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Nom abrégé de la contrepartie. Maxi 35
+              caractères. Il doit être une chaîne de caractères unique facile
+              à mémoriser et reconnaissable par tous les membres de votre
+              entreprise pour désigner la contrepartie en
+              question.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Nom</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Nom de la contrepartie tel qu'il
+              apparait dans les formulairs sur le <xi:include
+              href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>. Maxif 35
+              caractères. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Adresse
+              Postale </guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquez sur cet onglet pour la saisie
+              ou visualisation des données d'adresse postale.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Rue</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Visualisation ou saisie de l'adresse
+              postale de la contrepartie</para><note>
+                  <para>Jusqu'à 5 lignes de 35 caractères chacune</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel moreinfo="none"> Code
+              Postal</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Visualisation ou saisie du code postal
+              de la contrepartie. </para><note>
+                  <para>Maxi 16 caractères.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Adresse
+              SWIFT </guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquez sur cet onglet pour la saisie
+              ou visualisation des données d'adresse SWIFT.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Adresse</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> (line 1)</para></entry>
+
+              <entry valign="top"><para>Visualisation ou saisie de l'adresse
+              postale de l'entreprise</para><note>
+                  <para>Jusqu'à 5 lignes de 35 caractères chacune</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Autres
+              Détails</guilabel> </para></entry>
+
+              <entry valign="top"><para> </para></entry>
+
+              <entry valign="top"><para>Cette section fournit les données
+              complémentaires.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel moreinfo="none">Nom du
+              Contact</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Optionnel) Nom du contact habituel
+              chez la contrepartie. Maxi 35 caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Numéro du
+              Contact</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Optionnel) Numéro de téléphone du
+              contact. Maxi 24 caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Fax</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Optionnel) Numéro de Fax du contact.
+              Maxi 24 caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Telex</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Optionnel) Numéro de Télex du
+              contact. Maxi 24 caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">BEI</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Optionnel) Identifiant de l'entité
+              juridique. Maximum10 caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">E-mail</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Optionnel) Adresse Email address du
+              contact. Maximum 40 caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Adresse
+              Web</guilabel></para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Optionnel) Adresse Web (URL) du
+              contact. Maximum 40 caractères.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section>
+    <title>Banques</title>
+
+    <para>Gère la liste des différentes contreparties bancaires
+    disponibles</para>
+
+    <para>Quand vous choisissez cette option, vous obtenez une liste de toutes
+    les contreparties bancaires disponibles. Vous rechercher dans la lsite en
+    saisissant des critères dans les champs <guilabel>Entité</guilabel> (si
+    présent), <guilabel>Nom Abrégé</guilabel> et <guilabel>Nom</guilabel> en
+    haut de la page.</para>
+
+    <para>La liste des contreparties clientes existantes présente les colonnes
+    suivantes:</para>
+
+    <informaltable role="TEXT">
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="2.0*"/>
+
+        <colspec colname="c2" colwidth="8.0*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para>Champ</para></entry>
+
+            <entry valign="top"><para>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Nom
+            Abrégé</guilabel> </para></entry>
+
+            <entry valign="top"><para>Nom Abrégé de la contrepartie bancaire,
+            identifiant l'entreprise de façon unique dans votre entreprise. Il
+            est utilisé comme clé de référence de l'enregistrement est n'est
+            généralement pas affiché dans les transactions.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Nom</guilabel> </para></entry>
+
+            <entry valign="top"><para>Nom de la contrepartie bancaire (le plus
+            souvent une raison sociale) tel qu'il est affiché dans une
+            transaction.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT">Vous pouvez modifier un enregistrement en cliquant sur
+    l'icône <guiicon moreinfo="none">Editer</guiicon> <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"/>
+        </imageobject>
+      </inlinemediaobject> dans la colonne de droite, le visualiser en lecture
+    seule e, cliquant sur l'icône <guilabel>Visualiser</guilabel>
+    <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_popup.gif" role="ICON_POPUP"
+                     width="4.5mm"/>
+        </imageobject>
+      </inlinemediaobject> ou le supprimer en cliquant sur l'icône <guibutton
+    moreinfo="none">Supprimer</guibutton> <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                     width="4mm"/>
+        </imageobject>
+      </inlinemediaobject>.</para>
+
+    <para role="TEXT">Cliquez sur le bouton <guilabel>Ajouter</guilabel> au
+    pied de la liste pour ajouter une nouvelle contrepartie.</para>
+
+    <section role="ITEM">
+      <title>Formulaire Banques</title>
+
+      <para role="TEXT"><guiicon moreinfo="none">Edit</guiicon>er and
+      <guibutton moreinfo="none">Ajouter</guibutton> affichent le même
+      formulaire mais dans le cas de <guilabel>Ajouter</guilabel>, le
+      formulaire est vide tandis que dans le cas de
+      <guilabel>Editer</guilabel>, il est prérenseigné avec les détails
+      actuels de la contrepartie. Après saisie des données, cliquez sur
+      <guilabel>Sauvegarder</guilabel> au pied du formulaire. La liste mise à
+      jour devient disponible pour vos utilisateur immédiatement.</para>
+
+      <para role="TEXT">Le formulaire est comme suit :</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="3.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="5.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Nom
+              Abrégé</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Nom abrégé de la contrepartie
+              bancaire. Maxi 35 caractères. Il doit être une chaîne de
+              caractères unique facile à mémoriser et reconnaissable par tous
+              les membres de votre entreprise pour désigner la banque en
+              question.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Nom</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Nom de la contrepartie bancaire tel
+              qu'il apparait dans les formulairs sur le <xi:include
+              href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>. Maxi 35
+              caractères. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Adresse</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> (line 1)</para></entry>
+
+              <entry valign="top"><para>Adresse de la contepartie bancaire.
+              Jusqu'à 3 lignes de 25 caractères chacune. Tout comme le
+              <guilabel>Nom</guilabel>, ces champs apparaitront sur les
+              formulaires où la contrepartie est utilisée.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel moreinfo="none">Numéro du
+              Contact</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Optionnel) Numéro de téléphone du
+              contact. Maxi 24 caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Fax</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Optionnel) Numéro de Fax du contact.
+              Maxi 24 caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Telex</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Optionnel) Numéro de Télex du
+              contact. Maxi 24 caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">BIC Code
+              (SWIFT)</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> (line 1)</para></entry>
+
+              <entry valign="top"><para>(Optionnel) Code BIC SWIFT code de la
+              contrepartie bancaire. Maximum 11 caractères. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">E-mail</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Optionnel) Adresse Email address du
+              contact. Maximum 40 caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Adresse
+              Web</guilabel></para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Optionnel) Adresse Web (URL) du
+              contact. Maximum 40 caractères.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section>
+    <title>Mentions</title>
+
+    <para>Gère la liste des mentions fréquemment utilisés.</para>
+
+    <para>Quand vous choisissez cette option, vous obtenez une liste de toutes
+    les mentions disponibles pour la banque. Vous rechercher dans la liste en
+    saisissant des critères dans les champs <guilabel>Entité</guilabel> (si
+    présent), <guilabel>Nom Abrégé</guilabel> et <guilabel>Nom</guilabel> en
+    haut de la page.</para>
+
+    <para>La liste des contreparties clientes existantes présente les colonnes
+    suivantes:</para>
+
+    <informaltable role="TEXT">
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="2.0*"/>
+
+        <colspec colname="c2" colwidth="8.0*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para>Champ</para></entry>
+
+            <entry valign="top"><para>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Nom
+            Abrégé</guilabel> </para></entry>
+
+            <entry valign="top"><para>Identifiant de la mention, Maximum 35
+            caractères.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Nom</guilabel> </para></entry>
+
+            <entry valign="top"><para>Description de la mention. maimum 10
+            caractères. Conjointement avec le <guilabel>Nom Abrégé</guilabel>,
+            la <guilabel>Description</guilabel> sera affichée dans le popup
+            des phrases affiché à l'utilisateur.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT">Vous pouvez modifier un enregistrement en cliquant sur
+    l'icône <guiicon moreinfo="none">Editer</guiicon> <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"/>
+        </imageobject>
+      </inlinemediaobject> dans la colonne de droite, le visualiser en lecture
+    seule en cliquant sur l'icône <guilabel>Visualiser</guilabel>
+    <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_popup.gif" role="ICON_POPUP"
+                     width="4.5mm"/>
+        </imageobject>
+      </inlinemediaobject> ou le supprimer en cliquant sur l'icône <guibutton
+    moreinfo="none">Supprimer</guibutton> <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                     width="4mm"/>
+        </imageobject>
+      </inlinemediaobject>.</para>
+
+    <para role="TEXT">Cliquez sur le bouton <guilabel>Ajouter</guilabel> au
+    pied de la liste pour ajouter une nouvelle mention.</para>
+
+    <section role="ITEM">
+      <title>Formulaire Mentions</title>
+
+      <para><guiicon moreinfo="none">Edit</guiicon>er and <guibutton
+      moreinfo="none">Ajouter</guibutton> affichent le même formulaire mais
+      dans le cas de <guilabel>Ajouter</guilabel>, le formulaire est vide
+      tandis que dans le cas de <guilabel>Editer</guilabel>, il est
+      prérenseigné avec les détails actuels de la contrepartie. Après saisie
+      des données, cliquez sur <guilabel>Sauvegarder</guilabel> au pied du
+      formulaire. La liste mise à jour devient disponible pour vos utilisateur
+      immédiatement.</para>
+
+      <para role="TEXT">Le formulaire est comme suit :</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="3.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Nom
+              Abrégé</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Identifiant de la mention. Maximum of
+              35 characters.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Description</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Descritpion de la mention. maimum 10
+              caractères. Conjointement avec le <guilabel>Nom
+              Abrégé</guilabel>, la <guilabel>Description</guilabel> sera
+              affichée dans le popup des phrases affiché à
+              l'utilisateur.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Contenu</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Texte de la mention. Jusqu'à 30 lignes
+              de 65 caractères. La fenêtre popup des mentions ne montre que
+              les 150 premiers caractères.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+</chapter>

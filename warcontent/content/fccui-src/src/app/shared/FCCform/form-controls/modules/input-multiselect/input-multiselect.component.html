@@ -1,0 +1,67 @@
+<ng-container [formGroup]="form">
+  <div class="p-col-12">
+    <div
+      *ngIf="mode === 'edit'"
+      dir="{{ dir }}"
+      class="fcc-input {{ control.params.styleClass }}"
+    >
+      <label for="{{ control.key }}">
+        {{ control.params.placeholder
+        }}
+        <a *ngIf="control.params.required && !control.params.ShowRequired"
+          ><em class="fa fa-asterisk fa-sm"></em
+        ></a>
+        <a *ngIf="control.params.ShowRequired"
+          ><span class="asterisk">*</span></a>
+      </label>
+      <span [id]="labelId" class="hidden"></span> 
+      <p-multiSelect
+        [options]="control.options"
+        formControlName="{{ control.key }}"
+        defaultLabel="{{ 'selectcol' | translate}} {{ control.params.placeholder}}"
+        id="{{ control.key }}"
+        (keydown.enter)="onEventRaised($event, control.key)"
+        (keydown.Space)="onEventRaised($event, control.key)"
+        styleClass="fcc-multiselect"
+        (onClick)="onEventRaised($event, control.key)"
+        (onChange)="onChangeEventRaised($event, control.key)"
+        [required]="control.params.required"
+        [disabled]="control.params.disabled"
+        [maxSelectedLabels]="
+          control.params.maxSelectLabels ? control.params.maxSelectLabels : 3
+        "
+        ariaFilterLabel = "{{ 'search' | translate }}"
+        [ariaLabelledBy]="labelId"
+        (onPanelShow) = "onPanelShowHandler()"
+        (onPanelHide)="onClosedEventRaised($event, control.key)"
+        (closed)="onClosedEventRaised($event, control.key)"
+        selectedItemsLabel="{0} {{ 'selectedItemsLabel' | translate}}"
+      ></p-multiSelect>
+      <label class="dropdownlabel" dir="{{ dir }}" for="{{ control.key }}">
+        <a
+          class="infoLabel"
+          *ngIf="control.params.infoIcon && !control.params.groupLabel"
+        >
+          {{ control.params.infolabel | translate }}</a
+        >
+      </label>
+    </div>
+    <div *ngIf="control.params.warning" [class] = "control.params.warningStyleClass">
+      <label class="warningStyle" tabindex="0">{{
+        control.params.warning
+      }}</label>
+    </div>
+    <div class="viewmode" *ngIf="mode === 'view'">
+      <label for="{{ control.key }}" class="form-header" tabindex="0">{{
+        control.params.label
+      }}</label>
+      <div
+        class="{{ control.params.styleClass }}"
+        *ngIf="mode === 'view'"
+        id="{{ control.key }}"
+      >
+        {{ control.value }}
+      </div>
+    </div>
+  </div>
+</ng-container>

@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE book PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<book condition="TARGET=client" lang="fr" role="PROJECT">
+  <bookinfo>
+    <title>
+      <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    </title>
+
+    <subtitle>Services Trade - Client</subtitle>
+
+    <releaseinfo>Release <xi:include href="../entities_fr.xml"
+    xpointer="ent_portal_version"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/><xi:include
+    href="../entities_fr.xml" xpointer="ent_patch_version"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></releaseinfo>
+
+    <xi:include href="../entities_fr.xml" xpointer="ent_corpauthor"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/>
+  </bookinfo>
+
+  <xi:include href="../copyrights_fr.xml" xpointer="fcc_copyright"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>
+
+  <chapter>
+    <title>Historique des Modifications</title>
+
+    <para>Cette section fournit des informations sur les mises à jour
+    apportées au document au fil des différentes versions.<informaltable
+        role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top">
+                <para role="TEXT">Version</para>
+              </entry>
+
+              <entry valign="top">
+                <para role="TEXT">Description</para>
+              </entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top">
+                <para role="TEXT">
+                  <guilabel moreinfo="none">6.0</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <para role="TEXT">Il s’agit de la version initiale du
+                document.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry morerows="1" valign="top">
+                <para role="TEXT">
+                  <guilabel moreinfo="none">6.0.1.0</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <para role="TEXT">Les produits suivants sont ajoutés au
+                portefeuille de produits trade offrant une nouvelle expérience
+                utilisateur:<itemizedlist>
+                    <listitem>
+                      <para>
+                        <ulink url="FCC_modern_trade_client_fr.Issued_undertaking.xml">
+                          <xref linkend="UI_UX"/>
+                        </ulink>
+                      </para>
+                    </listitem>
+
+                    <listitem>
+                      <para>
+                        <ulink url="FCC_modern_trade_client_fr.received_undertaking.xml">
+                          <xref linkend="RU_UX"/>
+                        </ulink>
+                      </para>
+                    </listitem>
+
+                    <listitem>
+                      <para>
+                        <ulink url="FCC_modern_trade_client_fr.issued_slc.xml">
+                          <xref linkend="SI_UX"/>
+                        </ulink>
+                      </para>
+                    </listitem>
+
+                    <listitem>
+                      <para>
+                        <ulink url="FCC_modern_trade_client_fr.received_slc.xml">
+                          <xref linkend="SR_UX"/>
+                        </ulink>
+                      </para>
+                    </listitem>
+                  </itemizedlist></para>
+              </entry>
+            </row>
+
+            <row>
+              <entry valign="top">
+                <para role="TEXT">La <ulink
+                    url="FCC_modern_trade_client_fr.collab_suite.xml">
+                    <xref linkend="CollaborationSuite"/>
+                  </ulink>, qui fournit un canal de communication entre les
+                différents acteurs des opérations de commerce international,
+                est introduite dans tous les produits trade.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry morerows="3" valign="top">
+                <para role="TEXT">
+                  <guilabel moreinfo="none">6.0.2.0</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <para role="TEXT">Le produit <xi:include
+                href="../entities_fr.xml" xpointer="ent_Issued_LOI"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> est déplacé dans
+                un nouveau framework angular avec une expérience utilisateur
+                améliorée. Référez-vous à <ulink
+                    url="FCC_modern_trade_client_fr.indemnity.xml">
+                    <xref linkend="LI_UX"/>
+                  </ulink> pour des mises à jour détaillées sur chaque section
+                de la lettre d’indemnisation.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry valign="top">
+                <para role="TEXT">L’ajout de bénéficiaires ad hoc est activé
+                dans les produits suivants : <itemizedlist>
+                    <listitem>
+                      <para>Lettre de crédit import</para>
+                    </listitem>
+
+                    <listitem>
+                      <para>Lettre de crédit export</para>
+                    </listitem>
+
+                    <listitem>
+                      <para>Garantie émise</para>
+                    </listitem>
+
+                    <listitem>
+                      <para>Garantie d’expédition</para>
+                    </listitem>
+
+                    <listitem>
+                      <para>Lettre de crédit standby émise</para>
+                    </listitem>
+                  </itemizedlist>Reportez-vous au champ bénéficiaire de chaque
+                produit pour obtenir des informations détaillées.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry valign="top">
+                <para><guimenu>Informations de transaction parent</guimenu>
+                sont ajoutées pour Back to Back LC. Pour plus de détails,
+                consultez le champ “<guimenu>Ceci est-il un back to back
+                LC?</guimenu>” dans les détails généraux de la lettre de
+                crédit import.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry valign="top">
+                <para>FCC calcule automatiquement la
+                <guimenu>Augmentation/diminution du montant</guimenu> des
+                champs lorsque <guimenu>Nouveau montant de la LC</guimenu> est
+                entré et vice-versa. Pour plus de détails, reportez-vous aux
+                champs <guimenu>Augmentation/diminution du montant</guimenu>
+                dans les produits suivants :<itemizedlist>
+                    <listitem>
+                      <para>Lettre de crédit import</para>
+                    </listitem>
+
+                    <listitem>
+                      <para>Lettre de crédit export</para>
+                    </listitem>
+
+                    <listitem>
+                      <para>Garantie émis</para>
+                    </listitem>
+
+                    <listitem>
+                      <para>Garantie d’expédition</para>
+                    </listitem>
+
+                    <listitem>
+                      <para>Lettre de crédit standby émise</para>
+                    </listitem>
+                  </itemizedlist></para>
+              </entry>
+            </row>
+
+            <row>
+              <entry valign="top">
+                <para role="TEXT">
+                  <guilabel moreinfo="none">6.0.4.2</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <para role="TEXT">Les <ulink
+                    url="FCC_modern_tradeservices_fr.xml">
+                    <xref linkend="CommonTradeFunctions"/>
+                  </ulink>, énumèrent les nouvelles fonctionnalités ajoutées
+                qui sont communes à tous les produits trade dans Fusion
+                Corporate Channels.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry morerows="2" valign="top">
+                <para role="TEXT">
+                  <guilabel moreinfo="none">6.0.7.0</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <para role="TEXT">Les options de terme de teneuse sont
+                configurables, reportez-vous à <ulink
+                    url="FCC_modern_trade_client_fr.export_collection.xml">
+                    <xref linkend="GD_Tenor"/>
+                  </ulink> dans la section Détails généraux des formulaires
+                spécifiques au produit.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry valign="top">De nouveaux champs sont ajoutés dans la
+              section Détails de l’expédition pour les produits suivants
+              :<itemizedlist>
+                  <listitem>
+                    <para>Lettre de crédit import <ulink
+                        url="FCC_modern_trade_client_fr.import_lc.xml">
+                        <xref linkend="SD_shipoptions"/>
+                      </ulink></para>
+                  </listitem>
+
+                  <listitem>
+                    <para>Lettre de crédit stand-by émise <ulink
+                        url="FCC_modern_trade_client_fr.issued_slc.xml">
+                        <xref linkend="IR_SD_options"/>
+                      </ulink></para>
+                  </listitem>
+
+                  <listitem>
+                    <para>Garantie émise <ulink
+                        url="FCC_modern_trade_client_fr.Issued_undertaking.xml">
+                        <xref linkend="IU_SD_options"/>
+                      </ulink></para>
+                  </listitem>
+                </itemizedlist></entry>
+            </row>
+
+            <row>
+              <entry valign="top">
+                <para role="TEXT">Bon de commande ajouté sous Description des
+                marchandises pour la lettre de crédit import (voir <ulink
+                    url="FCC_modern_trade_client_fr.import_lc.xml">
+                    <xref linkend="ILC_desc_po"/>
+                  </ulink>) et lettre de crédit stand-by émise <ulink
+                    url="FCC_modern_trade_client_fr.issued_slc.xml">
+                    <xref linkend="SBLC_desc_po"/>
+                  </ulink>.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry valign="top">
+                <para role="TEXT">
+                  <guilabel moreinfo="none">6.0.7.2</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <para role="TEXT">Ajout de nouvelles fonctionnalités sous
+                Événements dans les détails de transaction de tous les
+                produits.</para>
+              </entry>
+            </row>
+
+            <row>
+              <entry valign="top">
+                <para role="TEXT">
+                  <guilabel moreinfo="none">6.1.1.0</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <para>Ajout des mises à jour SWIFT 2023 pour les produits
+                suivants :</para>
+
+                <itemizedlist>
+                  <listitem>
+                    <para>Lettre de crédit import</para>
+                  </listitem>
+
+                  <listitem>
+                    <para>Lettre de crédit export</para>
+                  </listitem>
+
+                  <listitem>
+                    <para>Garantie émise</para>
+                  </listitem>
+
+                  <listitem>
+                    <para>Garantie d’expédition</para>
+                  </listitem>
+
+                  <listitem>
+                    <para>Lettre de crédit standby émise</para>
+                  </listitem>
+
+                  <listitem>
+                    <para>Lettre de crédit stand-by reçue</para>
+                  </listitem>
+                </itemizedlist>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+  </chapter>
+
+  <xi:include href="FCC_modern_trade_client_fr.intro.xml"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>
+
+  <xi:include href="FCC_modern_trade_client_fr.collab_suite.xml"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>
+
+  <xi:include href="FCC_modern_tradeservices_fr.xml"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>
+
+  <colophon>
+    <para id="TOTALPAGE"/>
+  </colophon>
+</book>

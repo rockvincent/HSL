@@ -1,0 +1,1594 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=Audit Trail;PERM=audit_access;ACCESS=SY_AUDIT"
+         id="BAQ" role="TOPIC">
+  <?xxe-sn 5bf0hifzp3h 796n4wbk0iyp?>
+
+  <title><?xxe-sn 5bf0hifzp3h 796n4wbk0iyq?>Audit Trail</title>
+
+  <section role="ITEM">
+    <?xxe-sn 5bf0hifzp3h 796n4wbk0iyr?>
+
+    <title><?xxe-sn 5bf0hifzp3h 796n4wbk0iys?>Audit Queries</title>
+
+    <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0iyt?>As an administrator
+    at a bank, you use the <application><?xxe-sn 5bf0hifzp3h 796n4wbk0iyu?>Audit
+    Trail</application> function to monitor actions carried out by users of
+    <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> in your bank and/or its
+    client companies. If you are the Bank Group administrator, you can monitor
+    users of all the banks in your group and of their client companies. Bank
+    administrators cannot see the activities of other banks or the Bank Group
+    users.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0iyv?>This function is
+    particularly useful to trace actions that failed authorization, for
+    technical issues, and for security monitoring of login attempts or
+    jurisdiction manipulation. It is also useful for following customers'
+    activity on <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>, and thus identifying their
+    preferred modules and functionalities.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0iyw?>Click <emphasis
+    role="bold"><?xxe-sn 5bf0hifzp3h 796n4wbk0iyx?>Audit Trail</emphasis> from
+    the left navigation menu on the Bank Home page to access the Audit Queries
+    options.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0hifzp3h 796n4wbk0iyy?>
+
+      <title><?xxe-sn 5bf0hifzp3h 796n4wbk0iyz?>Audit Queries Options</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0iz0?>The Audit Queries
+      functions are part of the Audit Trail menu. They are as follows:</para>
+
+      <variablelist role="TEXT">
+        <?xxe-sn 5bf0hifzp3h 796n4wbk0iz1?>
+
+        <varlistentry>
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0iz2?>
+
+          <term><?xxe-sn 5bf0hifzp3h 796n4wbk0iz3?><guisubmenu><?xxe-sn 5bf0hifzp3h 796n4wbk0iz4?>Login</guisubmenu></term>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0iz5?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0iz6?>List all login
+            (successful or unsuccessful) and logout actions.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0iz7?>
+
+          <term><?xxe-sn 5bf0hifzp3h 796n4wbk0iz8?><guisubmenu><?xxe-sn 5bf0hifzp3h 796n4wbk0iz9?>Products</guisubmenu></term>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0iza?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0izb?>List all actions
+            regarding product transactions. For example, you can use this to
+            audit submissions that failed because of jurisdiction problems, so
+            you can consider modifying the amounts in authorizations.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0izc?>
+
+          <term><?xxe-sn 5bf0hifzp3h 796n4wbk0izd?><xi:include
+          href="../entities_en.xml" xpointer="ent_System_Feat_guisubmenu"
+          xmlns:xi="http://www.w3.org/2001/XInclude"/></term>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0ize?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0izf?>List all uses of
+            <xi:include href="../entities_en.xml" xpointer="ent_System_F"
+            xmlns:xi="http://www.w3.org/2001/XInclude"/>, including the Change
+            Profile, Jurisdiction Maintenance, User Maintenance and Data
+            Maintenance modules.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist>
+    </section>
+
+    <section condition="TITLE=Audit Queries: Login" id="BAQ_Login" role="ITEM">
+      <?xxe-sn 5bf0hifzp3h 796n4wbk0izg?>
+
+      <title><?xxe-sn 5bf0hifzp3h 796n4wbk0izh?>Audit Queries - Login</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0izi?>This option lists
+      all login (successful or unsuccessful) and logout actions. When you
+      select this option, you are presented with a list of login and logout
+      actions that have taken place.</para>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0izj?>The list is not
+      displayed until you have entered search criteria and clicked <emphasis
+      role="bold"><?xxe-sn 5bf0hifzp3h 796n4wbk0izk?>Search</emphasis>. To
+      display all records, enter an asterisk in any of the criteria
+      fields.</para>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0izl?>The search criteria
+      fields are as follows:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0hifzp3h 796n4wbk0izm?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0izn?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0izo?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0izp?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0izq?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0izr?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0izs?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0izt?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0izu?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0izv?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0izw?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0izx?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0izy?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0izz?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j00?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j01?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j02?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j03?>From,
+              To</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j04?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j05?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j06?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j07?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j08?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j09?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j0a?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j0b?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j0c?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j0d?>These
+              two dates set the time frame for the inquiry. You can type them
+              or click the calendar icon and select them from the
+              pop-up.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j0e?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j0f?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j0g?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j0h?>User</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j0i?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j0j?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j0k?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j0l?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j0m?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j0n?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j0o?>Login
+              name of the user who did the action. Click the magnifying glass
+              icon to select from users in your company. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j0p?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j0q?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j0r?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j0s?>Company</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j0t?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j0u?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j0v?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j0w?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j0x?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j0y?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j0z?>The
+              Company the user belongs to</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j10?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j11?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j12?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j13?>Result</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j14?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j15?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j16?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j17?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j18?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j19?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j1a?>Result
+              of the action. Select from the drop-down list: <type><?xxe-sn 5bf0hifzp3h 796n4wbk0j1b?>Successful</type>
+              when the action succeeded, <type><?xxe-sn 5bf0hifzp3h 796n4wbk0j1c?>Permission
+              denied</type> when the action failed, or <type><?xxe-sn 5bf0hifzp3h 796n4wbk0j1d?>Technical
+              error</type> for unexpected technical errors that should be
+              investigated.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j1e?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j1f?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j1g?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j1h?>IP
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j1i?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j1j?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j1k?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j1l?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j1m?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j1n?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j1o?>Displays
+              the IP address of the device with which the user logged
+              in</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0j1p?>The list of actions
+      that is returned has the following columns:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0hifzp3h 796n4wbk0j1q?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0j1r?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0j1s?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0j1t?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j1u?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j1v?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j1w?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j1x?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j1y?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j1z?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j20?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j21?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j22?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j23?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j24?>Action</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j25?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j26?>The
+              action performed by the user, Login or Logout.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j27?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j28?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j29?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j2a?>Date
+              and Time</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j2b?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j2c?>Date
+              and time of the action. The time-stamp is related to the user
+              timezone.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j2d?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j2e?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j2f?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j2g?>User</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j2h?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j2i?>User
+              who did the action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j2j?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j2k?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j2l?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j2m?>Bank/Company</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j2n?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j2o?>The
+              Bank/Company the user belongs to</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j2p?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j2q?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j2r?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j2s?>Result</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j2t?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j2u?>Result
+              of the action: <type><?xxe-sn 5bf0hifzp3h 796n4wbk0j2v?>Successful</type>
+              when the action succeeded, <type><?xxe-sn 5bf0hifzp3h 796n4wbk0j2w?>Permission
+              denied</type> when the action failed, or <type><?xxe-sn 5bf0hifzp3h 796n4wbk0j2x?>Technical
+              error</type> for unexpected technical errors that should be
+              investigated.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j2y?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j2z?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j30?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j31?>IP
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j32?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j33?>Displays
+              the IP address of the device with which the user logged
+              in</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0j34?>Click on the
+      <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j35?>Action</guilabel>
+      column to see the full details of an action.</para>
+
+      <para><?xxe-sn 5bf0hifzp3h 796n4wbk0j36?>The <guilabel><?xxe-sn 5bf0hifzp3h 796n4wbk0j37?>Download
+      File</guilabel> button enables you to save the results in the PC. Click
+      the Download File button and select one of the following
+      options:<itemizedlist>
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0j38?>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j39?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0j3a?>PDF downloads the list to
+            the PC as PDF file.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j3b?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0j3c?>CSV downloads the list to
+            PC as Comma-Separated Values file.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j3d?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0j3e?>Spreadsheet downloads the
+            report to your machine as a Microsoft Excel compatible
+            file.</para>
+          </listitem>
+        </itemizedlist></para>
+    </section>
+
+    <section condition="TITLE=Audit Queries: Product" id="BAQ_Prod"
+             role="ITEM">
+      <?xxe-sn 5bf0hifzp3h 796n4wbk0j3f?>
+
+      <title><?xxe-sn 5bf0hifzp3h 796n4wbk0j3g?>Audit Queries -
+      Product</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0j3h?>This option lists
+      all actions regarding product transactions. This includes all actions
+      regarding product transactions, ranging from the simple opening of a
+      <application><?xxe-sn 5bf0hifzp3h 796n4wbk0j3i?>Product</application>
+      module and access to a list of transactions, to the opening and
+      submission of a new transaction, and also including all product
+      maintenance actions.When you select this option, you are presented with
+      a list of product transaction actions that have taken place.</para>
+
+      <para><?xxe-sn 5bf0hifzp3h 796n4wbk0j3j?>The list is not displayed until
+      you have entered search criteria and clicked <emphasis
+      role="bold"><?xxe-sn 5bf0hifzp3h 796n4wbk0j3k?>Search</emphasis>. To
+      display all records, enter an asterisk in any of the criteria
+      fields.</para>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0j3l?>The search criteria
+      fields are as follows:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0hifzp3h 796n4wbk0j3m?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0j3n?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0j3o?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0j3p?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0j3q?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j3r?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j3s?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j3t?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j3u?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j3v?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j3w?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j3x?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j3y?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j3z?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j40?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j41?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j42?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j43?>Product</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j44?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j45?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j46?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j47?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j48?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j49?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j4a?>Product
+              that the inquiry is to cover. Select from the drop-down list,
+              which all the products accessible by your company. (for example,
+              Bankers Guarantee, Bill Payment, Export Letter of Credit,
+              etc.).</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j4b?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j4c?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j4d?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j4e?>From,
+              To</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j4f?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j4g?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j4h?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j4i?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j4j?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j4k?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j4l?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j4m?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j4n?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j4o?>These
+              two dates set the time frame for the inquiry. You can type them
+              or click the calendar icon and select them from the
+              pop-up.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j4p?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j4q?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j4r?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j4s?>User</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j4t?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j4u?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j4v?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j4w?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j4x?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j4y?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j4z?>Login
+              name of the user who did the action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j50?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j51?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j52?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j53?>Company</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j54?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j55?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j56?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j57?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j58?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j59?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j5a?>The
+              Company the user belongs to</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j5b?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j5c?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j5d?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j5e?>Identifier</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j5f?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j5g?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j5h?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j5i?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j5j?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j5k?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j5l?>System
+              ID of the transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j5m?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j5n?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j5o?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j5p?>Result</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j5q?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j5r?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j5s?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j5t?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j5u?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j5v?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j5w?>Result
+              of the action. Select from the drop-down list: <type><?xxe-sn 5bf0hifzp3h 796n4wbk0j5x?>Successful</type>
+              when the action succeeded, <type><?xxe-sn 5bf0hifzp3h 796n4wbk0j5y?>Permission
+              denied</type> when the action failed, or <type><?xxe-sn 5bf0hifzp3h 796n4wbk0j5z?>Technical
+              error</type> for unexpected technical errors that should be
+              investigated.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j60?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j61?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j62?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j63?>IP
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j64?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j65?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j66?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j67?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j68?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j69?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j6a?>Displays
+              the IP address of the device with which the user logged
+              in.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0j6b?>The list of actions
+      that is returned has the following columns:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0hifzp3h 796n4wbk0j6c?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0j6d?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0j6e?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0j6f?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j6g?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j6h?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j6i?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j6j?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j6k?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j6l?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j6m?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j6n?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j6o?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j6p?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j6q?>Action</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j6r?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j6s?>The
+              action performed by user in the listed products.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j6t?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j6u?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j6v?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j6w?>Date
+              and Time</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j6x?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j6y?>Date
+              and time of the action. The time-stamp is related to the user
+              timezone.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j6z?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j70?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j71?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j72?>User</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j73?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j74?>User
+              who did the action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j75?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j76?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j77?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j78?>Bank/Company</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j79?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j7a?>The
+              Bank/Company the user belongs to.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j7b?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j7c?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j7d?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j7e?>Identifier</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j7f?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j7g?>System
+              ID of the transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j7h?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j7i?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j7j?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j7k?>Result</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j7l?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j7m?>Result
+              of the action: <type><?xxe-sn 5bf0hifzp3h 796n4wbk0j7n?>Successful</type>
+              when the action succeeded, <type><?xxe-sn 5bf0hifzp3h 796n4wbk0j7o?>Permission
+              denied</type> when the action failed, or <type><?xxe-sn 5bf0hifzp3h 796n4wbk0j7p?>Technical
+              error</type> for unexpected technical errors that should be
+              investigated.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j7q?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j7r?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j7s?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j7t?>IP
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j7u?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j7v?>Displays
+              the IP address of the device with which the user logged
+              in</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0j7w?>Click in the
+      <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j7x?>Action</guilabel>
+      column to see the full details of an action.</para>
+
+      <para><?xxe-sn 5bf0hifzp3h 796n4wbk0j7y?>The <guilabel><?xxe-sn 5bf0hifzp3h 796n4wbk0j7z?>Download
+      File</guilabel> button enables you to save the results in the PC. Click
+      the Download File button and select one of the following
+      options:<itemizedlist>
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0j80?>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j81?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0j82?>PDF downloads the list to
+            the PC as PDF file.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j83?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0j84?>CSV downloads the list to
+            PC as Comma-Separated Values file.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j85?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0j86?>Spreadsheet downloads the
+            report to your machine as a Microsoft Excel compatible
+            file.</para>
+          </listitem>
+        </itemizedlist></para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0hifzp3h 796n4wbk0j87?>
+
+      <title><?xxe-sn 5bf0hifzp3h 796n4wbk0j88?>Audit Queries - System
+      Features</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0j89?>This option lists
+      all uses of <xi:include href="../entities_en.xml"
+      xpointer="ent_System_F" xmlns:xi="http://www.w3.org/2001/XInclude"/>,
+      including the Change Profile, Jurisdiction Maintenance, User Maintenance
+      and Data Maintenance modules. When you select this option, you are
+      presented with a list of <xi:include href="../entities_en.xml"
+      xpointer="ent_System_F" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+      actions that have taken place.</para>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8a?>The list is not
+      displayed until you have entered search criteria and clicked <emphasis
+      role="bold"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8b?>Search</emphasis>. To
+      display all records, enter an asterisk in any of the criteria
+      fields.</para>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8c?>The search criteria
+      fields are as follows:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0hifzp3h 796n4wbk0j8d?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0j8e?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8f?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8g?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8h?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j8i?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j8j?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8k?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j8l?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8m?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j8n?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8o?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j8p?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0j8q?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j8r?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8s?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j8t?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8u?>Action</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8v?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j8w?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j8x?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j8y?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j8z?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j90?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j91?>Type
+              of actions to include. Select from the drop-down list, which
+              lists the main <xi:include href="../entities_en.xml"
+              xpointer="ent_System_F"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> modules. (for
+              example, Password (=Change Profile), Jurisdiction Maintenance,
+              User Maintenance, Data Maintenance).</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j92?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j93?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j94?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j95?>From,
+              To</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j96?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j97?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j98?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j99?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j9a?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j9b?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j9c?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j9d?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j9e?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j9f?>These
+              two dates set the time frame for the inquiry. You can type them
+              or click the calendar icon and select them from the
+              pop-up.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j9g?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j9h?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j9i?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j9j?>User</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j9k?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j9l?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j9m?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j9n?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j9o?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j9p?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j9q?>Login
+              name of the user who did the action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0j9r?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j9s?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j9t?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0j9u?>Company</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0j9v?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0j9w?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0j9x?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0j9y?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0j9z?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0ja0?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0ja1?>The
+              Company the user belongs to</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0ja2?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0ja3?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0ja4?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0ja5?>Identifier</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0ja6?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0ja7?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0ja8?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0ja9?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0jaa?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jab?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jac?>System
+              ID of the transaction. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jad?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jae?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jaf?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jag?>Result</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jah?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jai?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0jaj?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0jak?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0jal?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0jam?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0jan?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0jao?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jap?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jaq?>Result
+              of the action. Select from the drop-down list: <type><?xxe-sn 5bf0hifzp3h 796n4wbk0jar?>Successful</type>
+              when the action succeeded, <type><?xxe-sn 5bf0hifzp3h 796n4wbk0jas?>Permission
+              denied</type> when the action failed, or <type><?xxe-sn 5bf0hifzp3h 796n4wbk0jat?>Technical
+              error</type> for unexpected technical errors that should be
+              investigated.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jau?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jav?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jaw?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jax?>IP
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jay?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jaz?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0jb0?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0jb1?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0jb2?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jb3?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jb4?>Displays
+              the IP address of the device with which the user logged
+              in.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0jb5?>The list of actions
+      that is returned has the following columns:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0hifzp3h 796n4wbk0jb6?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0jb7?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0jb8?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0jb9?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0jba?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jbb?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jbc?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jbd?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jbe?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jbf?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0jbg?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jbh?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jbi?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jbj?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jbk?>Action</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jbl?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jbm?>The
+              action performed by the user in System features.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jbn?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jbo?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jbp?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jbq?>Date
+              and Time</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jbr?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jbs?>Date
+              and time of the action. The time-stamp is related to the user
+              timezone.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jbt?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jbu?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jbv?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jbw?>User</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jbx?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jby?>User
+              who did the action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jbz?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jc0?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jc1?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jc2?>Bank/Company</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jc3?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jc4?>The
+              Bank/Company the user belongs to.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jc5?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jc6?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jc7?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jc8?>Identifier</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jc9?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jca?>System
+              ID of the transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jcb?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jcc?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jcd?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jce?>Result</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jcf?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jcg?>Result
+              of the action: <type><?xxe-sn 5bf0hifzp3h 796n4wbk0jch?>Successful</type>
+              when the action succeeded, <type><?xxe-sn 5bf0hifzp3h 796n4wbk0jci?>Permission
+              denied</type> when the action failed, or <type><?xxe-sn 5bf0hifzp3h 796n4wbk0jcj?>Technical
+              error</type> for unexpected technical errors that should be
+              investigated.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jck?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jcl?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jcm?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jcn?>IP
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jco?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jcp?>Displays
+              the IP address of the device with which the user logged
+              in.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0jcq?>Click in the
+      <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jcr?>Action</guilabel>
+      column to see the full details of an action.</para>
+
+      <para><?xxe-sn 5bf0hifzp3h 796n4wbk0jcs?>The <guilabel><?xxe-sn 5bf0hifzp3h 796n4wbk0jct?>Download
+      File</guilabel> button enables you to save the results in the PC. Click
+      the Download File button and select one of the following
+      options:<itemizedlist>
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0jcu?>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0jcv?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0jcw?>PDF downloads the list to
+            the PC as PDF file.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0jcx?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0jcy?>CSV downloads the list to
+            PC as Comma-Separated Values file.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0jcz?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0jd0?>Spreadsheet downloads the
+            report to your machine as a Microsoft Excel compatible
+            file.</para>
+          </listitem>
+        </itemizedlist></para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0hifzp3h 796n4wbk0jd1?>
+
+      <title><?xxe-sn 5bf0hifzp3h 796n4wbk0jd2?>Audit Queries - Other</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0jd3?>This option lists
+      all uses of <xi:include href="../entities_en.xml"
+      xpointer="ent_System_F" xmlns:xi="http://www.w3.org/2001/XInclude"/>,
+      including the Change Profile, Jurisdiction Maintenance, User Maintenance
+      and Data Maintenance modules. When you select this option, you are
+      presented with a list of <xi:include href="../entities_en.xml"
+      xpointer="ent_System_F" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+      actions that have taken place.</para>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0jd4?>The list is not
+      displayed until you have entered search criteria and clicked <emphasis
+      role="bold"><?xxe-sn 5bf0hifzp3h 796n4wbk0jd5?>Search</emphasis>. To
+      display all records, enter an asterisk in any of the criteria
+      fields.</para>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0jd6?>The search criteria
+      fields are as follows:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0hifzp3h 796n4wbk0jd7?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0jd8?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0jd9?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0jda?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0jdb?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0jdc?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jdd?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jde?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jdf?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jdg?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jdh?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jdi?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jdj?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0jdk?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jdl?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jdm?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jdn?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jdo?>Action</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jdp?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jdq?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0jdr?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0jds?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0jdt?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jdu?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jdv?>Type
+              of actions to include. Select from the drop-down list, which
+              lists the main <xi:include href="../entities_en.xml"
+              xpointer="ent_System_F"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> modules. (for
+              example, Password (=Change Profile), Jurisdiction Maintenance,
+              User Maintenance, Data Maintenance).</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jdw?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jdx?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jdy?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jdz?>From,
+              To</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0je0?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0je1?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0je2?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0je3?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0je4?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0je5?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0je6?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0je7?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0je8?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0je9?>These
+              two dates set the time frame for the inquiry. You can type them
+              or click the calendar icon and select them from the
+              pop-up.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jea?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jeb?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jec?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jed?>User</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jee?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jef?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0jeg?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0jeh?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0jei?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jej?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jek?>Login
+              name of the user who did the action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jel?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jem?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jen?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jeo?>Company</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jep?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jeq?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0jer?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0jes?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0jet?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jeu?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jev?>The
+              Company the user belongs to.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jew?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jex?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jey?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jez?>Identifier</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jf0?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jf1?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0jf2?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0jf3?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0jf4?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jf5?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jf6?>System
+              ID of the transaction. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jf7?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jf8?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jf9?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jfa?>Result</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jfb?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jfc?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0jfd?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0jfe?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0jff?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0jfg?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0jfh?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0jfi?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jfj?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jfk?>Result
+              of the action. Select from the drop-down list: <type><?xxe-sn 5bf0hifzp3h 796n4wbk0jfl?>Successful</type>
+              when the action succeeded, <type><?xxe-sn 5bf0hifzp3h 796n4wbk0jfm?>Permission
+              denied</type> when the action failed, or <type><?xxe-sn 5bf0hifzp3h 796n4wbk0jfn?>Technical
+              error</type> for unexpected technical errors that should be
+              investigated.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jfo?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jfp?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jfq?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jfr?>IP
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jfs?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jft?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0hifzp3h 796n4wbk0jfu?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0hifzp3h 796n4wbk0jfv?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0hifzp3h 796n4wbk0jfw?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jfx?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jfy?>Displays
+              the IP address of the device with which the user logged
+              in.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0jfz?>The list of actions
+      that is returned has the following columns:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0hifzp3h 796n4wbk0jg0?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0jg1?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0jg2?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5bf0hifzp3h 796n4wbk0jg3?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0jg4?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jg5?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jg6?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jg7?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jg8?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jg9?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0jga?>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jgb?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jgc?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jgd?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jge?>Action</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jgf?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jgg?>The
+              action performed by the user.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jgh?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jgi?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jgj?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jgk?>Date
+              and Time</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jgl?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jgm?>Date
+              and time of the action. The time-stamp is related to the user
+              timezone.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jgn?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jgo?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jgp?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jgq?>User</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jgr?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jgs?>User
+              who did the action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jgt?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jgu?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jgv?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jgw?>Bank/Company</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jgx?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jgy?>The
+              Bank/Company the user belongs to.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jgz?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jh0?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jh1?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jh2?>Identifier</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jh3?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jh4?>System
+              ID of the transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jh5?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jh6?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jh7?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jh8?>Result</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jh9?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jha?>Result
+              of the action: <type><?xxe-sn 5bf0hifzp3h 796n4wbk0jhb?>Successful</type>
+              when the action succeeded, <type><?xxe-sn 5bf0hifzp3h 796n4wbk0jhc?>Permission
+              denied</type> when the action failed, or <type><?xxe-sn 5bf0hifzp3h 796n4wbk0jhd?>Technical
+              error</type> for unexpected technical errors that should be
+              investigated.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0hifzp3h 796n4wbk0jhe?>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jhf?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jhg?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jhh?>IP
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0hifzp3h 796n4wbk0jhi?><para><?xxe-sn 5bf0hifzp3h 796n4wbk0jhj?>Displays
+              the IP address of the device with which the user logged
+              in.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5bf0hifzp3h 796n4wbk0jhk?>Click in the
+      <guilabel moreinfo="none"><?xxe-sn 5bf0hifzp3h 796n4wbk0jhl?>Action</guilabel>
+      column to see the full details of an action.</para>
+
+      <para><?xxe-sn 5bf0hifzp3h 796n4wbk0jhm?>The <guilabel><?xxe-sn 5bf0hifzp3h 796n4wbk0jhn?>Download
+      File</guilabel> button enables you to save the results in the PC. Click
+      Download File button and select one of the following
+      options:<itemizedlist>
+          <?xxe-sn 5bf0hifzp3h 796n4wbk0jho?>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0jhp?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0jhq?>PDF downloads the list to
+            the PC as PDF file.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0jhr?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0jhs?>CSV downloads the list to
+            PC as Comma-Separated Values file.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bf0hifzp3h 796n4wbk0jht?>
+
+            <para><?xxe-sn 5bf0hifzp3h 796n4wbk0jhu?>Spreadsheet downloads the
+            report to your machine as a Microsoft Excel compatible
+            file.</para>
+          </listitem>
+        </itemizedlist></para>
+    </section>
+  </section>
+</chapter>
+<?xxe-revisions
+#1 2024-06-26T06:46:22Z anpande2
+?>

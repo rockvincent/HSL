@@ -1,0 +1,1387 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Trade Services: Inward Remittance;PERM=ir_access"
+         id="IR_UX" lang="en" role="TOPIC">
+  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lc6?>
+
+  <title><?xxe-sn 5bi5k6i6pjh 796n4wbk0lc7?><xi:include
+  href="../entities_en.xml" xpointer="ent_Inward_R"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+  <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lc8?>The <xi:include
+  href="../entities_en.xml" xpointer="ent_Inward_R"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> module enables you, on behalf
+  of your company (the beneficiary) to receive notification of remittances,
+  and subsequent updates, from the Remitting Bank. You can also send messages
+  back to the bank for events that require your approval or acceptance in the
+  ongoing transaction flow.</para>
+
+  <section>
+    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lc9?>
+
+    <title><?xxe-sn 5bi5k6i6pjh 796n4wbk0lca?>Terminology</title>
+
+    <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcb?>The guide uses the terms
+    "<emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcc?>IR</emphasis>"
+    and "<emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcd?>Inward
+    Remittance</emphasis> interchangeably.</para>
+
+    <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lce?>The terms "<emphasis
+    role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcf?>record</emphasis>" and
+    "<emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcg?>transaction</emphasis>"
+    both refer to entries in the system relating to the function being
+    discussed.</para>
+  </section>
+
+  <section condition="TITLE=Inward Remittance Landing Page;PERM=ir_access;ACCESS=IR_LP_UX"
+           role="TOPIC">
+    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lch?>
+
+    <title><?xxe-sn 5bi5k6i6pjh 796n4wbk0lci?>Inward Remittance Landing
+    Page</title>
+
+    <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcj?>The Inward Remittance Landing
+    page displays a list of IRs that are in various stages of an IR life
+    cycle. The Landing page view is customizable based on your requirement.
+    List of available views are shown in <guimenu><?xxe-sn 5bi5k6i6pjh 796n4wbk0lck?>Default
+    View</guimenu> drop-down.</para>
+
+    <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcl?>The following image illustrates
+    the Inward Remittance landing page:</para>
+
+    <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcm?><inlinemediaobject>
+        <?xxe-sn 5bi5k6i6pjh 796n4wbk0lcn?>
+
+        <imageobject>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lco?>
+
+          <imagedata fileref="images/IRlandingpage1.png" width="165mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcp?></imagedata>
+        </imageobject>
+      </inlinemediaobject></para>
+
+    <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcq?>The IR dashboard segregates
+    transactions based on their current status like draft, awaiting
+    authorization, awaiting response from client or bank, approved by bank,
+    rejected or purged from bank. The following ribbon items enable you
+    perform various actions on individual IRs or in bulk, based on the tab you
+    are on. Individual tabs and related functionality are described below:
+    <inlinemediaobject>
+        <?xxe-sn 5bi5k6i6pjh 796n4wbk0lcr?>
+
+        <imageobject>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lcs?>
+
+          <imagedata fileref="images/ribbon_ir1.png" width="165mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lct?></imagedata>
+        </imageobject>
+      </inlinemediaobject><note>
+        <?xxe-sn 5bi5k6i6pjh 796n4wbk0lcu?>
+
+        <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcv?>Refer section <emphasis
+        role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcw?>Information on
+        Action</emphasis> for details on actions available on each of the
+        listed ribbon items.</para>
+      </note><variablelist role="TEXT">
+        <?xxe-sn 5bi5k6i6pjh 796n4wbk0lcx?>
+
+        <varlistentry>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lcy?>
+
+          <term><?xxe-sn 5bi5k6i6pjh 796n4wbk0lcz?><guimenuitem
+          moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ld0?>Draft</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0ld1?>
+
+            <para role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ld2?>Lists all the
+            IRs in draft state and also the transactions that checker has
+            returned for improvement.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0ld3?>
+
+          <term><?xxe-sn 5bi5k6i6pjh 796n4wbk0ld4?><guimenuitem
+          moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ld5?>Pending
+          Approval</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0ld6?>
+
+            <para role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ld7?>Lists all
+            existing Inward Remittance transactions that are awaiting client
+            approval. <note>
+                <?xxe-sn 5bi5k6i6pjh 796n4wbk0ld8?>
+
+                <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0ld9?><itemizedlist>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lda?>
+
+                    <listitem>
+                      <?xxe-sn 5bi5k6i6pjh 796n4wbk0ldb?>
+
+                      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldc?>A user with
+                      batch submission permission can select multiple
+                      transactions to <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldd?>Approve</emphasis>
+                      or <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lde?>Return</emphasis>
+                      though the check-box provided for every transactions
+                      listed in this tab.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5bi5k6i6pjh 796n4wbk0ldf?>
+
+                      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldg?>It is mandatory
+                      to provide the comments to return a transaction.</para>
+                    </listitem>
+                  </itemizedlist></para>
+              </note></para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0ldh?>
+
+          <term><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldi?><guimenuitem
+          moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldj?>Pending at
+          Bank</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0ldk?>
+
+            <para role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldl?>Lists all
+            existing Inward Remittance transactions that are awaiting bank
+            approval.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0ldm?>
+
+          <term><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldn?><guimenuitem
+          moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldo?>Active</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0ldp?>
+
+            <para role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldq?>Lists all the
+            approved Inward Remittance records by the bank.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0ldr?>
+
+          <term><?xxe-sn 5bi5k6i6pjh 796n4wbk0lds?><guimenuitem
+          moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldt?>Rejected</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0ldu?>
+
+            <para role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldv?>Lists all the
+            rejected Inward Remittance records by the bank. The status given
+            to such IRs is "Not Processed".</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0ldw?>
+
+          <term><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldx?><guimenuitem
+          moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ldy?>Closed</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0ldz?>
+
+            <para role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0le0?>Lists all the
+            Inward Remittance transactions that have been marked as purged by
+            the Issuing Bank's Trade Services team. You cannot initiate
+            further amendments or messages on such a transaction, and can only
+            use its data for inquiry purposes.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+
+    <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0le1?>The <guiicon><?xxe-sn 5bi5k6i6pjh 796n4wbk0le2?>Select
+    Preference</guiicon> drop-down displays the list of filter preferences
+    available. By default, Standard preference is available which cannot be
+    deleted. You can create filter preferences by clicking on <emphasis
+    role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0le3?>Save as New
+    View</emphasis>. The newly created preference will be available in this
+    drop-down. You can make the preference as default view and also delete
+    preference, barring Standard, by clicking on the respective icons
+    available against the preference.</para>
+
+    <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0le4?>The <guiicon><?xxe-sn 5bi5k6i6pjh 796n4wbk0le5?>Advance
+    Filter</guiicon> presents you with various filter options like <emphasis
+    role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0le6?>Channel
+    Reference</emphasis>, <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0le7?>Customer
+    Reference</emphasis>, <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0le8?>Bank
+    Reference</emphasis>, <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0le9?>Status</emphasis>,
+    <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lea?>Entity</emphasis>,
+    <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0leb?>Remitter
+    Name</emphasis> and <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lec?>Currency</emphasis>.
+    Enter the relevant search criterion and apply the filter to list all the
+    relevant IRs. You can select the time frame for which data needs to be
+    fetched. You can perform following actions on the filter
+    criterion:<itemizedlist>
+        <?xxe-sn 5bi5k6i6pjh 796n4wbk0led?>
+
+        <listitem>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lee?>
+
+          <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lef?><emphasis
+          role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0leg?>Save as New
+          View</emphasis>: Save filter criterion as new view, which will be
+          displayed in the Select Preference drop down.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0leh?>
+
+          <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lei?><emphasis
+          role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lej?>Save</emphasis>: Save
+          the filter criterion in an existing view. You cannot save the filter
+          criterion to Standard preference.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lek?>
+
+          <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lel?><emphasis
+          role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lem?>Apply</emphasis>:
+          Apply the search filter without saving the criterion to any
+          preference.</para>
+        </listitem>
+      </itemizedlist><note>
+        <?xxe-sn 5bi5k6i6pjh 796n4wbk0len?>
+
+        <itemizedlist>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0leo?>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lep?>
+
+            <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0leq?>This filter is applied on
+            the total number of records</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0ler?>
+
+            <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0les?><emphasis
+            role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0let?>Transactions Older
+            than</emphasis> is one of the filter options available only for
+            closed transactions only. The numerical value entered in this
+            field will be applied for filtering the closed transactions. For
+            example: If you enter 2 as value and apply, then transactions
+            older than two days from the present date will be listed.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0leu?>
+
+            <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lev?>To remove all the search
+            filters applied, use the Clear All icon <inlinemediaobject>
+                <?xxe-sn 5bi5k6i6pjh 796n4wbk0lew?>
+
+                <imageobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lex?>
+
+                  <imagedata fileref="images/clearall.png" width="10mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ley?></imagedata>
+                </imageobject>
+              </inlinemediaobject> available inline with Advance Filter
+            feature.</para>
+          </listitem>
+        </itemizedlist>
+      </note></para>
+
+    <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lez?>You can perform the following
+    actions on the listed IRs:<itemizedlist>
+        <?xxe-sn 5bi5k6i6pjh 796n4wbk0lf0?>
+
+        <listitem>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lf1?>
+
+          <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lf2?><emphasis
+          role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lf3?>Search in
+          table</emphasis>: Enter any of the <guiicon><?xxe-sn 5bi5k6i6pjh 796n4wbk0lf4?>Advance
+          Filter</guiicon> search criterion in the search box to display the
+          required list of IRs.<note>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lf5?>
+
+              <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lf6?>The scope of this
+              search is limited to the number of records listed in the current
+              listing screen. For example, if there are 50 records displayed
+              of the total number of records, then search will happen only on
+              50 listed records and not on total number of records. You can
+              use Advance Filter option to do a comprehensive search on total
+              number of records.</para>
+            </note></para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lf7?>
+
+          <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lf8?><emphasis
+          role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lf9?>Download</emphasis>:
+          Download the list of IRs displayed on the dashboard. Click on the
+          Download icon to list the formats in which the files can be
+          downloaded. You can download Current Data or Full Data.<itemizedlist>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lfa?>
+
+              <listitem>
+                <?xxe-sn 5bi5k6i6pjh 796n4wbk0lfb?>
+
+                <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfc?>Current Data:
+                Downloads the transactions displayed on screen.</para>
+              </listitem>
+
+              <listitem>
+                <?xxe-sn 5bi5k6i6pjh 796n4wbk0lfd?>
+
+                <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfe?>Full Data: Downloads
+                all the transactions available under a particular status tab
+                like Draft, Rejected and more.</para>
+              </listitem>
+            </itemizedlist></para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lff?>
+
+          <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfg?><emphasis
+          role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfh?>Customise
+          Column</emphasis>: You can customise the columns to suite your
+          requirement. Following customizations are possible in this
+          feature:<itemizedlist>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lfi?>
+
+              <listitem>
+                <?xxe-sn 5bi5k6i6pjh 796n4wbk0lfj?>
+
+                <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfk?><emphasis
+                role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfl?>Reorder the
+                Columns</emphasis>: You can reorder the columns, this implies
+                that fields of high importance can be displayed first and so
+                on.</para>
+              </listitem>
+
+              <listitem>
+                <?xxe-sn 5bi5k6i6pjh 796n4wbk0lfm?>
+
+                <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfn?><emphasis
+                role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfo?>Lock the
+                columns</emphasis>: You can lock a column position in the
+                listing page through lock icon displayed in front of each
+                column and move other column's position through drag and place
+                feature also in front of each column.</para>
+              </listitem>
+            </itemizedlist></para>
+
+          <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfp?><inlinemediaobject>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lfq?>
+
+              <imageobject>
+                <?xxe-sn 5bi5k6i6pjh 796n4wbk0lfr?>
+
+                <imagedata fileref="images/columncust.png" width="90mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfs?></imagedata>
+              </imageobject>
+            </inlinemediaobject></para>
+        </listitem>
+      </itemizedlist></para>
+
+    <section role="TEXT">
+      <?xxe-sn 5bi5k6i6pjh 796n4wbk0lft?>
+
+      <title><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfu?>Information on Actions</title>
+
+      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfv?>This section describes all the
+      actions that you can perform on Inward Remittance transactions. The
+      actions are available in relevant tabs based on the ribbon you are
+      on.</para>
+
+      <note>
+        <?xxe-sn 5bi5k6i6pjh 796n4wbk0lfw?>
+
+        <itemizedlist>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lfx?>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lfy?>
+
+            <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lfz?>Actions are based on the
+            user persona, like a maker user will have the action <guilabel
+            moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lg0?>Edit</guilabel>
+            (update an existing transaction), <guilabel role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lg1?>View</guilabel>
+            (view the details of the individual transactions), <guilabel
+            role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lg2?>Details</guilabel>
+            (view the full details of the transactions), <guilabel
+            role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lg3?>Discard</guilabel>
+            (delete an existing draft transaction)</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lg4?>
+
+            <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lg5?>If there are multiple
+            actions available for a transaction, a few actions may accessed by
+            clicking on this icon <inlinemediaobject>
+                <?xxe-sn 5bi5k6i6pjh 796n4wbk0lg6?>
+
+                <imageobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lg7?>
+
+                  <imagedata fileref="images/dots_icon.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lg8?></imagedata>
+                </imageobject>
+              </inlinemediaobject>.</para>
+          </listitem>
+        </itemizedlist>
+      </note>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bi5k6i6pjh 796n4wbk0lg9?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lga?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgb?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgc?></colspec>
+
+          <thead>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lgd?>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lge?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgf?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgg?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgh?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgi?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lgj?>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lgk?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgl?><para><?xxe-sn 5g3houoipcz nz18ij6ekmii?><guilabel
+              moreinfo="none"><?xxe-sn 5g3houoipcz nz18ij6ekmij?>Edit</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgn?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgo?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lgp?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lgq?>
+
+                    <imagedata fileref="images/edit_action.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgr?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to edit the transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lgs?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgt?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgu?><guilabel
+              role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgv?>View</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgw?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lgx?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lgy?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lgz?>
+
+                    <imagedata fileref="images/view_action.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lh0?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to view the detail of individual
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lh1?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lh2?><para><?xxe-sn 5g3houoipcz nz18ij6ekmik?><guilabel
+              role="bold"><?xxe-sn 5g3houoipcz nz18ij6ekmil?>Details</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lh4?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lh5?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lh6?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lh7?>
+
+                    <imagedata fileref="images/details_action.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lh8?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to see the details of the selected
+              transaction. For detailed information refer section Transaction
+              Details.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lh9?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lha?><para><?xxe-sn 5g3houoipcz nz18ij6ekmim?><guilabel
+              moreinfo="none"><?xxe-sn 5g3houoipcz nz18ij6ekmin?>Discard</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhc?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhd?>Click
+              on the vertical three dots icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lhe?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lhf?>
+
+                    <imagedata fileref="images/discard_action.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhg?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> followed by <emphasis
+              role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhh?>Discard</emphasis>
+              to discard the selected transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lhi?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhj?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhk?> <guilabel
+              moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhl?>Clear</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhm?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhn?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lho?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lhp?>
+
+                    <imagedata fileref="images/clear.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhq?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to clear the transaction from list. Only
+              amendment / message rejected event can be cleared from the list,
+              however this event will still be available in
+              enquiry.</para><note>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lhr?>
+
+                  <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhs?>You can select and
+                  clear or delete multiple transactions in a single click,
+                  using the icon <inlinemediaobject>
+                      <?xxe-sn 5bi5k6i6pjh 796n4wbk0lht?>
+
+                      <imageobject>
+                        <?xxe-sn 5bi5k6i6pjh 796n4wbk0lhu?>
+
+                        <imagedata fileref="images/clear_delete_action.png"
+                                   width="15mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhv?></imagedata>
+                      </imageobject>
+                    </inlinemediaobject>. The transaction is cleared or
+                  deleted based on the transaction type.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lhw?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhx?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhy?> <guilabel
+              moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lhz?>Delete</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0li0?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0li1?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0li2?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0li3?>
+
+                    <imagedata fileref="images/discard_action.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0li4?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to delete the Issuance Request rejected
+              events from the list and it is no longer available in Fusion
+              Corporate Channels.</para><note>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0li5?>
+
+                  <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0li6?>You can select and
+                  clear or delete multiple transactions in a single click,
+                  using the icon <inlinemediaobject>
+                      <?xxe-sn 5bi5k6i6pjh 796n4wbk0li7?>
+
+                      <imageobject>
+                        <?xxe-sn 5bi5k6i6pjh 796n4wbk0li8?>
+
+                        <imagedata fileref="images/clear_delete_action.png"
+                                   width="15mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0li9?></imagedata>
+                      </imageobject>
+                    </inlinemediaobject>. The transaction is cleared or
+                  deleted based on the transaction type.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lia?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lib?><para><?xxe-sn 5g3houoipcz nz18ij6ekmio?><guilabel
+              moreinfo="none"><?xxe-sn 5g3houoipcz nz18ij6ekmip?>Customer
+              Instructions</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lid?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lie?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lif?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lig?>
+
+                    <imagedata fileref="images/cust_action.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lih?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to input 'Consent Response', 'Customer
+              Instructions' and attach supporting documents if any, to submit
+              the Customer Instructions to bank</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lii?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lij?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lik?> <guilabel
+              moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lil?>Clean
+              Response</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lim?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lin?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lio?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lip?>
+
+                    <imagedata fileref="images/cleansettle_action.png"
+                               width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0liq?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to make a request for settlement for the
+              selected transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lir?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lis?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lit?><guilabel><?xxe-sn 5bi5k6i6pjh 796n4wbk0liu?>Amendment
+              Response</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0liv?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0liw?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lix?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0liy?>
+
+                    <imagedata fileref="images/amendresp_action.png"
+                               width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0liz?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to input 'Customer Instructions' and
+              attach supporting documents if any, to submit the Amendment
+              Response to bank</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lj0?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lj1?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lj2?> <guilabel
+              moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lj3?>Disposal
+              Instructions</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lj4?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lj5?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lj6?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lj7?>
+
+                    <imagedata fileref="images/disposal_action.png"
+                               width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lj8?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to provide the disposal instructions on a
+              discrepant Inward Remittance. The available options
+              are:<itemizedlist>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lj9?>
+
+                  <listitem>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lja?>
+
+                    <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljb?>Agree to pay
+                    against the document</para>
+                  </listitem>
+
+                  <listitem>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0ljc?>
+
+                    <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljd?>Hold the
+                    document</para>
+                  </listitem>
+                </itemizedlist></para><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lje?>Fill
+              all the mandatory fields in the General Details section and
+              attach supporting documents if any, to submit the Disposal
+              Instructions to bank.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0ljf?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljg?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljh?> <guilabel
+              moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lji?>Cancel
+              Response</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljj?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljk?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0ljl?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0ljm?>
+
+                    <imagedata fileref="images/cancel_action.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljn?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to input 'Customer Instructions' and
+              attach supporting documents if any, to submit the Cancel
+              Response to bank</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0ljo?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljp?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljq?><guilabel
+              moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljr?>Authorise</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljs?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljt?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lju?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0ljv?>
+
+                    <imagedata fileref="images/authorise.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ljw?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to authorise the selected transaction.
+              You can either approve or return the transaction.<note>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0ljx?>
+
+                  <itemizedlist>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0ljy?>
+
+                    <listitem>
+                      <?xxe-sn 5bi5k6i6pjh 796n4wbk0ljz?>
+
+                      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lk0?>Option to
+                      <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lk1?>Approve</emphasis>
+                      or <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lk2?>Return</emphasis>
+                      a transaction is available only to checker user.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5bi5k6i6pjh 796n4wbk0lk3?>
+
+                      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lk4?>It is mandatory
+                      to provide the comments to return the
+                      transaction.</para>
+                    </listitem>
+                  </itemizedlist>
+                </note> </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lk5?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lk6?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lk7?> <guilabel
+              moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lk8?>Amend</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lk9?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lka?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lkb?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lkc?>
+
+                    <imagedata fileref="images/amend_action.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lkd?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to amend the selected transaction.<note>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lke?>
+
+                  <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lkf?>Option to <emphasis
+                  role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lkg?>Amend</emphasis>
+                  a transaction is available only to a maker user.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lkh?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lki?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lkj?> <guilabel
+              moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lkk?>Request for
+              Settlement</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lkl?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lkm?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lkn?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lko?>
+
+                    <imagedata fileref="images/cleansettle_action.png"
+                               width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lkp?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to make a request for settlement for the
+              selected transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lkq?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lkr?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lks?> <guilabel
+              moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lkt?>Correspondence</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lku?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lkv?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lkw?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lkx?>
+
+                    <imagedata fileref="images/correspondence_action.png"
+                               width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lky?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to initiate correspondence with bank for
+              the selected transaction..</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lkz?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ll0?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ll1?> <guilabel
+              moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ll2?>Set
+              Reference</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ll3?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0ll4?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0ll5?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0ll6?>
+
+                    <imagedata fileref="images/set_entity.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ll7?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to assign the reference to the
+              transaction for which no customer reference is assigned, this
+              option is available only when you have required
+              permission.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0ll8?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ll9?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lla?> <guilabel
+              moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0llb?>Set
+              Entity</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0llc?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lld?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lle?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0llf?>
+
+                    <imagedata fileref="images/set_entity.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0llg?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to update/assign the entity of
+              transaction. This provision is available under Live Tab. This
+              option is available only when you have required
+              permission.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0llh?>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lli?><para
+              role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0llj?> <guilabel
+              moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0llk?>Audit
+              Trail</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lll?><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0llm?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5bi5k6i6pjh 796n4wbk0lln?>
+
+                  <imageobject>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0llo?>
+
+                    <imagedata fileref="images/audit_action.png" width="5mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0llp?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to view the audit trail of transaction.
+              This option shows all the users associated with the transaction
+              since its initiation.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Transaction Details;PERM=ir_access;ACCESS=IR_DETAIL_UX"
+             role="Topic">
+      <?xxe-sn 5bi5k6i6pjh 796n4wbk0llq?>
+
+      <title><?xxe-sn 5bi5k6i6pjh 796n4wbk0llr?>Transaction Details</title>
+
+      <para role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lls?>This section
+      describes the information presented on clicking any of the following
+      actions against any given transaction:<itemizedlist>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0llt?>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0llu?>
+
+            <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0llv?>Details</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0llw?>
+
+            <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0llx?>Return</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lly?>
+
+            <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0llz?>Approve</para>
+          </listitem>
+        </itemizedlist><informaltable role="TEXT">
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lm0?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lm1?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lm2?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lm3?></colspec>
+
+            <thead>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lm4?>
+
+              <row>
+                <?xxe-sn 5bi5k6i6pjh 796n4wbk0lm5?>
+
+                <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lm6?><para
+                role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lm7?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lm8?><para
+                role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lm9?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lma?>
+
+              <row>
+                <?xxe-sn 5bi5k6i6pjh 796n4wbk0lmb?>
+
+                <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lmc?><para><?xxe-sn 5g3houoipcz nz18ij6ekmiq?><guilabel
+                role="bold"><?xxe-sn 5g3houoipcz nz18ij6ekmir?>Details/Return/Approve</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lme?><para><?xxe-sn 5bi5uru1m8d 796n4wbk0m4n?>Displays
+                complete transaction details, all the events of transaction,
+                attachments and charges associated with the transaction. To
+                view the transaction life cycle with the latest status of
+                events/sub events (like Initiation etc.), click on
+                <inlinemediaobject>
+                    <?xxe-sn 5bi5uru1m8d 796n4wbk0m4o?>
+
+                    <imageobject>
+                      <?xxe-sn 5bi5uru1m8d 796n4wbk0m4p?>
+
+                      <imagedata fileref="images/metroline.png" width="8mm"><?xxe-sn 5bi5uru1m8d 796n4wbk0m4q?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon beside the Channel Reference
+                number to open the metro line feature. For more information
+                refer <ulink url="FCC_modern_tradeservices_en.xml"><?xxe-sn 5bi5uru1m8d 796n4wbk0m4r?><xref
+                linkend="metroline"><?xxe-sn 5bi5uru1m8d 796n4wbk0m4s?></xref></ulink>.</para><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lmq?>You
+                can also navigate to relevant pages from this form, each icon
+                is described below:<itemizedlist>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lmr?>
+
+                    <listitem id="ilc_land">
+                      <?xxe-sn 5bi5k6i6pjh 796n4wbk0lms?>
+
+                      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lmt?>Click on
+                      <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lmu?>Inward
+                      Remittance Landing</emphasis> button at the top of
+                      <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lmv?>Details</emphasis>
+                      page to navigate back to Landing page.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5bi5k6i6pjh 796n4wbk0lmw?>
+
+                      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lmx?>Click on
+                      <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lmy?>Amendment</emphasis>
+                      button at the top of <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lmz?>Details</emphasis>
+                      page to amend the transaction.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5bi5k6i6pjh 796n4wbk0ln0?>
+
+                      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0ln1?>Click on
+                      <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ln2?>Journey</emphasis>
+                      button at the top of <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ln3?>Details</emphasis>
+                      page to view the history of events that the transaction
+                      has gone through.</para>
+                    </listitem>
+                  </itemizedlist></para><para><?xxe-sn 5bi5k6i6pjh 796n4wbk0ln4?>Overall
+                details of transaction is spread over three tabs 'Transaction
+                Details', 'Events' and 'Additional Information'. Individual
+                tabs are described below: <itemizedlist>
+                    <?xxe-sn 5bi5k6i6pjh 796n4wbk0ln5?>
+
+                    <listitem>
+                      <?xxe-sn 5bi5k6i6pjh 796n4wbk0ln6?>
+
+                      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0ln7?><emphasis
+                      role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0ln8?>Transaction
+                      Details</emphasis>: Displays the details of the
+                      transaction that is opened from the listing page. The
+                      tab lists the fields based on the action you click
+                      against the transaction.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5bi5k6i6pjh 796n4wbk0ln9?>
+
+                      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lna?><emphasis
+                      role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lnb?>Events</emphasis>:
+                      Displays the history of events that transaction has gone
+                      through. The transactions are either acknowledged by the
+                      bank or a reporting event is initiated by bank that
+                      requires an action from corporate user. You can search
+                      an event executed on transaction, apply filter and sort
+                      the events to suit your need. Events tab is further
+                      divided into three tabs:<itemizedlist>
+                          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lnc?>
+
+                          <listitem>
+                            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lnd?>
+
+                            <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lne?><emphasis
+                            role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lnf?>Completed</emphasis>:
+                            Displays the details of transaction that is approved
+                            by the bank. The tab opens details in read-only
+                            mode.</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lng?>
+
+                            <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lnh?><emphasis
+                            role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lni?>Pending</emphasis>:
+                            Displays transaction that is pending approval from
+                            another corporate user (to meet the authorization
+                            matrix criterion) or approval from bank.</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lnj?>
+
+                            <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lnk?><emphasis
+                            role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lnl?>Draft</emphasis>:
+                            Lists only the saved transactions and not the
+                            submitted ones.</para>
+                          </listitem>
+                        </itemizedlist><note>
+                          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lnm?>
+
+                          <itemizedlist>
+                            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lnn?>
+
+                            <listitem>
+                              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lno?>
+
+                              <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lnp?>These tabs
+                              are displayed based on user persona and permissions
+                              assigned, as in, maker user will see all three tabs
+                              while checker user will see Completed and Pending
+                              tabs only.</para>
+                            </listitem>
+
+                            <listitem>
+                              <?xxe-sn 5bi5k6i6pjh 796n4wbk0lnq?>
+
+                              <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lnr?>If you are
+                              login as maker user, you have the access to edit a
+                              draft transaction, while if you login as checker
+                              user, you have permissions to either return or
+                              approve the transaction.</para>
+                            </listitem>
+                          </itemizedlist>
+                        </note></para>
+
+                      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lns?><inlinemediaobject>
+                          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lnt?>
+
+                          <imageobject>
+                            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lnu?>
+
+                            <imagedata fileref="images/new_events.png"
+                                       width="80mm"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lnv?></imagedata>
+                          </imageobject>
+                        </inlinemediaobject><note>
+                          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lnw?>
+
+                          <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lnx?>In case an
+                          action is pending on the corporate user, a <emphasis
+                          role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lny?>Respond</emphasis>
+                          button is present against the stated event, that
+                          navigates user to screen to perform the respective
+                          action.</para>
+                        </note></para>
+
+                      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lnz?>If you are
+                      viewing the transaction details of an amended
+                      transaction, you can use the <emphasis
+                      role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lo0?>Comparison</emphasis>
+                      button to see a comparative view of amended transaction
+                      (N) and transaction on which amendment was made
+                      (N-1).</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5bi5k6i6pjh 796n4wbk0lo1?>
+
+                      <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lo2?><emphasis
+                      role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lo3?>Additional
+                      Information</emphasis>: Lists the 'Attachments' added as
+                      part of this transaction and also displays 'Documents'
+                      and 'Fees and Charges' details.</para>
+                    </listitem>
+                  </itemizedlist></para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+  </section>
+
+  <section condition="TITLE=General Details;PERM=ir_access;ACCESS=IR_GD_UX"
+           role="TOPIC">
+    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lo4?>
+
+    <title><?xxe-sn 5bi5k6i6pjh 796n4wbk0lo5?>General Details</title>
+
+    <para><?xxe-sn 5bi5k6i6pjh 796n4wbk0lo6?>This section lists all the fields
+    pertaining to general details section of <emphasis role="bold"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lo7?>Inward
+    Remittance</emphasis> form.</para>
+
+    <informaltable role="TEXT">
+      <?xxe-sn 5bi5k6i6pjh 796n4wbk0lo8?>
+
+      <tgroup cols="2">
+        <?xxe-sn 5bi5k6i6pjh 796n4wbk0lo9?>
+
+        <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bi5k6i6pjh 796n4wbk0loa?></colspec>
+
+        <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lob?></colspec>
+
+        <thead>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0loc?>
+
+          <row>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lod?>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0loe?><para
+            role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lof?>Field</para></entry>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0log?><para
+            role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0loh?>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0loi?>
+
+          <row>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0loj?>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lok?><para><?xxe-sn 5g3houoipcz nz18ij6ekmis?><guilabel
+            moreinfo="none"><?xxe-sn 5g3houoipcz nz18ij6ekmit?>Channel
+            Reference</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lom?><para><?xxe-sn 5fnog7ewfkz nz18ij6eklj5?>Unique
+            reference number generated by <guimenu><?xxe-sn 5fnog7ewfkz nz18ij6eklj6?>Fusion
+            Corporate Channels</guimenu> for this IR.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0loo?>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lop?><para><?xxe-sn 5g3houoipcz nz18ij6ekmiu?><guilabel
+            moreinfo="none"><?xxe-sn 5g3houoipcz nz18ij6ekmiv?>Bank
+            Reference</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lor?><para><?xxe-sn 5fnog7ewfkz nz18ij6eklj7?>Reference
+            assigned by the bank's back office to this Inward Remittance when
+            the bank created the IR.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0los?>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lot?><para><?xxe-sn 5g3houoipcz nz18ij6ekmiw?><guilabel
+            moreinfo="none"><?xxe-sn 5g3houoipcz nz18ij6ekmix?>Remittance
+            Date</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lov?><para><?xxe-sn 5fnog7ewfkz nz18ij6eklj8?>The
+            date of Inward Remittance creation.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0low?>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lox?><para><?xxe-sn 5g3houoipcz nz18ij6ekmiy?><guilabel
+            moreinfo="none"><?xxe-sn 5g3houoipcz nz18ij6ekmiz?>Remittance
+            Type</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0loz?><para><?xxe-sn 5fnog7ewfkz nz18ij6eklj9?>The
+            type of Inward Remittance.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lp0?>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lp1?><para><?xxe-sn 5g3houoipcz nz18ij6ekmj0?><guilabel
+            moreinfo="none"><?xxe-sn 5g3houoipcz nz18ij6ekmj1?>Remitter
+            Name</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lp3?><para><?xxe-sn 5fnog7ewfkz nz18ij6eklja?>The
+            name of the Remitter.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lp4?>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lp5?><para><?xxe-sn 5g3houoipcz nz18ij6ekmj2?><guilabel
+            moreinfo="none"><?xxe-sn 5g3houoipcz nz18ij6ekmj3?>Customer
+            Instructions</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lp7?><para><?xxe-sn 5fnog7ewfkz nz18ij6ekljb?>Enter
+            the instructions for the bank. Click on <guilabel><?xxe-sn 5fnog7ewfkz nz18ij6ekljc?>"</guilabel>
+            to choose from the list of available phrases.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+
+  <section condition="TITLE=Attachment;PERM=ir_access;ACCESS=IR_AT_UX"
+           role="TOPIC">
+    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lp9?>
+
+    <title><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpa?>Attachment</title>
+
+    <informaltable role="TEXT">
+      <?xxe-sn 5bi5k6i6pjh 796n4wbk0lpb?>
+
+      <tgroup cols="2">
+        <?xxe-sn 5bi5k6i6pjh 796n4wbk0lpc?>
+
+        <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpd?></colspec>
+
+        <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpe?></colspec>
+
+        <thead>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lpf?>
+
+          <row>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lpg?>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lph?><para
+            role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpi?>Field</para></entry>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpj?><para
+            role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpk?>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5bi5k6i6pjh 796n4wbk0lpl?>
+
+          <row>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lpm?>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpn?><para
+            role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpo?><guilabel
+            moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpp?>File
+            Upload</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpq?><para
+            role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpr?>Upload supporting
+            files either by 'Drag and Drop' method or by 'Browsing' to the
+            file location. You can attach up to 5 the supporting documents of
+            size 1 Mega Byte each. The file types supported are
+            <emphasis><?xxe-sn 5bi5k6i6pjh 796n4wbk0lps?>PNG, JPEG, JPG, RTF,
+            CSV, XLS, XLSX, DOCX, TXT, DOC, PDF, GIF,
+            ZIP</emphasis>.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5bi5k6i6pjh 796n4wbk0lpt?>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpu?><para
+            role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpv?> <guilabel
+            moreinfo="none"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpw?>Browse</guilabel>
+            </para></entry>
+
+            <entry valign="top"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpx?><para
+            role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lpy?>Browse button and
+            Drag and Drop field, which you can optionally use to attach a file
+            from your local hard disk to give additional details pertaining to
+            this Undertaking.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+
+  <section condition="TITLE=Preview;PERM=ir_access;ACCESS=IR_PV_UX"
+           role="Topic">
+    <?xxe-sn 5bi5k6i6pjh 796n4wbk0lpz?>
+
+    <title><?xxe-sn 5bi5k6i6pjh 796n4wbk0lq0?>Preview</title>
+
+    <para role="TEXT"><?xxe-sn 5bi5k6i6pjh 796n4wbk0lq1?>This section opens in
+    read only mode and shows all the details that you have filled in the
+    application and also allows you to either Save or Submit the
+    application.</para>
+  </section>
+</section>
+<?xxe-revisions
+#3 2024-09-18T05:38:15Z msiripur
+#2 2024-06-27T21:00:28Z anpande2
+1sPEAAABguodAIFqguV3AA6BA1FtaGhiaWRvb3FvdW9wcHP+eRM6AQFDElOJKWMJEywBAVMEQxJT
+hFyTOQECUxUzmRaTOaRjIVMGU9szkwlDLQEBIwlDHZMGM7otkzkBAWMEExKTClOCaJM5AQJDEpMK
+Y4JJkzkBAmMfkwZDggSTOQEBMwVjG5MGU4F7kzkBAUMFEw2TCjOBfpM5AQETBCNdQ5ZBAPEEO445
+9GuIOIJl6nWVe4QBhV6EwHSZf4GwEy9jnlD7J5FlDyuEvwa8e2PNSYSBMGODcYSDLg8thIG/T4Jt
+DymE4GPAIWPbLoS8d4GmHoNL
+
+#1 2024-06-27T20:38:29Z anpande2
+1sPEAAABguNHAIERguJ0ABZCMnFxcXFNLWltbW9hY3Jvc1Byb2R1Y3RzgoVCExLHU4IPcxK7MywB
+AUMEY0NzEgEBYwQzgRUBATMI/EMIAQETBAEDEwQTBkMEEwQBBVMIAQczCUMKEyUz11kAgXTxMYGS
+NPSdQJA3KoHoUvS3aVobm369AYGiZ4GiYIt+iwCLWp1kgoMxoxyDN4HXDA==
+?>

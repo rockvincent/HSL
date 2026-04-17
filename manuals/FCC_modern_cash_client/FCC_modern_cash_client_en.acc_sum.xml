@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Account Summary;PERM=SE_access;" id="Acc_Summary_UX"
+         role="TOPIC">
+  <title><application>Account Summary</application></title>
+
+  <para role="TEXT">The Account Summary page allows you to see a summary of
+  balances for various types of accounts that you are authorised to use. You
+  can also add beneficiaries or initiate payments from this page.</para>
+
+  <section condition="TITLE=Account Summary Landing Page;PERM=SE_access;ACCESS=DB_UX_ACCSUMMARY_ACCOUNTS"
+           role="TOPIC">
+    <title>Account Summary Landing Page</title>
+
+    <para role="Text">The Account Summary listing page displays all the types
+    of accounts that the corporate user is authorised to view. The account
+    types are displayed in a card format like Current Account, Savings
+    Account, External Account, Loan Account and more. You can click on a card
+    to display the accounts associated with the account type. <note>
+        <para>You can customise the list of columns displayed through
+        SDK.</para>
+      </note></para>
+
+    <para role="Text">The following image illustrates the Account Summary
+    landing page:</para>
+
+    <para role="Text"><inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="images/account_summary.png" width="165mm"/>
+        </imageobject>
+      </inlinemediaobject></para>
+
+    <para role="Text"><variablelist>
+        <varlistentry>
+          <term><guimenuitem><inlinemediaobject>
+              <imageobject>
+                <imagedata fileref="images/download_icon.png"/>
+              </imageobject>
+            </inlinemediaobject>Download All Accounts</guimenuitem></term>
+
+          <listitem>
+            <para>Use this option to download the summary of all the accounts
+            in PDF, CSV or Excel format.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term>Beneficiaries</term>
+
+          <listitem>
+            <para>Use this option to view a complete list of
+            beneficiaries.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term>Payments</term>
+
+          <listitem>
+            <para>Use this option to initiate a new payment or to view
+            historical payments.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+
+    <para role="Text">You can filter the accounts based on:<itemizedlist>
+        <listitem>
+          <para><guiicon>Select Entity</guiicon>: Allows you to filter
+          accounts linked to the selected entity/entities.</para>
+        </listitem>
+
+        <listitem>
+          <para><guiicon>Equivalent Currency</guiicon>: Allows you to filter
+          accounts based on currency.</para>
+        </listitem>
+
+        <listitem>
+          <para><guiicon>Favourites</guiicon>: This toggle button allows you
+          to filter the listed accounts based on accounts selected as
+          favourite. You can set an account as favourite by clicking on the
+          star icon placed before an account.</para>
+        </listitem>
+      </itemizedlist></para>
+
+    <para role="Text">You can perform the following actions on the listed
+    accounts:<itemizedlist>
+        <listitem>
+          <para><guiicon>Search</guiicon>: Enter any search criterion in the
+          search box to display the required list of accounts.</para>
+        </listitem>
+
+        <listitem>
+          <para><guiicon>CSV Download</guiicon>: Download the list of accounts
+          displayed on the dashboard.</para>
+        </listitem>
+
+        <listitem>
+          <para><guiicon>Column Filter</guiicon>: Add the column filter value
+          to narrow down the search criterion for the listed accounts.</para>
+        </listitem>
+
+        <listitem>
+          <para><guiicon>Customize</guiicon>: You can customize the order in
+          which the account information is displayed. You can achieve
+          following customizations through this feature: <itemizedlist>
+              <listitem>
+                <para>Select the columns that you wish to display, unselect
+                the column names to hide the columns.</para>
+              </listitem>
+
+              <listitem>
+                <para>Click on lock icon to freeze the position of the column.
+                The freezed columns are placed on the left of screen. You can
+                freeze a maximum of three columns.</para>
+              </listitem>
+
+              <listitem>
+                <para>You can drag and drop a column name to rearrange the
+                table columns. Hover over multiple dots icon against each
+                column name to, a hand icon appears, which suggests that the
+                column is ready to be dragged and dropped.</para>
+              </listitem>
+            </itemizedlist><note>
+              <para>This feature is available for all the tables of
+              <productname>Fusion Corporate Channels</productname>.</para>
+            </note></para>
+        </listitem>
+      </itemizedlist></para>
+
+    <section role="Text">
+      <title>Information on Actions</title>
+
+      <para role="Text">This section describes all the actions that you can
+      perform on listed account.<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para role="TEXT">Field</para></entry>
+
+                <entry valign="top"><para
+                role="TEXT">Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel role="bold">View
+                Details</guilabel></entry>
+
+                <entry valign="top"><para>Click on this icon
+                <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="images/details_action.png"
+                                 width="5mm"/>
+                    </imageobject>
+                  </inlinemediaobject> to see the details of the selected
+                account. You can click on Account Summary icon to navigate
+                back to Account Summary listing page.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel role="bold">View
+                Statement</guilabel></entry>
+
+                <entry valign="top"><para>Click on this icon
+                <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="images/view_statement.png"
+                                 width="5mm"/>
+                    </imageobject>
+                  </inlinemediaobject> to view the account statement. With
+                this action you can also choose to view statement for a longer
+                period through a toggle button displayed on
+                screen.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">Download
+                Statement for last 15 days</guilabel></entry>
+
+                <entry valign="top"><para>Click on this icon
+                <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="images/download_icon.png"
+                                 width="5mm"/>
+                    </imageobject>
+                  </inlinemediaobject> to download statement of an account for
+                last 15 days.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="Text">
+      <title>Account Details</title>
+
+      <para role="Text">This section describes the information presented on
+      clicking the details button against any given account.</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Field</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><guilabel
+              role="bold">Details</guilabel></entry>
+
+              <entry valign="top"><para>You can select the Account type and
+              Account number to display details of a particular account. The
+              account details are displayed in read-only format.
+              </para><para>The details associated with an account like Account
+              Name, Account Number, Account Type, Currency, Status, Entities
+              linked with the account and any additional details are
+              displayed.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="Text">
+      <title>Account Statement</title>
+
+      <para role="Text">This section describes the information presented on
+      clicking the account statement button against any given account.</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Field</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><guilabel role="bold">Account
+              Statement</guilabel></entry>
+
+              <entry valign="top"><para>You can select the Account type and
+              Account number to display statement of a particular account. The
+              account statement is displayed in read-only format.
+              </para><para>The statement of an account like Account Name,
+              Currency, Status and Entities linked with the account are
+              displayed. You can also choose to view statement for a longer
+              period through a toggle button displayed on screen
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/statement_toggle.png"/>
+                  </imageobject>
+                </inlinemediaobject>.</para><para><guilabel>Additional Posting
+              Details</guilabel>: This feature, if enabled, allows you to view
+              additional details such as cheque image, so that you can view
+              additional information for each transaction. If the information
+              is available from back-office and configured by the bank, it is
+              displayed for the respective transactions within the Account
+              Statement list.</para><para><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/additional_details.png"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+</section>

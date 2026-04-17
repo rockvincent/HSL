@@ -1,0 +1,35 @@
+<ng-container>
+  <mat-card>
+    <mat-card-header>
+      <mat-card-title>{{'metroline'| translate}}</mat-card-title>
+        <mat-icon tabindex="0" (click)="closeMetroline();" aria-hidden="false" class="close-icon" aria-label="Close"
+          [ngClass]="dir === 'rtl' ? 'left-align' : 'right-align'">close</mat-icon>
+    </mat-card-header>
+    <mat-card-content>
+      <fcc-metroline-primary 
+        [nodes]="nodes"
+        [showNodes]="showNodes" 
+        [currentIndex]="currentIndex"
+        (clickedNode)="onMatMiniFabClicked($event)">
+      </fcc-metroline-primary>
+      <fcc-metroline-secondary-card 
+        [selectedEvent]="selectedEvent"
+        [clickedNodeIndex]="clickedNodeIndex"
+        *ngIf="selectedEvent && selectedEvent.steps && selectedEvent.steps.length > 0 && selectedEvent.showStep && !selectedEvent.subEvent">
+      </fcc-metroline-secondary-card>
+
+      <fcc-metroline-primary 
+        *ngIf="secondLevelNodes && selectedEvent && selectedEvent.subEvent && selectedEvent.subEvent.length > 0 && selectedEvent.showStep" 
+        class="horizontal-pane"
+        [nodes]="secondLevelNodes"
+        [showNodes]="displaySecondaryNodes" (clickedNode)="onMatMiniFabClicked($event)">
+      </fcc-metroline-primary>
+
+      <fcc-metroline-secondary-card 
+        [selectedEvent]="selectedSubEvent"
+        *ngIf="selectedSubEvent && selectedSubEvent.steps && selectedSubEvent.steps.length > 0 && selectedSubEvent.showStep" >
+      </fcc-metroline-secondary-card>
+
+    </mat-card-content>
+  </mat-card>
+</ng-container>

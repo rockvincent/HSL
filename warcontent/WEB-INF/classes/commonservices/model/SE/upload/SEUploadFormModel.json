@@ -1,0 +1,267 @@
+{
+	"screen": "SecureEmailScreen",
+  	"isAccordionView": "true",
+	"seUploadGeneralDetailsComponent": {
+		"applicant": {
+			"prefix": "applicant",
+			"sectionType": "applicantModel",
+			"hideFields": [
+				"fullAddress",
+				"address1",
+				"address2",
+				"address3",
+				"address4",
+				"country"
+			],
+			"applicableScreens": [{
+				"tnxTypeCode": "03",
+				"mode": "view",
+				"fieldValueType": "view-mode",
+				"showLabel": false
+			}],
+			"requiredFields": [
+				"entity"
+			],
+			"fieldsNotApplicable": [
+				"fullAddress",
+				"address1",
+				"address2",
+				"address3",
+				"address4",
+				"country"
+			]
+		},
+		"space1": {
+			"noofspacers": "2",
+			"prefix": "three",
+			"sectionType": "spacerModel",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero"
+		},
+		"fileType": {
+			"name": "fileType",
+			"type": "input-dropdown",
+			"options": [],
+			"defaultValue": "",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+			"styleClass": "purchaseTermsValue",
+			"required": true
+		},
+		"marginAct": {
+			"name": "marginAct",
+		      "type": "input-dropdown-filter",
+		      "accountLookup":true,
+			"options": [],
+			"defaultValue": "",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+			"styleClass": "principalAct applicant_bene_entity_class",
+		      "filterBy": "label,value.label,value.info,value.description",
+		      "infoClass": "p-col-2",
+		      "labelClass": "p-col-5",
+		      "valueClass": "p-col-5",
+			"applicableScreens": [{
+				"tnxTypeCode": "03",
+				"mode": "edit",
+				"showLabel": true,
+				"style": "ammendPrincipalAct"
+			}]
+		},
+		"bankDetails": {
+			"name": "bankDetails",
+			"type": "text",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": [
+				"subheader-title"
+			],
+			"previewScreen": false,
+			"applicableScreens": [{
+				"tnxTypeCode": "03",
+				"rendered": false,
+				"mode": "view",
+				"fieldValueType": "view-mode"
+			}]
+		},
+		"seBankNameList": {
+			"name": "seBankNameList",
+			"type": "input-dropdown",
+			"options": [],
+			"showValue": true,
+			"layoutClass": "p-col-12 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+			"styleClass": [
+				"issueBankName"
+			],
+			"required": true,
+			"applicableScreens": [{
+				"tnxTypeCode": "03",
+				"mode": "edit",
+				"rendered": false
+			}]
+		},
+		"issuerReferenceList": {
+			"name": "issuerReferenceList",
+			"options": [],
+			"type": "input-dropdown",
+			"showValue": true,
+			"styleClass": [
+				"issuerRef",
+				"margin-all-side"
+			],
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+			"required": true,
+			"previewScreen": true,
+			"applicableScreens": [{
+				"tnxTypeCode": "03",
+				"mode": "view",
+				"fieldValueType": "view-mode",
+				"parentStyleClass": "viewModeMargin",
+				"style": "bankViewOptions",
+				"layout": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+				"showLabel": false,
+				"rendered": true,
+				"previewValueAttr": "shortName"
+			}]
+		},
+		"customerInstructionPreview": {
+			"name": "customerInstructions",
+			"type": "text",
+			"layoutClass": "p-col-12",
+			"styleClass": [
+				"customerInstruction"
+			],
+			"hidden": true,
+			"groupChildren": [
+				"customerInstructionText"
+			]
+		},
+		"customerInstructionText": {
+			"name": "customerInstructionText",
+			"grouphead": "customerInstructions",
+			"required": true,
+			"type": "narrative-textarea",
+			"fullWidthView": true,
+			"swift": false,
+			"rows": 5,
+			"maxRowCount": 305,
+			"enteredCharCount": 0,
+			"rowCount": 0,
+			"allowedCharCount": 19799,
+			"maxlength": 19799,
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+	      	"cols": 65,
+	      	"fieldSize": 50,
+	      	"phraseEnabled": true
+		},
+		"id": "seUploadGeneralDetailsComponent",
+		"helpId": "GD"
+	},
+	"seUploadFileUploadDetailsComponent": {
+		"applicableSections": [{
+			"productCode": "SE",
+			"tnxTypeCode": "01"
+		}],
+		"space3": {
+			"noofspacers": "2",
+			"prefix": "one",
+			"sectionType": "spacerModel",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero"
+		},
+		"fileMaxLimits": {
+			"name": "fileMaxLimits",
+			"type": "text",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": [
+				"fileMaxLimits"
+			],
+			"previewScreen": false
+		},
+		"fileExtnText": {
+			"name": "fileExtnText",
+			"type": "text",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": [
+				"fileMaxLimits"
+			],
+			"previewScreen": false
+		},
+		"fileDragDrop": {
+			"name": "fileUploadDragDrop",
+			"type": "fileUpload-dragdrop",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": [
+				"DragDropArea"
+			],
+			"previewScreen": false
+		},
+		"browseButton": {
+			"name": "browseButton",
+			"type": "rounded-button",
+			"styleClass": [
+				"browseButton"
+			],
+			"layoutClass": "p-col-2 p-md-2 p-lg-2 p-sm-12 margin-left-radio",
+			"btndisable": true,
+			"previewScreen": false
+		},
+		"attachmentsMessage": {
+			"itemId": "attachmentsMessage",
+			"name": "attachmentsMessage",
+			"type": "text",
+			"layoutClass": "p-col-12",
+			"styleClass": [
+				"noteForAttachments"
+			],
+			"rendered": false,
+			"previewScreen": false
+		},
+		"fileUploadTable": {
+			"name": "fileUploadTable",
+			"columns": [],
+			"label": "hideControl",
+			"defaultValue": "specialPayment",
+			"type": "input-table",
+			"rendered": true,
+			"data": [],
+			"styleClass": [
+				"fileUploadTable"
+			],
+			"layoutClass": "p-col-12"
+		},
+		"attachments": {
+			"name": "attachments",
+			"rendered": false,
+			"type": "json-obj",
+			"previewScreen": false
+		},
+		"attachmentHidden": {
+			"name": "attachmentHidden",
+			"type": "input-text",
+			"layoutClass": "p-col-6 p-lg-6 p-md-6 p-sm-6 rightwrapper padding_zero",
+			"required": true,
+			"hidden": true,
+			"previewScreen": false
+		},
+		"attachmentsList": {
+			"name": "attachmentsList",
+			"type": "input-text",
+			"hidden": true
+		},
+		"noOfAttachments": {
+			"name": "noOfAttachments",
+			"type": "input-text",
+			"hidden": true
+		},
+		"space1": {
+			"noofspacers": "2",
+			"prefix": "one",
+			"sectionType": "spacerModel",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero"
+		},
+		"space2": {
+			"noofspacers": "1",
+			"prefix": "two",
+			"sectionType": "spacerModel",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero"
+		},
+		"id": "seUploadFileUploadDetailsComponent",
+		"helpId": "AT"
+	}
+}

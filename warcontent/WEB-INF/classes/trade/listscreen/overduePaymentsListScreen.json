@@ -1,0 +1,52 @@
+{
+	"productcode": "tradePaymentWidget",
+	"buttons": [],
+	"cards": [{
+			"tabName": "ALL",
+			"listdefName": "/core/listdef/customer/MC/openPendingPaymentMCList",
+			"permission": "todo_list_access",
+			"index": 0,
+			"selected": "true",
+			"severalSubmit": "no_permission",
+			"commentsRequired": "true",
+			"buttonList": [{
+					"name": "return",
+					"type": "submit",
+					"styleClass": "secondaryButton rejectButton",
+					"localizationKey": "return"
+				},
+				{
+					"name": "approve",
+					"type": "submit",
+					"styleClass": "primaryButton approveButton",
+					"localizationKey": "approve"
+				}
+			],
+			"dashboardName": "GLOBAL"
+		},
+		{
+			"tabName": "TRADE",
+			"listdefName": "/core/listdef/customer/MC/openOverduePaymentTradeList",
+			"permission": "todo_list_access",
+			"index": 1,
+			"selected": "",
+			"severalSubmit": "no_permission",
+			"commentsRequired": "true",
+			"buttonList": [{
+					"name": "return",
+					"type": "submit",
+					"styleClass": "secondaryButton rejectButton",
+					"localizationKey": "return"
+				},
+				{
+					"name": "approve",
+					"type": "submit",
+					"styleClass": "primaryButton approveButton",
+					"localizationKey": "approve"
+				}
+			],
+			"dashboardName": "TRADE",
+			"productName": "MODULE_TRADE_SERVICES"
+		}
+	]
+}

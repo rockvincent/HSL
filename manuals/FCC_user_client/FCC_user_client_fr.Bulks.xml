@@ -1,0 +1,3129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter id="Bulk_Services">
+  <title>Services en vrac</title>
+
+  <section condition="TITLE=Services de Trésorerie: Services en Vrac; PERM=bk_access"
+           id="BK" role="TOPIC">
+    <title><xi:include href="../entities_fr.xml" xpointer="ent_Bulk_Services"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+    <para role="TEXT">Cette fonction permet à l'utilisateur de créer des
+    transactions en vrac, autrement dit, plusieurs transferts de fonds en une
+    seule transaction. Elle permet également à l'utilisateur de créer des
+    transactions en vrac à partir de fichiers chargés. Lors de la création
+    d'une transaction en vrac, la transaction est initialement définie, puis
+    les demandes de transfert de fonds individuelles sont ajoutées. Une fois
+    soumises, la banque examinera toutes les demandes de transfert et les
+    approuvera (ou les rejettera) en tant que qu'entité unique. Le bouton
+    «déplacer» dans un formulaire de transaction en vrac, permet aux
+    transferts de fonds d'être déplacés d'une demande en vrac à l'autre, en
+    sous réserve que la demande en vrac ait été présentée, sans être
+    approuvée. <indexterm>
+        <primary>Services de trésorerie</primary>
+
+        <secondary>Services en vrac</secondary>
+      </indexterm><indexterm>
+        <primary>Services en vrac</primary>
+      </indexterm></para>
+
+    <section role="ITEM">
+      <title>La fonction Terminologie de services en vrac</title>
+
+      <para role="TEXT">Les <emphasis>Services en vrac</emphasis> permet aux
+      <emphasis role="bold">«Transactions en vrac»</emphasis> d'être créées,
+      comportant»<emphasis role="bold">Demandes de transfert de
+      fonds»</emphasis>. <emphasis role="bold">Les transactions en
+      vrac</emphasis> sont également appelées «<emphasis role="bold">Ordres en
+      vrac</emphasis>".</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Services en vrac - Navigation</title>
+
+      <para role="TEXT">Pour accéder à la fonction <emphasis
+      role="bold">Services en vrac</emphasis> à partir de la barre d’outils,
+      sélectionner <emphasis>Services de trésorerie</emphasis> &gt;
+      <emphasis>Services en vrac</emphasis>.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Services en vrac - Fonctions</title>
+
+      <para role="TEXT">Après sélection <emphasis>Services de
+      trésorerie</emphasis> &gt; <emphasis>Services en vrac</emphasis> depuis
+      la barre d'outils, un certain nombre de fonctions sont mises à
+      disposition pour <emphasis role="bold">Services en vrac</emphasis> dans
+      le menu de navigation de gauche.</para>
+
+      <para role="TEXT">Les fonctions suivantes sont disponibles dans le menu
+      de navigation Services en vrac:</para>
+
+      <para role="TEXT"><variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Initiation</guimenuitem></term>
+
+            <listitem>
+              <para>Créer et maintenir de nouveaux ordres en vrac</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Ordres en vrac en
+            attente</guimenuitem></term>
+
+            <listitem>
+              <para>Répertorier et maintenir les ordres en vrac n'ayant pas
+              été autorisés.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Demande d'ordres en
+            vrac</guimenuitem></term>
+
+            <listitem>
+              <para>Répertorier les transactions en vrac existantes</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Maintenance d'ordres en
+            vrac</guimenuitem></term>
+
+            <listitem>
+              <para>Maintenir les ordres en vrac n'ayant pas été approuvés par
+              la banque.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Maintenance des fichiers
+            d'ordres en vrac</guimenuitem></term>
+
+            <listitem>
+              <para>Maintenir des fichiers créés pour les ordres en
+              vrac.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section condition="TITLE=Services en Vrac: Initiation; PERM=bk_access;ACCESS=BK_01"
+             role="TOPIC">
+      <title>Services d'ordre en vrac - Options d'initiation</title>
+
+      <para role="TEXT">La création et la maintenance de nouveaux services en
+      vrac sont réalisées grâce à la fonction d'initiation de services en
+      vrac. Après sélection <emphasis>Services de trésorerie</emphasis> &gt;
+      <emphasis>Services en vrac</emphasis> depuis la barre d'outils, la
+      fonction d'initiation peut être sélectionnée à partir du menu de
+      navigation de gauche pour afficher la disposition des options
+      d'initiation.</para>
+
+      <para role="TEXT">Les options suivantes sont disponibles pour
+      l'initiation des services en vrac.</para>
+
+      <para role="TEXT"><variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">À partir de
+            zéro</guimenuitem></term>
+
+            <listitem>
+              <para>Créer un nouvel ordre en vrac (ou modèle) Nouveau.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">À partir d'un
+            modèle</guimenuitem></term>
+
+            <listitem>
+              <para>Créer un nouvel ordre en vrac à partir d'un modèle
+              existant.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Copier à partir
+            de</guimenuitem></term>
+
+            <listitem>
+              <para>Créer un nouvel ordre en vrac à partir d’un enregistrement
+              existant.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">À partir de
+            chargement</guimenuitem></term>
+
+            <listitem>
+              <para>Créer un nouvel ordre en vrac à partir d'un fichier
+              chargé.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Modifier des
+            transactions</guimenuitem></term>
+
+            <listitem>
+              <para>Passer en revue, compléter et soumettre les
+              enregistrements de services en vrac créés et sauvegardés par un
+              utilisateur, qui n'ont pas encore été soumis.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Récupérer des éléments non
+            signés</guimenuitem></term>
+
+            <listitem>
+              <para>Passer en revue et soumettre les enregistrements de
+              services en vrac créés par un utilisateur, qui n'ont pas été
+              soumis faute d’habilitation suffisante.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Résultats de fichiers
+            chargés</guimenuitem></term>
+
+            <listitem>
+              <para>Vérifier les résultats des ordres en vrac créés à partir
+              de chargements de fichiers.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Initiation - À partir de zéro</title>
+
+      <para role="TEXT">Lors de la création d'un nouveau service en vrac à
+      l'aide de l'option Nouveau depuis le menu de navigation de gauche, un
+      ensemble de détails initiaux doit être fourni via le premier écran
+      affiché.</para>
+
+      <note>
+        <para role="TEXT">Cette section donne lieu à une demande de services
+        en vrac qui doit être approuvée (et exécutée) par la banque.</para>
+      </note>
+
+      <para role="TEXT">Les détails nécessaires sont les suivants:</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel
+                moreinfo="none">Entité</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer l’entité qui doit être à
+                l’origine du paiement. Cliquer sur l’icône Loupe pour
+                l'afficher et la sélectionner à partir d’une liste d’entités
+                valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">Groupe de
+                produit</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Sélectionner le bon groupe de
+                produit depuis le menu déroulant. Les groupes de produits
+                valables sont les suivants:<programlisting
+                format="linespecific">Paie de
+ paiement
+ d’encaissement</programlisting></para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                paie</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Sélectionner le bon type de paie
+                depuis le menu déroulant. Ce champ ne s'affichera que si le
+                groupe de produits est <emphasis>Paie</emphasis>. Les types de
+                paies valides sont les suivants:<programlisting
+                format="linespecific">Employé
+ exécutif</programlisting></para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                produit</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Sélectionner le bon type de produit
+                depuis le menu déroulant. Les types de paiements valides
+                varieront en fonction du groupe de paiements.<programlisting
+                format="linespecific">Transfert de fonds national
+Transfert de fonds de tiers
+Transfert de fonds interne
+</programlisting></para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none"> Type d'ordre en
+                vrac</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le type d'informations de transfert
+                de fonds en vrac. Il s'agit d'un champ en lecture
+                seule.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Transfert
+                vers</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer le compte sur lequel les
+                encaissements doivent être transférés. Cliquer sur l’icône de
+                loupe pour l’afficher et la sélectionner dans une liste de
+                comptes valides. Ce champ ne s'affichera que si le groupe de
+                produits est <emphasis>Transfert</emphasis>.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">d'encaissement depuis</guilabel>
+                </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer le compte sur lequel des
+                paiements doivent être transférés. Cliquer sur l’icône de
+                loupe pour l’afficher et la sélectionner dans une liste de
+                comptes valides. Ce champ ne s'affichera que si le groupe de
+                produits est <emphasis>Paiement</emphasis>.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Devise</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer la devise à utiliser par
+                l'ordre en vrac. Cliquer sur l’icône de la loupe pour afficher
+                et sélectionner à partir d’une liste de codes devise
+                valides.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Lorsque tous les champs ont été renseignés, cliquer
+      sur le bouton <emphasis role="bold">Bouton Ok</emphasis> bouton pour
+      préciser les autres détails de l'ordre en vrac. Les champs de ce
+      formulaire varient selon la le groupe de produit et le type demandé. Les
+      sections suivantes décrivent les détails nécessaires.</para>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire - Détails généraux</title>
+
+        <para role="TEXT">La section Détails généraux décrit les données déjà
+        saisies.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Entité</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>L’entité à laquelle est destiné
+                  l’ordre en vrac.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Transférer de</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le compte duquel doit provenir
+                  l'ordre en vrac. Ce champ ne s’affichera que si le groupe de
+                  produits est <emphasis>Transfert</emphasis>.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Transfert vers</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le compte en faveur duquel l'ordre
+                  en vrac doit être effectué. Ce champ ne s'affichera que si
+                  le groupe de produits est
+                  <emphasis>Transfert</emphasis>.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                  produit</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le type de produit demandé sur
+                  l’écran initial.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Groupe
+                  de produit</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le groupe de produit demandé sur
+                  l'écran initial.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                  paie</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le type de paie demandé sur
+                  l'écran initial.</para><note>
+                      <para>Ce champ s'affiche lorsque vous sélectionnez Paie
+                      depuis le groupe de produits.</para>
+                    </note></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Description des ordres en vrac</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la description de l'ordre
+                  en vrac.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Uniquement bénéficiaire
+                  pré-approuvé</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Affiche que le bénéficiaire est un
+                  bénéficiaire pré-approuvé. </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant système</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Numéro de référence unique généré
+                  par <xi:include href="../entities_fr.xml"
+                  xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cet ordre
+                  pour cet ordre en vrac.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant du modèle</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer un identifiant de modèle,
+                  si un modèle doit être créé. Après avoir saisi tous les
+                  détails nécessaires, cliquer sur le bouton <emphasis
+                  role="bold">Sauvegarder sous forme de modèle</emphasis> pour
+                  sauvegarder le modèle en vue d'une utilisation
+                  ultérieure.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  la demande</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Date du jour</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Date de
+                  transfert </guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner la date du transfert
+                  en vrac.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Référence
+                  client pour ordres en vrac</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de référence
+                  client pour le chargement en vrac. Si cet élément n'est pas
+                  saisi, l'identifiant système en vrac sera utilisé par
+                  défaut.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire - Synthèse d'ordre en vrac</title>
+
+        <para role="TEXT">Cette section affiche une synthèse des demandes de
+        transfert de fonds existantes associées à cet ordre en
+        vrac.<informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Montant
+                  total des enregistrements</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le montant total des
+                  enregistrements de transferts de fonds inclus dans cet ordre
+                  en vrac,</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nombre
+                  d' enregistrements</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le nombre total d'enregistrements
+                  de transferts de fonds inclus dans cet ordre en
+                  vrac,</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Volume
+                  le plus élevé d'enregistrements</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le volume le plus élevé qui peut
+                  être inclus dans un seul enregistrement.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para>Cliquer sur le <emphasis role="bold">Bouton ajouter une
+        transaction</emphasis> pour ajouter une nouvelle demande de transfert
+        de fonds. Ensuite, la nouvelle demande apparaîtra dans une liste sous
+        la rubrique Options de recherche. Les saisies effectuées dans ce
+        tableau peuvent être modifiées ou supprimées avant que l'ordre en vrac
+        ne soit généré.</para>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire - Synthèse d'ordres en vrac: Options de
+        recherche</title>
+
+        <para role="TEXT">Cette section permet à la liste de transferts de
+        fonds d'être filtrée pour afficher uniquement les types requis.</para>
+
+        <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+        recherche</emphasis> lien pour afficher les champs pouvant servir à
+        filtrer la liste. Il s'agit de <emphasis role="bold">Champs réf. en
+        vrac, Code banque, N° de succursale, Numéro de compte</emphasis> et
+        <emphasis role="bold">Nom du compte</emphasis> . La liste affichera
+        toutes demandes de transfert de fonds ayant été créées ou ajoutées à
+        cette transaction en vrac. Les champs affichés sont les
+        suivants:<informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="8.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Référence d'ordres en vrac</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para>Numéro de référence unique généré
+                  par <xi:include href="..//entities_fr.xml"
+                  xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cet ordre
+                  en vrac, quand il a été initié.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code
+                  banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Le Code d'identification de la
+                  banque des bénéficiaires.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Numéro
+                  de succursale</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Le code d'identification du numéro
+                  de banque du compte des bénéficiaires. </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Numéro
+                  de compte</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Le compte sur lequel le paiement
+                  doit être effectué.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nom du
+                  compte</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Le nom du compte du
+                  bénéficiaire.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Montant</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Le montant à transférer dans cette
+                  demande.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Statut</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Le statut de la demande. (valide
+                  etc.)</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para role="TEXT">Chaque enregistrement s'affiche à l’écran avec une
+        ou plusieurs des icônes d’action suivantes à la droite de l’entrée,
+        selon son statut:</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Symbole</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_edit.gif"
+                                 role="ICON_EDIT" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquer ici pour ouvrir la demande
+                de transfert de fonds en mode Édition, afin de modifier ses
+                détails</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_trash.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquer ici pour supprimer la
+                demande de transfert de fonds.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para>Cliquer sur le <emphasis role="bold">Bouton ajouter une
+        transaction</emphasis> pour ajouter une nouvelle demande de transfert
+        de fonds.</para>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire - Ajouter transaction</title>
+
+        <para role="TEXT">Lorsque la <emphasis role="bold">En cas d'appui sur
+        le bouton Ajouter transaction</emphasis> , les champs suivants
+        apparaissent.</para>
+
+        <note>
+          <para>Ces champs peuvent changer selon le type de produit défini
+          pour la transaction en vrac.</para>
+        </note>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Identifiant
+                  de référence d'ordre en vrac</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Un identifiant de référence unique
+                  fourni par le système pour identifier l'enregistrement
+                  d'ordre en vrac.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Entité</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>L'identifiant de la société créant
+                  l' ordre en vrac.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Transférer de</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le compte duquel doit provenir
+                  l'ordre en vrac.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                  produit</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le type de produit demandé sur
+                  l’écran initial.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le nom de la banque fournissant
+                  l'ordre en vrac.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant système</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Numéro de référence unique généré
+                  par <xi:include href="../entities_fr.xml"
+                  xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cet ordre
+                  pour cet ordre en vrac.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  la demande</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Date du jour</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Détails sur
+                  Transférer vers</guilabel></entry>
+
+                  <entry valign="top"><para> </para></entry>
+
+                  <entry valign="top"><para>Cette rubrique ne s'affiche qu'en
+                  cas d'ajout d'une nouvelle transaction</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">champs</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le nom de la société en faveur de
+                  laquelle transférer l'ordre en vrac. Tous les champs sont
+                  «renseignés automatiquement» lorsque le champ nom est
+                  rempli.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Compte</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro du compte
+                  </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Bénéficiaire préapprouvé</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cela n'apparaît que si le compte
+                  sélectionné est un bénéficiaire pré-approuvé.
+                  </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Objet du
+                  transfert </guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner l'objet du transfert.
+                  </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code
+                  banque\ code succursale</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Les codes banque et
+                  succursale</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nom de
+                  la banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le nom de la banque</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nom de
+                  succursale</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le nom de succursale de la
+                  banque.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">Détails sur la
+                  transaction</guilabel></entry>
+
+                  <entry valign="top"><para> </para></entry>
+
+                  <entry valign="top"><para>Cette rubrique ne s'affiche qu'en
+                  cas d'ajout d'une nouvelle transaction</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Montant</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le montant de la
+                  transaction.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Référence client</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro de référence client pour
+                  la transaction en vrac</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Particularités:</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les mentions spécifiques
+                  au transfert</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  transfert</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date à laquelle le
+                  transfert doit avoir lieu.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Référence du bénéficiaire</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nombre de référence de
+                  bénéficiaires.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code de
+                  transaction</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le code système pour la
+                  transaction, depuis le menu déroulant.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">Taux de
+                  change</guilabel></entry>
+
+                  <entry valign="top"><para> </para></entry>
+
+                  <entry valign="top"><para>Cette rubrique ne s'affiche que
+                  lorsqu'un paiement de transfert de fonds interne est
+                  sélectionné.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">Taux de
+                  change</guilabel></entry>
+
+                  <entry valign="top"><para> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner le taux de change à
+                  partir d'Utiliser des taux de commission en vigueur et
+                  Utiliser un ou plusieurs contrat(s) de change en
+                  vigueur</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel>Utiliser des taux de
+                  commission en vigueur</guilabel></para></entry>
+
+                  <entry valign="top"><inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_radio.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject></entry>
+
+                  <entry valign="top"><para>Sélectionner cette option pour
+                  utiliser des taux de commission en vigueur.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel>Utiliser un ou plusieurs
+                  contrat(s) de change</guilabel></para></entry>
+
+                  <entry valign="top"><inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_radio.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject></entry>
+
+                  <entry valign="top"><para>Sélectionner cette option pour
+                  utiliser des contrats de change.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">Taux de
+                  change</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le taux de change. Ce
+                  champ est uniquement disponible pour l'option Utiliser des
+                  taux de commission en vigueur.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Taux de
+                  tolérance</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le taux de tolérance. Ce
+                  champ est uniquement disponible pour l'option Utiliser des
+                  taux de commission en vigueur.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Montant
+                  équivalent </guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Affiche le taux équivalent dans la
+                  monnaie étrangère en fonction du taux de change. Ce champ
+                  est uniquement disponible pour l'option Utiliser des taux de
+                  commission en vigueur.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Montant
+                  équivalent </guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Affiche le taux équivalent dans la
+                  monnaie étrangère basée sur la tolérance. Ce champ est
+                  uniquement disponible pour l'option Utiliser des taux de
+                  commission en vigueur.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Numéro
+                  de contrat</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de contrat de
+                  change. Ce champ est uniquement disponible pour l'option
+                  Utiliser un ou plusieurs contrat(s) de
+                  change.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Montant
+                  à utiliser:</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le montant à utiliser
+                  pour le contrat de change. Ce champ est uniquement
+                  disponible pour l'option Utiliser un ou plusieurs contrat(s)
+                  de change.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Montant
+                  total à utiliser:</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Affiche le montant total des
+                  contrats de change. Ce champ est uniquement disponible pour
+                  l'option Utiliser un ou plusieurs contrat(s) de
+                  change.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel>Notification de
+                  bénéficiaire</guilabel></para></entry>
+
+                  <entry valign="top"/>
+
+                  <entry valign="top"><para>Ajouter des détails de
+                  notifications par courrier électronique pour le
+                  bénéficiaire.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel>Envoyer une notification
+                  par courrier électronique au
+                  bénéficiaire</guilabel></para></entry>
+
+                  <entry valign="top"><inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_check.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject></entry>
+
+                  <entry valign="top"><para>Sélectionner cette option pour
+                  envoyer une notification à l'identifiant de l'adresse e-mail
+                  du bénéficiaire.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel>Utiliser l'adresse
+                  e-mail du bénéficiaire par défaut</guilabel></para></entry>
+
+                  <entry valign="top"><inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_radio.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject></entry>
+
+                  <entry valign="top"><para>Sélectionner cette option pour
+                  envoyer une notification par courrier électronique à
+                  l'identifiant de l'adresse e-mail par défaut du bénéficiaire
+                  saisi sur le portail Misys.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel>- Utiliser une autre
+                  adresse e-mail </guilabel></para></entry>
+
+                  <entry valign="top"><inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_radio.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject></entry>
+
+                  <entry valign="top"><para>Sélectionner cette option pour
+                  envoyer une notification par courrier électronique à
+                  l'identifiant de l'adresse e-mail alternative du
+                  bénéficiaire , puis la saisir dans la zone de
+                  texte.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Remarques sur la transaction</guilabel> (La
+                  référence est uniquement utilisée dans les services
+                  bancaires par Internet d'affaires)</para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer toutes remarques
+                  pertinentes supplémentaires pour cette transaction. Cliquer
+                  sur le bouton situé à droite de ce champ pour sélectionner
+                  des phrases prédéfinies à insérer dans ce
+                  champ.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para>Cliquer sur le <emphasis role="bold">Bouton Ajouter</emphasis>
+        pour ajouter la nouvelle demande de transfert de fonds. À l'issue de
+        l'opération, la nouvelle demande apparaîtra dans une liste sous la
+        rubrique Options de recherche dans la section Synthèse d'ordres en
+        vrac. Les saisies effectuées dans ce tableau peuvent être modifiées ou
+        supprimées avant que l'ordre en vrac ne soit généré.</para>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire - Boutons d’action</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>champs</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Sauvegarder</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour
+                sauvegarder la transaction d'ordres en vrac. La transaction
+                d'ordre en vrac sera sauvegardée sous le statut d'«Ébauche» et
+                pourra être mise à jour et finalisée à une date
+                ultérieure.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Soumettre</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette option soumettra la
+                transaction d'ordres en vrac pour présentation à la banque. Si
+                d’autres autorisations sont nécessaires, celles-ci seront
+                retenues sous le statut «non signé» jusqu’à soumission par un
+                utilisateur autorisant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Modèle</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour créer un
+                modèle de formulaire avec les informations actuelles
+                préenregistrées. Le nom du modèle doit être indiqué dans la
+                section Détails généraux. Ce processus peut ensuite être
+                utilisé à un stade ultérieur pour créer davantage de
+                transactions d'ordres en vrac assorties de détails
+                semblables.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Annuler</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour annuler
+                la création de la transaction d'ordres en vrac de remise en
+                cours et pour effacer les détails.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Aide</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Ce bouton affiche une fonction
+                d’aide en ligne qui décrit les champs associés à la
+                transaction d'ordres en vrac.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <note>
+          <para>Sauvegarder la transaction lui permettra de l'éditer à un
+          stade ultérieur et davantage de demandes de transfert de fonds
+          ajoutées. Les fonds ne seront pas transférés tant que la transaction
+          d'ordres en vrac n'aura pas été soumise à la banque et approuvée par
+          celle-ci.</para>
+        </note>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire - Déplacer des détails de
+        transaction</title>
+
+        <para role="TEXT">Lorsque le bouton <emphasis
+        role="bold">Déplacer</emphasis> est sélectionné, une fenêtre s'affiche
+        pour indiquer toutes les transactions de l'ordre en vrac en cours.
+        Cette fonction peut également être exécutée lorsque vous modifiez une
+        transaction d'ordre en vrac précédemment sauvegardée.</para>
+
+        <para role="TEXT">La partie supérieure fournit la fonction de filtrage
+        pour aider l'utilisateur à localiser des transactions d'ordres en vrac
+        spécifiques non approuvées. Cliquer sur le <emphasis
+        role="bold">Options de recherche</emphasis> lien pour afficher les
+        champs pouvant servir à filtrer la liste. Il s'agit de <emphasis
+        role="bold">Champs réf. en vrac, Code banque, N° de succursale, Numéro
+        de compte</emphasis> et <emphasis role="bold">Nom du compte</emphasis>
+        .</para>
+
+        <para role="TEXT">Pour déplacer la demande de transfert de fonds,
+        sélectionner la transaction d'ordre en vrac souhaitée depuis la liste
+        en cochant la case correspondante à gauche de l'entrée, puis cliquer
+        sur le bouton <emphasis role="bold">Déplacer vers Nouvel ordre en
+        vrac</emphasis> . Pour annuler le déplacement, naviguer simplement
+        hors de la page.</para>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Initiation - À partir d’un modèle</title>
+
+      <para role="TEXT">Lorsque vous créez une transaction de nouvel ordre en
+      vrac, un modèle précédemment sauvegardé peut être utilisé pour
+      renseigner au préalable les champs communs du formulaire de transaction
+      d'ordre en vrac approprié. Les modèles doivent avoir été créés à un
+      stade antérieur pour les utiliser (voir <emphasis>Services en vrac -
+      Nouveau</emphasis> pour plus d'informations sur la création de
+      modèles).</para>
+
+      <para role="TEXT">L’option «À partir d’un modèle» permet d’utiliser un
+      modèle préalablement créé servant de base pour un nouvel ordre en vrac.
+      Pour utiliser un modèle, sélectionner cette option dans le menu de
+      navigation de gauche de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Services en vrac</emphasis> page et une liste de modèles
+      existants s'affichera.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs pouvant servir à
+      filtrer la liste. Il s’agit de <guilabel
+      moreinfo="none">Référence</guilabel>, <emphasis
+      role="bold">Entité</emphasis> ou <guilabel
+      moreinfo="none">Description</guilabel> champ. Pour afficher tous les
+      modèles, entrer un astérisque dans l’un quelconque des champs de
+      critères.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste des modèles sont
+      décrites comme suit:<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Référence</guilabel> </para></entry>
+
+                <entry valign="top"><para>Nom du modèle</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>Entité à laquelle le modèle est
+                associé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Description</guilabel> </para></entry>
+
+                <entry valign="top"><para>Une description du
+                modèle</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                produit</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le type d'enregistrement de
+                transfert de fonds.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Enregistrements</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nombre de transactions incluses
+                dans le modèle</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Devise</guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise du modèle d’ordre en
+                vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le montant du modèle d’ordre en
+                vrac.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Chaque enregistrement s'affiche à l’écran avec une ou
+      plusieurs des icônes d’action suivantes à la droite de l’entrée, selon
+      son statut:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Symbole</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_edit.gif"
+                               role="ICON_EDIT" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer pour modifier les détails
+              principaux actuels de l'enregistrement.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_trash.gif"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer pour supprimer la
+              transaction.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT">Sélectionner un modèle en cliquant sur le champ
+      Référence de l’entrée requise. Cette option offrira à l’utilisateur le
+      même formulaire que l’option Nouveau, mais certains champs seront
+      renseignés au préalable à partir du modèle. Compléter ou modifier les
+      champs requis dans le reste du formulaire et cliquer sur le bouton
+      <emphasis role="bold">Soumettre</emphasis> en haut (ou en bas) de
+      l’écran lorsque vous êtes prêt.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Initiation - Copier à partir de</title>
+
+      <para role="TEXT">Sélectionner cette option dans le menu de navigation
+      latéral pour créer une transaction de nouvel ordre en vrac en vous
+      servant d’un élément existant pour modèle. Lorsque cette option est
+      sélectionnée dans le menu de navigation latéral de la <emphasis>Services
+      de trésorerie</emphasis> &gt; <emphasis>Services en vrac</emphasis>
+      page, une liste de transactions d'ordre en vrac existantes
+      s'affichera.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs pouvant servir à
+      filtrer la liste. Il s’agit de <guilabel moreinfo="none">Identifiant
+      système, Entité, Réf. bancaire, Nom du bénéficiaire </guilabel>ou
+      <guilabel moreinfo="none">Devise</guilabel> champ. Pour afficher tous
+      ordres et traites, saisir un astérisque dans l'un quelconque des champs
+      de critères. La liste n’est affichée que lorsque vous avez saisi les
+      critères de recherche et <emphasis role="bold">Recherche</emphasis>
+      cliqué sur le bouton.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste de transactions
+      sont décrites comme suit:<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="..//entities_fr.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                à l’initiation de la transaction d'ordre en
+                vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>L'entité à laquelle le paiement est
+                associé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">Réf.
+                bancaire</guilabel></entry>
+
+                <entry valign="top"><para>Le type d’enregistrement. (Nouveau,
+                etc.)</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">Notre
+                réf.</guilabel></entry>
+
+                <entry valign="top"><para>Le numéro unique utilisé par les
+                clients pour cette transaction d'ordre en vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">Nom du
+                bénéficiaire</guilabel></entry>
+
+                <entry valign="top"><para>Le bénéficiaire de cette transaction
+                d'ordre en vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Devise</guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise du
+                paiement.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le montant du
+                paiement.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Sélectionner une entrée pour copier, en cliquant sur
+      le champ <emphasis role="bold">Identifiant Système</emphasis> de
+      l'entrée requise. Le formulaire d'ébauche/d'ordre standard s'affichera,
+      avec la plupart des champs renseignés avec les valeurs de la demande
+      initiale. Compléter ou modifier les champs requis dans le formulaire,
+      puis cliquer sur le bouton <emphasis role="bold">Soumettre</emphasis> en
+      haut (ou en bas) de l’écran lorsque vous êtes prêt.</para>
+    </section>
+
+    <section condition="PERM=se_bkupl_access;ACCESS=BK_04" role="ITEM">
+      <title>Initiation - À partir de chargement</title>
+
+      <para role="TEXT">Les services en vrac peuvent être créés à partir d'un
+      fichier chargé si nécessaire. Lors de la création d'une transaction de
+      nouvel ordre en vrac d’un fichier chargé, les détails suivants sont
+      demandés. Comme cette fonction permet de générer différents types
+      d'ordres en vrac, certains champs pourront changer selon le type
+      d'ordres en vrac générés.</para>
+
+      <para role="TEXT">Lorsque le bouton <emphasis role="bold">À partir de
+      chargement</emphasis> est sélectionné dans la liste de navigation de
+      gauche de la page <emphasis>Services de trésorerie</emphasis> &gt;
+      <emphasis>Services en vrac</emphasis> , le formulaire
+      <emphasis>Initiation d'ordre en vrac chargé</emphasis> s'
+      affiche.</para>
+
+      <section role="ITEM">
+        <title>Formulaire à partir de chargement - Détails généraux</title>
+
+        <para role="TEXT">La section Détails généraux décrit les données déjà
+        saisies.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Entité</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer l’entité à laquelle est
+                  destiné le chargement en vrac. Cliquer sur l’icône Loupe
+                  pour l'afficher et la sélectionner à partir d’une liste
+                  d’entités valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Description</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Donner la description du
+                  chargement en vrac</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Référence</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de référence
+                  client pour le chargement en vrac. Sera par défaut
+                  comme<emphasis> référence en vrac</emphasis> pour les ordres
+                  en vrac générés</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                  fichier</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner le formulaire de type
+                  de fichier depuis le menu déroulant.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Transférer de</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les fonds du compte à
+                  transférer, le cas échéant. Cliquer sur l’icône de loupe
+                  pour l’afficher et la sélectionner dans une liste de comptes
+                  valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  valeur</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date de valeur des
+                  ordres en vrac, le cas échéant.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire à partir de chargement - Détails sur le chargement
+        de fichier</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><emphasis role="bold"> Fichier à
+                charger</emphasis></entry>
+
+                <entry valign="top"/>
+
+                <entry valign="top"><para>Un tableau qui répertorie tous les
+                fichiers sélectionnés à charger s'affiche, le cas
+                échéant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><emphasis role="bold"> Type de fichier
+                (sans titre)</emphasis></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Une icône représentant le type de
+                fichier à charger.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Titre</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cette colonne indique le titre de
+                tous les documents qui ont été chargés si des fichiers ont été
+                ajoutés.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none"> Nom du
+                fichier</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cette colonne indique le nom de
+                fichier de tous les documents qui ont été chargés si des
+                fichiers ont été ajoutés.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_downloadfile.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour
+                télécharger le fichier vers le système local. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_trash.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour supprimer
+                le fichier chargé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Ajouter
+                un fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour charger
+                un nouveau fichier à partir d’un disque dur local. Le système
+                demandera le titre et l’emplacement du document à
+                charger.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire à partir de chargement - Boutons d'action</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>champs</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                charger</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette option téléchargera et créera
+                automatiquement la transaction d'ordre en vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Annuler</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour annuler
+                la création de la demande de nouvel ordre en vrac en cours et
+                pour effacer les détails.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Aide</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Ce bouton affiche une fonction
+                d’aide en ligne qui décrit les champs associés à la demande de
+                nouvel ordre en vrac.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <note>
+          <para>La banque doit encore approuver cette demande.</para>
+        </note>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Initiation - Modifier des transactions</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée dans le menu de
+      navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Services en vrac</emphasis> page, elle permet de
+      compléter une demande d'ordre en vrac déjà entamée et sauvegardée par un
+      utilisateur. Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs pouvant servir à
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+      visualiser une liste de demandes d'ordre en vrac établies et
+      sauvegardées par des utilisateurs de la banque, n'ayant pas encore été
+      soumises aux clients, soit parce que l’utilisateur à l'origine de la
+      saisie n’a pas tenté de les soumettre, soit parce qu’il ne disposait pas
+      de privilèges suffisants. Cliquer sur le <emphasis role="bold">Options
+      de recherche</emphasis> lien pour afficher les champs pouvant servir à
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.</para>
+
+      <para role="TEXT">Cliquer sur le bouton <emphasis
+      role="bold">Identifiant système</emphasis> colonne de l'entrée
+      nécessaire pour l'ouvrir aux fins d'autres modifications.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Initiation - Récupérer des éléments non signés</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée dans le menu de
+      navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Services en vrac</emphasis> page, cette option permet à
+      un utilisateur de soumettre et d'autoriser des demandes d'ordre en vrac
+      déjà entamées par un utilisateur qui n'a pas pu les soumettre . Cliquer
+      sur le <emphasis role="bold">Options de recherche</emphasis> lien pour
+      afficher les champs pouvant servir à filtrer la liste. Ne remplir que
+      les champs requis pour le filtre.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+      visualiser une liste de demandes d'ordre en vrac établies et
+      sauvegardées par des utilisateurs de la banque, n'ayant pu les soumettre
+      aux clients parce qu'ils ne disposaient pas de privilèges suffisants.
+      Les enregistrements simplement sauvegardés sans tentative d’envoi ne
+      sont pas inclus. Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs pouvant servir à
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.</para>
+
+      <para role="TEXT">Cliquer sur le bouton <emphasis
+      role="bold">Identifiant système</emphasis> colonne de l’entrée
+      nécessaire pour l’ouvrir dans un mode non modifiable afin de consulter
+      les données et d’effectuer la soumission. Lorsque vous cliquez dessus,
+      l’icône <emphasis role="bold">Utilisateurs</emphasis> l’icône affichera
+      l'utilisateur ayant créé la transaction ainsi que tous ceux l’ayant
+      modifiée, autorisée ou vérifiée.</para>
+
+      <para role="TEXT">Si l’habilitation est suffisante dans le profil des
+      utilisateurs, plusieurs enregistrements peuvent être soumis en une seule
+      opération directement à partir de la liste. Chaque enregistrement dans
+      la liste porte une case qui est cochée lorsqu’elle est sélectionnée. Un
+      bouton à la fin de la page envoie tous les enregistrements
+      sélectionnés.</para>
+
+      <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+      liste d’enregistrements qui ont été convenablement transmis aux clients,
+      ainsi qu’une liste d’enregistrements dont la validation a de nouveau
+      échoué. La liste actualisée des enregistrements non signés s'affiche
+      également à ce stade.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Initiation - Résultats de fichier chargé</title>
+
+      <para role="TEXT">Lorsque les ordres en vrac sont générés à partir de
+      chargement de fichier,, en sélectionnant l'option Résultats de fichier
+      chargé depuis la liste de navigation de gauche de la <emphasis>Services
+      de trésorerie</emphasis> &gt; <emphasis>Services en vrac</emphasis>
+      page, permettra à l'utilisateur de visualiser les résultats d'ordres en
+      vrac chargés. Initialement, une liste de transactions en vrac
+      s'affichera.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs pouvant servir à
+      filtrer la liste. Il s’agit de <emphasis role="bold">Identifiant
+      système, Entité, Type de fichier, Groupe de produits, Type de produit,
+      Nom de fichier </emphasis>ou <guilabel moreinfo="none">Date de
+      chargement Du/au</guilabel> de nom.</para>
+
+      <para role="TEXT">Les colonnes retournées dans la liste de transactions
+      d'ordre en vrac sont les suivantes:<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant système du fichier</guilabel>
+                </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="..//entities_fr.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>L’Entité associée à la
+                transaction.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le type de fichier ayant été
+                chargé</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Groupe de
+                produit</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le groupe produit affecté à la
+                transaction.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                produit</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le type de produit affecté à la
+                transaction.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom du
+                fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nom attribué au fichier lorsqu'il
+                a été chargé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                chargement</guilabel> </para></entry>
+
+                <entry valign="top"><para>La date de chargement du
+                fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom
+                d’utilisateur</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nom de l'utilisateur ayant
+                créé/chargé l'ordre en vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Statut</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le statut de la
+                transaction</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Action</guilabel>s </para></entry>
+
+                <entry valign="top"><para>Une liste d’actions pouvant être
+                mises en œuvre par rapport à cette transaction.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section condition="TITLE=Services en Vrac: Ordres en Vrac en Attente; PERM=bk_access;ACCESS=BK_02"
+             role="TOPIC">
+      <title>Ordres en vrac en attente</title>
+
+      <para role="TEXT">Cette fonction affiche une liste de tous les
+      enregistrements d'ordres en vrac n'ayant pas été approuvés par la
+      banque. Pour utiliser cette fonction, après l'avoir sélectionnée
+      <emphasis>Services de trésorerie</emphasis> &gt; <emphasis>Services en
+      vrac</emphasis> depuis la barre d'outils, cliquer sur <emphasis>Ordres
+      en vrac en attente</emphasis> le menu de navigation de gauche. Ces
+      transactions en vrac peuvent être modifiées ou soumises conformément aux
+      exigences de tout utilisateur dûment habilité.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs pouvant servir à
+      filtrer la liste. Il s’agit de <emphasis role="bold">Entité, Identifiant
+      système, Statut, Référence client en vrac, Devise, Montant </emphasis>ou
+      <guilabel moreinfo="none">Dates de dernière modification</guilabel> de
+      nom. Pour afficher tous les enregistrements, saisir un astérisque dans
+      n’importe quel champ de critère.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste du système sont
+      les suivantes:</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="..//entities_fr.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>L'entité associée à l'ordre en
+                vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Type</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le type d’enregistrement. (Nouveau,
+                etc.)</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Statut</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le statut de la transaction d'ordre
+                en vrac en attente</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Enregistrements</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nombre d'enregistrements d'ordres
+                en vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Devise</guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise de l'ordre en
+                vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le montant de l'ordre en
+                vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entrée</guilabel> </para></entry>
+
+                <entry valign="top"><para>L'utilisateur ayant créé l'ordre en
+                vrac.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Chaque enregistrement est représenté avec une ou
+      plusieurs des icônes d’action suivantes à gauche de l’entrée, selon son
+      statut:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Symbole</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_popup.gif"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer ici pour ouvrir une fenêtre
+              contextuelle affichant les détails principaux actuels de
+              l'enregistrement.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_lock.gif"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer pour voir l'enregistrement en
+              vrac en mode Commande (affichage uniquement).</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_edit.gif"
+                               role="ICON_EDIT" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer pour modifier les détails
+              principaux actuels de l'enregistrement.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Services en Vrac: Demande d'Ordres en Vrac; PERM=bk_access;ACCESS=BK_03"
+             role="TOPIC">
+      <title>Demande d'ordres en vrac</title>
+
+      <para role="TEXT">Les <emphasis role="bold">La fonction demande d’ordres
+      en vrac</emphasis> peut être utilisée en la sélectionnant
+      <emphasis>Services de trésorerie</emphasis> &gt; <emphasis>Services en
+      vrac</emphasis> dans la barre d'outils, puis en cliquant sur
+      <emphasis>Demande d'ordres en vrac</emphasis> le menu de navigation de
+      gauche. Cette fonction affiche une liste de tous les enregistrements
+      d'ordres en vrac ayant été approuvés par la banque. Le cas échéant, ils
+      peuvent être lus ou imprimés.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs pouvant servir à
+      filtrer la liste. Il s’agit de <emphasis role="bold">Entité, Identifiant
+      système, Réf. bancaire, Statut, Référence client en vrac, Devise,
+      Montant</emphasis> ou <guilabel moreinfo="none">Dates de dernière
+      modification</guilabel> de nom. La liste n’est affichée que lorsque vous
+      avez saisi les critères de recherche et <emphasis
+      role="bold">Recherche</emphasis> cliqué sur le bouton. Pour afficher
+      tous les enregistrements, saisir un astérisque dans n’importe quel champ
+      de critère.</para>
+
+      <para role="TEXT">Les colonnes retournées dans la liste
+      d'enregistrements en vrac sont les suivantes:<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="..//entities_fr.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>L'entité associée à l'ordre en
+                vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Réf.
+                bancaire.</guilabel> </para></entry>
+
+                <entry valign="top"><para>L'identifiant de référence assigné
+                et utilisé par la banque pour cet
+                enregistrement.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nos
+                réf.</guilabel> </para></entry>
+
+                <entry valign="top"><para>L'identifiant de référence
+                client.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Enregistrements</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nombre d'enregistrements d'ordres
+                en vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Devise</guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise de l'ordre en
+                vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le montant de l'ordre en
+                vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                valeur</guilabel> </para></entry>
+
+                <entry valign="top"><para>La date à laquelle la valeur de
+                l'ordre en vrac est supposée intervenir.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Statut</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le statut de l'ordre en
+                vrac.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Chaque enregistrement est représenté avec une ou
+      plusieurs des icônes d’action suivantes à gauche de l’entrée, selon son
+      statut:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Symbole</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_popup.gif"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer ici pour ouvrir une fenêtre
+              contextuelle affichant les détails principaux actuels de
+              l'enregistrement.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_file.gif"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer ici pour afficher une liste de
+              tous Cliquer ici pour afficher une liste de tous les événements
+              associés au dossier avec l’historique détaillé complet du
+              fichier. Pour chaque événement du fichier, la liste montre
+              <guilabel moreinfo="none">Date de levée</guilabel>, le <guilabel
+              moreinfo="none">Type</guilabel> de l’événement, le <guilabel
+              moreinfo="none">Statut</guilabel>, le <guilabel
+              moreinfo="none">Devise</guilabel> et la transaction <guilabel
+              moreinfo="none">Montant</guilabel> (par exemple, le montant du
+              bon de commande) et les entités de l’entrée et les utilisateurs
+              superviseurs.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_edit.gif"
+                               role="ICON_EDIT" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer pour modifier les détails
+              principaux actuels de l'enregistrement.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_trash.gif"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer pour supprimer la
+              transaction.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Services en Vrac: Maintenance d'Ordres en Vrac; PERM=bk_access;ACCESS=BK_17"
+             role="TOPIC">
+      <title>Maintenance d'ordres en vrac</title>
+
+      <para role="TEXT">Cette fonction sert tenir à jour des enregistrements
+      d'ordre en vrac créés, qui ne sont plus nécessaires dans le
+      système.</para>
+
+      <section role="ITEM">
+        <title>Maintenance d'ordres en vrac - Options</title>
+
+        <para role="TEXT">Après sélection <emphasis>Services de
+        trésorerie</emphasis> &gt; <emphasis>Services en vrac</emphasis> dans
+        la barre d'outils, la fonction Service d'ordre en vrac permet
+        d'accéder aux <emphasis role="bold">Maintenance d'ordres en
+        vrac</emphasis> options par le biais de liens dans le menu de
+        navigation de gauche.</para>
+
+        <para role="TEXT">Les options suivantes sont disponibles pour la
+        maintenance d'ordres en vrac:</para>
+
+        <para role="TEXT"><variablelist>
+            <varlistentry>
+              <term><guimenuitem moreinfo="none">Ordres en vrac non
+              signés</guimenuitem></term>
+
+              <listitem>
+                <para>Répertorier et éventuellement supprimer les transactions
+                d'ordres en vrac (non autorisées) non signées.</para>
+              </listitem>
+            </varlistentry>
+
+            <varlistentry>
+              <term><guimenuitem moreinfo="none">Ordres en vrac
+              effacés</guimenuitem></term>
+
+              <listitem>
+                <para>Répertorier et éventuellement supprimer les transactions
+                d'ordres en vrac ayant été marquées comme
+                <type>Effacées</type> par l’équipe des Services commerciaux de
+                la banque émettrice.</para>
+              </listitem>
+            </varlistentry>
+
+            <varlistentry>
+              <term><guimenuitem moreinfo="none">Ordres en vrac
+              rejetés</guimenuitem></term>
+
+              <listitem>
+                <para>Répertorier et éventuellement supprimer les transactions
+                rejetées.</para>
+              </listitem>
+            </varlistentry>
+          </variablelist></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Maintenance d'ordres en vrac - Ordres en vrac non
+        signés</title>
+
+        <para role="TEXT">Sélectionner l'option Ordres en vrac non signés
+        depuis le menu de navigation de gauche de la <emphasis>Services de
+        trésorerie</emphasis> &gt; <emphasis>Maintenance d'ordres en
+        vrac</emphasis> page, pour répertorier et éventuellement supprimer les
+        transactions d’ordres en vrac (non autorisées) non signées. Une fois
+        cette option sélectionnée dans le menu de navigation latéral, vous
+        pourrez visualiser une liste de dossiers qui ne sont pas signés (non
+        autorisés).</para>
+
+        <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+        recherche</emphasis> lien pour afficher une liste de critères de
+        recherche, la liste peut être filtrée par. Ne remplir que les champs
+        requis pour le filtre. D’autres modifications ou messages ne peuvent
+        pas être initiés sur une telle transaction; ils ne peuvent être
+        utilisés qu’à des fins de recherche de données.</para>
+
+        <para role="TEXT">Vous pourrez supprimer un ou plusieurs
+        enregistrements en une seule opération en cochant la case à gauche de
+        l’entrée, puis en cliquant sur le bouton <emphasis
+        role="bold">Supprimer les transactions sélectionnées</emphasis> en bas
+        de la page.</para>
+      </section>
+
+      <section role="ITEM">
+        <title>Maintenance d'ordres en vrac - Ordres en vrac effacés</title>
+
+        <para role="TEXT">Sélectionner l'option Ordres en vrac effacés depuis
+        le menu de navigation de gauche de la <emphasis>Services de
+        trésorerie</emphasis> &gt; <emphasis>Maintenance d'ordres en
+        vrac</emphasis> page, pour répertorier et éventuellement supprimer les
+        transactions d’ordres en vrac ayant été marquées comme
+        <type>Effacées</type> par l’équipe des Services commerciaux de la
+        banque émettrice. Cliquer sur le <emphasis role="bold">Options de
+        recherche</emphasis> lien pour afficher les champs pouvant servir à
+        filtrer la liste. Ne remplir que les champs requis pour le
+        filtre.</para>
+
+        <para role="TEXT">D’autres modifications ou messages ne peuvent pas
+        être initiés sur une telle transaction; ils ne peuvent être utilisés
+        qu’à des fins de recherche de données.</para>
+
+        <para role="TEXT">Vous pourrez supprimer un ou plusieurs
+        enregistrements en une seule opération en cochant la case à gauche de
+        l’entrée, puis en cliquant sur le bouton <emphasis
+        role="bold">Supprimer les transactions sélectionnées</emphasis> en bas
+        de la page.</para>
+      </section>
+
+      <section role="ITEM">
+        <title>Maintenance d'ordres en vrac - Ordres en vrac rejetés</title>
+
+        <para role="TEXT">Sélectionner l'option Ordres en vrac rejetés depuis
+        le menu de navigation de gauche de la <emphasis>Services de
+        trésorerie</emphasis> &gt; <emphasis>Maintenance d'ordres en
+        vrac</emphasis> page, répertorier et éventuellement supprimer les
+        transactions refusées. Cliquer sur le <emphasis role="bold">Options de
+        recherche</emphasis> lien pour afficher les champs pouvant servir à
+        filtrer la liste. Ne remplir que les champs requis pour le
+        filtre.</para>
+
+        <para role="TEXT">Lorsque cette option est sélectionnée depuis le menu
+        de navigation latéral, elle présente une liste d'enregistrements en
+        vrac ayant été soumis, mais rejetés par la banque et présentant le
+        statut «Non traité». D’autres modifications ou messages ne peuvent pas
+        être initiés sur une telle transaction; ils ne peuvent être utilisés
+        qu’à des fins de recherche de données.</para>
+
+        <para role="TEXT">Vous pourrez supprimer un ou plusieurs
+        enregistrements en une seule opération en cochant la case à gauche de
+        l’entrée, puis en cliquant sur le bouton <emphasis
+        role="bold">Supprimer les transactions sélectionnées</emphasis> en bas
+        de la page.</para>
+      </section>
+    </section>
+
+    <section condition="TITLE=Services en Vrac: Maintenance des Fichiers d'Ordres en Vrac; PERM=bk_access;ACCESS=BK_18"
+             role="TOPIC">
+      <title>Maintenance des fichiers d'ordres en vrac</title>
+
+      <para role="TEXT">La fonction Maintenance de fichiers peut être utilisée
+      par sélection <emphasis>Services de trésorerie</emphasis> &gt;
+      <emphasis>Maintenance des fichiers d'ordres en vrac</emphasis> dans la
+      barre d'outils sur le menu de navigation de gauche. Cette fonction
+      affichera une liste de tous les fichiers chargés en vrac. Le cas
+      échéant, elles peuvent être lues ou imprimées.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs pouvant servir à
+      filtrer la liste. Il s’agit de <emphasis role="bold">Identifiant
+      système, Entité, Type de fichier, Groupe de produits, Type de produit,
+      Nom de fichier</emphasis> ou <guilabel moreinfo="none">Date de
+      chargement Du/au:</guilabel> de nom. Pour afficher tous les
+      enregistrements, saisir un astérisque dans n’importe quel champ de
+      critère.</para>
+
+      <para role="TEXT">Les colonnes retournées dans la liste
+      d'enregistrements en vrac sont les suivantes:<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant système du fichier</guilabel>
+                </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="..//entities_fr.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>L'entité associée à l'ordre en
+                vrac.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le type de fichier ayant été
+                chargé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Groupe de
+                produit</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le groupe de produits inclus dans le
+                fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                produit</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le type de produit inclus dans le
+                fichier </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom du
+                fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nom du fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                chargement</guilabel> </para></entry>
+
+                <entry valign="top"><para>La date de chargement du
+                fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom
+                d’utilisateur</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nom de l'utilisateur ayant chargé
+                le fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Statut</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le statut du
+                chargement.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Les transactions peuvent être consultées en cliquant
+      sur l'icône <emphasis role="bold">Afficher</emphasis> <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_popup.gif" role="ICON_EDIT"
+                       width="4mm"/>
+          </imageobject>
+        </inlinemediaobject> l'icône à gauche de chaque entrée.</para>
+    </section>
+  </section>
+</chapter>

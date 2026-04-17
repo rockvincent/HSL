@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter id="Regional_Account_View">
+  <title>Aperçu Régional des Comptes</title>
+
+  <section condition="TITLE=Account Services: Regional Account View;PERM=reg_account_view_access"
+           id="RAv" role="TOPIC">
+    <title>Aperçu Régional des Comptes</title>
+
+    <para role="TEXT">L'option Aperçu Régional des Comptes permet à l'utilisateur
+    de voir les soldes des comptes qui sont liés à la compagnie au travers d'une
+    relation de confiance mis en place par un administrateur de la banque.</para>
+
+    <section role="ITEM">
+      <title>Aperçu Régional des Comptes - Navigation</title>
+
+      <para role="TEXT">Pour accéder à la fonction <emphasis role="bold">Aperçu
+      Régional des Comptes</emphasis> à partir de la barre d’outils, sélectionner
+      <emphasis>Services des Comptes</emphasis> &gt; <emphasis>Aperçu Régional
+      des Comptes</emphasis>.</para>
+
+      <para role="TEXT">Lorsque la fonction <emphasis>Synthèse
+      des Comptes</emphasis>, <emphasis>Relevé de Compte</emphasis> ou
+      <emphasis>Détails des Comptes </emphasis>sont déjà sélectionnés,
+      l'utilisateur pourra accéder à la fonction <emphasis role="bold"><emphasis
+      role="bold">Aperçu Régional des Comptes</emphasis></emphasis> à partir du menu
+      sur la gauche de l'écran.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Aperçu Régional des Comptes - Sélection</title>
+
+      <para role="TEXT">Lorsque cette fonction est sélectionnée, le système affiche 
+      la liste des comptes et leurs soldes que l'utilisateur est en mesure de voir
+      au travers du critère de relation de confiance.</para>
+
+      <para role="TEXT">L'utilisateur peut réduire la liste avec l'<guilabel>Option
+      de Recherche</guilabel> en entrant les critères suivants : <guilabel
+      moreinfo="none">Client</guilabel> ou <guilabel
+      moreinfo="none">Montant converti en</guilabel>. Pour afficher tous les clients, 
+      saisir un astérisque dans n’importe quel champ. Cliquer sur le bouton
+      <guibutton>Recherche</guibutton> pour voir la liste. Cliquer sur le bouton
+      <guibutton>Télécharger fichier</guibutton> pour télécharger et sauvegarder
+      le résultat sur le PC en format Comma-Separated Values (CSV).
+      L'utilisateur peut utiliser ce fichier comme rapport et l'analyser ou le customiser
+      selon ses exigences.</para>
+
+      <para role="TEXT">Les colonnes affichées sont
+            les suivantes:</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*" />
+
+            <colspec colname="c2" colwidth="8.0*" />
+
+            <thead>
+              <row>
+                <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                <entry valign="top"><para role="TEXT">Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel moreinfo="none">Client
+                (Banque)</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Nom abbrégé du client et entre
+                parenthèse le nom dans la banque à laquelle le client est lié.
+                </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel moreinfo="none">Devise du
+                Compte</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Devise du compte par défaut.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel moreinfo="none">Solde du
+                Compte</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Solde du compte client.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Montant converti en</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT">La devise régionale sélectionnée
+                pour convertir les valeurs comparée à la devise d'origine.
+                </para><para role="TEXT">Par défaut, le montant sera converti selon la devise par défaut.
+                Cependant, lorsque l'utilisateur change cette devise, en sélectionnant
+                la loupe, par la devise régionale, les soldes des comptes sont convertis selon le taux de change,
+                dans la devise choisie.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Solde converti</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT">Solde du compte converti dans la devise sélectionnée.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <note>
+        <para role="TEXT">Le total de tous les comptes apparait à la dernière ligne
+        du tableau dans les colonnes "Montant converti en" et "Solde converti".</para>
+      </note>
+
+      <para role="TEXT">L'utilisateur peut cliquer et alterner entre le bouton <guibutton>Afficher tous les groupes
+      </guibutton> et <guibutton>Masquer tous les groupes</guibutton> pour voir ou cacher tous les groupes de la liste
+      L'utilisateur peut également cliquer et alterner entre le bouton
+      <guibutton>[+]</guibutton> et <guibutton>[-]</guibutton> qui se trouve sur le "chef de groupe"
+      pour voir ou cacher les informations des comptes du groupe</para>
+    </section>
+  </section>
+</chapter>

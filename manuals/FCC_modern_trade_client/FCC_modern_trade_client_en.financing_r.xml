@@ -1,0 +1,2673 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Trade Services: Financing Request;PERM=tf_access"
+         id="TF_UX" lang="en" role="TOPIC">
+  <?xxe-sn 56uf8qgsr7x 796n4wbk0iyp?>
+
+  <title><?xxe-sn 56uf8qgsr7x 796n4wbk0iyq?><xi:include
+  href="../entities_en.xml" xpointer="ent_Financing_R"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0iyr?>A Financing Request or Trade
+  Financing (TF) is a transaction issued in the <guimenu><?xxe-sn 56uf8qgsr7x 796n4wbk0iys?>Fusion
+  Corporate Channels</guimenu> by the client and sent to a designated bank
+  (the lender, also called Issuing Bank of the loan in the rest of this
+  document) whereby that import or export customer requests some form of
+  financing for an International Trade transaction.</para>
+
+  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0iyt?>The use of the <application
+  moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0iyu?>Financing
+  Requests</application> module is quite generic in the sense that it aims at
+  providing transaction handling capabilities for various types of financing
+  such as Import Loans, Export Discounts on a presentation of documents by an
+  exporter, as well as Trust Receipts or for instance Export
+  Pre-Financing.</para>
+
+  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0iyv?>To illustrate a possible use of
+  this module, take the example of a Trust Receipt where the customer/importer
+  is unable to pay for the cost of goods imported according to the terms of a
+  Documentary Collection or even a Letter of Credit, and it is necessary for
+  him to sell the goods first.</para>
+
+  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0iyw?>In such a case, the
+  <guimenu><?xxe-sn 56uf8qgsr7x 796n4wbk0iyx?>Fusion Corporate
+  Channels</guimenu> <application moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0iyy?>Financing
+  Requests</application> module would be used by the customer to submit his
+  request by specifying the expected maturity date, the amount of the sale and
+  the schedule of the goods whose possession is held by the bank under this
+  Trust Receipt agreement.</para>
+
+  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0iyz?>For an Export Pre-Financing or a
+  Packing Credit, an exporter could typically use the module to submit the
+  request for financing and specify its maturity date, amount and typically
+  the details of the invoices to finance.</para>
+
+  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0iz0?>This module enables you, on behalf
+  of your company, to initiate new requests, send them to your chosen Issuing
+  Bank, and subsequently follow up these transactions by sending and receiving
+  updates on the records to and from the bank.</para>
+
+  <section>
+    <?xxe-sn 56uf8qgsr7x 796n4wbk0iz1?>
+
+    <title><?xxe-sn 56uf8qgsr7x 796n4wbk0iz2?>Terminology</title>
+
+    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0iz3?>Within this section of the help
+    guide, the terms "<emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0iz4?>TF</emphasis>"
+    and "<emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0iz5?>Financing
+    Request</emphasis>" are used interchangeably. Also "<emphasis
+    role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0iz6?>LC</emphasis>" and
+    <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0iz7?>"Letter of
+    Credit</emphasis>" are used interchangeably. The terms "<emphasis
+    role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0iz8?>record</emphasis>" and
+    "<emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0iz9?>transaction</emphasis>"
+    both refer to entries in the system relating to the function being
+    discussed.</para>
+  </section>
+
+  <section condition="TITLE=Financing Request Landing Page;PERM=tf_access;ACCESS=TF_LP_UX"
+           role="TOPIC">
+    <?xxe-sn 56uf8qgsr7x 796n4wbk0iza?>
+
+    <title><?xxe-sn 56uf8qgsr7x 796n4wbk0izb?>Financing Request Landing
+    Page</title>
+
+    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0izc?>The Financing Request Landing
+    page displays a list of TFs that are in various stages of a TF life cycle.
+    The Landing page view is customizable based on your requirement.</para>
+
+    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0izd?>The following image illustrates
+    the Financing Request landing page:</para>
+
+    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0ize?><graphic
+    fileref="images/financingreq1.png" width="165mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0izf?></graphic></para>
+
+    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0izg?>The following button enables you
+    to initiate a new Financing Request from scratch. <variablelist
+        role="TEXT">
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0izh?>
+
+        <varlistentry>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0izi?>
+
+          <term><?xxe-sn 56uf8qgsr7x 796n4wbk0izj?><guimenuitem
+          moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0izk?>Initiate
+          Financing Request</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0izl?>
+
+            <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0izm?>Enter the
+            desired terms of a new Financing Request and submit them to the
+            Issuing Bank of your choice.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+
+    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0izn?>The following ribbon items enable
+    you perform various actions on individual TFs or in bulk, based on the tab
+    you are on. Individual tabs and related functionality are described below:
+    <inlinemediaobject>
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0izo?>
+
+        <imageobject>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0izp?>
+
+          <imagedata fileref="images/ribbon_fr1.gif" width="165mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0izq?></imagedata>
+        </imageobject>
+      </inlinemediaobject><note>
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0izr?>
+
+        <para><?xxe-sn 56uf8qgsr7x 796n4wbk0izs?>Refer section <emphasis
+        role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0izt?>Information on
+        Action</emphasis> for details on actions available on each of the
+        listed ribbon items.</para>
+      </note><variablelist role="TEXT">
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0izu?>
+
+        <varlistentry>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0izv?>
+
+          <term><?xxe-sn 56uf8qgsr7x 796n4wbk0izw?><guimenuitem
+          moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0izx?>Draft</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0izy?>
+
+            <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0izz?>Lists all the
+            TFs in draft state and also the transactions that checker has
+            returned for improvement. You can <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j00?>Edit</emphasis>,
+            <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j01?>View</emphasis>,
+            <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j02?>Delete</emphasis>
+            or view the history of events that Financing Request has gone
+            through, through <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j03?>Details</emphasis>
+            action.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j04?>
+
+          <term><?xxe-sn 56uf8qgsr7x 796n4wbk0j05?><guimenuitem
+          moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j06?>Actions</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j07?>
+
+            <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j08?>Lists all the
+            Financing Request transactions on which the bank has requested
+            client action.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j09?>
+
+          <term><?xxe-sn 56uf8qgsr7x 796n4wbk0j0a?><guimenuitem
+          moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j0b?>Pending
+          Approval</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j0c?>
+
+            <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j0d?>Lists all
+            existing Financing Request transactions that are awaiting client
+            approval. <note>
+                <?xxe-sn 56uf8qgsr7x 796n4wbk0j0e?>
+
+                <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j0f?><itemizedlist>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j0g?>
+
+                    <listitem>
+                      <?xxe-sn 56uf8qgsr7x 796n4wbk0j0h?>
+
+                      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j0i?>A user with
+                      batch submission permission can select multiple
+                      transactions to <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j0j?>Approve</emphasis>
+                      or <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j0k?>Return</emphasis>
+                      though the check-box provided for every transactions
+                      listed in this tab.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 56uf8qgsr7x 796n4wbk0j0l?>
+
+                      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j0m?>It is mandatory
+                      to provide the comments to return a transaction.</para>
+                    </listitem>
+                  </itemizedlist></para>
+              </note></para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j0n?>
+
+          <term><?xxe-sn 56uf8qgsr7x 796n4wbk0j0o?><guimenuitem
+          moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j0p?>Pending at
+          Bank</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j0q?>
+
+            <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j0r?>Lists all
+            existing Financing Request that are awaiting bank approval.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j0s?>
+
+          <term><?xxe-sn 56uf8qgsr7x 796n4wbk0j0t?><guimenuitem
+          moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j0u?>Live</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j0v?>
+
+            <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j0w?>Lists all the
+            approved Financing Request records and the expired Financing
+            Request records by the bank.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j0x?>
+
+          <term><?xxe-sn 56uf8qgsr7x 796n4wbk0j0y?><guimenuitem
+          moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j0z?>Rejected</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j10?>
+
+            <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j11?>Lists all the
+            rejected Financing Request records by the bank. The status given
+            to such TFs is "Not Processed".</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j12?>
+
+          <term><?xxe-sn 56uf8qgsr7x 796n4wbk0j13?><guimenuitem
+          moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j14?>Closed</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j15?>
+
+            <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j16?>Lists all the
+            Financing Request transactions that have been marked as purged by
+            the Issuing Bank's Trade Services team. You cannot initiate
+            further amendments or messages on such a transaction, and can only
+            use its data for inquiry purposes.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+
+    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j17?>The <guiicon><?xxe-sn 56uf8qgsr7x 796n4wbk0j18?>Select
+    Preference</guiicon> drop-down displays the list of filter preferences
+    available. By default, Standard preference is available which cannot be
+    deleted. You can create filter preferences by clicking on <emphasis
+    role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j19?>Save as New
+    View</emphasis>. The newly created preference will be available in this
+    drop-down. You can make the preference as default view and also delete
+    preference, barring Standard, by clicking on the respective icons
+    available against the preference.</para>
+
+    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j1a?>The <guiicon><?xxe-sn 56uf8qgsr7x 796n4wbk0j1b?>Advance
+    Filter</guiicon> presents you with various filter options like <emphasis
+    role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j1c?>Channel
+    Reference</emphasis>, <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j1d?>Customer
+    Reference</emphasis>, <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j1e?>Bank
+    Reference</emphasis>, <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j1f?>Issue
+    Date</emphasis>, <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j1g?>Status</emphasis>,
+    <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j1h?>Entity</emphasis>,
+    <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j1i?>Currency</emphasis>,
+    <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j1j?>Financing
+    Type</emphasis> and <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j1k?>Maturity
+    Date</emphasis>. Enter the relevant search criterion and apply the filter
+    to list all the relevant TFs. You can select the time frame for which data
+    needs to be fetched. You can perform following actions on the filter
+    criterion:<itemizedlist>
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0j1l?>
+
+        <listitem>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j1m?>
+
+          <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j1n?><emphasis
+          role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j1o?>Save as New
+          View</emphasis>: Save filter criterion as new view, which will be
+          displayed in the Select Preference drop down.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j1p?>
+
+          <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j1q?><emphasis
+          role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j1r?>Save</emphasis>: Save
+          the filter criterion in an existing view. You cannot save the filter
+          criterion to Standard preference.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j1s?>
+
+          <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j1t?><emphasis
+          role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j1u?>Apply</emphasis>:
+          Apply the search filter without saving the criterion to any
+          preference.</para>
+        </listitem>
+      </itemizedlist><note>
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0j1v?>
+
+        <itemizedlist>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j1w?>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j1x?>
+
+            <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j1y?>This filter is applied on
+            the total number of records</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j1z?>
+
+            <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j20?><emphasis
+            role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j21?>Transactions Older
+            than</emphasis> is one of the filter options available only for
+            closed transactions only. The numerical value entered in this
+            field will be applied for filtering the closed transactions. For
+            example: If you enter 2 as value and apply, then transactions
+            older than two days from the present date will be listed.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j22?>
+
+            <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j23?>To remove all the search
+            filters applied, use the Clear All icon <inlinemediaobject>
+                <?xxe-sn 56uf8qgsr7x 796n4wbk0j24?>
+
+                <imageobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j25?>
+
+                  <imagedata fileref="images/clearall.png" width="10mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j26?></imagedata>
+                </imageobject>
+              </inlinemediaobject> available inline with Advance Filter
+            feature.</para>
+          </listitem>
+        </itemizedlist>
+      </note></para>
+
+    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j27?>You can perform the following
+    actions on the listed TF transactions:<itemizedlist>
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0j28?>
+
+        <listitem>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j29?>
+
+          <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j2a?><emphasis
+          role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j2b?>Search in
+          table</emphasis>: Enter any of the <guiicon><?xxe-sn 56uf8qgsr7x 796n4wbk0j2c?>Advance
+          Filter</guiicon> search criterion in the search box to display the
+          required list of TF transactions.<note>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j2d?>
+
+              <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j2e?>The scope of this
+              search is limited to the number of records listed in the current
+              listing screen. For example, if there are 50 records displayed
+              of the total number of records, then search will happen only on
+              50 listed records and not on total number of records. You can
+              use Advance Filter option to do a comprehensive search on total
+              number of records.</para>
+            </note></para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j2f?>
+
+          <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j2g?><emphasis
+          role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j2h?>Download</emphasis>:
+          Download the list of TFs displayed on the dashboard. Click on the
+          Download icon to list the formats in which the files can be
+          downloaded. You can download Current Data or Full Data.<itemizedlist>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j2i?>
+
+              <listitem>
+                <?xxe-sn 56uf8qgsr7x 796n4wbk0j2j?>
+
+                <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j2k?>Current Data:
+                Downloads the transactions displayed on screen.</para>
+              </listitem>
+
+              <listitem>
+                <?xxe-sn 56uf8qgsr7x 796n4wbk0j2l?>
+
+                <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j2m?>Full Data: Downloads
+                all the transactions available under a particular status tab
+                like Draft, Rejected and more.</para>
+              </listitem>
+            </itemizedlist></para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j2n?>
+
+          <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j2o?><emphasis
+          role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j2p?>Customise
+          Column</emphasis>: You can customise the columns to suite your
+          requirement. Following customizations are possible in this
+          feature:<itemizedlist>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j2q?>
+
+              <listitem>
+                <?xxe-sn 56uf8qgsr7x 796n4wbk0j2r?>
+
+                <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j2s?><emphasis
+                role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j2t?>Reorder the
+                Columns</emphasis>: You can reorder the columns, this implies
+                that fields of high importance can be displayed first and so
+                on.</para>
+              </listitem>
+
+              <listitem>
+                <?xxe-sn 56uf8qgsr7x 796n4wbk0j2u?>
+
+                <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j2v?><emphasis
+                role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j2w?>Lock the
+                columns</emphasis>: You can lock a column position in the
+                listing page through lock icon displayed in front of each
+                column and move other column's position through drag and place
+                feature also in front of each column.</para>
+              </listitem>
+            </itemizedlist></para>
+
+          <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j2x?><inlinemediaobject>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j2y?>
+
+              <imageobject>
+                <?xxe-sn 56uf8qgsr7x 796n4wbk0j2z?>
+
+                <imagedata fileref="images/columncust.png" width="90mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j30?></imagedata>
+              </imageobject>
+            </inlinemediaobject></para>
+        </listitem>
+      </itemizedlist></para>
+
+    <section role="TEXT">
+      <?xxe-sn 56uf8qgsr7x 796n4wbk0j31?>
+
+      <title><?xxe-sn 56uf8qgsr7x 796n4wbk0j32?>Information on Actions</title>
+
+      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j33?>This section describes all the
+      actions that you can perform on Financing Request transactions. The
+      actions are available in relevant tabs based on the ribbon you are
+      on.</para>
+
+      <note>
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0j34?>
+
+        <itemizedlist>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j35?>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j36?>
+
+            <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j37?>Actions are based on the
+            user persona, like a maker user will have the action <guilabel
+            moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j38?>Edit</guilabel>
+            (update an existing transaction), <guilabel role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j39?>View</guilabel>
+            (view the details of the individual transactions), <guilabel
+            role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3a?>Details</guilabel>
+            (view the full details of the transactions), <guilabel
+            role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3b?>Discard</guilabel>
+            (delete an existing draft transaction)</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j3c?>
+
+            <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j3d?>If there are multiple
+            actions available for a transaction, a few actions may accessed by
+            clicking on this icon <inlinemediaobject>
+                <?xxe-sn 56uf8qgsr7x 796n4wbk0j3e?>
+
+                <imageobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j3f?>
+
+                  <imagedata fileref="images/dots_icon.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3g?></imagedata>
+                </imageobject>
+              </inlinemediaobject>.</para>
+          </listitem>
+        </itemizedlist>
+      </note>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0j3h?>
+
+        <tgroup cols="2">
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j3i?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3j?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3k?></colspec>
+
+          <thead>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j3l?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j3m?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3n?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3o?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3p?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3q?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j3r?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j3s?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3t?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k99?><guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3u?>Edit</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3v?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j3w?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j3x?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j3y?>
+
+                    <imagedata fileref="images/edit_action.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j3z?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to edit the transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j40?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j41?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j42?><guilabel
+              role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j43?>View</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j44?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j45?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j46?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j47?>
+
+                    <imagedata fileref="images/view_action.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j48?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to view the detail of individual
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j49?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4a?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9a?><guilabel
+              role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4b?>Details</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4c?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j4d?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j4e?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j4f?>
+
+                    <imagedata fileref="images/details_action.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4g?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to see the details of the selected
+              transaction. For detailed information refer section Transaction
+              Details.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j4h?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4i?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9b?><guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4j?>Discard</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4k?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j4l?>Click
+              on the vertical three dots icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j4m?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j4n?>
+
+                    <imagedata fileref="images/discard_action.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4o?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> followed by <emphasis
+              role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4p?>Discard</emphasis>
+              to discard the selected transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j4q?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4r?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4s?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4t?>Clear</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4u?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j4v?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j4w?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j4x?>
+
+                    <imagedata fileref="images/clear.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j4y?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to clear the transaction from list. Only
+              amendment / message rejected event can be cleared from the list,
+              however this event will still be available in
+              enquiry.</para><note>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j4z?>
+
+                  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j50?>You can select and
+                  clear or delete multiple transactions in a single click,
+                  using the icon <inlinemediaobject>
+                      <?xxe-sn 56uf8qgsr7x 796n4wbk0j51?>
+
+                      <imageobject>
+                        <?xxe-sn 56uf8qgsr7x 796n4wbk0j52?>
+
+                        <imagedata fileref="images/clear_delete_action.png"
+                                   width="15mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j53?></imagedata>
+                      </imageobject>
+                    </inlinemediaobject>. The transaction is cleared or
+                  deleted based on the transaction type.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j54?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j55?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j56?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j57?>Delete</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j58?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j59?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j5a?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j5b?>
+
+                    <imagedata fileref="images/discard_action.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j5c?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to delete the Issuance Request rejected
+              events from the list and it is no longer available in Fusion
+              Corporate Channels.</para><note>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j5d?>
+
+                  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j5e?>You can select and
+                  clear or delete multiple transactions in a single click,
+                  using the icon <inlinemediaobject>
+                      <?xxe-sn 56uf8qgsr7x 796n4wbk0j5f?>
+
+                      <imageobject>
+                        <?xxe-sn 56uf8qgsr7x 796n4wbk0j5g?>
+
+                        <imagedata fileref="images/clear_delete_action.png"
+                                   width="15mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j5h?></imagedata>
+                      </imageobject>
+                    </inlinemediaobject>. The transaction is cleared or
+                  deleted based on the transaction type.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j5i?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j5j?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9c?><guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j5k?>Customer
+              Instructions</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j5l?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j5m?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j5n?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j5o?>
+
+                    <imagedata fileref="images/cust_action.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j5p?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to input 'Consent Response', 'Customer
+              Instructions' and attach supporting documents if any, to submit
+              the Customer Instructions to bank</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j5q?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j5r?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j5s?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j5t?>Clean
+              Response</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j5u?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j5v?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j5w?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j5x?>
+
+                    <imagedata fileref="images/cleansettle_action.png"
+                               width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j5y?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to make a request for settlement for the
+              selected transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j5z?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j60?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j61?><guilabel><?xxe-sn 56uf8qgsr7x 796n4wbk0j62?>Amendment
+              Response</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j63?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j64?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j65?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j66?>
+
+                    <imagedata fileref="images/amendresp_action.png"
+                               width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j67?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to input 'Customer Instructions' and
+              attach supporting documents if any, to submit the Amendment
+              Response to bank</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j68?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j69?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j6a?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j6b?>Disposal
+              Instructions</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j6c?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j6d?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j6e?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j6f?>
+
+                    <imagedata fileref="images/disposal_action.png"
+                               width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j6g?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to select the applicable Disposal
+              Instructions for the selected TF. The available options
+              are:<itemizedlist>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j6h?>
+
+                  <listitem>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j6i?>
+
+                    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j6j?>Agree to pay
+                    against the document</para>
+                  </listitem>
+
+                  <listitem>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j6k?>
+
+                    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j6l?>Hold the
+                    document</para>
+                  </listitem>
+                </itemizedlist></para><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j6m?>Fill
+              all the mandatory fields in the General Details section and
+              attach supporting documents if any, to submit the Disposal
+              Instructions to bank.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j6n?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j6o?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j6p?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j6q?>Cancel
+              Response</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j6r?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j6s?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j6t?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j6u?>
+
+                    <imagedata fileref="images/cancel_action.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j6v?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to input 'Customer Instructions' and
+              attach supporting documents if any, to submit the Cancel
+              Response to bank</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j6w?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j6x?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j6y?><guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j6z?>Authorise</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j70?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j71?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j72?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j73?>
+
+                    <imagedata fileref="images/authorise.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j74?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to authorise the selected transaction.
+              You can either approve or return the transaction.<note>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j75?>
+
+                  <itemizedlist>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j76?>
+
+                    <listitem>
+                      <?xxe-sn 56uf8qgsr7x 796n4wbk0j77?>
+
+                      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j78?>Option to
+                      <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j79?>Approve</emphasis>
+                      or <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7a?>Return</emphasis>
+                      a transaction is available only to checker user.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 56uf8qgsr7x 796n4wbk0j7b?>
+
+                      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j7c?>It is mandatory
+                      to provide the comments to return the
+                      transaction.</para>
+                    </listitem>
+                  </itemizedlist>
+                </note> </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j7d?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7e?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7f?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7g?>Amend</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7h?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j7i?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j7j?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j7k?>
+
+                    <imagedata fileref="images/amend_action.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7l?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to amend the selected transaction.<note>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j7m?>
+
+                  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j7n?>Option to <emphasis
+                  role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7o?>Amend</emphasis>
+                  a transaction is available only to a maker user.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j7p?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7q?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7r?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7s?>Request for
+              Settlement</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7t?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j7u?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j7v?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j7w?>
+
+                    <imagedata fileref="images/cleansettle_action.png"
+                               width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7x?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to make a request for settlement for the
+              selected transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j7y?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j7z?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j80?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j81?>Repay</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j82?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j83?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j84?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j85?>
+
+                    <imagedata fileref="images/repayment.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j86?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to initiate a loan repayment.<note>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j87?>
+
+                  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j88?>After initiation of
+                  a loan repayment, another repayment cannot be initiated
+                  until the bank responds to the already initiated
+                  transaction.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j89?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8a?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8b?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8c?>Correspondence</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8d?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j8e?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j8f?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j8g?>
+
+                    <imagedata fileref="images/correspondence_action.png"
+                               width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8h?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to initiate correspondence with bank for
+              the selected transaction..</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j8i?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8j?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8k?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8l?>Set
+              Reference</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8m?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j8n?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j8o?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j8p?>
+
+                    <imagedata fileref="images/set_entity.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8q?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to assign the reference to the
+              transaction for which no customer reference is assigned, this
+              option is available only when you have required
+              permission.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j8r?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8s?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8t?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8u?>Set
+              Entity</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8v?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j8w?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j8x?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j8y?>
+
+                    <imagedata fileref="images/set_entity.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j8z?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to update/assign the entity of
+              transaction. This provision is available under Live Tab. This
+              option is available only when you have required
+              permission.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j90?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j91?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j92?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0j93?>Audit
+              Trail</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j94?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0j95?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0j96?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0j97?>
+
+                    <imagedata fileref="images/audit_action.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0j98?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to view the audit trail of transaction.
+              This option shows all the users associated with the transaction
+              since its initiation.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Transaction Details;PERM=tf_access;ACCESS=TF_DETAIL_UX"
+             role="Topic">
+      <?xxe-sn 56uf8qgsr7x 796n4wbk0j99?>
+
+      <title><?xxe-sn 56uf8qgsr7x 796n4wbk0j9a?>Transaction Details</title>
+
+      <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j9b?>This section
+      describes the information presented on clicking any of the following
+      actions against any given transaction:<itemizedlist>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j9c?>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j9d?>
+
+            <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j9e?>Details</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j9f?>
+
+            <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j9g?>Return</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j9h?>
+
+            <para><?xxe-sn 56uf8qgsr7x 796n4wbk0j9i?>Approve</para>
+          </listitem>
+        </itemizedlist><informaltable role="TEXT">
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0j9j?>
+
+          <tgroup cols="2">
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0j9k?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0j9l?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0j9m?></colspec>
+
+            <thead>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j9n?>
+
+              <row>
+                <?xxe-sn 56uf8qgsr7x 796n4wbk0j9o?>
+
+                <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j9p?><para
+                role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j9q?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j9r?><para
+                role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0j9s?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0j9t?>
+
+              <row>
+                <?xxe-sn 56uf8qgsr7x 796n4wbk0j9u?>
+
+                <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j9v?><para
+                role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9d?><guilabel
+                role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0j9w?>Details/Return/Approve</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0j9x?><para><?xxe-sn 5bi5uru1m8d 796n4wbk0m3z?>Displays
+                complete transaction details, all the events of transaction,
+                attachments and charges associated with the transaction. To
+                view the transaction life cycle with the latest status of
+                events/sub events (like Initiation etc.), click on
+                <inlinemediaobject>
+                    <?xxe-sn 5bi5uru1m8d 796n4wbk0m40?>
+
+                    <imageobject>
+                      <?xxe-sn 5bi5uru1m8d 796n4wbk0m41?>
+
+                      <imagedata fileref="images/metroline.png" width="8mm"><?xxe-sn 5bi5uru1m8d 796n4wbk0m42?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon beside the Channel Reference
+                number to open the metro line feature. For more information
+                refer <ulink url="FCC_modern_tradeservices_en.xml"><?xxe-sn 5bi5uru1m8d 796n4wbk0m43?><xref
+                linkend="metroline"><?xxe-sn 5bi5uru1m8d 796n4wbk0m44?></xref></ulink>.</para><para><?xxe-sn 56uf8qgsr7x 796n4wbk0ja9?>You
+                can also navigate to relevant pages from this form, each icon
+                is described below:<itemizedlist>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0jaa?>
+
+                    <listitem id="ilc_land">
+                      <?xxe-sn 56uf8qgsr7x 796n4wbk0jab?>
+
+                      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jac?>Click on
+                      <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jad?>Financing
+                      Request Landing</emphasis> button at the top of
+                      <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jae?>Details</emphasis>
+                      page to navigate back to Landing page.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 56uf8qgsr7x 796n4wbk0jaf?>
+
+                      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jag?>Click on
+                      <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jah?>Amendment</emphasis>
+                      button at the top of <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jai?>Details</emphasis>
+                      page to amend the transaction.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 56uf8qgsr7x 796n4wbk0jaj?>
+
+                      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jak?>Click on
+                      <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jal?>Journey</emphasis>
+                      button at the top of <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jam?>Details</emphasis>
+                      page to view the history of events that the transaction
+                      has gone through.</para>
+                    </listitem>
+                  </itemizedlist></para><para><?xxe-sn 56uf8qgsr7x 796n4wbk0jan?>Overall
+                details of transaction is spread over three tabs 'Transaction
+                Details', 'Events' and 'Additional Information'. Individual
+                tabs are described below: <itemizedlist>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0jao?>
+
+                    <listitem>
+                      <?xxe-sn 56uf8qgsr7x 796n4wbk0jap?>
+
+                      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jaq?><emphasis
+                      role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jar?>Transaction
+                      Details</emphasis>: Displays the details of the
+                      transaction that is opened from the listing page. The
+                      tab lists the fields based on the action you click
+                      against the transaction.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 56uf8qgsr7x 796n4wbk0jas?>
+
+                      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jat?><emphasis
+                      role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jau?>Events</emphasis>:
+                      Displays the history of events that transaction has gone
+                      through. The transactions are either acknowledged by the
+                      bank or a reporting event is initiated by bank that
+                      requires an action from corporate user. You can search
+                      an event executed on transaction, apply filter and sort
+                      the events to suit your need. Events tab is further
+                      divided into three tabs:<itemizedlist>
+                          <?xxe-sn 56uf8qgsr7x 796n4wbk0jav?>
+
+                          <listitem>
+                            <?xxe-sn 56uf8qgsr7x 796n4wbk0jaw?>
+
+                            <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jax?><emphasis
+                            role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jay?>Completed</emphasis>:
+                            Displays the details of transaction that is approved
+                            by the bank. The tab opens details in read-only
+                            mode.</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 56uf8qgsr7x 796n4wbk0jaz?>
+
+                            <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jb0?><emphasis
+                            role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jb1?>Pending</emphasis>:
+                            Displays transaction that is pending approval from
+                            another corporate user (to meet the authorization
+                            matrix criterion) or approval from bank.</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 56uf8qgsr7x 796n4wbk0jb2?>
+
+                            <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jb3?><emphasis
+                            role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jb4?>Draft</emphasis>:
+                            Lists only the saved transactions and not the
+                            submitted ones.</para>
+                          </listitem>
+                        </itemizedlist><note>
+                          <?xxe-sn 56uf8qgsr7x 796n4wbk0jb5?>
+
+                          <itemizedlist>
+                            <?xxe-sn 56uf8qgsr7x 796n4wbk0jb6?>
+
+                            <listitem>
+                              <?xxe-sn 56uf8qgsr7x 796n4wbk0jb7?>
+
+                              <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jb8?>These tabs
+                              are displayed based on user persona and permissions
+                              assigned, as in, maker user will see all three tabs
+                              while checker user will see Completed and Pending
+                              tabs only.</para>
+                            </listitem>
+
+                            <listitem>
+                              <?xxe-sn 56uf8qgsr7x 796n4wbk0jb9?>
+
+                              <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jba?>If you are
+                              login as maker user, you have the access to edit a
+                              draft transaction, while if you login as checker
+                              user, you have permissions to either return or
+                              approve the transaction.</para>
+                            </listitem>
+                          </itemizedlist>
+                        </note></para>
+
+                      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jbb?><inlinemediaobject>
+                          <?xxe-sn 56uf8qgsr7x 796n4wbk0jbc?>
+
+                          <imageobject>
+                            <?xxe-sn 56uf8qgsr7x 796n4wbk0jbd?>
+
+                            <imagedata fileref="images/new_events.png"
+                                       width="80mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0jbe?></imagedata>
+                          </imageobject>
+                        </inlinemediaobject><note>
+                          <?xxe-sn 56uf8qgsr7x 796n4wbk0jbf?>
+
+                          <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jbg?>In case an
+                          action is pending on the corporate user, a <emphasis
+                          role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jbh?>Respond</emphasis>
+                          button is present against the stated event, that
+                          navigates user to screen to perform the respective
+                          action.</para>
+                        </note></para>
+
+                      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jbi?>If you are
+                      viewing the transaction details of an amended
+                      transaction, you can use the <emphasis
+                      role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jbj?>Comparison</emphasis>
+                      button to see a comparative view of amended transaction
+                      (N) and transaction on which amendment was made
+                      (N-1).</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 56uf8qgsr7x 796n4wbk0jbk?>
+
+                      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jbl?><emphasis
+                      role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jbm?>Additional
+                      Information</emphasis>: Lists the 'Attachments' added as
+                      part of this transaction and also displays 'Documents'
+                      and 'Fees and Charges' details.</para>
+                    </listitem>
+                  </itemizedlist></para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+  </section>
+
+  <section condition="TITLE=Initiate Financing Request;PERM=tf_access;ACCESS=TF_INI_UX"
+           role="TOPIC">
+    <?xxe-sn 56uf8qgsr7x 796n4wbk0jbn?>
+
+    <title><?xxe-sn 56uf8qgsr7x 796n4wbk0jbo?>Initiate Financing
+    Request</title>
+
+    <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jbp?>This section
+    describes the <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jbq?>Initiate
+    Financing Request</emphasis> form. The form contains several functions and
+    allows you to initiate various types of Financing Request.</para>
+
+    <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jbr?>You can view all the
+    sections of TF Initiation form and also navigate to any section from the
+    left pane of <emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jbs?>Initiate
+    Financing Request</emphasis> form. The sections are marked with a green
+    tick <inlinemediaobject>
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0jbt?>
+
+        <imageobject>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0jbu?>
+
+          <imagedata fileref="images/ILC_Generaldetails.gif" width="16mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0jbv?></imagedata>
+        </imageobject>
+      </inlinemediaobject> when all the mandatory fields of section are filled
+    with valid values.</para>
+
+    <note>
+      <?xxe-sn 56uf8qgsr7x 796n4wbk0jbw?>
+
+      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jbx?><guimenu><?xxe-sn 56uf8qgsr7x 796n4wbk0jby?>Fusion
+      Corporate Channels</guimenu> provides a option to save the transaction
+      each time user clicks on Next or manually saves the transaction.</para>
+    </note>
+
+    <section condition="TITLE=General Details;PERM=tf_access;ACCESS=TF_GD_UX"
+             role="TOPIC">
+      <?xxe-sn 56uf8qgsr7x 796n4wbk0jbz?>
+
+      <title><?xxe-sn 56uf8qgsr7x 796n4wbk0jc0?>General Details</title>
+
+      <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jc1?>This section lists all the
+      fields pertaining to general details section of <emphasis
+      role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jc2?>Initiate Financing
+      Request</emphasis> form.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0jc3?>
+
+        <tgroup cols="2">
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0jc4?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0jc5?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0jc6?></colspec>
+
+          <thead>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jc7?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jc8?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jc9?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jca?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jcb?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jcc?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jcd?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jce?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jcf?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jcg?> <guisubmenu
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jch?>Request
+              Type</guisubmenu> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jci?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jcj?>Select the type
+              of Financing Request that you want to initiate. Available values
+              are:<itemizedlist>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0jck?>
+
+                  <listitem>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0jcl?>
+
+                    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jcm?>Import: Use this
+                    option to select an Import LC or Import collection
+                    transaction against which you wish to raise a financing
+                    request. The sections that follow General Details section
+                    remain disabled until a transaction is selected.</para>
+                  </listitem>
+
+                  <listitem>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0jcn?>
+
+                    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jco?>Export: Use this
+                    option to select an Export LC or Export Collection
+                    transaction against which you wish to raise a financing
+                    request. The sections that follow General Details section
+                    remain disabled until a transaction is selected.</para>
+                  </listitem>
+
+                  <listitem>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0jcp?>
+
+                    <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jcq?>Standalone: Use
+                    this option to raise a financing request independent of
+                    any instrument.</para>
+                  </listitem>
+                </itemizedlist></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jcr?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jcs?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jct?><guilabel
+              moreinfo="none"><?xxe-sn 5gg7dixvqh9 796n4wbk0k4o?>Transaction
+              Details</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jcv?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jcw?>Click 'Browse'
+              and select a relevant Import/ Export LC or Collection
+              transaction for which you wish to initiate TF.<note>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0jcx?>
+
+                  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jcy?>You can remove the
+                  selected transaction by using the 'Remove' button at the
+                  top-right of 'Transaction Information' window.</para>
+                </note></para><para><?xxe-sn 56uf8qgsr7x 796n4wbk0jcz?>Upon
+              selection of an existing Letter of Credit - Advised by clicking
+              on Browse option. The selected transaction is displayed in a
+              "<guimenu><?xxe-sn 56uf8qgsr7x 796n4wbk0jd0?>Parent Transaction
+              Information</guimenu>" window. You can click on this icon
+              <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0jd1?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0jd2?>
+
+                    <imagedata fileref="images/parent_btb_win.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0jd3?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to display complete parent transaction,
+              from where you can also download the transaction in PDF format,
+              by clicking on the following icon <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0jd4?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0jd5?>
+
+                    <imagedata fileref="images/btb_parent_dwnld.png"
+                               width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0jd6?></imagedata>
+                  </imageobject>
+                </inlinemediaobject>.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jd7?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jd8?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9e?><guilabel
+              role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jd9?>Customer
+              Reference</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jda?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdb?>A maximum of 16
+              characters to let the client specify the reference which
+              identifies the current Financing Request within the
+              company.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jdc?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdd?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9f?><guilabel
+              role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jde?>Related
+              Reference</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdf?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdg?>Multi-purpose
+              string to be used as a reference for the data in this section.
+              Maximum of 16 characters.<note>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0jdh?>
+
+                  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jdi?>This field is only
+                  present when the Financing Request type is
+                  "<guimenu><?xxe-sn 56uf8qgsr7x 796n4wbk0jdj?>Standalone</guimenu>".</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jdk?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdl?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdm?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdn?>Financing
+              Type</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdo?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdp?>Enter the 'Type
+              of Financing' you are looking for, available options are listed
+              below:<programlisting format="linespecific"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdq?>Trust Receipt
+Import Loan Collection
+Buyers Credit
+Other Import Financing</programlisting></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jdr?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jds?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdt?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdu?>Requested
+              Financing Date</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdv?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdw?>Enter the date
+              you want the lender/ Issuing Bank to issue the financing
+              (typically the start date of an import loan or export discount).
+              You must enter a valid date which falls after the application
+              date. If the tenor is already set when you enter the issue date,
+              the maturity date is recomputed accordingly.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jdx?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdy?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jdz?> <guilabel
+              moreinfo="none"><?xxe-sn 5g22l5xarwt 796n4wbk0kb1?>Tenor
+              (days)</guilabel><emphasis role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0je1?>
+              </emphasis> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0je2?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0je3?>Enter the tenor
+              period of the financing.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0je4?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0je5?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0je6?> <guilabel
+              moreinfo="none"><?xxe-sn 5g22l5xarwt 796n4wbk0kb2?>Maturity
+              Date</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0je8?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0je9?>The maturity date
+              of the finance request. Upon filling the 'Requested Issue Date'
+              and 'Tenor' period, this field is auto-filled. If you change the
+              date, the 'Tenor' value gets auto-adjusted.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jea?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jeb?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jec?> <guilabel
+              moreinfo="none"><?xxe-sn 5g22l5xarwt 796n4wbk0kb3?>Description
+              of goods</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jee?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jef?>Describe the
+              goods the finance request is related to. Click the button to the
+              right of this field, to select predefined phrases for
+              goods.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5frtez0w5ot 796n4wbk0k7w?>
+
+              <entry nameend="c3" namest="c1" valign="top"><?xxe-sn 5frtez0w5ot 796n4wbk0k7x?><note>
+                  <?xxe-sn 5g491u9h7f1 796n4wbk0k81?>
+
+                  <para><?xxe-sn 5g491u9h7f1 796n4wbk0k82?>Following fields
+                  are available for <guimenu role="bold"><?xxe-sn 5g491u9h7f1 796n4wbk0k83?>Correspondence</guimenu>
+                  transactions.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5frtez0w5ot 796n4wbk0k81?>
+
+              <entry valign="top"><?xxe-sn 5frtez0w5ot 796n4wbk0k82?><guilabel
+              role="bold"><?xxe-sn 5frtez0w5ot 796n4wbk0k83?>Channel
+              Reference</guilabel></entry>
+
+              <entry valign="top"><?xxe-sn 5frtez0w5ot 796n4wbk0k84?><para
+              role="TEXT"><?xxe-sn 5frtez0w5ot 796n4wbk0k86?>Unique reference
+              number generated by the system for this Financing
+              Request.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5frtez0w5ot 796n4wbk0k87?>
+
+              <entry valign="top"><?xxe-sn 5frtez0w5ot 796n4wbk0k88?><guilabel
+              role="bold"><?xxe-sn 5frtez0w5ot 796n4wbk0k89?>Bank
+              Reference</guilabel></entry>
+
+              <entry valign="top"><?xxe-sn 5frtez0w5ot 796n4wbk0k8a?><para
+              role="TEXT"><?xxe-sn 5frtez0w5ot 796n4wbk0k8c?>Advising Bank's
+              internal reference number generated by the back office for this
+              Financing Request.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5frtez0w5ot 796n4wbk0k8d?>
+
+              <entry valign="top"><?xxe-sn 5frtez0w5ot 796n4wbk0k8e?><para
+              role="TEXT"><?xxe-sn 5frtez0w5ot 796n4wbk0k8f?> <guilabel
+              moreinfo="none"><?xxe-sn 5frtez0w5ot 796n4wbk0k8g?>Requested
+              Financing Date</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5frtez0w5ot 796n4wbk0k8h?><para
+              role="TEXT"><?xxe-sn 5frtez0w5ot 796n4wbk0k8i?>Enter the date
+              you want the lender/ Issuing Bank to issue the financing
+              (typically the start date of an import loan or export discount).
+              You must enter a valid date which falls after the application
+              date. If the tenor is already set when you enter the issue date,
+              the maturity date is recomputed accordingly.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5frtez0w5ot 796n4wbk0k8j?>
+
+              <entry valign="top"><?xxe-sn 5frtez0w5ot 796n4wbk0k8k?><para
+              role="TEXT"><?xxe-sn 5frtez0w5ot 796n4wbk0k8l?> <guilabel
+              moreinfo="none"><?xxe-sn 5g3o8hv6ea5 796n4wbk0k70?>Maturity
+              Date</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5frtez0w5ot 796n4wbk0k8n?><para
+              role="TEXT"><?xxe-sn 5frtez0w5ot 796n4wbk0k8o?>The maturity date
+              of the finance request. Upon filling the 'Requested Issue Date'
+              and 'Tenor' period, this field is auto-filled. If you change the
+              date, the 'Tenor' value gets auto-adjusted.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5frtez0w5ot 796n4wbk0k8p?>
+
+              <entry valign="top"><?xxe-sn 5frtez0w5ot 796n4wbk0k8q?><para
+              role="TEXT"><?xxe-sn 5frtez0w5ot 796n4wbk0k8r?><guilabel
+              moreinfo="none"><?xxe-sn 5frtez0w5ot 796n4wbk0k8s?>Customer
+              Instructions</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5frtez0w5ot 796n4wbk0k8t?><para
+              role="TEXT"><?xxe-sn 5frtez0w5ot 796n4wbk0k8u?>Enter the message
+              for the bank.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Applicant and Financing Bank Details;PERM=tf_access;ACCESS=TF_AF_UX"
+             role="TOPIC">
+      <?xxe-sn 56uf8qgsr7x 796n4wbk0jfg?>
+
+      <title><?xxe-sn 56uf8qgsr7x 796n4wbk0jfh?>Applicant and Financing Bank
+      Details</title>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0jfi?>
+
+        <tgroup cols="2">
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0jfj?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0jfk?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0jfl?></colspec>
+
+          <thead>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jfm?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jfn?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jfo?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jfp?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jfq?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jfr?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jfs?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jft?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jfu?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jfv?><guilabel
+              moreinfo="none"><?xxe-sn 5gg7dixvqh9 796n4wbk0k4p?>Applicant</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jfx?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jfy?>Name and address
+              of the applicant and optionally the entity (within the applicant
+              company) raising the application.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jfz?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jg0?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9g?><guilabel
+              role="bold"><?xxe-sn 56uf8qgsr7x 796n4wbk0jg1?>
+              Entity</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jg2?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9h?>Entity making the
+              application. This field is only present if your company has
+              entities defined and you are attached to one or more entities.
+              If you are attached to more than one, click on the drop down
+              icon to select one. If you are attached to only one, the field
+              is preset to that entity and cannot be changed.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jg3?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jg4?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jg5?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jg6?>Name</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jg7?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jg8?>Name of the
+              applicant. This field allows a maximum of 35 characters.
+              Defaults to the name of your company.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jg9?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jga?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgb?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgc?>Address</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgd?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jge?>Address of the
+              applicant. This field allows a maximum of 4 lines of 35
+              characters each. Defaults to the address of your company.<note>
+                  <?xxe-sn 57guu8vg2q5 796n4wbk0iyp?>
+
+                  <para><?xxe-sn 57guu8vg2q5 796n4wbk0iyq?>This field is
+                  available only when <guilabel><?xxe-sn 57guu8vg2q5 796n4wbk0iyr?>Structured
+                  Address</guilabel> feature is disabled.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56sdfn37llg mfa52s2afqem?>
+
+              <entry valign="top"><?xxe-sn 56sdfn37llg mfa52s2afqen?><para
+              id="ILC_Structured_Address_Fields" role="TEXT"><?xxe-sn 56sdfn37llg mfa52s2afqeo?>Start
+              of <guimenu><?xxe-sn 5gg7dixvqh9 796n4wbk0k4r?>Structured
+              Address</guimenu> fields.</para></entry>
+
+              <entry valign="top"><?xxe-sn 56sdfn37llg mfa52s2afqeq?><para><?xxe-sn 56sdfn37llg mfa52s2afqer?>Following
+              fields are available only when Structured Address feature is
+              enabled.<note>
+                  <?xxe-sn 56sdfn37llg mfa52s2afqes?>
+
+                  <para><?xxe-sn 56sdfn37llg mfa52s2afqet?>If
+                  <guilabel><?xxe-sn 56sdfn37llg mfa52s2afqeu?>Structured
+                  Address</guilabel> field is enabled then all the Address
+                  fields across Trade products get replaced by the fields
+                  listed below.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 54qqtjs4p8t 796n4wbk0jrm?>
+
+              <entry valign="top"><?xxe-sn 54qqtjs4p8t 796n4wbk0jrn?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9i?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_street_name"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 54qqtjs4p8t 796n4wbk0jrq?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9j?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_street_name_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0j69?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j6a?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9k?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_town_name"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j6d?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9l?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_town_name_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0j6f?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j6g?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9m?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_post_code"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j6j?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9n?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_post_code_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0j6l?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j6m?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9o?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_district"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j6p?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9p?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_district_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0j6r?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j6s?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9q?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_ctry_sub_div"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j6v?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9r?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_ctry_sub_div_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0j5x?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j5y?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9s?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_country"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j61?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9t?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_country_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0j6x?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j6y?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9u?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_add_detail"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j71?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9v?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_add_detail_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0nko?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nkp?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9w?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_department"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nks?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9x?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_department_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0nku?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nkv?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9y?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_sub_depart"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nky?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0k9z?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_sub_depart_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0nl0?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nl1?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0ka0?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_build_numb"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nl4?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0ka1?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_build_numb_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0nl6?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nl7?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0ka2?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_build_name"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nla?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0ka3?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_build_name_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0nlc?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nld?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0ka4?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_floor"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nlg?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0ka5?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_floor_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0nli?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nlj?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0ka6?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_post_box"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nlm?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0ka7?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_post_box_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0nlo?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nlp?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0ka8?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_room"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nls?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0ka9?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_room_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0nlu?>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nlv?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kaa?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_town_loc_nam"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0nly?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kab?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_town_loc_nam_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56qmuwskp3o mfa52s2afpfl?>
+
+              <entry valign="top"><?xxe-sn 56qmuwskp3o mfa52s2afpfm?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kac?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_lei"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+
+              <entry valign="top"><?xxe-sn 56qmuwskp3o mfa52s2afpfn?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kad?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="struct_address_lei_desc"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 568cb8amy8d 796n4wbk0j7x?>
+
+              <entry nameend="c3" namest="c1" valign="top"><?xxe-sn 568cb8amy8d 796n4wbk0j7y?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kae?><xi:include
+              href="../structured_address_fields_en.xml"
+              xpointer="end_struct_address_fields"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jgf?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgg?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgh?> <guilabel
+              moreinfo="none"><?xxe-sn 5gg7dixvqh9 796n4wbk0k4q?>Bank
+              Name</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgj?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgk?>Bank to which you
+              want to send your Financing Request. Also called the lender. The
+              drop-down list shows a list of banks that your company is a
+              client of.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jgl?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgm?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgn?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgo?>Issuer's
+              Reference</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgp?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgq?>The reference
+              (multi purpose string that for instance may identify the
+              liability line) under which the transaction should be recorded.
+              The drop-down list shows the references that are defined for the
+              above selected Issuing Bank.<note>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0jgr?>
+
+                  <para><?xxe-sn 56uf8qgsr7x 796n4wbk0jgs?>The references
+                  shown are defined by the bank. If the bank doesn't wish to
+                  define and use references per Bank, a non bank-specific
+                  Reference field appears in the Applicant Details section
+                  instead.</para>
+                </note></para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Amount and Other Details;PERM=tf_access;ACCESS=TF_AD_UX"
+             role="TOPIC">
+      <?xxe-sn 56uf8qgsr7x 796n4wbk0jgt?>
+
+      <title><?xxe-sn 56uf8qgsr7x 796n4wbk0jgu?>Amount and Other
+      Details</title>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0jgv?>
+
+        <tgroup cols="2">
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0jgw?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgx?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0jgy?></colspec>
+
+          <thead>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jgz?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jh0?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jh1?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jh2?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jh3?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jh4?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jh5?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jha?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhb?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhc?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhd?>Currency</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhe?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhf?>Currency code
+              (three alphabetic characters), click the drop-down to set the
+              currency code.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jhg?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhh?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhi?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhj?>Amount</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhk?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhl?>Enter the amount
+              for which Financing Request is being initiated. The value of
+              this field should always be less than or equal to available
+              'Bill Amount'. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gidfkict71 796n4wbk0k3m?>
+
+              <entry valign="top"><?xxe-sn 5gidfkict71 796n4wbk0k3n?><para
+              role="TEXT"><?xxe-sn 5gidfkict71 796n4wbk0k3o?> <guilabel
+              moreinfo="none"><?xxe-sn 5gidfkict71 796n4wbk0k3p?>Requested
+              Percentage</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gidfkict71 796n4wbk0k3q?><para
+              role="TEXT"><?xxe-sn 5gidfkict71 796n4wbk0k3r?>Enter the
+              Financing Request amount in percentage. This percentage is
+              calculated on '<guimenu><?xxe-sn 5gidfkict71 796n4wbk0k3x?>Bill
+              Amount'</guimenu> value.<note>
+                  <?xxe-sn 5gidfkict71 796n4wbk0k3s?>
+
+                  <para><?xxe-sn 5gidfkict71 796n4wbk0k3t?>This field is
+                  available only when <guimenu><?xxe-sn 5gidfkict71 796n4wbk0k3u?>Request
+                  Type</guimenu> is selected as <guimenu><?xxe-sn 5gidfkict71 796n4wbk0k3v?>Import</guimenu>
+                  or <guimenu><?xxe-sn 5gidfkict71 796n4wbk0k3w?>Export</guimenu>.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jhm?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhn?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jho?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhp?>Additional
+              Details</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhq?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhr?>Provide
+              additional details, if any for the amount requested in TF. Click
+              <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0jhs?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0jht?>
+
+                    <imagedata fileref="images/listofphrases.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhu?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to open the 'List of Phrases' screen to
+              select the applicable phrase.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Instructions to Bank;PERM=tf_access;ACCESS=TF_IB_UX"
+             role="TOPIC">
+      <?xxe-sn 56uf8qgsr7x 796n4wbk0jhv?>
+
+      <title><?xxe-sn 56uf8qgsr7x 796n4wbk0jhw?>Instructions to Bank</title>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0jhx?>
+
+        <tgroup cols="2">
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0jhy?>
+
+          <colspec colwidth="249*"><?xxe-sn 56uf8qgsr7x 796n4wbk0jhz?></colspec>
+
+          <colspec colwidth="751*"><?xxe-sn 56uf8qgsr7x 796n4wbk0ji0?></colspec>
+
+          <thead>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0ji1?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0ji2?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0ji3?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0ji4?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0ji5?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0ji6?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0ji7?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0ji8?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0ji9?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jia?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jib?>Principal
+              Account</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jic?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jid?>Number of the
+              account the Issuing Bank will debit upon maturity for the
+              settlement of the financing. Click the drop-down menu icon to
+              select the account.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jie?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jif?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jig?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jih?>Fee
+              Account</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jii?><para><?xxe-sn 56uf8qgsr7x 796n4wbk0jij?>Number
+              of the account the Issuing Bank will debit for any charges and
+              commissions related to the transaction. (To be collected either
+              in advance or in arrears, depending on the conditions offered by
+              the bank to the client.). Click the magnifying glass icon to
+              select the account.</para><para><?xxe-sn 56uf8qgsr7x 796n4wbk0jik?>The
+              precise use of these two accounts fields can be modified by the
+              Issuing Bank according to its needs. The bank should instruct
+              your company (its client) accordingly.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jil?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jim?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jin?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jio?>Other
+              Instructions</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jip?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jiq?>Any additional
+              information that would not fit in any of the narratives above.
+              Maximum 100 lines of 65 characters. Click <inlinemediaobject>
+                  <?xxe-sn 56uf8qgsr7x 796n4wbk0jir?>
+
+                  <imageobject>
+                    <?xxe-sn 56uf8qgsr7x 796n4wbk0jis?>
+
+                    <imagedata fileref="images/listofphrases.png" width="5mm"><?xxe-sn 56uf8qgsr7x 796n4wbk0jit?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to the right of this field, to select
+              predefined phrases to insert into this field.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Licenses;PERM=tf_access;ACCESS=TF_LS_UX"
+             role="TOPIC">
+      <?xxe-sn 56uf8qgsr7x 796n4wbk0jiu?>
+
+      <title><?xxe-sn 56uf8qgsr7x 796n4wbk0jiv?>Licenses</title>
+
+      <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jiw?>Click on the
+      <guibutton><?xxe-sn 56uf8qgsr7x 796n4wbk0jix?>Select License</guibutton>
+      button and the <guilabel><?xxe-sn 56uf8qgsr7x 796n4wbk0jiy?>List of
+      licenses</guilabel> appears. Use <guilabel><?xxe-sn 56uf8qgsr7x 796n4wbk0jiz?>Number</guilabel>
+      and <guilabel><?xxe-sn 56uf8qgsr7x 796n4wbk0jj0?>Currency</guilabel>
+      fields to narrow down your search.</para>
+
+      <important>
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0jj1?>
+
+        <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jj2?>There are a few
+        conditions that must be met for the licenses to be displayed in the
+        pop-up. The following provides information for the conditions that
+        could point to reasons that make licenses available or not available
+        in the pop-up:</para>
+
+        <orderedlist>
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0jj3?>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jj4?>
+
+            <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jj5?>You should
+            have created license(s) and linked it to the beneficiary selected
+            in the Secondary Beneficiary Details section on this page. If you
+            have selected a drawee for whom there are no licenses created, the
+            pop-up will display a blank list. (This condition applies only if
+            your administrator has selected <guilabel><?xxe-sn 56uf8qgsr7x 796n4wbk0jj6?>Non-Principal
+            Only</guilabel> in the License Definition. For any other
+            selection, all licenses are available.)</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jj7?>
+
+            <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jj8?>Your
+            selection of the transfer expiry date for the TF from the general
+            details section should be within the valid to and from date of the
+            license. Only licenses that match this criterion are displayed. If
+            the transfer expiry date is beyond the license validity date, the
+            list displays blank.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jj9?>
+
+            <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jja?>Your
+            selection of multi-currency during license creation will allow you
+            to select a currency in the Transfer Amount field that is
+            different from the license currency and display the license in the
+            pop-up. However, if multi-currency has not been selected, then the
+            currency in the Transfer Amount field has to be the same as the
+            license field for the license to be available in the
+            pop-up.</para>
+          </listitem>
+        </orderedlist>
+      </important>
+
+      <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjb?>Once you have
+      selected a license, you have to enter a value in the Allocated Amount
+      field that is equal to the transaction amount of the TF (refer to Amount
+      Details section). If the amount available for the license is less than
+      the transaction amount of the TF, you have to add and link one or more
+      licenses to fill for the deficit.</para>
+
+      <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjc?>If you have already
+      linked a license, the details are displayed for System ID, Back Office
+      Reference, License Number and Allocated Amount. You can choose to delete
+      a linked license by clicking the <guibutton moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjd?>Delete</guibutton>
+      icon in the right-hand column.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0jje?>
+
+        <tgroup cols="2">
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0jjf?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjg?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjh?></colspec>
+
+          <thead>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jji?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jjj?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjk?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjl?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjm?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjn?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jjo?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jjp?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjq?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kah?><guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjr?>Channel
+              Reference</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjs?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kai?>Unique reference
+              number generated by <productname id="ent_appli"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjt?>Fusion
+              Corporate Channels</productname> for this
+              License.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jju?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjv?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kaj?><guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjw?>Bank
+              Reference</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjx?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kak?>Issuing Bank's
+              internal reference number generated by the back office for this
+              Financing Request.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jjy?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jjz?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kal?><guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jk0?>License
+              Number</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jk1?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kam?>Unique
+              identification number defined by the licensing
+              authorities.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jk2?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jk3?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kan?><guilabel><?xxe-sn 56uf8qgsr7x 796n4wbk0jk4?>Currency</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jk5?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kao?>Currency for the
+              license.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jk6?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jk7?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kap?><guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jk8?>
+              Amount</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jk9?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kaq?>Original amount
+              of the license.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jka?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkb?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kar?><guilabel><?xxe-sn 56uf8qgsr7x 796n4wbk0jkc?>Outstanding
+              Amount</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkd?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kas?>Outstanding
+              amount available for the license.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jke?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkf?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kat?><guilabel><?xxe-sn 56uf8qgsr7x 796n4wbk0jkg?>Outstanding
+              In Transaction Currency</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkh?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kau?>Outstanding
+              license amount value converted to the currency of the current
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jki?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkj?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kav?><guilabel><?xxe-sn 56uf8qgsr7x 796n4wbk0jkk?>Valid
+              To Date</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkl?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kaw?>Expiry date or
+              the book off date of the license.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jkm?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkn?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kax?><guilabel><?xxe-sn 56uf8qgsr7x 796n4wbk0jko?>Non
+              Principal</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkp?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kay?>Non Principal
+              Party details. Displays Beneficiary for Import License,
+              Consignee for Export License and Payee for FX
+              License.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jkq?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkr?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kaz?><guilabel><?xxe-sn 56uf8qgsr7x 796n4wbk0jks?>Allow
+              Overdraw</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkt?><para
+              role="TEXT"><?xxe-sn 5g22l5xarwt 796n4wbk0kb0?>Displays whether
+              the drawdown amount is permitted to be more than the remaining
+              allocation amount for the license.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jku?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkv?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkw?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkx?>Actions</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jky?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jkz?>Take the
+              appropriate action on the license by either enabling the
+              selected licenses to be linked to the product or canceling the
+              selection by using the delete icon under 'Actions'
+              column.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Attachment;PERM=tf_access;ACCESS=TF_AT_UX"
+             role="TOPIC">
+      <?xxe-sn 56uf8qgsr7x 796n4wbk0jl0?>
+
+      <title><?xxe-sn 56uf8qgsr7x 796n4wbk0jl1?>Attachment</title>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 56uf8qgsr7x 796n4wbk0jl2?>
+
+        <tgroup cols="2">
+          <?xxe-sn 56uf8qgsr7x 796n4wbk0jl3?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0jl4?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 56uf8qgsr7x 796n4wbk0jl5?></colspec>
+
+          <thead>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jl6?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jl7?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jl8?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jl9?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jla?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jlb?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 56uf8qgsr7x 796n4wbk0jlc?>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jld?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jle?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jlf?><guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jlg?>File
+              Upload</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jlh?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jli?>Upload supporting
+              files either by 'Drag and Drop' method or by 'Browsing' to the
+              file location. You can attach up to 5 the supporting documents
+              of size 1 Mega Byte each. The file types supported are
+              <emphasis><?xxe-sn 56uf8qgsr7x 796n4wbk0jlj?>PNG, JPEG, JPG,
+              RTF, CSV, XLS, XLSX, DOCX, TXT, DOC, PDF, GIF,
+              ZIP</emphasis>.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 56uf8qgsr7x 796n4wbk0jlk?>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jll?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jlm?> <guilabel
+              moreinfo="none"><?xxe-sn 56uf8qgsr7x 796n4wbk0jln?>Browse</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 56uf8qgsr7x 796n4wbk0jlo?><para
+              role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jlp?>Browse button and
+              Drag and Drop field, which you can optionally use to attach a
+              file from your local hard disk to give additional details
+              pertaining to this Financing Request.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Preview;PERM=tf_access;ACCESS=TF_PV_UX"
+             role="TOPIC">
+      <?xxe-sn 56uf8qgsr7x 796n4wbk0jlq?>
+
+      <title><?xxe-sn 56uf8qgsr7x 796n4wbk0jlr?>Preview</title>
+
+      <para role="TEXT"><?xxe-sn 56uf8qgsr7x 796n4wbk0jls?>This section opens
+      in read only mode and shows all the details that you have filled in the
+      application and also allows you to either Save or Submit the
+      application.</para>
+    </section>
+  </section>
+</section>
+<?xxe-revisions
+#16 2024-09-25T15:43:29Z anpande2
+#15 2024-09-25T13:18:59Z anpande2
+1sPEAAABhchxABKFwWgAAAcEc4TFURP8FwCEzFo=
+
+#14 2024-09-25T13:17:30Z anpande2
+1sPEAAABhcFoAByFwWcAAQ0HSXOC+kwTgcoIAQFD/RIAgvpNgcoJ
+#13 2024-09-24T13:47:58Z anpande2
+1sPEAAABhcFnABiFwWYAAAoHc4L0SyMEE4LNFwCEhBuC9FA=
+#12 2024-09-18T15:05:30Z anpande2
+1sPEAAABhcFmAGiFwWIABjckdWZ3cGdpc4L4RhM2AQFDGhMGU0ZTyxWTNQECMwsTC2NFY5IPMwZT
+IQEBMyYz0zmTNQECQxCTBoNGM4GULwCC7UOLO4QyohJnw6JlhHSB+AaIGYGFH5BNhFWCDsPRKjKQ
+XQ==
+#11 2024-09-18T09:03:45Z anpande2
+1sPEAAABhcFiAGiFwgAAADAxc4OmJhMGIw9DFkMJMyFTBGMNQxUTCUMNEwhjBFMIExczFWMEUxkz
+C3MGkwZDgplVAIYJg/4Xg58yqDyC9mvBIIHFd4FT5jWB2AuncJNrge1dllOC+XzBU4ORAoGpFQn3
+OA==
+#10 2024-09-18T07:44:37Z anpande2
+1sPEAAABhcIAAIEChcI1AAk8NmlmUGVyY2dlJ3ODtVQTIEMVEwQTD1MJYzFDFjMgY4GAFTMHExpD
+jhtDBVMGYwoTBwECMwwBBBMEAQNjBlMFYz8zN0P7IgCC7UO3eIKJPtlmglCBkVCMdbspgg6OGZwb
+gYBA/CiCuEWDhE2C4Qe+cIwTuwraW+VerWmFDg==
+#9 2024-09-17T13:01:08Z anpande2
+1sPEAAABhcI1ACiFwjcAABIPc4OnRhMGExdDFUMEMxpjgpohAIGKE5ZTgpso8TOHR4JZ
+#8 2024-09-17T12:32:48Z anpande2
+1sPEAAABhcI3ACWFwi0AABAOc4S4LhMJQwhDDhMHY4GJWQCBoyiDqlL2KYFZgp8N
+#7 2024-09-12T11:28:13Z anpande2
+1sPEAAABhcItAIRHhc0mACyCFoF8ZWU3ZWg4Pz5oYiEtLT4KICA+CnNlZWtzZWRhbD4tLWM3MTli
+dnYwc2xucnBzg5l1EzWjQxATB1M0Y4JukzUBAlNLUxZjIDMVQ4J2kzW8MxeTBkNHMzVjgZoaMwRj
+NBMgQxYTBEMpAQRTC2NRAQEzIBMVMwRTDQEBYwQTBjMaAQNTBAEDIw0jBhMFEwhTBgEBEwdDBGMG
+kwWTDhMPMwtjCmMJIwgzCAECIzVDChMEQwYzD1MKQwQBBEMPUwVjDjMFEwQBA5MPQwTiQweDBzMK
+YwYTCDMHUwYzBCMOEwhTB1MGMwozB0MEUwZDBCMPYw6DCCMOEwUBAzOIRgEJEw0TBGMeIxYzIJMW
+UymTFgEBMwyTClM9kxYTCXMHkxCTFgEBUwhTCIMHEwpjBjMGAQEzBWMR+kMJUwQjC2MKEz8TN2P7
+IgCC7UOTDqxthDKDPEzDmxFDl06CijmDesOB30eDMjKtS4HqBIEa5m6BmDC0f+ldoRTfAISQSZAk
+gbJ0gZgh3neIJILBCo9ZpF2TTAGCe4TzW4GUZchzgVmgY4SmTsO2hzjDBoGVNoVTgZ8A126BDIVW
+hguBuiQ+LoLVNo4xgddH0Xy8IYtC88tF7hmKKtnLHYKPeoEkpiKBqAaC22eCc5NIgaFSyguDjSCC
+zT+SPec+GEMF7YNchKsbkl2DuRajFPFHOK1k7MVe7IGoK/+Bjw/s3DHZPOyC3z+B7AvZjyCZNYLH
+Bvx8wDWB5EWBrmy8d5Aeg1OEwTyBlFeFTw==
+#6 2024-08-21T10:33:13Z anpande2
+1sPEAAABhbIaAB2Fmx8AAA0Jc4OMNBMRE5UyQ4H5KACDjVmDjEKrGQ==
+#5 2024-06-27T20:58:28Z anpande2
+1sPEAAABhZcgAIEchZxyAAtKQGVlZXVla2ZmZjlmc4OhdBMlEwRTM6NDOQEBUwQzEkMLUzzJUwZj
+BAEBMyVjKAECUyZDNqOTMwEBQwSDOQECQxFzC5M8x2MFEwwTEUMNYwUzFEOB9SwAg51eujfaIaJi
+gZoHngCxYr5ivRySB/4OgrQ8ix25XCqSPLR/WLhR5aRiR9OyUYKGQvYUgSKBvRmOJJJlg5Iu
+#4 2024-06-27T20:36:52Z anpande2
+1sPEAAABhalTAIEHhakAAA8+M2s2aTZwamhsTS1Db21tUHOCpU8BBxMKAQFDBEOCECMTUxsjFhME
+Y0ODE2MEM4EVAQEzCPxDByMErBMHQwQjBDMNAQEzCHMHEy5jgv1ZAIF7gtZbgqNqgiaB+zMxwwaB
+5TeiKlobm36qMIKrPIGHFZs4jEiC8nyCz34OxYZpgqUR
+#3 2024-04-16T10:56:05Z anpande2
+1sPEAAABhakAAINFha8bACWBS4FMOXlhYUlwbG9qYTRkc29jb2xvcmRlamFnL2t2R3JldSdYdG93
+YXOCpUwTFQECQ4IPQxYTBBMFIyfHM0AjFbszeQEBEwVjCzMFEwVTBmMFMwdTBUMKYwQTBFMIMwQz
+BjMGEwhjDVMHUwVDDSMHYwTaYwVTBhMLQy8TBFMqYwQTJLUBAUMHvgEFYwgzCwECEwRjBGMEMwRj
+BzM/YwSDJNYjDSMEIwcBAfj8EwRzBGMJAQEjByM/YwlDIWMEMwnNUwczExMJcwf7MwQzJBMIYwVT
+ECMKYwwBAkMJAQQTBTMMgwtTBoMMQw9DBVMFEy5Tgv1ZAIGNF4GYTIGHbeUAn1IxqBOBwz2CuhWB
+x2ha2j2vSNhyq2/yZqgVvRSB/lv5A8FihzjWHOtAgrAyhAeGMYKueJ0Mg0Ghb3CCpA6EOYHsV4KX
+doKpfIw2yV+HUCqDOoLJdoHcfIK9BoZ+gniqEoHvG4GbQ4cugYl3/X2CMrpBgSWCWIO5WYN/9T2D
+xVMSgpIJg0yBKYptgUWDlSol5nIRC4plqvc4gtYEgmOvZLZXgaR4gsZFoDbPG5Rgpzb9gf4EGoHZ
+X9hixxKGaYEu
+#2 2024-04-05T09:49:27Z anpande2
+1sPEAAABha00ABiE6F8AAAoHc4PVEiMYE4GTNQCD2QqEmX8=
+#1 2024-04-05T06:57:34Z anpande2
+1sPEAAABhOhfADOE6H0AHgoECiZsdDtEVU1NWSBEUk9QIERPV04gVkFMVUUmZ3Q7c4OUXgEeE4HU
+AQCDlF4=
+?>

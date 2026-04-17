@@ -1,0 +1,150 @@
+{
+	"status": [
+		{
+			"statusName":["PENDING MY APPROVAL", "PENDING MY AUTH", "MIXED"],
+			"actions": [
+				{
+					"actionName": "REJECT",
+					"permissions": [
+						"fcm_return_payments_instrument","fcm_return_payments_batch"
+					],
+					"label": "Reject",
+			        "localizationKey": "REJECT",
+			        "name": "reject",
+			        "styleClass": "secondaryButton rejectButton",
+			        "type": "submit",
+			        "hide": false
+				},
+				{
+					"actionName": "APPROVE",
+					"permissions": [
+						"fcm_approve_payments_instrument","fcm_approve_payments_batch","fcm_approve_payments_batch_instrument"
+					],
+					"label": "Approve",
+			        "localizationKey": "APPROVE",
+			        "name": "approve",
+			        "styleClass": "primaryButton approveButton",
+			        "type": "submit",
+			        "hide": false
+				},
+				{
+					"actionName": "SCRAP",
+					"permissions": [
+						"fcm_scrap_payments_instrument", "fcm_scrap_payments_batch"
+					],
+					"label": "Scrap",
+			        "localizationKey": "SCRAP",
+			        "name": "scrap",
+			        "styleClass": "secondaryButton rejectButton",
+			        "type": "submit",
+			        "hide": true
+				},
+				{
+					"actionName": "SEND",
+					"permissions": [
+						"fcm_send_payments_instrument","fcm_send_payments_batch","fcm_send_payments_batch_instrument"
+					],
+					"label": "Send",
+			        "localizationKey": "SEND",
+			        "name": "send",
+			        "styleClass": "primaryButton approveButton",
+			        "type": "submit",
+			        "hide": true
+				}
+			]
+		},
+		{
+			"statusName":["PENDING MY VERIFICATION","PARTIALLY VERIFIED", "VERIFIER REJECTED","VERIFIED"],
+			"actions": [
+				{
+					"actionName": "REJECT",
+					"permissions": [
+						"fcm_return_payments_instrument","fcm_return_payments_batch"
+					],
+					"label": "Reject",
+			        "localizationKey": "REJECT",
+			        "name": "reject",
+			        "styleClass": "secondaryButton rejectButton",
+			        "type": "submit",
+			        "hide": true
+				},
+				{
+					"actionName": "Verify",
+					"permissions": [
+						"fcm_verify_payments_instrument","fcm_verify_payments_batch"
+					],
+					"label": "Verify",
+			        "localizationKey": "verify",
+			        "name": "verify",
+			        "styleClass": "primaryButton approveButton",
+			        "type": "submit",
+			        "hide": true
+				},
+				{
+					"actionName": "REJECTALL",
+					"permissions": [
+						"fcm_return_payments_batch"
+					],
+					"label": "rejectAll",
+			        "localizationKey": "REJECTALL",
+			        "name": "rejectAll",
+			        "styleClass": "secondaryButton rejectButton",
+			        "type": "submit",
+			        "hide": false
+				},
+				{
+					"actionName": "Verify",
+					"permissions": [
+						"fcm_verify_payments_batch"
+					],
+					"label": "verifyAll",
+			        "localizationKey": "VERIFYALL",
+			        "name": "verifyAll",
+			        "styleClass": "primaryButton approveButton",
+			        "type": "submit",
+			        "hide": false
+				},
+				{
+					"actionName": "submit",
+					"permissions": [
+						"fcm_verify_payments_batch"
+					],
+					"label": "submit",
+			        "localizationKey": "submit",
+			        "name": "submit",
+			        "styleClass": "primaryButton approveButton",
+			        "type": "submit",
+			        "hide": false,
+			        "disable": true
+				}
+			]
+		},
+		{
+			"statusName":["PENDING SEND","PARTIALLY REJECTED"],
+			"actions": [
+				{
+					"actionName": "SCRAP",
+					"permissions": [
+						"fcm_scrap_payments_instrument", "fcm_scrap_payments_batch"
+					],
+					"label": "Scrap",
+			        "localizationKey": "SCRAP",
+			        "name": "scrap",
+			        "styleClass": "secondaryButton rejectButton",
+			        "type": "submit"
+				},
+				{
+					"actionName": "SEND",
+					"permissions": [
+						"fcm_send_payments_instrument","fcm_send_payments_batch","fcm_send_payments_batch_instrument"
+					],
+					"label": "Send",
+			        "localizationKey": "SEND",
+			        "name": "send",
+			        "styleClass": "primaryButton approveButton",
+			        "type": "submit"
+				}
+			]
+		}
+	]
+}

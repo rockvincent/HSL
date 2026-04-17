@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title>Module Maintenance des transactions</title>
+
+  <para>Cet élément de menu offre un accès facile à une liste unique pour le groupe complet
+ de transactions en attente initiées par votre banque.</para>
+
+  <section>
+    <title>Fonctions</title>
+
+    <para>Ce module dispose d’une seule fonction :</para>
+
+    <variablelist>
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Maintenance
+ des transactions</guimenuitem></term>
+
+        <listitem>
+          <para>Affiche une liste de toutes les initiations de produits en attente
+ (par exemple Lettre de crédit d’exportation, Lettre de crédit stand-by reçue, encaissement documentaire à l’importation) et les rapports en attente.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+
+    <para>D’autres fonctions de ce menu Administration commerciale sont décrites dans
+ d’autres modules de cet ouvrage.</para>
+  </section>
+
+  <section>
+    <title>Maintenance des transactions</title>
+
+    <para>Affiche une liste de toutes les initiations de produits en attente
+ (par exemple Lettre de crédit d’exportation, Lettre de crédit stand-by reçue, encaissement documentaire à l’importation) et les rapports en attente.</para>
+
+    <para>Lorsque vous sélectionnez cette option, une liste de tous les
+ enregistrements de transaction de rapports (initiations de Lettre de crédit d’exportation, Lettre de crédit stand-by reçue ou encaissement documentaire à l’importation par exemple
+ et message aux clients) préparés par les utilisateurs de votre banque mais
+ n’ayant pas été envoyés aux clients pour différentes raisons apparaît à l’écran.</para>
+
+    <para>Certains de ces enregistrements pourront être mis à jour
+ sans jamais être soumis à un client. Un utilisateur de la banque doté de privilèges d’administrateur devra supprimer
+ ces enregistrements en attente.</para>
+
+    <para>Vous pouvez effectuer une recherche dans la liste en saisissant les critères de recherche dans les champs<guilabel
+    moreinfo="none">Identifiant système</guilabel>,<guilabel
+    moreinfo="none">Société</guilabel>, <emphasis
+    role="bold">Devise</emphasis> et/ou <guilabel
+    moreinfo="none">Produit</guilabel>. (Le produit peut être tout produit
+ dans <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude" />.)</para>
+
+    <para>La liste déroulante du produit est construite dynamiquement avec les permissions de l’utilisateur actuelles
+ : <literal>trade_admin_xx_access</literal> pour
+ des initiations et <literal>trade_admin_xx_create_reporting</literal> pour
+ des rapports (xx = code produit).</para>
+
+    <para>Vous pouvez supprimer plusieurs enregistrements en une seule opération directement
+ à partir de la liste. Chaque enregistrement dans la liste présente une case que vous devez cocher pour le sélectionner
+. Un bouton situé en fin de page supprime tous les enregistrements sélectionnés
+.</para>
+  </section>
+</chapter>

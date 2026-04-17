@@ -1,0 +1,385 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title>Introduction</title>
+
+  <section role="ITEM">
+    <title>Informations Document</title>
+
+    <para role="TEXT">Ce document fournit une description approfondie de
+    <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> Release <xi:include
+    href="../entities_fr.xml" xpointer="ent_portal_version"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> pour les utilisateurs opérant
+    sur un site du client. <xi:include href="../entities_fr.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> se
+    compose d’un ensemble de modules (ou fonctions) donnant à votre société un
+    accès en ligne aux différents services proposés par votre banque. Chaque
+    module propose des options permettant d’initier des transactions et de les
+    suivre. Il existe des fonctions supplémentaires offrant des dispositifs de
+    gestion de calendrier, de reporting et de demandes.</para>
+
+    <para role="TEXT">Ce module <emphasis>Introduction</emphasis> chapitre
+    porte sur les concepts de base et la terminologie. Le chapitre
+    <emphasis>Mise en route</emphasis> est une introduction à l’interface Web
+    permettant d’utiliser <xi:include href="../entities_fr.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>. Il est
+    suivi d’un chapitre pour chacun des grands ensembles de fonctions
+    disponibles sur le portail:</para>
+
+    <itemizedlist role="TEXT">
+      <listitem>
+        <para role="TEXT">Services de compte</para>
+      </listitem>
+
+      <listitem>
+        <para role="TEXT">Services de trésorerie</para>
+      </listitem>
+
+      <listitem>
+        <para role="TEXT">Services commerciaux</para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT">Chaque chapitre comporte des sections portant sur
+    l’utilisation, les fonctionnalités et les options des modules associés,
+    ainsi qu’une description détaillée de ses formulaires de saisie.</para>
+
+    <note>
+      <para role="TEXT">La disponibilité des menus et fonctions évoqués dans
+      ce document varie en fonction des autorisations attribuées à
+      l’utilisateur. Seules les fonctions que l’utilisateur est autorisé à
+      utiliser s’afficheront.</para>
+    </note>
+
+    <para role="TEXT">Il existe également un chapitre pour chacun des modules
+    généraux : <xi:include href="../entities_fr.xml" xpointer="ent_Trade_C"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>, <xi:include
+    href="../entities_fr.xml" xpointer="ent_Business_R"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>, etc.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Public</title>
+
+    <para role="TEXT">Ce guide s’adresse à un utilisateur opérant chez un
+    client et porte sur les fonctions d’utilisateur final de l’interface
+    utilisateur client.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Types d’utilisateurs</title>
+
+    <para role="TEXT">Un <xi:include href="../entities_fr.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> système
+    est utilisé par deux types d’organisations: les banques, et les sociétés
+    clientes des banques. Ces derniers sont désignés par les termes «clients»
+    ou «mandants», ces termes étant utilisés de manière
+    interchangeable.</para>
+
+    <para role="TEXT">Le terme «groupe bancaire» sert à désigner un site
+    disposant d’une autorité souveraine sur le système, comme le siège social
+    de la banque.</para>
+
+    <para role="TEXT">Les membres du personnel des clients ou des banques sont
+    appelés «utilisateurs». Tout utilisateur disposant d’autorisations et de
+    privilèges d’administrateur s’appelle un «administrateur».</para>
+
+    <para role="TEXT">Un <xi:include href="../entities_fr.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> système
+    avec deux interfaces client différentes: pour un utilisateur chez un
+    client, et pour un utilisateur dans une banque ou un groupe
+    bancaire.</para>
+
+    <para role="TEXT">Les deux interfaces présentent un menu de services ou
+    des fonctionnalités système, comportant des fonctions d’administration et
+    de configuration du <xi:include href="../entities_fr.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> système.
+    Le reste de l’interface contient des fonctions destinées aux utilisateurs
+    finaux. Les fonctions disponibles pour un utilisateur donné varient en
+    fonction des privilèges de cet utilisateur.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Tour d’horizon</title>
+
+    <para role="TEXT">Cette section présente les concepts de base et la
+    terminologie utilisés dans <xi:include href="../entities_fr.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+
+    <section role="ITEM">
+      <title>Produits et transactions</title>
+
+      <para role="TEXT">Les produits financiers proposés par une banque:
+      lettres de crédit, lettres de crédit Standby, garanties d’expédition,
+      prêts, etc. sont considérés comme des «produits».</para>
+
+      <para role="TEXT">Les communications entre la banque et le client à
+      propos d’un produit en particulier consistent généralement en une suite
+      de messages. Par exemple, les communications au sujet de toute lettre de
+      crédit porteraient en général sur :</para>
+
+      <orderedlist>
+        <listitem>
+          <para role="TEXT">La demande initiale du client</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">La réponse formelle de la banque</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Une éventuelle demande du client visant à amender
+          la demande</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">La réponse formelle de la banque à la demande
+          d’amendement</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Éventuellement un message à format libre du client
+          à la banque comportant d’autres discussions</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Réponse de la banque au message à format
+          libre</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Autres messages probables à format libre entre le
+          client et la banque</para>
+        </listitem>
+      </orderedlist>
+
+      <para role="TEXT">Ces messages individuels sont appelés «transactions»
+      ou «événements de transactions». Ceux envoyés par la banque en réponse
+      au message d’un client sont appelés «messages de rapport» (car la banque
+      «rapporte des faits», et ces messages ne doivent pas être confondus avec
+      les rapports produits grâce au module Définition de Rapports).
+      L’ensemble des messages concernant une instance d’un produit individuel
+      est appelé «fichier» (cela représente un «fichier de documents» qui ne
+      doit pas être confondu avec les fichiers qui peuvent être téléversés et
+      contenant les détails d’une transaction).</para>
+
+      <para role="TEXT">La demande initiale du client est souvent appelée
+      «initiation» du fichier.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Identifiant Système</title>
+
+      <para role="TEXT">Lorsqu’un nouveau fichier est créé - par exemple, un
+      utilisateur client crée une nouvelle demande de Lettre de Crédit -
+      <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+      xmlns:xi="http://www.w3.org/2001/XInclude"/> lui donne un numéro de
+      référence unique appelé ID système. Ce dernier est utilisé pour
+      l’identifier dans l’ensemble du système.</para>
+
+      <para role="TEXT"><inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/CLIENT_systemid_FR.gif"/>
+          </imageobject>
+        </inlinemediaobject></para>
+
+      <para role="TEXT">L’identifiant système se compose d’un code produit à 2
+      caractères décrivant le type de transaction, suivie de l’année et du
+      mois ainsi que d’un numéro unique attribué à ce fichier de
+      transaction.</para>
+
+      <para role="TEXT">Le tableau suivant indique les produits auxquels
+      correspondent les codes produit.<informaltable>
+          <tgroup cols="2">
+            <colspec colname="c2" colwidth="1.7*"/>
+
+            <colspec colname="c3" colwidth="6.2*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para role="TEXT">Code
+                Produit</para></entry>
+
+                <entry valign="top"><para
+                role="TEXT">Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para role="TEXT">BG</para></entry>
+
+                <entry valign="top"><para role="TEXT">Garantie
+                bancaire</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">BK</para></entry>
+
+                <entry valign="top"><para role="TEXT">Services en
+                vrac</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">EC</para></entry>
+
+                <entry valign="top"><para role="TEXT">Encaissement
+                documentaire à l’exportation</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">EL</para></entry>
+
+                <entry valign="top"><para role="TEXT">Lettre de crédit export
+                (notifications)</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">FD</para></entry>
+
+                <entry valign="top"><para role="TEXT">Dépôt à
+                terme</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">FT</para></entry>
+
+                <entry valign="top"><para role="TEXT">Transfert de
+                fonds</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">Le module
+                IC</para></entry>
+
+                <entry valign="top"><para role="TEXT">Encaissement
+                documentaire à l’importation (notifications)</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">FCT</para></entry>
+
+                <entry valign="top"><para role="TEXT">Facture</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">FP</para></entry>
+
+                <entry valign="top"><para role="TEXT">Facture
+                payable</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">LC</para></entry>
+
+                <entry valign="top"><para role="TEXT">Lettre de crédit
+                import</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">SE</para></entry>
+
+                <entry valign="top"><para role="TEXT">Services de
+                chèque</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">SG</para></entry>
+
+                <entry valign="top"><para role="TEXT">Garantie, généralement
+                dénommé Garantie d’Expédition</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">SI</para></entry>
+
+                <entry valign="top"><para role="TEXT">Lettre de Crédit Standby
+                émise ;</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">SR</para></entry>
+
+                <entry valign="top"><para role="TEXT">Lettre de Crédit Standby
+                reçue (notifications)</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT">Financement des
+                opérations commerciales</para></entry>
+
+                <entry valign="top"><para role="TEXT">Financement d’opérations
+                commerciales, pour demandes de financement d’importation et
+                d’exportation (englobant les <type>Prêts import</type>,
+                <type>Préfinancement export</type>, <type>Reçu
+                fiduciaire</type>, etc.).</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Permissions</title>
+
+      <para role="TEXT">Les modules auxquels vous avez accès en tant
+      qu’utilisateur individuel ou les opérations que vous pouvez effectuer
+      dans chaque module, dépendent des autorisations accordées par
+      l’administrateur de <xi:include href="../entities_fr.xml"
+      xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> votre
+      société. Ces permissions ont à leur tour été accordées à votre société
+      par la banque.</para>
+
+      <para role="TEXT">Vos permissions sont souvent désignées comme des
+      privilèges, une autorité ou une autorisation. Ces quatre termes sont
+      utilisés de manière interchangeable.</para>
+
+      <para role="TEXT">Ne pas les confondre avec l’authentification, qui
+      désigne votre identifiant de connexion et votre mot de passe.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Flux de travail</title>
+
+      <para role="TEXT">Bon nombre de fonctions dans <xi:include
+      href="../entities_fr.xml" xpointer="ent_appli"
+      xmlns:xi="http://www.w3.org/2001/XInclude"/> suivent le même modèle de
+      fonctionnement. En qualité d’utilisateur client, vous envoyez une
+      requête à la banque au nom de votre société. À titre d’exemple, il
+      pourrait s’agir d’une demande de Lettre de Crédit ou d’une demande de
+      tirage sur un prêt. La banque répond avec un message de confirmation de
+      la demande, accompagné d’un message d’approbation ou de refus.</para>
+
+      <para role="TEXT">D’autres messages pourront être envoyés à la banque,
+      aux fins de discussion ou d’amendement de la demande.</para>
+
+      <para role="TEXT">À l’arrivée de la réponse de la banque (déclaration
+      message), elle s’affiche dans la liste des Notifications Récentes dans
+      le portlet Événements commerciaux sur les pages d’accueil des
+      utilisateurs de la société. Vous trouverez une coche si la banque a
+      approuvé la transaction, et une croix si la banque a décliné la
+      transaction.</para>
+
+      <para role="TEXT">Il existe également des fonctions affichant des listes
+      de ces transactions, donc leur progression peut être surveillée.</para>
+
+      <para role="TEXT">Lorsque vous créez une transaction, celle-ci peut être
+      enregistrée à tout moment, sans l’envoyer et peut être poursuivie par
+      l’utilisateur d’origine ou tout autre utilisateur à une date ultérieure.
+      Le statut qui lui sera affecté sera «Ébauche» ou «Incomplète», selon le
+      type de transaction et la liste en cours de visualisation.</para>
+
+      <para role="TEXT">Lorsqu’une transaction est présentée (envoyée à la
+      banque), il se peut que l’utilisateur soumettant la transaction dispose
+      de pouvoirs insuffisants pour le faire, généralement en raison d’une
+      limite de valeur transactionnelle. Elle est alors automatiquement
+      enregistrée, mais pas envoyée, le statut « Non signée » ou «Non
+      contrôlée» lui étant attribué, selon le type de transaction et la liste
+      en cours de visualisation. Elle doit ensuite être soumise par un autre
+      utilisateur disposant des pouvoirs appropriés nécessaires pour
+      l’envoyer.</para>
+    </section>
+  </section>
+</chapter>

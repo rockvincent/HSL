@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" default_order="maker_dttm" default_order_type="d" page="20" isLockedbyBankCheck="y">
+
+	<column name="entity" align="left" width="10%" loca_key="ENTITY" columnFilterType="input-multiselect"/>
+	<column name="MainBank@abbv_name" align="left" width="10em" loca_key="BANK_NAME" columnFilterType="input-multiselect"/>
+	<column name="product_type" align="left" width="12%"  loca_key="beneficiaryProductType" columnFilterType="input-multiselect"/>
+	<column name="counterparty_name" align="left" width="13%" loca_key="beneficiaryCounterpartyName" columnFilterType="input-multiselect"/>
+	<column name="account_no" align="left" width="12%" loca_key="account_no" columnFilterType="input-multiselect"/>
+	<column name="cur_code" align="left" width="10%" loca_key="beneficiaryAccountCurCode" columnFilterType="input-multiselect"/>
+	<column name="threshold_amt" loca_key="thresholdAmount" align="right" width="10%"/>
+	<column name="threshold_cur_code" hidden="y"/>
+	<column name="pre_approved" align="left" width="9%" loca_key="preApprovedBeneficiary" columnFilterType="input-multiselect"/>
+	<column name="tnx_stat_code" hidden = "y" />
+	<column name="tnx_type_code" hidden = "y" />
+	<column name="maker_dttm" hidden = "y" />
+	<column name="account_id" hidden = "y" />
+	<column name="tnx_id" hidden = "y" />
+	<column name="maker_id" hidden = "y" />
+	<column name="checker_id" hidden = "y" />
+	<column name="otherId" hidden = "y">
+		<script>
+			
+			value = row.getColumnValue("product_type"); 
+			value;
+		</script>	
+	</column>
+	<column name="event" align="left" width="7%" loca_key="EVENT" columnFilterType="input-multiselect">
+		<script>
+			if (value.equals(""))
+			{
+				var tnxTypeCode = row.getColumnValue("tnx_type_code");
+				
+				if("02".equals(""+tnxTypeCode+""))
+				{
+					value = com.misys.portal.common.localization.Localization.getDecode(language,"BM_N002",""+tnxTypeCode+"");
+				}
+				else
+				{
+					value = com.misys.portal.common.localization.Localization.getDecode(language,"N002",""+tnxTypeCode+"");
+				}
+			}
+			value;
+		</script>	
+	</column>
+	<column name="status" align="left" width="8%" loca_key="STATUS" columnFilterType="input-multiselect">
+		<script>
+			if (value.equals(""))
+			{
+				var tnxStatCode = row.getColumnValue("tnx_stat_code");
+				value = com.misys.portal.common.localization.Localization.getDecode(language,"BM_N004",""+tnxStatCode+"");
+				
+			}
+			value;
+		</script>
+	</column>
+	<column name="feature_id" hidden = "y">
+		<script>
+			value = row.getColumnValue("account_id"); 
+			value;
+		</script>	
+	</column>
+	<column name="action" align="right" width="14%" loca_key="ACTION_S">
+		<url action="y">
+			<parameter name="PRODUCT_MODULE" value="beneficiary"/>
+			<parameter name="OPTION" value="BENEFICIARY_MASTER_MAINTENANCE_MC"/>
+			<parameter name="TRANSACTION_TYPE_CODE" column="tnx_type_code"/>
+			<parameter name="TRANSACTION_STAT_CODE" business_code="N004_INCOMPLETE"/>
+			<parameter name="ACTION_FILTER_ADMIN_BENE_CDARR" value="ADMIN_BENE_CDARR"/>
+		</url>
+	</column>
+	<!-- Parameters -->
+	<parameter
+		name="entity"
+		size="35"
+		max_length="35"
+		loca_key="ENTITY"
+		input="y"
+		default=""
+		multiple="y"
+		type="Entity"/>
+	
+	<parameter 
+		name="bank_abbv_name" 
+		loca_key="BANK_NAME" 
+		size="20"
+		max_length="65" 
+		input="y"
+		multiple="y"
+		type='Bank'
+		default=""/>	
+	<parameter
+		name="product_type_bene"
+		size="35"
+		max_length="35"
+		loca_key="beneficiaryProductType"
+		input="y"
+		multiple="y"
+		default=""
+		showCode="y"
+		isCodeField="y"/>
+		
+	<parameter
+		name="counterparty_name"
+		loca_key="beneficiaryCounterpartyName"
+		size="35"
+		max_length="35"
+		input="y"
+		config_maxLength="" />
+	
+	<parameter
+		name="account_no"
+		loca_key="account_no"
+		size="34"
+		max_length="34"
+		input="y"
+		config_maxLength="" />
+		
+	<parameter
+		name="cur_code_bene"
+		input="y"
+		size="3"
+		max_length="3"
+		loca_key="beneficiaryAccountCurCode"
+		multiple="y"
+		default=""
+		type="Currency"/>
+		
+	<parameter
+		name="threshold_amt"
+		loca_key="thresholdAmount"
+		size="15"
+		max_length="15"
+		input="y"
+		config_maxLength="" />	
+	<parameter
+		name="bene_pab"
+		input="y"
+		size="3"
+		max_length="3"
+		loca_key="preApprovedBeneficiary"
+		default=""
+		multiple="y"
+		type="PAB"/>
+	<parameter
+		name="tnx_type_code"
+		type="AvailableTransactionType"
+		loca_key="EVENT"
+		input="y"
+		multiple="y"
+		multiple_values="01,02,12"/>
+	
+	<filter>
+		<criteria>
+			<column name="entity"/>
+			<operator type="in"/>
+			<value type="parameter">
+				entity
+			</value>
+		</criteria>
+		<criteria>
+				<column name="MainBank@abbv_name"/>
+				<operator type="in"/>
+				<value type="parameter">
+					bank_abbv_name
+				</value>
+		</criteria>
+		<criteria>
+			<column name="product_type"/>
+			<operator type="in"/>
+			<value type="parameter">
+				product_type_bene
+			</value>
+		</criteria>
+		
+		<criteria>
+			<column name="counterparty_name"/>
+			<operator type="like"/>
+			<value type="parameter">
+				counterparty_name
+			</value>
+		</criteria>
+		
+		<criteria>
+			<column name="cur_code"/>
+			<operator type="in"/>
+			<value type="parameter">
+				cur_code_bene
+			</value>
+		</criteria>
+		
+		<criteria>
+			<column name="pre_approved"/>
+			<operator type="like"/>
+			<value type="parameter">
+				bene_pab
+			</value>
+		</criteria>
+		
+		<criteria>
+			<column name="account_no"/>
+			<operator type="like"/>
+			<value type="parameter">
+				account_no
+			</value>
+		</criteria>
+		
+		<criteria>
+			<column name="threshold_amt"/>
+			<operator type="like"/>
+			<value type="parameter">
+				threshold_amt
+			</value>
+		</criteria>
+		
+		<criteria>
+			<column name="tnx_type_code"/>
+			<operator type="in"/>
+			<value type="parameter">
+				tnx_type_code
+			</value>
+		</criteria>
+	</filter>
+		
+	<!-- pending files -->
+	<candidate name="staticAccount">
+		<filter>
+			<criteria>
+				<column name="tnx_stat_code" />
+				<operator type="equal" />
+				<value type="code">
+					N004_UNCONTROLLED
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+
+</listdef>

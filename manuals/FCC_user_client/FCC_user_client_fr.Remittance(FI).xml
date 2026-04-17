@@ -1,0 +1,2813 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter id="Remittance_FI">
+  <title>Remise de fonds (établissements financiers)</title>
+
+  <section condition="TITLE=Services Liés au Cash Management: Remise (FI);PERM=ft_remittance_fi_access"
+           id="RemFI" role="TOPIC">
+    <title>Remise de fonds (établissements financiers)</title>
+
+    <para role="TEXT">La fonction de remise de fonds (FI) permet la création
+    de remises de fonds pour le paiement de factures via le portail, par des
+    établissements financiers. Cette section n'est pas prévue pour les
+    organisations autres que les établissements financiers.</para>
+
+    <section role="ITEM">
+      <title>remise de fonds (FI) - Navigation</title>
+
+      <para role="TEXT">Pour accéder à la fonction de remise de fonds (FI),
+      depuis la barre d’outils, sélectionner <emphasis>Services de
+      trésorerie</emphasis> &gt; <emphasis>Envoi de fonds</emphasis>. Puis,
+      sélectionner la remise de fonds (FI) depuis le menu de navigation situé
+      à gauche.</para>
+
+      <para role="TEXT">Alternativement, selon la fonction de services de
+      trésorerie déjà sélectionnée, le lien vers la fonction de remise de
+      fonds (FI) peut déjà être disponible dans le menu de navigation de
+      gauche.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>remise de fonds (FI) - Options</title>
+
+      <para role="TEXT">La fonction remise de fonds (FI) permet d’accéder au
+      module de transfert de fonds mis à disposition par le portail
+      Trésorerie. Le menu de navigation de gauche propose un certain nombre
+      d’options de remise de fonds (FI).</para>
+
+      <para role="TEXT">Les options suivantes sont disponibles pour la remise
+      de fonds.</para>
+
+      <para role="TEXT"><variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">MT103 </guimenuitem></term>
+
+            <listitem>
+              <para>Pour créer une nouvelle remise de fonds MT103 (demande de
+              transfert)</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">MT202</guimenuitem></term>
+
+            <listitem>
+              <para>Créer une nouvelle remise de fonds MT103 (message de
+              paiement)</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">À partir d’un
+            Modèle</guimenuitem></term>
+
+            <listitem>
+              <para>Créer une nouvelle remise de fonds à partir d'un modèle
+              prédéfini.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Copier à partir
+            de</guimenuitem></term>
+
+            <listitem>
+              <para>Créer une nouvelle remise de fonds à l'aide d'un modèle
+              existant.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+
+      <para role="TEXT"><variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Modifier des
+            transactions</guimenuitem></term>
+
+            <listitem>
+              <para>Passer en revue, compléter et soumettre des
+              enregistrements de remise de fonds créés et sauvegardés par un
+              utilisateur qui ne les a pas encore soumis.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Récupérer des éléments non
+            signés</guimenuitem></term>
+
+            <listitem>
+              <para>Passer en revue et soumettre les enregistrements de remise
+              de fonds d'un utilisateur , qui n'ont pas encore été soumis
+              faute d’habilitation suffisante.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section condition="PERM=ft_fi103_access;ACCESS=FI103_01" id="RemFI_103"
+             role="ITEM">
+      <title>remise de fonds (FI) - MT103</title>
+
+      <para role="TEXT">Pour créer une nouvelle remise de fonds MT103 (demande
+      de transfert), sélectionner l'option MT103 depuis le menu de navigation
+      de gauche de la <emphasis>Services de trésorerie</emphasis> &gt;
+      <emphasis>Envoi de fonds</emphasis> page.</para>
+
+      <para role="TEXT">Un ensemble de détails initiaux doit être communiqué
+      par le premier écran affiché. À noter que cette section donne lieu à une
+      demande de remise de fonds qui doit être approuvée (et mise en œuvre)
+      par la banque.</para>
+
+      <para role="TEXT">Les détails nécessaires sont les suivants:</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Entité</guilabel></para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer l’entité qui doit être à
+                l’origine du paiement. Cliquez sur l’icône Loupe pour afficher
+                et sélectionnez à partir d’une liste d’Entités
+                valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Transférer
+                de</guilabel></para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer le numéro de compte à
+                partir duquel le paiement doit être effectué. Cliquer sur
+                l’icône Loupe pour afficher et faire un choix dans une liste
+                de comptes valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Paiement
+                récurrent</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_check.gif"
+                                 role="CHAR_CHECK" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cocher cette case si le paiement
+                doit être un transfert à effectuer à intervalle
+                régulier.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Lorsque tous les champs ont été renseignés, cliquer
+      sur le bouton <emphasis role="bold">Ok</emphasis> bouton pour préciser
+      les autres détails de remise. Les sections suivantes décrivent les
+      détails complémentaires nécessaires.</para>
+
+      <section role="ITEM">
+        <title>Formulaire MT103 - Détails généraux</title>
+
+        <para role="TEXT">La section informations générales décrit les données
+        déjà saisies.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Entité</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>L’entité qui doit être à l’origine
+                  du paiement. Cliquez sur l’icône Loupe pour afficher et
+                  sélectionnez à partir d’une liste d’Entités
+                  valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Transférer de</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro de compte à partir
+                  duquel le paiement doit être effectué. Cliquer sur l’icône
+                  Loupe pour afficher et faire un choix dans une liste de
+                  comptes valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>La banque détenant le compte
+                  demandé.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant Système</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro de référence unique
+                  généré par <xi:include href="../entities_fr.xml"
+                  xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette
+                  demande de paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant du modèle</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer un identifiant de modèle,
+                  si un modèle doit être créé.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  la demande</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Date du jour</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT103 - Détails sur les paiements récurrents</title>
+
+        <para role="TEXT">Indiquer les détails sur les paiements récurrents
+        comme suit. Cette section ne s’affiche que si <emphasis>Paiement
+        récurrent</emphasis> est sélectionné sur le premier <emphasis>Nouvelle
+        remise de fonds MT103</emphasis> écran de la demande</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">Date de
+                  début</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date prévue pour le
+                  premier paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none"> Mode de
+                  fréquence</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner la fréquence du
+                  paiement depuis le menu déroulant. Options disponibles:
+                  <programlisting format="linespecific">Quotidien
+Hebdomadaire
+Mensuel
+Trimestriel</programlisting></para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Aucun
+                  transfert</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nombre de
+                  paiements/transferts à effectuer.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  fin:</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date prévue pour le
+                  dernier paiement.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <note>
+          <para>Soit <guilabel>Aucun transfert</guilabel> , ou <guilabel>Date
+          de fin:</guilabel> sera affiché sur la base de la configuration
+          sélectionnée par votre administrateur.</para>
+        </note>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT103 - Détails sur le client émetteur de la
+        commande</title>
+
+        <para role="TEXT">Indiquer les coordonnées du compte destinataire du
+        transfert comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Nom</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nom du client émetteur
+                  de la commande de marchandises.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Adresse</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Entrer l'adresse des clients
+                  émetteurs de commandes.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Numéro
+                  de compte</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de compte des
+                  clients émetteurs de commande (et la devise si
+                  nécessaire).</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code
+                  BIC SWIFT de l'établissement d'origine</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur l’icône Loupe pour
+                  obtenir une liste de codes SWIFT de banques.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nom de
+                  la Banque </guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Nom de banque des clients
+                  émetteurs de commandes. (renseigné automatiquement lorsque
+                  le code SWIFT est sélectionné) . </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Adresse</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Adresse de la banque des clients
+                  émetteurs de commandes. (renseigné automatiquement lorsque
+                  le code SWIFT est sélectionné) . </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Pays</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le pays de la banque.
+                  Cliquer sur l’icône Loupe pour afficher et sélectionner dans
+                  une liste de codes de pays.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Numéro
+                  de compte</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de compte
+                  bancaire à utiliser.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT103 - Détails sur le bénéficiaire</title>
+
+        <para role="TEXT">Indiquer les coordonnées du compte destinataire du
+        transfert comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Nom</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nom du bénéficiaire du
+                  paiement. Cliquer sur l’icône Loupe pour afficher et
+                  sélectionner dans une liste des bénéficiaires
+                  définis.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Adresse</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Saisir l’adresse du bénéficiaire.
+                  (si un bénéficiaire est sélectionné dans la liste, les
+                  coordonnées seront automatiquement
+                  renseignées).</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Compte</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de compte du
+                  bénéficiaire (et la devise si nécessaire).</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code
+                  BIC SWIFT</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur l’icône Loupe pour
+                  obtenir une liste de codes SWIFT de banques.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nom de
+                  la Banque </guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Nom de la banque du bénéficiaire.
+                  (renseigné automatiquement lorsque le code SWIFT est
+                  sélectionné). </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Adresse</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Adresse de la banque du
+                  bénéficiaire. (renseigné automatiquement lorsque le code
+                  SWIFT est sélectionné). </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Pays</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le pays de la banque.
+                  Cliquer sur l’icône Loupe pour afficher et sélectionner dans
+                  une liste de codes de pays.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Adresse
+                  de succursale</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_check.gif"
+                                   role="CHAR_CHECK" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cocher cette case si l’adresse de
+                  succursale est requise.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Adresse
+                  de succursale</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer l'adresse de succursale
+                  de la banque.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Description et code de
+                  compensation</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les descriptions et le
+                  code de compensation. Cliquer sur l’icône de loupe pour
+                  afficher et faire un choix à partir d'une liste de codes de
+                  compensation.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT103 - Coordonnées de la banque
+        intermédiaire</title>
+
+        <para role="TEXT">Indiquer les coordonnées de la banque intermédiaire
+        comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code
+                  BIC SWIFT</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur l’icône Loupe pour
+                  obtenir une liste de codes SWIFT de banques. </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nom de
+                  la Banque </guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Nom de la banque intermédiaire.
+                  (renseigné automatiquement lorsque le code SWIFT est
+                  sélectionné). </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Adresse</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Adresse de la banque
+                  intermédiaire. (renseigné automatiquement lorsque le code
+                  SWIFT est sélectionné). </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Pays</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le pays de la banque
+                  intermédiaire. Cliquer sur l’icône Loupe pour afficher et
+                  sélectionner dans une liste de codes de pays
+                  .</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Description et code de
+                  compensation</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les descriptions et le
+                  code de compensation. Cliquer sur l’icône de loupe pour
+                  afficher et faire un choix à partir d'une liste de codes de
+                  compensation.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT103 - Détails sur la transaction</title>
+
+        <para role="TEXT">Indiquer les détails sur la transaction comme
+        suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Montant</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la devise et le montant
+                  de la remise de fonds. Cliquer sur l’icône Loupe pour
+                  afficher et sélectionner dans une liste de codes de
+                  pays.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel>Date de
+                  traitement</guilabel></para></entry>
+
+                  <entry valign="top"><inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject></entry>
+
+                  <entry valign="top"><para>Sélectionner les dates pour le
+                  traitement de la remise de fonds.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Option
+                  de frais</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner l’option de frais à
+                  partir du menu déroulant. Options
+                  disponibles:<programlisting format="linespecific">SHA - Seuls les frais bancaires à payer par moi
+OUR - Tous les frais à payer par moi 
+BEN - Tous les frais à payer par le bénéficiaire</programlisting></para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Référence de
+                  transaction</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de référence de
+                  transaction pour le paiement / la facture en
+                  question.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                  de paiement en faveur du bénéficiaire</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les détails de la remise
+                  de fonds pour le bénéficiaire. Cliquer sur le bouton situé à
+                  droite de ce champ, pour sélectionner des phrases
+                  prédéfinies à insérer dans ce champ. </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Informations de l'expéditeur au
+                  destinataire</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Les remarques et observations de
+                  l' expéditeur au destinataire.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel>Compte de débit pour
+                  frais</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Compte à débiter pour frais
+                  engagés.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT103 - Instruction pour la banque</title>
+
+        <para role="TEXT">Indiquer les détails sur les conseils pour
+        bénéficiaire, le cas échéant, comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Instructions pour la banque</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer toutes instructions
+                  supplémentaires pour cette remise de fonds à la banque.
+                  Cliquer sur le bouton situé à droite de ce champ, pour
+                  sélectionner des phrases prédéfinies à insérer dans ce
+                  champ.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Remarques sur la transaction</guilabel> (La
+                  référence est uniquement utilisée dans les services
+                  bancaires par Internet d’affaires)</para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer toute remarque pertinente
+                  supplémentaire pour ce paiement. Cliquer sur le bouton situé
+                  à droite de ce champ, pour sélectionner des phrases
+                  prédéfinies à insérer dans ce champ.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT103 - Motif de remise de fonds</title>
+
+        <para role="TEXT">La section du motif de remise de fonds décrit les
+        détails suivants:</para>
+
+        <note>
+          <para role="TEXT">Cette section est disponible uniquement si votre
+          administrateur l'a configurée pour votre profil.</para>
+        </note>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Description de la remise de fonds</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner le motif de remise de
+                  fonds à partir du menu déroulant. </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code de
+                  la remise de fonds</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Code pour le motif de la remise de
+                  fonds sélectionnée. Ce champ est généré automatiquement en
+                  fonction de votre sélection de description de remise de
+                  fonds. </para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT103 - Boutons d’action</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Nom</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Sauvegarder</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour
+                sauvegarder la demande de remise de fonds en cours. La demande
+                de remise de fonds sera sauvegardée sous le statut d'«Ébauche»
+                et pourra être mise à jour et finalisée à une date
+                ultérieure.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Soumettre</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette option soumettra la demande de
+                remise de fonds pour présentation à la banque. Si d’autres
+                autorisations sont nécessaires, celles-ci seront retenues sous
+                le statut «non signée» jusqu’à soumission par un utilisateur
+                autorisant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Modèle</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour créer un
+                modèle de formulaire avec les informations actuelles
+                préenregistrées. Le nom du modèle doit être indiqué dans la
+                section Détails généraux. Ce processus peut ensuite être
+                utilisé à un stade ultérieur pour créer davantage de demandes
+                de remise de fonds assorties de détails
+                semblables.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Annuler</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour annuler
+                la création de la demande de remise de fonds en cours et pour
+                effacer les détails.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Aide</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Ce bouton affiche une fonction
+                d’aide en ligne qui décrit les champs associés à la demande de
+                remise de fonds.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para>À noter que la banque doit encore approuver cette
+        demande.</para>
+      </section>
+    </section>
+
+    <section condition="PERM=ft_fi202_access;ACCESS=FI202_01" id="CS_RemFI202"
+             role="ITEM">
+      <title>remise de fonds (FI) - MT202</title>
+
+      <para role="TEXT">Pour créer une nouvelle remise de fonds MT202 (SMS
+      gratuit) (FI), sélectionnez l'option MT202 dans le menu de navigation de
+      gauche de la <emphasis>Services de trésorerie</emphasis> &gt;
+      <emphasis>Envoi de fonds</emphasis> page.</para>
+
+      <para role="TEXT">Un ensemble de détails initiaux doit être communiqué
+      par le premier écran affiché. À noter que cette section donne lieu à une
+      demande de remise de fonds qui doit être approuvée (et mise en œuvre)
+      par la banque.</para>
+
+      <para role="TEXT">Les détails nécessaires sont les suivants:</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Entité</guilabel></para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer l’entité qui doit être à
+                l’origine du paiement. Cliquez sur l’icône Loupe pour afficher
+                et sélectionnez à partir d’une liste d’Entités
+                valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Transférer
+                de</guilabel></para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer le numéro de compte à
+                partir duquel le paiement doit être effectué. Cliquer sur
+                l’icône Loupe pour afficher et faire un choix dans une liste
+                de comptes valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Paiement
+                récurrent</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_check.gif"
+                                 role="CHAR_CHECK" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cocher cette case si le paiement
+                doit être un transfert à effectuer à intervalle
+                régulier.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Lorsque tous les champs ont été renseignés, cliquer
+      sur le bouton <emphasis role="bold">Ok</emphasis> bouton pour préciser
+      les autres détails de remise. Les sections suivantes décrivent les
+      détails nécessaires.</para>
+
+      <section role="ITEM">
+        <title>Formulaire MT202 - Détails généraux</title>
+
+        <para role="TEXT">La section informations générales décrit les données
+        déjà saisies.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Entité</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>L’entité qui doit être à l’origine
+                  du paiement. Cliquez sur l’icône Loupe pour afficher et
+                  sélectionnez à partir d’une liste d’Entités
+                  valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Transférer de</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro de compte à partir
+                  duquel le paiement doit être effectué. Cliquer sur l’icône
+                  Loupe pour afficher et faire un choix dans une liste de
+                  comptes valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>La banque détenant le compte
+                  demandé.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant Système</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro de référence unique
+                  généré par <xi:include href="../entities_fr.xml"
+                  xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette
+                  demande de paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant du modèle</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer un identifiant de modèle,
+                  si un modèle doit être créé.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  la demande</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Date du jour</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT202 - Détails sur les paiements récurrents</title>
+
+        <para role="TEXT">Indiquer les détails sur les paiements récurrents
+        comme suit. Cette section ne s’affiche que si <emphasis>Paiement
+        récurrent</emphasis> est sélectionné sur le premier <emphasis>Nouvelle
+        remise de fonds MT103</emphasis> écran de la demande</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">Date de
+                  début</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date prévue pour le
+                  premier paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none"> Mode de
+                  fréquence</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner la fréquence du
+                  paiement depuis le menu déroulant. Options disponibles:
+                  <programlisting format="linespecific">Quotidien
+Hebdomadaire
+Mensuel
+Trimestriel</programlisting></para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Aucun
+                  transfert</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nombre de
+                  paiements/transferts à effectuer.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  fin:</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date prévue pour le
+                  dernier paiement.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <note>
+          <para>Soit <guilabel>Aucun transfert</guilabel> , ou <guilabel>Date
+          de fin:</guilabel> sera affiché sur la base de la configuration
+          sélectionnée par votre administrateur.</para>
+        </note>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT202 - Détails sur les établissements émetteurs de
+        commande</title>
+
+        <para role="TEXT">Indiquer les coordonnées du compte destinataire du
+        transfert comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code
+                  BIC SWIFT</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur l’icône Loupe pour
+                  obtenir une liste de codes SWIFT de banques.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nom
+                  d'établissement émetteur de commande et</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Nom de l'établissement émetteur de
+                  commande. (renseigné automatiquement lorsque le code SWIFT
+                  est sélectionné). </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Adresse</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Adresse de l'établissement
+                  émetteur de commande. (renseigné automatiquement lorsque le
+                  code SWIFT est sélectionné) . </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Pays</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le pays de la banque.
+                  Cliquer sur l’icône Loupe pour afficher et sélectionner dans
+                  une liste de codes de pays.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Numéro
+                  de compte</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de compte
+                  bancaire à utiliser.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT202 - Détails d'établissement bénéficiaire</title>
+
+        <para role="TEXT">Indiquer les coordonnées du compte destinataire du
+        transfert comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code
+                  BIC SWIFT</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur l’icône Loupe pour
+                  obtenir une liste de codes SWIFT de banques.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nom de
+                  l’établissement bénéficiaire et</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Nom de l'établissement
+                  bénéficiaire. (renseigné automatiquement lorsque le code
+                  SWIFT est sélectionné) . </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Adresse</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Adresse de l'établissement
+                  bénéficiaire. (renseigné automatiquement lorsque le code
+                  SWIFT est sélectionné) . </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Compte
+                  de l'établissement bénéficiaire </guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de compte de
+                  l'établissement bénéficiaire à utiliser.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code
+                  BIC SWIFT</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur l'icône en forme de
+                  loupe pour obtenir la liste de codes SWIFT de banque, puis
+                  choisir le code SWIFT pour le «compte
+                  ouvert».</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none"> Nom du
+                  compte ouvert et</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Nom du «compte ouvert» .
+                  (renseigné automatiquement lorsque le code SWIFT est
+                  sélectionné) . </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Adresse</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Adresse du «compte ouvert» .
+                  (renseigné automatiquement lorsque le code SWIFT est
+                  sélectionné) . </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Pays</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le pays du «compte
+                  ouvert» . Cliquer sur l’icône Loupe pour afficher et
+                  sélectionner dans une liste de codes de pays
+                  .</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Description et code de
+                  compensation</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les descriptions et le
+                  code de compensation. Cliquer sur l’icône de loupe pour
+                  afficher et faire un choix à partir d'une liste de codes de
+                  compensation.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT202 - Coordonnées de la banque
+        intermédiaire</title>
+
+        <para role="TEXT">Indiquer les coordonnées de la banque intermédiaire
+        comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code
+                  BIC SWIFT</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur l’icône Loupe pour
+                  obtenir une liste de codes SWIFT de banques. </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nom de
+                  la Banque </guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Nom de la banque intermédiaire.
+                  (renseigné automatiquement lorsque le code SWIFT est
+                  sélectionné). </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Adresse</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Adresse de la banque
+                  intermédiaire. (renseigné automatiquement lorsque le code
+                  SWIFT est sélectionné). </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Pays</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le pays de la banque
+                  intermédiaire. Cliquer sur l’icône Loupe pour afficher et
+                  sélectionner dans une liste de codes de pays
+                  .</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Description et code de
+                  compensation</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les descriptions et le
+                  code de compensation. Cliquer sur l’icône de loupe pour
+                  afficher et faire un choix à partir d'une liste de codes de
+                  compensation.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT202 - Détails sur la transaction</title>
+
+        <para role="TEXT">Indiquer les détails sur la transaction comme
+        suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Montant</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la devise et le montant
+                  de la remise de fonds.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Référence associée</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de référence
+                  client connexe pour le paiement / la facture en
+                  question.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Référence de transaction</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de référence de
+                  transaction connexe pour le paiement / la facture en
+                  question.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Informations de l'expéditeur au
+                  destinataire</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>saisir le message de l'expéditeur
+                  au destinataire</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  traitement</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>saisir la date de remise de fonds
+                  de traitement</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT202 - Instruction pour la banque</title>
+
+        <para role="TEXT">Indiquer les détails sur les conseils pour
+        bénéficiaire, le cas échéant, comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Instructions pour la banque</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer toutes instructions
+                  supplémentaires pour cette remise de fonds à la banque.
+                  Cliquer sur le bouton situé à droite de ce champ, pour
+                  sélectionner des phrases prédéfinies à insérer dans ce
+                  champ.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Remarques sur la transaction</guilabel> (La
+                  référence est uniquement utilisée dans les services
+                  bancaires par Internet d’affaires)</para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer toute remarque pertinente
+                  supplémentaire pour ce paiement. Cliquer sur le bouton situé
+                  à droite de ce champ, pour sélectionner des phrases
+                  prédéfinies à insérer dans ce champ.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT202 - Motif de remise de fonds</title>
+
+        <para role="TEXT">La section du motif de remise de fonds décrit les
+        détails suivants:</para>
+
+        <note>
+          <para role="TEXT">Cette section est disponible uniquement si votre
+          administrateur l'a configurée pour votre profil.</para>
+        </note>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">
+                  Description de la remise de fonds</guilabel></para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner le motif de remise de
+                  fonds à partir du menu déroulant. </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code de
+                  la remise de fonds</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Code pour le motif de la remise de
+                  fonds sélectionnée. Ce champ est généré automatiquement en
+                  fonction de votre sélection de description de remise de
+                  fonds. </para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire MT202 - Boutons d’action</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Nom</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Sauvegarder</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour
+                sauvegarder la demande de remise de fonds en cours. La demande
+                de remise de fonds sera sauvegardée sous le statut d'«Ébauche»
+                et pourra être mise à jour et finalisée à une date
+                ultérieure.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Soumettre</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette option soumettra la demande de
+                remise de fonds pour présentation à la banque. Si d’autres
+                autorisations sont nécessaires, celles-ci seront retenues sous
+                le statut «non signée» jusqu’à soumission par un utilisateur
+                autorisant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Modèle</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour créer un
+                modèle de formulaire avec les informations actuelles
+                préenregistrées. Le nom du modèle doit être indiqué dans la
+                section Détails généraux. Ce processus peut ensuite être
+                utilisé à un stade ultérieur pour créer davantage de demandes
+                de remise de fonds assorties de détails
+                semblables.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Annuler</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour annuler
+                la création de la demande de remise de fonds en cours et pour
+                effacer les détails.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Aide</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Ce bouton affiche une fonction
+                d’aide en ligne qui décrit les champs associés à la demande de
+                remise de fonds.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para>À noter que la banque doit encore approuver cette
+        demande.</para>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>remise de fonds (FI) - À partir d’un modèle</title>
+
+      <para role="TEXT">Lorsque vous créez une nouvelle remise de fonds (FI),
+      un modèle précédemment sauvegardé peut être utilisé pour renseigner au
+      préalable les champs communs du formulaire approprié. Les modèles
+      doivent avoir été créés à un stade antérieur pour les utiliser (voir
+      <emphasis>Formulaire MT103 - Boutons d’action</emphasis> pour plus
+      d’informations sur la création de modèles.)</para>
+
+      <para role="TEXT">Lorsque l'option « Mettre fin à » est sélectionnée
+      dans le menu de navigation latéral de la <emphasis>Services de
+      trésorerie</emphasis> &gt; <emphasis>Envoi de fonds</emphasis> page,
+      elle permet d’utiliser un modèle préalablement créé servant de base pour
+      une remise de fonds (FI). Pour utiliser le modèle, sélectionnez cette
+      option, et une liste de modèles existants s’affichera.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Il s’agit de <guilabel
+      moreinfo="none">Référence</guilabel>, <emphasis
+      role="bold">Entité</emphasis> , ou <guilabel
+      moreinfo="none">Description</guilabel> . Pour afficher tous les modèles,
+      entrez un astérisque dans l’un quelconque des champs de critères.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste des modèles sont
+      décrites comme suit :<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Référence</guilabel> </para></entry>
+
+                <entry valign="top"><para>Nom du modèle</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>Entité à laquelle le modèle est
+                associé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Description</guilabel> </para></entry>
+
+                <entry valign="top"><para>Une description du
+                modèle</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Chaque enregistrement est représenté avec une ou
+      plusieurs des icônes d’action suivantes à gauche de l’entrée, selon son
+      statut :</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Symbole</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_edit.gif"
+                               role="ICON_EDIT" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer pour ouvrir le modèle en mode
+              Édition afin de modifier ses détails</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_trash.gif"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer pour supprimer le
+              modèle.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT">Sélectionnez un modèle en cliquant sur le champ
+      Référence de l’entrée requise.</para>
+
+      <para role="TEXT">Compléter ou modifier les champs requis dans le reste
+      du formulaire, puis cliquer sur le <emphasis
+      role="bold">Soumettre</emphasis> bouton en haut (ou en bas) de l’écran
+      lorsque vous êtes prêt.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>remise de fonds (FI) - Copier à partir de</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée dans le menu de
+      navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Envoi de fonds</emphasis> page, pour créer une nouvelle
+      demande de remise de fonds (FI) , en vous servant d’une remise de fonds
+      existante pour modèle.</para>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée, une liste de
+      transactions de remise de fonds existantes (FI) s'affichera. Cliquer sur
+      le <emphasis role="bold">Options de recherche</emphasis> lien pour
+      afficher les champs utilisables pour filtrer la liste. Il s’agit de
+      <guilabel moreinfo="none">Identifiant système, entité </guilabel> , ou
+      <guilabel moreinfo="none">DEV.</guilabel> . Pour afficher tous les
+      ordres et traites, saisissez un astérisque dans n’importe quel champ de
+      critère.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste des transactions
+      existantes sont décrites comme suit :<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le numéro de référence unique généré
+                par <xi:include href="..//entities_fr.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                à l’initiation de la remise de fonds (FI).</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>Entité à laquelle la remise de fonds
+                est associée.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">DEV.</guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise de la demande de remise de
+                fonds.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le montant de la demande de remise
+                de fonds.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Sélectionner une entrée à copier, en cliquant sur le
+      champ <emphasis role="bold">Identifiant Système</emphasis> de l’entrée
+      requise. Le formulaire de demande de remise de fonds standard
+      s’affichera et la plupart des champs seront renseignés par les valeurs
+      de la demande initiale.</para>
+
+      <para role="TEXT">Compléter ou modifier les champs requis dans le
+      formulaire, puis cliquer sur le <emphasis
+      role="bold">Soumettre</emphasis> bouton en haut (ou en bas) de l’écran
+      lorsque vous êtes prêt.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>remise de fonds (FI) - Modifier des transactions</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée dans le menu de
+      navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Envoi de fonds</emphasis> page, elle permet de compléter
+      une demande de remise de fonds (FI) entamée et sauvegardée par un
+      utilisateur.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+      visualiser une liste de demandes de remise de fonds établies et
+      sauvegardées par des utilisateurs de la banque, n'ayant pas été soumises
+      aux clients, soit parce que l’utilisateur à l'origine de la saisie n’a
+      pas tenté de les soumettre, soit parce qu’il ne disposait pas de
+      privilèges suffisants. Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.</para>
+
+      <para role="TEXT">Cliquer sur le lien <emphasis role="bold">Identifiant
+      Système</emphasis> colonne de l'entrée nécessaire pour l'ouvrir aux fins
+      d'autres modifications. Lorsque vous cliquez dessus, l’icône <emphasis
+      role="bold">Piste d’audit</emphasis> l’icône affichera l'utilisateur
+      ayant créé la transaction et tous les utilisateurs l’ayant modifiée,
+      autorisée ou vérifiée.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>remise de fonds (FI) - Récupérer des éléments non signés</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée dans le menu de
+      navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Envoi de fonds</emphasis> page, cette option permet à un
+      utilisateur de soumettre et d'autoriser des demandes de remise de fonds
+      (FI) déjà entamées par un utilisateur n'ayant pu les soumettre.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+      visualiser une liste de demandes de remise de fonds établies et
+      sauvegardées par des utilisateurs de la banque, n'ayant pu les soumettre
+      aux clients parce qu'ils ne disposaient pas de privilèges suffisants.
+      Les enregistrements simplement sauvegardés sans tentative de soumission
+      ne sont pas inclus. Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.</para>
+
+      <para role="TEXT">Cliquer sur le lien <emphasis role="bold">Identifiant
+      Système</emphasis> colonne de l’entrée nécessaire pour l’ouvrir dans un
+      mode non modifiable, afin de consulter les données et d’effectuer la
+      soumission. Lorsque vous cliquez dessus, l’icône <emphasis
+      role="bold">Piste d’audit</emphasis> l’icône affichera l'utilisateur
+      ayant créé la transaction et tous les utilisateurs l’ayant modifiée,
+      autorisée ou vérifiée.</para>
+
+      <para role="TEXT">Si l’autorisation est suffisante dans le profil des
+      utilisateurs , plusieurs dossiers peuvent être soumis en une seule
+      opération directement à partir de la liste. Chaque enregistrement de la
+      liste présente une case qui est cochée en cas de sélection. Un bouton à
+      la fin de la page soumet tous les enregistrements sélectionnés.</para>
+
+      <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+      liste d’enregistrements qui ont été correctement transmis aux clients,
+      ainsi qu’une liste d’enregistrements dont la validation a de nouveau
+      échoué. La liste actualisée des enregistrements non signés est également
+      affichée à ce moment.</para>
+    </section>
+  </section>
+</chapter>

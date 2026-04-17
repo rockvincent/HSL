@@ -1,0 +1,445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title>Caractéristiques Communes</title>
+
+  <section role="ITEM">
+    <title>Renseignements sur le Document</title>
+
+    <para>Cette section fournit des informations sur les fonctionnalités
+    communes que <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> offre à ses utilisateurs
+    professionnels. Les fonctionnalités communes disponibles à tous les
+    produits sont énumérées ci-dessous :<itemizedlist>
+        <listitem>
+          <para>Listes</para>
+        </listitem>
+
+        <listitem>
+          <para>Formulaires</para>
+        </listitem>
+
+        <listitem>
+          <para>Formats de date et de montant</para>
+        </listitem>
+
+        <listitem>
+          <para>Comportement des boutons Précédent et Retour du
+          navigateur</para>
+        </listitem>
+
+        <listitem>
+          <para>Service d’analyse antivirus</para>
+        </listitem>
+      </itemizedlist></para>
+
+    <section role="ITEM">
+      <title>Listes</title>
+
+      <para role="TEXT">De nombreuses fonctions affichent une page qui
+      répertorie les transactions pertinentes. Ces pages de liste ont
+      plusieurs points communs :</para>
+
+      <itemizedlist>
+        <listitem>
+          <para role="TEXT">Vous pouvez entrer des critères de recherche dans
+          un groupe de champs en haut de la page et cliquer sur <guibutton
+          role="bold">Recherche</guibutton> , pour que la liste n’affiche que
+          les enregistrements qui correspondent à ces critères. Ces champs
+          représentent les champs les plus importants de l’enregistrement de
+          transaction, tout comme les colonnes de la table.</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Vous pouvez utiliser des caractères génériques
+          dans ces champs. Le caractère générique est un astérisque (*). Vous
+          pouvez l’utiliser n’importe où dans un champ.</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">La recherche n’est pas sensible aux majuscules et
+          minuscules.</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Sur les pages où la liste peut être très longue -
+          par exemple, s’il y a beaucoup de transactions - la liste n’est pas
+          affichée tant que vous n’avez pas saisi les critères de recherche et
+          cliqué sur <guibutton role="bold">Recherche</guibutton>. Jusqu’à ce
+          qu’elle soit spécifiée manuellement, la liste affichera « Aucun
+          enregistrement trouvé », comme elle le ferait s’il n’y avait en fait
+          aucun enregistrement dans la liste. Entrez un astérisque dans l’un
+          des champs de recherche pour obtenir la liste complète.</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Si votre entreprise a des entités définies dans
+          son profil, une colonne et un champ de critère de recherche pour
+          <emphasis role="bold">Entité</emphasis> apparaissent en plus des
+          colonnes et domaines mentionnés dans les différents
+          chapitres.</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Il est possible de cliquer sur chaque en-tête
+          d’une colonne, pour faire apparaître une icône triangulaire, qui à
+          son tour peut être cliquée à nouveau, pour trier la liste sur cette
+          colonne, par ordre croissant ou décroissant.</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Dans la plupart des listes, il est possible de
+          cliquer sur l’entrée individuelle de la liste pour traiter la
+          transaction affichée dans cette ligne. Selon la liste, les
+          transactions peuvent parfois être modifiées, affichées, supprimées
+          ou une demande de modification créée. Certaines listes permettent de
+          cliquer sur l’élément n’importe où dans la ligne, tandis que
+          d’autres nécessitent de cliquer sur la colonne <guibutton>ID
+          système</guibutton>, tandis que d’autres ont des icônes pour chaque
+          action. Les détails des exigences de la liste sont donnés dans les
+          sections pour les différentes fonctions.</para>
+        </listitem>
+      </itemizedlist>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaires</title>
+
+      <para role="TEXT">La plupart des fonctions affichent un formulaire de
+      saisie, soit dès que vous cliquez sur la fonction, soit après avoir
+      cliqué sur une ligne dans une liste affichée par la fonction. Ces
+      formulaires ont de nombreux points communs :</para>
+
+      <itemizedlist>
+        <listitem>
+          <para role="TEXT">En haut à droite d’un formulaire, vous verrez un
+          menu flottant sur un fond coloré, avec les entrées
+          <guimenuitem>Afficher le résumé du formulaire</guimenuitem> et
+          <guimenuitem>Haut <inlinemediaobject>
+              <imageobject>
+                <imagedata fileref="../images/Form_Summary.GIF"
+                           role="CHAR_RADIO" width="40mm"/>
+              </imageobject>
+            </inlinemediaobject></guimenuitem>. Ce menu reste en place lorsque
+          vous faites défiler le formulaire vers le haut et vers le bas. En
+          cliquant sur <guibutton>Haut</guibutton>, l’affichage revient en
+          haut du formulaire. Cliquant <guimenuitem>Afficher le résumé du
+          formulaire</guimenuitem> affiche un menu de tous les en-têtes de
+          section du formulaire. Vous pouvez cliquer dessus pour afficher la
+          section requise du formulaire.</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Champs avec une <inlinemediaobject>
+              <imageobject>
+                <imagedata fileref="../images/icon_glass.gif"/>
+              </imageobject>
+            </inlinemediaobject> icône (loupe) à droite, indique qu’en
+          cliquant sur l’icône, une liste contextuelle des valeurs acceptées
+          s’affichera. Cliquez sur une valeur pour l’insérer dans le champ.
+          C’est Le plus souvent utilisé pour les champs de devise.</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Si un champ a une <inlinemediaobject>
+              <imageobject>
+                <imagedata fileref="../images/icon_phrases.gif"/>
+              </imageobject>
+            </inlinemediaobject> icône à côté, en cliquant sur l’icône
+          affichera une liste contextuelle de phrases prédéfinies. Cliquez sur
+          une phrase pour l’insérer dans le champ. Ces champs peuvent
+          généralement être modifiés davantage. Cette fonction est le plus
+          souvent utilisée pour les champs de format libre tels que les champs
+          <guilabel>Autres informations</guilabel>.</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Dans certains champs de date, vous pouvez saisir
+          la date de deux manières :</para>
+
+          <itemizedlist>
+            <listitem>
+              <para role="TEXT">Sélectionnez le bouton de la première option
+              pour entrer la date requise. Cliquez sur le champ et
+              sélectionnez la date dans le calendrier.</para>
+            </listitem>
+
+            <listitem>
+              <para role="TEXT">Sélectionnez le deuxième bouton d’option pour
+              entrer une durée. Insérez le nombre de
+              jours/semaines/mois/années dans le premier champ. Sélectionnez
+              dans la liste déroulante : <literal>Jours</literal>,
+              <literal>Semaines</literal>, <literal>Mois</literal> ou
+              <literal>Années</literal>.</para>
+            </listitem>
+          </itemizedlist>
+        </listitem>
+      </itemizedlist>
+
+      <para role="TEXT">Cette documentation décrit chaque formulaire de saisie
+      en détail, avec un tableau décrivant chaque contrôle (champ, bouton,
+      etc.). La colonne du milieu de ces tables contient des symboles
+      indiquant le type de chaque contrôle, comme suit :</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <tbody>
+            <row>
+              <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif"
+                               role="CHAR_INFO" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry><para>Champ en lecture seule</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry><para>Champ de saisie</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry><para>Champ de saisie avec liste déroulante à
+              sélectionner</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry><para>Champ de saisie avec bouton pour afficher une liste
+              contextuelle à sélectionner</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry><para>Bouton</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_check.gif"
+                               role="CHAR_CHECK" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry><para>Case à cocher</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_radio.gif"
+                               role="CHAR_RADIO" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry><para>Ensemble de boutons d’option</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_RADIO" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry><para>Onglet Informations</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Formats de date et de montant</title>
+
+      <para role="TEXT">Lorsque vous saisissez une date dans un champ de date,
+      vous pouvez la saisir sous la forme
+      <replaceable>JJ/MM/AAAA</replaceable> ou
+      <replaceable>JJMMAA</replaceable> si votre région est par exemple la
+      France, ou sous la forme <replaceable>MM/JJ/AAAA</replaceable> ou
+      <replaceable>MMJJAA</replaceable> si votre région est par exemple les
+      États-Unis. Lorsque vous entrez une date dans un champ de date, vous
+      pouvez la saisir sous la forme <replaceable>JJ/MM/AAAA</replaceable> ou
+      <replaceable>JJMMAA</replaceable> si votre locale est par exemple la
+      France, ou sous la forme <replaceable>MM/JJ/AAAA</replaceable> ou
+      <replaceable>MMJJ</replaceable> si votre région est par exemple les
+      États-Unis.</para>
+
+      <para role="TEXT"><informalexample>
+          <para role="TEXT">Par exemple, si vous entrez <literal
+          moreinfo="none">180401</literal> produit un affichage de <literal
+          moreinfo="none">18/04/2001</literal>, qui correspond dans une
+          localité française à des paramètres régionaux correspondant au 18
+          avril 2001.</para>
+        </informalexample></para>
+
+      <para role="TEXT">Lorsque vous saisissez un montant, le système formate
+      automatiquement la valeur saisie en fonction de la devise sélectionnée.
+      Vous pouvez soit saisir le montant à l’aide des délimiteurs décimaux et
+      de groupe de vos paramètres régionaux (par exemple, respectivement [,]
+      et [espace] pour la France, ou [.] et [,] pour Singapour), soit
+      directement sous la forme d’une série de chiffres.</para>
+
+      <para role="TEXT"><informalexample>
+          <para role="TEXT">Par exemple, <literal
+          moreinfo="none">123456.00</literal> dans un paramètre régional
+          singapourien produit un affichage de <literal
+          moreinfo="none">123,456.00</literal> si la devise concernée est
+          associée à 2 décimales.</para>
+        </informalexample></para>
+
+      <para>Le tableau suivant répertorie les caractères autorisés pour
+      différents types de champs <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="181*"/>
+
+            <colspec colwidth="109*"/>
+
+            <colspec colname="c2" colwidth="710*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para role="TEXT">Types de
+                Champs</para></entry>
+
+                <entry valign="top"><para
+                role="TEXT">Définition</para></entry>
+
+                <entry valign="top"><para
+                role="TEXT">Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Alpha </guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">uniquement des
+                lettres</para></entry>
+
+                <entry valign="top"><para role="TEXT">A B C D E F G H I J K L
+                M N O P Q R S T U V W X Y Z a b c d e f g h i j k l m n o p q
+                r s t u v w x y z</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Numérique </guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">uniquement des
+                chiffres</para></entry>
+
+                <entry valign="top"><para role="TEXT">0 1 2 3 4 5 6 7 8
+                9</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Montant</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT"> Nombres avec séparateur
+                décimal </para></entry>
+
+                <entry valign="top"><para role="TEXT">0 1 2 3 4 5 6 7 8 9 .
+                </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Alphanumérique</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT"> chiffres + lettres
+                </para></entry>
+
+                <entry valign="top"><para role="TEXT">A B C D E F G H I J K L
+                M N O P Q R S T U V W X Y Z a b c d e f g h i j k l m n o p q
+                r s t u v w x y z 0 1 2 3 4 5 6 7 8 9</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"> <guilabel
+                moreinfo="none">Caractères spéciaux alphanumériques + swift
+                X</guilabel> </para></entry>
+
+                <entry valign="top"><para role="TEXT"> chiffres + lettres +
+                caractères spéciaux X rapides </para></entry>
+
+                <entry valign="top"><para role="TEXT">espace ' ( ) + , - . / :
+                ? A B C D E F G H I J K L M N O P Q R S T U V W X Y Z a b c d
+                e f g h i j k l m n o p q r s t u v w x y z 0 1 2 3 4 5 6 7 8
+                9 </para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Comportement des boutons Retour et Précédent du
+      navigateur</title>
+
+      <para role="TEXT">Lorsque vous utilisez les boutons Suivant et Précédent
+      d’un navigateur, le comportement par défaut du navigateur s’affiche et
+      <productname id="ent_appli">Finastra Corporate Channels</productname> ne
+      fournit aucun message personnalisé.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Service d’analyse Antivirus</title>
+
+      <para role="TEXT">Ce service fournit une interface allant de
+      <productname id="ent_appli">Finastra Corporate Channels</productname> à
+      un scanner antivirus de votre choix. Vous pouvez rechercher des virus
+      dans n’importe quelle pièce jointe avant de la télécharger à partir de
+      n’importe quel écran de transaction dans <productname
+      id="ent_appli">Finastra Corporate Channels</productname>.</para>
+
+      <note>
+        <para role="TEXT">Ce service est activé par l'Administrateur
+        <productname id="ent_appli">Finastra Corporate
+        Channels</productname>.</para>
+      </note>
+    </section>
+  </section>
+</chapter>

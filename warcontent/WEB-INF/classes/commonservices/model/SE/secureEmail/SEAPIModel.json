@@ -1,0 +1,128 @@
+{
+	"companyName": {
+		"write_api_field": "company_name",
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "company_full_name"
+		}
+	},
+	"transactionType": "tnx_type_code",
+	"channelsId": {
+		"read_api_field": "ref_id"
+	},
+	"bankComments": {
+		"write_api_field": "bo_comment",
+		"read_api_field": {
+			"type": "complex",
+			"section": "bo_comment",
+			"field": "text"
+		}
+	},
+	"returnComments": {
+		"write_api_field": "return_comments",
+		"read_api_field": {
+			"type": "complex",
+			"section": "return_comments",
+			"field": "text"
+		}
+	},
+	"applicantEntity": "entity",
+	"applicantName": "applicant_name",
+	"applicationDate": "appl_date",
+	"topic": "topic",
+	"subTopic": "sub_topic",
+	"seBankNameList": {
+		"write_api_field": "issuing_bank",
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "name"
+		}
+	},
+	"issuingBankName": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "name"
+		}
+	},
+	"issuerReferenceList": "applicant_reference",
+	"customerInstructionText": {
+		"write_api_field": "free_format_text",
+		"read_api_field": {
+			"type": "complex",
+			"section": "free_format_text",
+			"field": "text"
+		}
+	},
+	"attachmentsList": {
+		"read_api_field": {
+			"type": "json",
+			"field": "attachments"
+		}
+	},
+	"attachments": "attachments",
+	"fileUploadTable": {
+		"read_api_field": "attachments"
+	},
+	"feesAndCharges": {
+		"read_api_field": {
+			"type": "array",
+			"section": "charges",
+			"field": {
+				"type": "array",
+				"section": "charge",
+				"fieldsMap": {
+					"feesChargeType": {
+						"name": "chrg_code", "codeId": "N006"
+					},
+					"description": "additional_comment",
+					"cur": "cur_code",
+					"amount": "amt",
+					"Status": {
+						"name": "status", "codeId": "N057"
+					}
+				}
+			}
+		}
+	},
+	"subProdCode": "sub_product_code",
+	"otherSubProductText": {
+		"write_api_field": "sub_product_code_text",
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "sub_product_code_text"
+		}
+	},
+	"issueDate": "iss_date",
+	"bankReferenceView": "bo_ref_id",
+	"boReleaseDate": "bo_release_dttm",
+	"boInpDttm": "bo_inp_dttm",
+	"releaseDate": "release_dttm",
+	"customerReference": "cust_ref_id",
+	"reportingStatus": "prod_stat_code",
+	"inpDttm": "inp_dttm",
+	"systemID": "ref_id",
+	"transactionStatus": "transactionStatus",
+	"Entity": "entity",
+	"TnxTypeCode": "tnx_type_code",
+	"customerInstructions": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "free_format_text",
+			"field": "text"
+		}
+	},
+	"issuingBankApproveName": {
+		"read_api_field": {
+			"type": "complexSuccess",
+			"section": "issuing_bank",
+			"field": "name"
+		}
+	},
+	"tnxTypeCode": "tnx_type_code",
+	"tnxStatCode": "tnx_stat_code",
+	"customerReleaseDate": "release_dttm"
+}

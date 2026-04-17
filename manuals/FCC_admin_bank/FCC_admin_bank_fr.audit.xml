@@ -1,0 +1,645 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=Système d'Audit;PERM=audit_access;ACCESS=SY_AUDIT"
+         id="BAQ" role="TOPIC">
+  <title>Système Audit</title>
+
+  <section role="ITEM">
+    <title>Requêtes d'audit</title>
+
+    <para role="TEXT">En tant qu'administrateur de la banque, vous utilisez la
+    fonction d'audit pour surveiller les actions exécutées par les
+    utilisateurs du Misys Portal de votre banque ou de ses entreprises
+    clientes. Si vous être administrateur du Groupe Bancaire, vous pouvez
+    surveiller les utilisateurs de toutes les banques de votre groupe et des
+    utilisateurs de leurs entreprises clientes. Les administrateurs de banques
+    ne peuvent pas voir les activités des utilisateurs d'autres banques ou du
+    Groupe de Banques.</para>
+
+    <para role="TEXT">Cette fonction est particulièrement utile pour tracer
+    les actions dont la validation a échoué et pour contrôler les tentatives
+    de connexion ou de manipulation de droits. Elle est également utile pour
+    le suivi de l'activité des clients sur le Misys Portal et identifier ainsi
+    leurs modules et fonctionalités préférées.</para>
+
+    <para role="TEXT">Cliquer sur &lt;emphasis&gt;&lt;application&gt;Système
+    Audit&lt;/application&gt;&lt;/emphasis&gt; dans le menu de gauche de la
+    page d'accueil de la Banque pour accéder aux options de requêtes
+    d'audit.</para>
+
+    <section role="ITEM">
+      <title>Options de Requêtes d'Audit</title>
+
+      <para role="TEXT">Les fonctions de requêtes d'audit figurent dans le
+      menu &lt;guimenu&gt;Système Audit.&lt;/guimenu&gt; comme suit:</para>
+
+      <variablelist role="TEXT">
+        <varlistentry>
+          <term><guisubmenu>Connexion</guisubmenu></term>
+
+          <listitem>
+            <para>Liste tous les actions de connexions (réussis ou échoués) et
+            de déconnexions.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guisubmenu>Produits</guisubmenu></term>
+
+          <listitem>
+            <para>Liste toutes les actions relatives à des transactions
+            produits. Par exemple, cette fonction peut être utilisée pour
+            auditer toutes les demandes en échec pour des raisons de montants
+            d'autorisations, de manière à pouvoir envisager la modification de
+            ces montants.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term>Fonctionnalités Système</term>
+
+          <listitem>
+            <para>Liste toutes les utilisations de la fonction Fonctionnalités
+            Système, y compris les changements de profil, la gestion des
+            droits, la gestion des utilisateurs et la gestion des données.
+            .</para>
+          </listitem>
+        </varlistentry>
+      </variablelist>
+    </section>
+
+    <section condition="TITLE=Requêtes d'Audit: Connexions" id="BAQ_Login" role="ITEM">
+      <title>Requêtes d'Audit - Connexions</title>
+
+      <para role="TEXT">Cette option liste toutes les actions de connexions
+      (réussies ou échouées) et de déconnexions. En sélectionnant cette
+      option, vous visualisez la liste de toutes les actions de connexions et
+      déconnexions intervenues..</para>
+
+      <para role="TEXT">La liste ne s'affiche pas tant que vous n'avez pas
+      saisi de cirtères de recherche et cliqué sur
+      <emphasis>Chercher</emphasis>. Pour afficher tous les enregistrements,
+      saisissez une astérisque dans n'importe quel champ de critères de
+      recherche.</para>
+
+      <para role="TEXT">Les champs de critères de recherche sont les
+      suivants:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*" />
+
+          <colspec colname="c2" colwidth="1.0*" />
+
+          <colspec colname="c3" colwidth="6.0*" />
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Du, Au
+              </guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Ces deux dates définissent
+              l'intervalle de temps de la requête. Elles peuvent être saisies
+              ou sélectionnées dans le calandrier apparaissant en cliquant sur
+              l'icône calendrier.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Utilisateur</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Identifiant de connexion de
+              l'utilisateur qui a effectué l'action. Cliquez sur la loupe pour
+              sélectionner les utilisateurs de votre entité. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Résult</guilabel>at </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Résultat de l'action. Sélectionner
+              dans la liste déroulante <emphasis>Réussi</emphasis> pour une
+              action réussie, <emphasis>Permission refusée </emphasis>pour une
+              action refusée ou <emphasis>Erreur Technique</emphasis> pour les
+              problèmes techniques à investiguer.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT">La liste d'actions affichée comprend les champs
+      suivants::</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*" />
+
+          <colspec colname="c2" colwidth="8.0*" />
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Action</guilabel> </para></entry>
+
+              <entry valign="top"><para>L'action.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Date et
+              Heure</guilabel> </para></entry>
+
+              <entry valign="top"><para>La date et l'heure de l'action.
+              L'horodatage est fonction du fuseau horaire.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Utilisateur</guilabel> </para></entry>
+
+              <entry valign="top"><para>Identifiant de connexion de
+              l'utilisateur ayant effectué l'action</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Entité</guilabel> </para></entry>
+
+              <entry valign="top"><para>L'entreprise à laquelle appartient
+              l'utilisateur</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Résultat</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le résultat de l'action:
+              <emphasis>Réussie </emphasis>si l'action a réussi,
+              <emphasis>Permission refusé</emphasis>e si l'action à échoué,
+              <emphasis>Erreur technique</emphasis> enc as de problème
+              technique à investiguer.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT">Cliquez sur la colonne <guilabel>Action</guilabel>
+      pour voir les détails complets d'une action.</para>
+    </section>
+
+    <section condition="TITLE=Requêtes d'Audit: Produit" id="BAQ_Prod"
+             role="ITEM">
+      <title>Requêtes d'Audit - Produit</title>
+
+      <para role="TEXT">Cette option liste toutes les actions relatives aux
+      transaction produit. Elle inclut toutes les actions relatives aux
+      transactions produit, depuis la simple ouverture d'un module Produit et
+      l'accès à une liste de transactions, jusqu'à l'ouverture et la
+      soumission d'une nouvelle transaction, y compris les actions de
+      maintenance produit. Lorsque cette option est sélectionnée, vous
+      visualisez une liste des actions sur les transactions produit qui ont
+      été effectuées.</para>
+
+      <para role="TEXT">La liste ne s'affiche qu'après avoir saisi les
+      critères de recherche et cliqué sur <emphasis>Chercher</emphasis>. Pour
+      afficher tous les enregistrements, entrez une asterisque dans n'importe
+      quel critère de recherche;</para>
+
+      <para role="TEXT">Les critères de recherche sont les suivants:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*" />
+
+          <colspec colname="c2" colwidth="1.0*" />
+
+          <colspec colname="c3" colwidth="6.0*" />
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Action</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Le produit concerné par la requête.
+              Sélectionnez dans la liste déroulante qui contient tous les
+              produits accessibles à votre entreprise (par exemple Garanties
+              Bancaires, Paiement d'Effets, Lettre de Crédit Export,
+              etc...)</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Du,
+              Au</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Ces deux dates défiissent l'intervalle
+              de temps de la requête. Elles peuvent être saisies ou
+              sélectionnées dans le calendrier apparaissant en cliquant sur
+              l'icône calendrier.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Utilisateur</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>L'identifiant de connexion de
+              l'utilisateur ayant effectué l'action</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+              Système</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>L'identifiant système de la
+              transaction. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Résultat</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Le résultat de l'action:
+              <emphasis>Réussie</emphasis> si l'action a réussi,
+              <emphasis>Permission refusé</emphasis>e si l'action à échoué,
+              <emphasis>Erreur technique</emphasis> en cas de problème
+              technique à investiguer.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT">La liste des actions affichées comprend les colonnes
+      suivantes;</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*" />
+
+          <colspec colname="c2" colwidth="8.0*" />
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Field</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Action</guilabel> </para></entry>
+
+              <entry valign="top"><para>L'action.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Date et
+              heure</guilabel> </para></entry>
+
+              <entry valign="top"><para>La date et l'heure de l'action.
+              L'horodatage est fonction du fuseau horaire.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Utilisateur</guilabel> </para></entry>
+
+              <entry valign="top"><para>L'identifiant de connexion de
+              l'utilisateur ayant effectué l'action</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Entité</guilabel> </para></entry>
+
+              <entry valign="top"><para>L'entreprise à laquelle appartient
+              l'utilisateur</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">System
+              ID</guilabel></para></entry>
+
+              <entry valign="top"><para>L'identifiant système de la
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Résultat</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le résultat de l'action:
+              <emphasis>Réussie</emphasis> si l'action a réussi,
+              <emphasis>Permission refusé</emphasis>e si l'action à échoué,
+              <emphasis>Erreur technique</emphasis> enc as de problème
+              technique à investiguer.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT">Cliquez dans la colonne <guilabel>Action</guilabel>
+      pour voir les détail d'une action.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Requêtes d'Audit - Fonctionnalités Système</title>
+
+      <para role="TEXT">Cette option liste toutes les actions sur les
+      <xi:include href="../entities_fr.xml" xpointer="ent_System_F"
+      xmlns:xi="http://www.w3.org/2001/XInclude" />, incluant les Changements
+      de Profils, la Gestion des Droits, La Gestion des Utilisateurs et la
+      Maintenance des Données.</para>
+
+      <para role="TEXT">.En sélectionnant cette option vous obtenez la liste
+      des actions sur les <xi:include href="../entities_fr.xml"
+      xpointer="ent_System_F" xmlns:xi="http://www.w3.org/2001/XInclude" />
+      qui ont été effectuées.</para>
+
+      <para role="TEXT">La liste ne s'affiche qu'après avoir saisi les
+      critères de recherche et cliqué sur <emphasis>Chercher</emphasis>. Pour
+      afficher tous les enregistrements, entrez une astérisque dans n'importe
+      quel critère de recherche;</para>
+
+      <para role="TEXT">Les critères de recherche sont les suivants</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*" />
+
+          <colspec colname="c2" colwidth="1.0*" />
+
+          <colspec colname="c3" colwidth="6.0*" />
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Action</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Le produit concerné par la requête.
+              Sélectionnez dans la lsite déroulante qui contient tous les
+              produits accessibles à votre entreprise (par exemple Garanties
+              Bancaires, Paiement d'Effets, Lettre de Crédit Export,
+              etc...)</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Du,
+              Au</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Ces deux dates défiissent l'intervalle
+              de temps de la requête. Elles peuvent être saisies ou
+              sélectionnées dans le calendrier apparaissant en cliquant sur
+              l'icône calendrier.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Utilisateur</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>L'identifiant de connexion de
+              l'utilisateur ayant effectué l'action</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+              Système</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>L'dentifiant système de la
+              transaction. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Résultat</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Le résultat de l'action:
+              <emphasis>Réussie</emphasis> si l'action a réussi,
+              <emphasis>Permission refusé</emphasis>e si l'action à échoué,
+              <emphasis>Erreur technique</emphasis> enc as de problème
+              technique à investiguer.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT">La liste des actions affichées comprend les colonnes
+      suivantes;</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*" />
+
+          <colspec colname="c2" colwidth="8.0*" />
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Action</guilabel> </para></entry>
+
+              <entry valign="top"><para>L'action.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Date et
+              heure</guilabel> </para></entry>
+
+              <entry valign="top"><para>La date et l'heure de l'action.
+              L'horodatage est fonction du fuseau horaire.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Utilisateur</guilabel> </para></entry>
+
+              <entry valign="top"><para>L'identifiant de connexion de
+              l'utilisateur ayant effectué l'action</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Entité</guilabel> </para></entry>
+
+              <entry valign="top"><para>L'entreprise à laquelle appartient
+              l'utilisateur</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">System
+              ID</guilabel></para></entry>
+
+              <entry valign="top"><para>L'identifiant système de la
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Résultat</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le résultat de l'action:
+              <emphasis>Réussie</emphasis> si l'action a réussi,
+              <emphasis>Permission refusé</emphasis>e si l'action à échoué,
+              <emphasis>Erreur technique</emphasis> enc as de problème
+              technique à investiguer.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT">Cliquez dans la colonne <guilabel>Action</guilabel>
+      pour voir les détail d'une action.</para>
+    </section>
+  </section>
+</chapter>

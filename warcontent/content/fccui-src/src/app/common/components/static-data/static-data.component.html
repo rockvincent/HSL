@@ -1,0 +1,17 @@
+<div [ngClass]="'horMenuCssClass staticDataCompGrid'" class="{{calanderTmpClass}} {{dirClass}}">
+    <div class="p-grid tabSection">
+        <h2 class="p-col-3 sectionHeader">
+            <span id="{{eventHeader}}">{{eventHeader | translate}}</span>
+        </h2>
+    </div>
+<div class='p-grid'>
+<div class="p-col-9 sectionCol9">
+<div class="section-top" id="autoFocusDiv">
+ <dynamic-component-content  class="dynamicCompStyle" tabindex="0" type="{{componentType}}" #container id="autoFocusComp1"></dynamic-component-content>
+</div>
+</div>
+</div>    
+<div [ngClass] = "buttonStyle">
+    <button role="button" *ngIf="container && container.type" pButton class="primaryButton" label={{submit}} (click)="onClickSubmit()" id="create" [disabled]="!isParentStateValid"></button>
+</div>
+</div>

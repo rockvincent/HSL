@@ -1,0 +1,1518 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter id="Bill_Payment">
+  <title>La fonction Paiement facture</title>
+
+  <section condition="TITLE=Services de Trésorerie: Paiement de Facture;PERM=ft_billp_access"
+           id="BP" role="TOPIC">
+    <title><xi:include href="../entities_fr.xml" xpointer="ent_Bill_Payment"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+    <para role="TEXT">Les <emphasis role="bold">La fonction Paiement
+    facture</emphasis> permet d'effectuer des demandes de paiement pour la
+    banque au titre de factures provenant de bénéficiaires inscrits.</para>
+
+    <section role="ITEM">
+      <title>Paiement facture - Navigation</title>
+
+      <para role="TEXT">Pour accéder à la fonction <emphasis
+      role="bold">Paiement facture</emphasis> à partir de la barre d’outils,
+      sélectionner <emphasis>Services de trésorerie</emphasis> &gt;
+      <emphasis>La fonction Paiement facture</emphasis>.</para>
+
+      <para role="TEXT">Alternativement, selon la fonction de services de
+      trésorerie déjà sélectionnée, il peut y avoir un lien vers la <emphasis
+      role="bold">Paiement facture</emphasis> fonction du menu de navigation
+      de gauche .</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Paiement facture - Options</title>
+
+      <para role="TEXT">La fonction Paiement facture permet d’accéder au
+      module de paiement des factures accessible sur le portail Trésorerie.
+      Dans le menu de navigation de gauche de la <emphasis>Services de
+      trésorerie</emphasis> &gt; <emphasis>Paiement facture</emphasis> , un
+      certain nombre d'options sont disponibles pour le paiement de
+      factures.</para>
+
+      <para role="TEXT">Les options suivantes sont disponibles pour le
+      paiement de facture.</para>
+
+      <para role="TEXT"><variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Nouveau
+            paiement</guimenuitem></term>
+
+            <listitem>
+              <para>Créer une nouvelle demande de paiement de facture.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Service émetteur de
+            facture</guimenuitem></term>
+
+            <listitem>
+              <para>Choisir parmi une liste de bénéficiaires de service pour
+              générer une nouvelle demande de paiement de facture.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Modifier des
+            transactions</guimenuitem></term>
+
+            <listitem>
+              <para>Passer en revue, compléter et soumettre les
+              enregistrements de paiement de facture créés et sauvegardés par
+              un utilisateur, qui n'ont pas été soumis.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Récupérer des éléments non
+            signés</guimenuitem></term>
+
+            <listitem>
+              <para>Passer en revue et soumettre des enregistrements de
+              paiement de facture créés par un utilisateur, qui n'ont pas été
+              soumis faute d’habilitation suffisante.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section condition="TITLE=Paiement de Facture: Nouveau;ACCESS=BILLP_01"
+             id="CS_BP_new" role="ITEM">
+      <title>Paiement de facture - Nouveau paiement</title>
+
+      <para role="TEXT">Lorsque l'option Nouveau (paiement) est sélectionnée
+      dans le menu de navigation latéral de la page <emphasis>Services de
+      trésorerie</emphasis> &gt; <emphasis>La fonction Paiement
+      facture</emphasis> , celle-ci permet d’effectuer les demandes de
+      paiement pour les nouvelles factures reçues de bénéficiaires
+      enregistrés. Cette option affiche une liste de toutes les factures en
+      souffrance ayant été chargées dans le système.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs pouvant servir à
+      filtrer la liste. Il s’agit de <emphasis role="bold">Banque, nom du
+      bénéficiaire </emphasis>ou <guilabel
+      moreinfo="none">Catégorie</guilabel> de nom. Pour afficher tous les
+      enregistrements, saisir un astérisque dans n’importe quel champ de
+      critère.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste du système sont
+      les suivantes:</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Banque</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nom de la banque détenant la
+                facture.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom du
+                bénéficiaire</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nom du compte ayant émis la
+                facture.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom du
+                bénéficiaire local</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le nom du compte ayant émis la
+                facture, dans la langue locale.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Catégorie</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le type de facture.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Description du bénéficiaire</guilabel>
+                </para></entry>
+
+                <entry valign="top"><para>Une description des produits ou
+                services fournis par le bénéficiaire.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Pour sélectionner une facture pour paiement, cliquer
+      sur le champ de saisie de facture dans le tableau des factures.
+      Lorsqu’une facture est sélectionnée, le système demandera des détails au
+      sujet de l’entité et du compte qui doit payer la facture.</para>
+
+      <para role="TEXT">Les détails nécessaires sont les suivants:</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel
+                moreinfo="none">Entité</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le nom de l’entité associée à la
+                facture lorsqu’elle a été chargée dans le
+                système.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">Compte
+                débiteur</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer le numéro de compte à
+                partir duquel le paiement doit être effectué. Cliquer sur
+                l’icône de loupe pour l’afficher et la sélectionner dans une
+                liste de comptes valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Paiement
+                récurrent</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_check.gif"
+                                 role="CHAR_CHECK" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cocher cette case si le paiement
+                doit être un transfert à effectuer à intervalles
+                réguliers.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Lorsque tous les champs ont été renseignés, cliquer
+      sur le bouton <emphasis role="bold">Bouton Ok</emphasis> pour préciser
+      les autres détails de remise de fonds.</para>
+
+      <para role="TEXT">Les sections suivantes décrivent les détails
+      nécessaires.</para>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire de paiement - Détails généraux</title>
+
+        <para role="TEXT">La section Détails généraux décrit les données déjà
+        saisies.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Entité</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>L’entité qui doit être à l’origine
+                  du paiement. Cliquer sur l’icône Loupe pour l'afficher et la
+                  sélectionner à partir d’une liste d’entités
+                  valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Compte
+                  débiteur</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro de compte à partir
+                  duquel le paiement doit être effectué. Cliquer sur l’icône
+                  de loupe pour l’afficher et la sélectionner dans une liste
+                  de comptes valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                  produit</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le type de produit. (Paiement de
+                  facture)</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>La banque détenant le compte
+                  demandé.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant système</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Numéro de référence unique généré
+                  par <xi:include href="../entities_fr.xml"
+                  xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette
+                  demande de paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  la demande</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Date du jour</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire de paiement - Détails sur les paiements
+        récurrents</title>
+
+        <para role="TEXT">Indiquer les détails sur les paiements récurrents
+        comme suit. Cette section ne s'affiche que si l'option
+        <emphasis>Paiement récurrent</emphasis> est sélectionné sur le premier
+        écran de demande <emphasis>Nouvelle remise de fonds MT101</emphasis>
+        .</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">Date de
+                  début</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date prévue pour le
+                  premier versement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Mode de
+                  fréquence</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner la fréquence du
+                  paiement depuis le menu déroulant. Les options disponibles
+                  sont les suivantes: <programlisting format="linespecific">Quotidien
+Hebdomadaire
+Mensuel
+Trimestriel</programlisting></para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nb de
+                  transferts</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nombre de
+                  paiements/transferts à effectuer.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  fin</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date prévue pour le
+                  dernier paiement.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <note>
+          <para>Soit <guilabel>Nb de transferts</guilabel> ou <guilabel>Date
+          de fin</guilabel> sera affiché sur la base de la configuration
+          sélectionnée par votre administrateur.</para>
+        </note>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire de paiement - Détails sur la
+        transaction</title>
+
+        <para role="TEXT">Indiquer les détails sur la transaction comme
+        suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Bénéficiaire</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le nom du bénéficiaire de la
+                  facture.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> (champs de
+                  référence de facture)</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Les champs de référence de facture
+                  peuvent également être affichés ou nécessaires. Ces champs
+                  sont définis par la banque pour fournir les informations
+                  appropriées afin de convenablement faire référence à la
+                  facture associée. Certains champs peuvent avoir été
+                  préalablement renseignés lors de l'enregistrement de la
+                  facture par le client administrateur. Les autres champs
+                  pourront être facultatifs ou obligatoires (indiqué par un
+                  rouge «*») pour entrée. Cliquer sur l'icône «?» à droite du
+                  champ pour obtenir de plus amples informations sur les
+                  valeurs requises.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Montant du
+                  paiement</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le montant de la facture à
+                  payer.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">Date de
+                  transfert</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Entrer la date prévue pour le
+                  paiement de la facture.</para><note>
+                      <para>Ce champ n'est pas disponible si vous avez
+                      sélectionné l'option de paiement récurrent.</para>
+                    </note></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">Réf.
+                  client</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de référence du
+                  client pour le paiement de facture.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire de paiement - Remarques sur la
+        transaction</title>
+
+        <para role="TEXT">Indiquer les détails sur les conseils pour
+        bénéficiaire, si nécessaire, comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Remarques sur la transaction</guilabel> (La
+                  référence est uniquement utilisée dans les services
+                  bancaires par Internet d'affaires)</para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer toutes remarques
+                  pertinentes supplémentaires pour ce paiement. Cliquer sur le
+                  bouton situé à droite de ce champ pour sélectionner des
+                  phrases prédéfinies à insérer dans ce champ.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Nouveau formulaire de paiement - Boutons d'action</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>champs</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Sauvegarder</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour
+                sauvegarder la demande de paiement de facture en cours. La
+                demande de remise de fonds sera sauvegardée sous le statut
+                d'«Ébauche» et pourra être mise à jour et finalisée à une date
+                ultérieure.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Soumettre</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette option permet de soumettre la
+                demande de paiement de facture en vue de la soumettre à la
+                banque. Si d’autres autorisations sont nécessaires, celles-ci
+                seront retenues sous le statut «non signé» jusqu’à soumission
+                par un utilisateur autorisant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Annuler</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour annuler
+                la création de la demande de paiement de factures en cours et
+                pour effacer tous les détails.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Aide</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Ce bouton affiche une fonction
+                d’aide en ligne qui décrit les champs associés à la demande de
+                paiement de la facture.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <note>
+          <para>La banque doit encore approuver cette demande.</para>
+        </note>
+      </section>
+    </section>
+
+    <section condition="TITLE=Paiement de Facture: Nouveau;ACCESS=BILLP_01"
+             id="CS_BP_new" role="ITEM">
+      <title>Paiement de facture - Service d'émetteur de facture</title>
+
+      <para role="TEXT">Lorsque l'option Service d'émetteur de facture est
+      sélectionnée dans le menu de navigation latéral de la <emphasis>Services
+      de trésorerie</emphasis> &gt; <emphasis>La fonction Paiement
+      facture</emphasis> page, elle permet d'effectuer les demandes de
+      paiement pour les nouvelles factures parmi une liste de bénéficiaires de
+      service préconfigurés. La liste de l'écran de sélection des
+      bénéficiaires de services s'affiche avec les options suivantes:</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel moreinfo="none"> Nom du
+                bénéficiaire</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Sélectionner parmi une liste de
+                bénéficiaires de service d'émetteur de facture à partir du
+                menu déroulant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none"> Nom du
+                service</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Sélectionner parmi la liste des
+                services disponibles pour le bénéficiaire sélectionné à partir
+                du menu déroulant. </para><note>
+                    <para>Le service est configuré par votre
+                    administrateur.</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Lorsque vous avez sélectionné les options requises,
+      cliquer sur <guibutton>Bouton Ok</guibutton> pour créer un nouveau
+      service de facture.</para>
+
+      <para role="TEXT">Pour créer un nouveau service de facture, il convient
+      de renseigner les détails suivants:</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel
+                moreinfo="none">Entité</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le nom de l’entité associée à la
+                facture lorsqu’elle a été chargée dans le
+                système.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">Compte
+                débiteur</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer le numéro de compte à
+                partir duquel le paiement doit être effectué. Cliquer sur
+                l’icône de loupe pour l’afficher et la sélectionner dans une
+                liste de comptes valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Paiement
+                récurrent</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_check.gif"
+                                 role="CHAR_CHECK" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cocher cette case si le paiement
+                doit être un transfert à effectuer à intervalles
+                réguliers.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Une fois tous les champs renseignés, cliquer sur le
+      <emphasis role="bold">Bouton Ok</emphasis> pour préciser les autres
+      détails de remise de fonds.</para>
+
+      <para role="TEXT">Les sections suivantes décrivent les détails
+      nécessaires.</para>
+
+      <section role="ITEM">
+        <title>formulaire Service d'émetteur de facture - Détails
+        généraux</title>
+
+        <para role="TEXT">La section Détails généraux décrit les données déjà
+        saisies.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Entité</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>L’entité qui doit être à l’origine
+                  du paiement. Cliquer sur l’icône Loupe pour l'afficher et la
+                  sélectionner à partir d’une liste d’entités
+                  valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Compte
+                  débiteur</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro de compte à partir
+                  duquel le paiement doit être effectué. Cliquer sur l’icône
+                  de loupe pour l’afficher et la sélectionner dans une liste
+                  de comptes valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                  produit</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le type de produit. (Paiement de
+                  facture)</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>La banque détenant le compte
+                  demandé.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant système</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Numéro de référence unique généré
+                  par <xi:include href="../entities_fr.xml"
+                  xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette
+                  demande de paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  la demande</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Date du jour.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de service d'émetteur de facture - Détails de
+        paiement récurrent</title>
+
+        <para role="TEXT">Indiquer les détails sur les paiements récurrents
+        comme suit. Cette section ne s'affiche que si l'option
+        <emphasis>Paiement récurrent</emphasis> est sélectionné sur le premier
+        écran de demande <emphasis>Nouvelle remise de fonds MT101</emphasis>
+        .</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">Date de
+                  début</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date prévue pour le
+                  premier versement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Mode de
+                  fréquence</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner la fréquence du
+                  paiement depuis le menu déroulant. Les options disponibles
+                  sont les suivantes: <programlisting format="linespecific">Quotidien
+Hebdomadaire
+Mensuel
+Trimestriel</programlisting></para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nb de
+                  transferts</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nombre de
+                  paiements/transferts à effectuer.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  fin</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date prévue pour le
+                  dernier paiement.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <note>
+          <para>Soit <guilabel>Nb de transferts</guilabel> ou <guilabel>Date
+          de fin</guilabel> sera affiché sur la base de la configuration
+          sélectionnée par votre administrateur.</para>
+        </note>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de service d'émetteur de facture - Détails de la
+        transaction</title>
+
+        <para role="TEXT">Indiquer les détails sur la transaction comme
+        suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Bénéficiaire</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le nom du bénéficiaire de la
+                  facture.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Service</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le nom du service sélectionné
+                  parmi les options disponibles pour le bénéficiaire.
+                  </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> (champs de
+                  référence de facture)</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> / <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Les champs de référence de facture
+                  peuvent également être affichés ou nécessaires. Ces champs
+                  sont définis par la banque pour fournir les informations
+                  appropriées afin de convenablement faire référence à la
+                  facture associée. Certains champs peuvent avoir été
+                  préalablement renseignés lors de l'enregistrement de la
+                  facture par le client administrateur. Les autres champs
+                  pourront être facultatifs ou obligatoires (indiqué par un
+                  rouge «*») pour entrée. Cliquer sur l'icône «?» à droite du
+                  champ pour obtenir de plus amples informations sur les
+                  valeurs requises.</para><note>
+                      <para>Il peut s'agir d'un champ de texte ou d'une liste
+                      déroulante en fonction des paramètres choisis par votre
+                      administrateur.</para>
+                    </note></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Montant du
+                  paiement</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le montant de la facture à
+                  payer.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">Date de
+                  transfert</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Entrer la date prévue pour le
+                  paiement de la facture.</para><note>
+                      <para>Ce champ n'est pas disponible si vous avez
+                      sélectionné l'option de paiement récurrent.</para>
+                    </note></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">Réf.
+                  client</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de référence du
+                  client pour le paiement de facture.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de service d'émetteur de facture - Remarques sur la
+        transaction</title>
+
+        <para role="TEXT">Indiquer les détails sur les conseils pour
+        bénéficiaire, si nécessaire, comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Remarques sur la transaction</guilabel> (La
+                  référence est uniquement utilisée dans les services
+                  bancaires par Internet d'affaires)</para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer toutes remarques
+                  pertinentes supplémentaires pour ce paiement. Cliquer sur le
+                  bouton situé à droite de ce champ pour sélectionner des
+                  phrases prédéfinies à insérer dans ce champ.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de service d'émetteur de facture - Boutons
+        d'action</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>champs</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Sauvegarder</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour
+                sauvegarder la demande de paiement de facture en cours. La
+                demande de remise de fonds sera sauvegardée sous le statut
+                d'«Ébauche» et pourra être mise à jour et finalisée à une date
+                ultérieure.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Soumettre</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette option permet de soumettre la
+                demande de paiement de facture en vue de la soumettre à la
+                banque. Si d’autres autorisations sont nécessaires, celles-ci
+                seront retenues sous le statut «non signé» jusqu’à soumission
+                par un utilisateur autorisant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Annuler</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour annuler
+                la création de la demande de paiement de factures en cours et
+                pour effacer tous les détails.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Aide</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Ce bouton affiche une fonction
+                d’aide en ligne qui décrit les champs associés à la demande de
+                paiement de la facture.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <note>
+          <para>La banque doit encore approuver cette demande.</para>
+        </note>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Paiement récurrent - Modifier des transactions</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée dans le menu de
+      navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Paiement facture</emphasis> page, elle permet de
+      compléter une demande de paiement de facture entamée et sauvegardée par
+      un utilisateur. Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs pouvant servir à
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.</para>
+
+      <para role="TEXT">Cliquer sur le bouton <emphasis
+      role="bold">Identifiant système</emphasis> colonne de l'entrée
+      nécessaire pour l'ouvrir aux fins d'autres modifications. Lorsque vous
+      cliquez dessus, l’icône <emphasis role="bold">Piste d’audit</emphasis>
+      l’icône affichera l'utilisateur ayant créé la transaction ainsi que tous
+      ceux l’ayant modifiée, autorisée ou vérifiée.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Paiement facture - Récupérer élément non signé</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée dans le menu de
+      navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Paiement facture</emphasis> page, elle permet à un
+      utilisateur de soumettre et d'autoriser des demandes de paiement de
+      facture déjà entamées par un utilisateur n'ayant pu les
+      soumettre.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+      visualiser une liste de demandes de paiement de facture établies et
+      sauvegardées par des utilisateurs de la banque, n'ayant pu les soumettre
+      aux clients parce qu'ils ne disposaient pas de privilèges suffisants.
+      Les enregistrements simplement sauvegardés sans tentative d’envoi ne
+      sont pas inclus. Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs pouvant servir à
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.</para>
+
+      <para role="TEXT">Cliquer sur le bouton <emphasis
+      role="bold">Identifiant système</emphasis> colonne de l’entrée
+      nécessaire pour l’ouvrir dans un mode non modifiable afin de consulter
+      les données et d’effectuer la soumission. Lorsque vous cliquez dessus,
+      l’icône <emphasis role="bold">Utilisateurs</emphasis> l’icône affichera
+      l'utilisateur ayant créé la transaction ainsi que tous ceux l’ayant
+      modifiée, autorisée ou vérifiée.</para>
+
+      <para role="TEXT">Si l’habilitation est suffisante dans le profil des
+      utilisateurs, plusieurs enregistrements peuvent être soumis en une seule
+      opération directement à partir de la liste. Chaque enregistrement dans
+      la liste porte une case qui est cochée lorsqu’elle est sélectionnée. Un
+      bouton à la fin de la page envoie tous les enregistrements
+      sélectionnés.</para>
+
+      <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+      liste d’enregistrements qui ont été convenablement transmis aux clients,
+      ainsi qu’une liste d’enregistrements dont la validation a de nouveau
+      échoué. La liste actualisée des enregistrements non signés s'affiche
+      également à ce stade.</para>
+    </section>
+  </section>
+</chapter>

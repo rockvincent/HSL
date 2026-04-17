@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title><xi:include href="../entities_fr.xml" xpointer="ent_FRA"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> Module</title>
+
+  <para>La fonction <xi:include href="../entities_fr.xml" xpointer="ent_FRA"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> module permet, au nom de votre
+  société, d’organiser les échanges de Contrats de garantie de taux
+  (FRA).</para>
+
+  <para>Pour les fonctionnalités de base communes à tous les modules, tels que
+  la terminologie de base et l’utilisation de listes et formulaires, voir le
+  chapitre <emphasis>Introduction</emphasis>. Pour les descriptions de
+  fonctions, voir le chapitre <emphasis>Fonctions</emphasis>.</para>
+
+  <para>Ce chapitre offre une description détaillée des formulaires de saisie
+  utilisés par ce module et décrit toutes les fonctionnalités propres à ce
+  module.</para>
+
+  <section>
+    <title>Contrat de garantie de taux</title>
+
+    <para>Un Contrat de garantie de taux (FRA) est un contrat en vertu duquel
+    deux parties conviennent d’échanger un taux variable contre un taux
+    prédéterminé sur un dépôt fictif à échéance fixée à une date future fixée
+    (la date de règlement). La durée contractuelle d’un FRA est indiquée comme
+    étant, par exemple, 3 X 6, ce qui correspond au taux d’intérêt pendant une
+    période de trois mois courant trois mois à compter de maintenant.</para>
+
+    <para>L’«acheteur» d’un FRA souhaite être protégé contre toute hausse de
+    taux d’intérêt sur un dépôt à recevoir à une date ultérieure; le «vendeur»
+    souhaite être protégé contre toute baisse de taux d’intérêt sur un prêt à
+    effectuer pour toute livraison future. Si le taux à indexation variable
+    sur la date de règlement est supérieur au taux convenu, l’acheteur se voit
+    verser la différence par le vendeur; si le taux à indexation variable est
+    inférieur au taux convenu, le vendeur reçoit le paiement.</para>
+
+    <para>Un FRA moyen est défini comme étant un FRA dont le taux de fixation
+    découle d’une moyenne des taux observés pendant une période déterminée qui
+    diffère de la période de paiement.</para>
+  </section>
+
+  <section condition="TITLE=FRA - Formulaire d'Initiation;PERM=fr_access;ACCESS=FR_01"
+           id="FR_fr_initiation_form" role="SECTION">
+    <title>Formulaire «Créer un nouveau FRA»</title>
+
+    <para>Il s’agit de la description détaillée du formulaire de saisie
+    affichée par la fonction <guimenuitem>Entrer contrat de garantie de
+    taux&gt; Nouvel échange</guimenuitem> .</para>
+
+    <section role="SECTION">
+      <title>Détails Généraux</title>
+
+      <informaltable frame="all" role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="column-1" colwidth="2357*"/>
+
+          <colspec colname="column-2" colwidth="6499*"/>
+
+          <tbody>
+            <row>
+              <entry colsep="1" rowsep="1"><para><emphasis
+              role="bold">Champ</emphasis></para></entry>
+
+              <entry colsep="1" rowsep="1"><para><emphasis
+              role="bold">Description</emphasis></para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para><guilabel>Identifiant
+              Système</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Numéro d’identification de
+              l’échange. Généré automatiquement par le système. Champ lecture
+              seule. (Exemple: FR1102000830)</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para><guilabel>Identifiant du
+              modèle</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Numéro d’identification du
+              modèle.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para><guilabel>Référence
+              Client</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Nom/numéro du
+              client.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para><guilabel>Date de la
+              demande</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Date du jour. Généré
+              automatiquement par le système. Champ lecture seule. Le format
+              est JJ/MM/AAAA (exemple: 01/12/2010)</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <section role="SECTION">
+        <title>Informations relatives au demandeur</title>
+
+        <informaltable frame="all" role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="column-1" colwidth="2357*"/>
+
+            <colspec colname="column-2" colwidth="6499*"/>
+
+            <tbody>
+              <row>
+                <entry colsep="1" rowsep="1"><para><emphasis
+                role="bold">Champ</emphasis></para></entry>
+
+                <entry colsep="1" rowsep="1"><para><emphasis
+                role="bold">Description</emphasis></para></entry>
+              </row>
+
+              <row>
+                <entry colsep="1"
+                rowsep="1"><para><guilabel>Nom</guilabel></para></entry>
+
+                <entry colsep="1" rowsep="1"><para>Obligatoire. La valeur par
+                défaut est l’identifiant de connexion de la société. Champ
+                lecture seule.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="SECTION">
+        <title>Informations relatives à la banque</title>
+
+        <informaltable frame="all" role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="column-1" colwidth="2357*"/>
+
+            <colspec colname="column-2" colwidth="6499*"/>
+
+            <tbody>
+              <row>
+                <entry colsep="1" rowsep="1"><para><emphasis
+                role="bold">Champ</emphasis></para></entry>
+
+                <entry colsep="1" rowsep="1"><para><emphasis
+                role="bold">Description</emphasis></para></entry>
+              </row>
+
+              <row>
+                <entry colsep="1"
+                rowsep="1"><para><guilabel>Nom</guilabel></para></entry>
+
+                <entry colsep="1" rowsep="1"><para>Obligatoire. La valeur par
+                défaut est <emphasis role="bold">Bank of New York Mellon
+                Group</emphasis>. </para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="SECTION">
+      <title>Détails de Contrat de garantie de taux</title>
+
+      <informaltable frame="all" role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="column-1" colwidth="2357*"/>
+
+          <colspec colname="column-2" colwidth="6499*"/>
+
+          <tbody>
+            <row>
+              <entry colsep="1" rowsep="1"><para><emphasis
+              role="bold">Champ</emphasis></para></entry>
+
+              <entry colsep="1" rowsep="1"><para><emphasis
+              role="bold">Description</emphasis></para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para><guilabel>Date de
+              l’échange</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Date de l’échange.
+              </para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para><guilabel>Date d’entrée en
+              vigueur</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Entrée en vigueur de
+              l’échange. </para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para><guilabel>Date de
+              conclusion</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Obligatoire. Date de la
+              résiliation de l’échange. </para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1"
+              rowsep="1"><para><guilabel>Acheter/Vendre</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Sélectionner l’un des boutons
+              d’option:</para><para><emphasis role="bold">Acheter</emphasis>
+              indique que vous souscrivez à l’option et que vous paierez par
+              conséquent la prime de l’option.</para><para><emphasis
+              role="bold">Vendre</emphasis> indique que vous êtes sur le point
+              de vendre l’option et que vous recevrez par conséquent, la prime
+              de l’option.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1"
+              rowsep="1"><para><guilabel>Contrepartie</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Obligatoire. Nom d’une
+              contrepartie à s’associer avec l’échange. Sélectionner à partir
+              de la liste déroulante.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1"
+              rowsep="1"><para><guilabel>Portefeuille</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Obligatoire. Nom du
+              portefeuille à associer à l’échange. Sélectionner à partir de la
+              liste déroulante.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para><guibutton>Flux de
+              trésorerie</guibutton></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Cliquer sur ce bouton pour
+              ouvrir la fenêtre Flux de trésorerie.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para><guibutton>Échéancier des
+              actifs</guibutton></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Cliquer sur ce bouton pour
+              ouvrir la fenêtre Échéancier des actifs.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para><guilabel>Montant
+              notationnel</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Obligatoire. Montant
+              notationnel de l’échange. Dans le premier champ, indiquer la
+              devise; Cliquer sur l’icône de la loupe pour faire un choix.
+              Dans le deuxième champ, indiquez le montant notationnel de la
+              jambe.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1"
+              rowsep="1"><para><guilabel>Indice</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Index à utiliser avec
+              l’échange. Sélectionner à partir de la liste
+              déroulante.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1"
+              rowsep="1"><para><guilabel>Durée</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1">Durée du taux variable. Insérer le
+              nombre de jours/semaines/mois/années dans le premier champ.
+              Sélectionner dans la liste déroulante: <literal>Jours</literal>,
+              <literal>Semaines</literal>, <literal>Mois</literal> ou
+              <literal>Années</literal>.</entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para><guilabel>Taux
+              (%)</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Taux d’intérêt convenu avec
+              la contrepartie.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1"
+              rowsep="1"><para><guilabel>Base</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Convention de décompte de
+              jours utilisée pour calculer le nombre de jours dans une période
+              de paiement d’intérêts. Voir <emphasis>Tableau 1 - Convention de
+              décompte de jours</emphasis> au chapitre
+              <emphasis>Tableaux</emphasis> pour de plus amples
+              informations.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1"
+              rowsep="1"><para><guilabel>Remise</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Convention pour déduction du
+              montant de règlement à la date de paiement. Les choix sont les
+              suivants:</para><para><emphasis role="bold">Disque
+              fixe</emphasis> - Déduction à taux fixe en début de période. Les
+              intérêts seront réduits à l’aide du taux fixe du
+              FRA</para><para><emphasis role="bold">Double disque</emphasis> -
+              Les intérêts fixes seront déduits en tenant compte d’un taux
+              fixe et les intérêts prévus seront déduits à l’aide d’un taux
+              variable</para><para><emphasis role="bold">Disque
+              Forward</emphasis> - Déduction au taux prévu. Cette option est
+              celle par défaut pour les FRA</para><para><emphasis
+              role="bold">Disque Strike</emphasis> - Non utilisé dans un
+              FRA</para><para><emphasis role="bold">Disque de ratio</emphasis>
+              - Autre convention de déduction prise en compte dans les taux
+              variables et fixes lors de la déduction des
+              intérêts</para><para><emphasis role="bold">Aucune
+              déduction</emphasis></para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <section role="SECTION">
+        <title>Détails sur les frais</title>
+
+        <informaltable frame="all" role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="column-1" colwidth="2357*"/>
+
+            <colspec colname="column-2" colwidth="6499*"/>
+
+            <tbody>
+              <row>
+                <entry colsep="1" rowsep="1"><para><emphasis
+                role="bold">Champ</emphasis></para></entry>
+
+                <entry colsep="1" rowsep="1"><para><emphasis
+                role="bold">Description</emphasis></para></entry>
+              </row>
+
+              <row>
+                <entry colsep="1" rowsep="1"><para><guibutton>Ajouter des
+                frais</guibutton></para></entry>
+
+                <entry colsep="1" rowsep="1"><para>Cliquer sur ce bouton pour
+                ouvrir la fenêtre Ajouter des frais.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="SECTION">
+        <title>Détails sur l’échéancier</title>
+
+        <informaltable frame="all" role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="column-1" colwidth="2357*"/>
+
+            <colspec colname="column-2" colwidth="6499*"/>
+
+            <tbody>
+              <row>
+                <entry colsep="1" rowsep="1"><para><emphasis
+                role="bold">Champ</emphasis></para></entry>
+
+                <entry colsep="1" rowsep="1"><para><emphasis
+                role="bold">Description</emphasis></para></entry>
+              </row>
+
+              <row>
+                <entry colsep="1"
+                rowsep="1"><para><guilabel>Écart</guilabel></para></entry>
+
+                <entry colsep="1" rowsep="1"><para>Nombre de jours durant
+                lesquels la date de roulement de paie réelle sera décalée à
+                partir de la date de roulement de paie
+                établie.</para><para>S’il s’agit d’une valeur négative, la
+                date de roulement de paie est antérieure à la date d’entrée en
+                vigueur.</para><para>S’il s’agit d’une valeur positive, la
+                date de roulement de paie est ultérieure à la date d’entrée en
+                vigueur.</para></entry>
+              </row>
+
+              <row>
+                <entry colsep="1" rowsep="1"><para><guilabel>Date de roulement
+                de paie</guilabel></para></entry>
+
+                <entry colsep="1" rowsep="1"><para>La convention sur les jours
+                de roulement d’activité pour les paiements intervenant en
+                dehors des jours ouvrables. Voir <emphasis>Tableau 4 -
+                Convention sur les jours de roulement d’activité</emphasis> au
+                chapitre <emphasis>Tableaux</emphasis> pour obtenir une
+                explication sur les options.</para></entry>
+              </row>
+
+              <row>
+                <entry colsep="1" rowsep="1"><para><guilabel>Calendrier de
+                paiement</guilabel></para></entry>
+
+                <entry colsep="1" rowsep="1"><para>Calendrier de congés qui
+                <xi:include href="../entities_fr.xml" xpointer="ent_applisump"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> sera utilisé dans
+                la préparation des événements (comme les paiements, les
+                réinitialisations, etc.) conjointement à cette jambe.
+                Sélectionner à partir de la liste déroulante.</para></entry>
+              </row>
+
+              <row>
+                <entry colsep="1"
+                rowsep="1"><para><guilabel>Écart</guilabel></para></entry>
+
+                <entry colsep="1" rowsep="1"><para>Nombre de jours durant
+                lesquels la date de roulement de réinitialisation réelle sera
+                décalée à partir de la date de roulement de réinitialisation
+                établie.</para><para>S’il s’agit d’une valeur négative, la
+                date de roulement de réinitialisation est antérieure à la date
+                d’entrée en vigueur.</para><para>S’il s’agit d’une valeur
+                positive, la date de roulement de réinitialisation est
+                ultérieure à la date d’entrée en vigueur.</para></entry>
+              </row>
+
+              <row>
+                <entry colsep="1" rowsep="1"><para><guilabel>Date de roulement
+                de réinitialisation</guilabel></para></entry>
+
+                <entry colsep="1" rowsep="1"><para>Convention sur les jours
+                ouvrés de roulement pour les réinitialisations intervenant en
+                dehors des jours ouvrables. Voir <emphasis>Tableau 4 -
+                Convention sur les jours de roulement d’activité</emphasis> au
+                chapitre <emphasis>Tableaux</emphasis> pour obtenir une
+                explication sur les options.</para></entry>
+              </row>
+
+              <row>
+                <entry colsep="1" rowsep="1"><para><guilabel>Calendrier de
+                réinitialisation</guilabel></para></entry>
+
+                <entry colsep="1" rowsep="1"><para>Calendrier de congés qui
+                <xi:include href="../entities_fr.xml" xpointer="ent_applisump"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> sera utilisé dans
+                la préparation des événements (comme les paiements, les
+                réinitialisations, etc.) conjointement à cette
+                jambe.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="SECTION">
+      <title>Instructions pour la banque uniquement</title>
+
+      <informaltable frame="all" role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="column-1" colwidth="2357*"/>
+
+          <colspec colname="column-2" colwidth="6499*"/>
+
+          <tbody>
+            <row>
+              <entry colsep="1" rowsep="1"><para> <emphasis
+              role="bold">Champ</emphasis> </para></entry>
+
+              <entry colsep="1" rowsep="1"><para> <emphasis
+              role="bold">Description</emphasis> </para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para><guilabel>Autres
+              informations</guilabel></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Champ dans lequel vous pouvez
+              communiquer toute autre information à la banque.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+</chapter>

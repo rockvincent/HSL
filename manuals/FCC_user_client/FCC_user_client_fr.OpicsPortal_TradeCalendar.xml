@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title>Calendrier commercial</title>
+
+  <para>Le présent chapitre décrit un ensemble d’écrans fournissant un type
+  novateur de rapport dont les résultats sont présentés dans un calendrier.
+  Cette fonctionnalité offre un service frontal en ligne pour suivre les
+  événements liés aux transactions d’utilisateur.</para>
+
+  <para>Il permet par exemple, à un exportateur d’anticiper la date
+  d’expiration à venir d’une lettre de crédit émise en sa faveur, ou à un
+  client d’anticiper la date d’échéance imminente d’un prêt.</para>
+
+  <section>
+    <title>Tour d’horizon</title>
+
+    <para>L’utilisation du <emphasis>Calendrier commercial</emphasis> module
+    vous permettra de suivre les événements associés à vos transactions
+    initiées via le portail, ainsi que tout événement personnalisé (comme les
+    désignations ou rappels) lié à l’activité de votre société, de la même
+    manière que vous le feriez à l’aide d’un calendrier électronique
+    partagé.</para>
+
+    <para>Ce module vous permet de surveiller les dates clés liées aux
+    produits gérés par le système, ainsi que d’ajouter vos événements ou
+    alertes personnalisés, ce qui fait de votre page portail un planificateur
+    automatique et personnalisé.</para>
+
+    <para>Le calendrier apparaît sur votre page d’accueil, ainsi que les
+    événements du jour. Il est également accessible sous forme d’application
+    plein écran permettant de visualiser les événements par jour, par mois ou
+    par type sur une période de temps plus longue au moyen de la <emphasis>Vue
+    échéancier</emphasis>. Pour tout événement lié à une transaction
+    existante, un simple clic sur un lien dédié vous donne accès aux détails
+    et à l’historique de la transaction.</para>
+
+    <para>Les sections suivantes décrivent les trois principaux composants de
+    la <emphasis>Calendrier commercial</emphasis> soit, le composant
+    Calendrier, le composant Événements commerciaux et le composant
+    Application.</para>
+  </section>
+
+  <section>
+    <title>Composant de calendrier</title>
+
+    <para>Ce composant affiche le calendrier lui-même. Il affiche un
+    calendrier pour le mois, la date du jour ouvrable dans votre fuseau
+    horaire en surbrillance et sert de table des matières permettant d’accéder
+    aux détails d’une date quelconque. Cliquer sur un jour pour afficher les
+    événements de ce jour en pleine page. Cliquer sur le nom d’un mois pour
+    afficher les événements de ce mois en pleine page. Cliquer sur les flèches
+    de part et d’autre du nom du mois pour voir les mois précédents et
+    suivants.</para>
+
+    <para>Les jours associés aux dates clés sont automatiquement mis en
+    surbrillance avec une couleur de fond spécifique. Cette information
+    visuelle facilite la détection dès la page d’accueil des principaux
+    événements relatifs aux transactions ayant lieu au cours du mois.</para>
+
+    <para>Un exemple de vue du calendrier est donné ci-dessous. Dans cet
+    exemple, aucun événement n’est associé à n’importe quelle date du
+    mois) :</para>
+
+    <figure>
+      <info/>
+
+      <mediaobject>
+        <imageobject>
+          <imagedata depth="141.75pt" fileref="calander.GIF" width="166.5pt"/>
+        </imageobject>
+      </mediaobject>
+    </figure>
+
+    <para>Exemple : Calendrier commercial</para>
+  </section>
+
+  <section>
+    <title>Composant Événements commerciaux</title>
+
+    <para>Ce composant récapitule les événements clés de la date courante et
+    affiche les différentes alertes liées aux transactions en attente ou aux
+    récentes notifications. Cette section de l’écran se compose de trois
+    sous-sections, couvrant chacune un type d’événement spécifique. Selon
+    votre site, il se peut que certaines de ces trois sous-sections soient
+    indisponibles.</para>
+
+    <section>
+      <title>portlet</title>
+
+      <para>Cette liste répertorie tous les événements de la journée en cours.
+      Les événements répertoriés sont les événements propres aux transactions
+      de votre société, ainsi que tout événement personnalisé ajouté
+      manuellement par des utilisateurs de votre société.</para>
+
+      <para>Les transactions affichées sont les enregistrements portant une
+      date clé correspondant à la date du jour ouvrable en cours.</para>
+    </section>
+
+    <section>
+      <title>Transactions en attente récentes</title>
+
+      <para>Cette liste affiche les transactions en attente les plus récentes
+      initiées de votre société pour tout produit et tout type de transaction,
+      qu’il s’agisse d’une initiation, d’un amendement ou d’un message. En
+      attente signifie <emphasis>Incomplet</emphasis> (Ébauche) ou
+      <emphasis>Non contrôlé</emphasis> (Non contrôlé), et donc pas encore
+      transmis à la banque.</para>
+
+      <para>Chaque entrée indique le <emphasis>Identifiant
+      Système</emphasis>de la transaction, suivi du code produit et du type de
+      transaction (<emphasis>Nouveau</emphasis>, <emphasis>Amender</emphasis>,
+      ou <emphasis>Message</emphasis>). Cliquez sur le bouton
+      <emphasis>Identifiant Système</emphasis> pour ouvrir l’enregistrement de
+      transaction dans le mode approprié pour son statut. Autrement dit, une
+      transaction en simple attente de signature s’ouvre en mode non
+      modifiable, tandis qu’un enregistrement incomplet s’ouvre dans le
+      formulaire modifiable correspondant à son type de transaction.</para>
+
+      <para>Pour éviter de surcharger votre page d’accueil, la liste présente,
+      par défaut, les cinq transactions les plus récentes (triées par date
+      d’entrée). Cela peut être modifié en définissant une valeur différente
+      dans le fichier de configuration approprié.</para>
+    </section>
+  </section>
+
+  <section>
+    <title>Composant application</title>
+
+    <para>Lorsque vous cliquez sur une date ou le nom du mois dans le
+    composant <emphasis>Calendrier commercial</emphasis> sur votre page
+    d’accueil, il ouvre l’application calendrier pour afficher une vue en
+    plein écran du texte suivant.</para>
+
+    <section>
+      <title>Types de Vue calendrier</title>
+
+      <para>La vue plein écran présente un calendrier identique sur la page
+      d’accueil, sur le côté gauche. Cette opération s’appelle : <emphasis>Vue
+      standard</emphasis>. Cliquer <emphasis>Passer à la Vue
+      échéancier</emphasis> située en dessous, pour passer au <emphasis>Vue
+      échéancier</emphasis>.</para>
+
+      <para>Dans <emphasis>Vue standard</emphasis>, le calendrier est limité à
+      un mois et vous pourrez indiquer deux dates dans les 30 jours pour
+      limiter sa recherche. Pour afficher un seul jour, configurer les deux
+      dates égales à ce jour.</para>
+
+      <para>La fonction <emphasis>Calendrier commercial</emphasis> s’ouvre
+      dans <emphasis>Vue standard</emphasis> par défaut. Si vous cliquez sur
+      une journée spécifique, la partie principale de l’écran affiche tous les
+      événements de ce jour. Si vous cliquez sur un nom de mois, il indique
+      tous les événements du mois.</para>
+
+      <para>Dans <emphasis>V
+      </emphasis><emphasis>ue</emphasis><emphasis>échéancier</emphasis>, la
+      recherche peut s’étendre sur une période de trois mois. Les dates clés
+      ne sont pas regroupées par date, mais plutôt par produit, puis par type
+      de produit. La fourchette de dates est réglable dans les champs de
+      critères de recherche en haut de l’écran. Pour revenir à <emphasis>Vue
+      standard</emphasis>, cliquez sur <emphasis>Passer à la Vue
+      standard</emphasis>, sous le calendrier.</para>
+    </section>
+
+    <section>
+      <title>Liste d’événements</title>
+
+      <para>Comme d’habitude, avec des listes, vous pourrez saisir des
+      critères de recherche dans un groupe de champs en haut de la page et
+      cliquer sur <emphasis>Recherche</emphasis>, pour afficher les
+      enregistrements correspondant à ces critères.</para>
+
+      <para><emphasis>Liste d’événements</emphasis> affiche les champs
+      suivants, selon le type de vue sélectionné :</para>
+
+      <informaltable frame="all">
+        <tgroup cols="3">
+          <colspec colname="column-1" colwidth="1860*"/>
+
+          <colspec colname="column-2" colwidth="2028*"/>
+
+          <colspec colname="column-3" colwidth="4968*"/>
+
+          <thead>
+            <row>
+              <entry>Champ</entry>
+
+              <entry>Affiché dans</entry>
+
+              <entry>Description</entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry colsep="1" rowsep="1"><para>
+              <guilabel>Référence</guilabel> </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Les deux <emphasis>Vue
+              standard</emphasis> et <emphasis>Vue
+              échéancier</emphasis></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>!!! 1. À
+              ajouter!!!</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para> <guilabel>Date</guilabel>
+              </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Les deux <emphasis>Vue
+              standard</emphasis> et <emphasis>Vue
+              échéancier</emphasis></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Indique le jour de
+              l’événement.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para> <guilabel>Type</guilabel>
+              </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Les deux <emphasis>Vue
+              standard</emphasis> et <emphasis>Vue
+              échéancier</emphasis></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Affiche soit le code produit,
+              s’il s’agit d’une date clé d’un enregistrement de transaction,
+              soit le mot clé <emphasis>Év</emphasis>. si l’événement est
+              ajouté manuellement au calendrier.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para> <guilabel>Titre</guilabel>
+              </para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Les deux <emphasis>Vue
+              standard</emphasis> et <emphasis>Vue
+              échéancier</emphasis></para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Donne une description de la
+              date clé, s’il implique un enregistrement de transaction (comme
+              <emphasis>Date d’émission, Date d’expiration, Date d’échéance,
+              Date de dernière expédition, Date de demande</emphasis>, etc.).
+              Sinon, il affiche le titre choisi par l’utilisateur lors de la
+              saisie des détails de l’événement personnalisé.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para> <guilabel>Nom
+              d’utilisateur</guilabel> </para></entry>
+
+              <entry colsep="1" rowsep="1"><para><emphasis>Vue
+              standard</emphasis><emphasis> </emphasis>seul</para></entry>
+
+              <entry colsep="1" rowsep="1"><para>Pour un événement statique,
+              il indique le nom du propriétaire de l’événement.</para></entry>
+            </row>
+
+            <row>
+              <entry colsep="1" rowsep="1"><para> <guilabel>Entité</guilabel>
+              </para></entry>
+
+              <entry colsep="1" rowsep="1"><para><emphasis>Vue
+              échéancier</emphasis><emphasis> </emphasis>seul</para></entry>
+
+              <entry colsep="1" rowsep="1"><para>!!! 2. À
+              ajouter!!!</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para>Cliquer <emphasis>Recherche</emphasis> pour afficher la liste
+      d’événements basés sur les critères précités.</para>
+    </section>
+  </section>
+</chapter>

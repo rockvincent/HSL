@@ -1,0 +1,40 @@
+<div class="p-lg-12 p-md-12 p-sm-12 removeSpace">
+  <p-card>
+    <mat-tab-group animationDuration="0ms" (selectedTabChange)="onTabChange($event)">
+      <mat-tab *ngFor="let item of items; let i = index" class="parentTab" >
+        <ng-template mat-tab-label>
+            <label> {{item.label}} </label>
+        </ng-template>
+            <div>
+
+            <dynamic-component-content class="dynamicCompStyle"
+            type="{{ item?.child?.componentKey}}" widgetDetails="{{ widgets | json }}" #container
+            ></dynamic-component-content>
+
+            <mat-tab-group *ngIf="item.isNested" class = "nestedTabStyle" animationDuration="0ms" (selectedTabChange)="onNestedTabChange($event, item.items)">
+              <mat-tab *ngFor="let nestedItem of item.items; let j = index" class="nestedTabStyle">
+                 <ng-template mat-tab-label>
+                   <label>{{nestedItem.label}}  </label>
+                 </ng-template>
+                <dynamic-component-content  class="dynamicCompStyle"
+                type="{{ nestedItem?.child?.componentKey}}"
+                widgetDetails="{{ widgets | json }}" [data]="j" #nestedContainer *ngIf="shouldLoadNestedTabContent(j)">
+                </dynamic-component-content>
+            <div *ngIf = "item.id === itemIdTnx" class="sticky">
+              <fcc-common-dynamic-button [inputParams] = 'params'></fcc-common-dynamic-button>
+            </div>
+          </mat-tab>
+        </mat-tab-group>
+            <div *ngIf = "item.id === itemIdTnx && isActionsAvailable" class="sticky">
+              <fcc-common-dynamic-button [inputParams] = 'params'></fcc-common-dynamic-button>
+            </div>
+
+        </div>
+      </mat-tab>
+    </mat-tab-group>
+  </p-card>
+</div>
+
+
+
+

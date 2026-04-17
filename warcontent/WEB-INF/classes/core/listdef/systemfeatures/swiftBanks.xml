@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--  ListDef xml for SwiftBanks Look Up
+		Page size is less than 10 for a dialog so specify the dimensions exactly
+ -->
+<listdef ordered="y" default_order="bic" default_order_type="a" page="10" dialog_type="swift_bic">
+	
+	<column name="bic" align="left" width="15%" loca_key="SWIFT_BIC">
+		<!-- JavaScript Pass back -->
+		<js-pass-back>
+			<array-element index="0" column="BANK_NAME"/>
+			<array-element index="1" column="address"/>
+			<array-element index="2" column="postCode"/>
+			<array-element index="3" column="city"/>
+			<array-element index="4" column="bic"/>
+			<array-element index="5" column="branch"/>
+			<array-element index="6" value=""/>
+			<array-element index="7" value=""/>
+			<array-element index="8" column="country"/>
+			<array-element index="9" value="swiftBank"/>
+		    <array-element index="10" column="department"/>
+			<array-element index="11" column="sub_department"/>
+			<array-element index="12" column="building_number"/>
+			<array-element index="13" column="building_name"/>
+			<array-element index="14" column="floor"/>
+			<array-element index="15" column="post_box"/>
+			<array-element index="16" column="room"/>
+			<array-element index="17" column="town_location_name"/>
+			<array-element index="18" column="country_sub_division"/>
+			<array-element index="19" column="district_name"/>
+			<array-element index="20" column="town_name"/>
+			<array-element index="21" column="street_name"/>
+			<array-element index="22" column="post_code"/> 
+		</js-pass-back>
+	</column>
+	<column name="branch" align="left" width="15%" loca_key="SWIFT_BANK_BRANCH"/>
+	<column name="BANK_NAME" align="left" width="20%" loca_key="SWIFT_BANK_NAME"/>
+	<column name="city" align="left" width="15%" loca_key="SWIFT_BANK_CITY"/>
+	<column name="country" align="left" width="10%" loca_key="SWIFT_BANK_COUNTRY" columnFilterType="input-multiselect"/>/>
+	
+	<!-- Hidden Fields -->
+	<column name="type" hidden="y"/>
+	<column name="address" hidden="y"/>
+	<column name="postCode" hidden="y"/>
+	<column name="parentId" hidden="y"/>
+	<column name="inst_id_name" hidden="y"/>
+	<column name="inst_id_value" hidden="y"/>
+	<column name="branch" hidden="y"/>
+	<column name="department" hidden="y"/>
+	<column name="sub_department" hidden="y"/>
+	<column name="building_number" hidden="y"/>
+	<column name="building_name" hidden="y"/>
+	<column name="floor" hidden="y"/>
+	<column name="post_box" hidden="y"/>
+	<column name="room" hidden="y"/>
+	<column name="town_location_name" hidden="y"/>
+	<column name="country_sub_division" hidden="y"/>
+	<column name="district_name" hidden="y"/>
+	<column name="town_name" hidden="y"/>
+	<column name="street_name" hidden="y"/>
+	<column name="post_code" hidden="y"/>
+	<!-- parameters -->
+	<parameter name="bic" size="10"	max_length="11" loca_key="SWIFT_BIC" input="y" default=""/>
+	<parameter name="SWIFT_BANK_NAME" size="20" max_length="35" loca_key="SWIFT_BANK_NAME" input="y" default=""/>
+	<parameter name="branch" size="5" max_length="35" loca_key="SWIFT_BANK_BRANCH" input="y" default=""/>
+	<parameter name="country" size="3"	max_length="2" loca_key="SWIFT_BANK_COUNTRY" multiple="y" input="y" default="" type="Country"/>
+	
+	<!-- candidates -->
+	<candidate name="bankData">
+		<filter>
+			<criteria>
+				<column name="bic"/>
+				<operator type="like"/>
+				<value type="parameter">
+					bic
+				</value>
+			</criteria>
+				<criteria>
+				<column name="BANK_NAME"/>
+				<operator type="like"/>
+				<value type="parameter">
+					SWIFT_BANK_NAME
+				</value>
+			</criteria>
+			<criteria>
+				<column name="country"/>
+				<operator type="like"/>
+				<value type="parameter">
+					country
+				</value>
+			</criteria>
+			<criteria>
+				<column name="branch"/>
+				<operator type="like"/>
+				<value type="parameter">
+					branch
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+	<filter>
+		<criteria>
+			<column name="type"/>
+			<operator type="equal"/>
+			<value type="string">
+				01
+			</value>
+		</criteria>
+	</filter>
+</listdef>

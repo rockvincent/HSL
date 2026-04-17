@@ -1,0 +1,74 @@
+{
+	"productcode": "N001_SE_UPLOAD",
+	"buttons": [
+		{
+			"buttonName": "initiateGenericFileUpload",
+			"permission": "se_uload_save",
+			"buttonClass": "primaryButton",
+			"routerLink": "productScreen?productCode=SE&subProductCode=ULOAD&tnxTypeCode=01&mode=INITIATE"
+		}
+	],
+	"tabs": [
+		{
+			"tabName": "seInquiry",
+			"listdefName": "/commonservices/listdef/customer/SE/customerInquirySEFileUploadList",
+			"permission": "se_uload_access",
+			"index": 0,
+			"selected": "true"
+		},
+		{
+			"tabName": "draft",
+			"listdefName": "/commonservices/listdef/customer/SE/customerDraftSEFileUploadList",
+			"permission": "se_uload_access",
+			"index": 1,
+			"selected": "",
+			"buttonList": [
+			{
+					"name": "delete",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission":"se_uload_save",
+			        "localizationKey": "discard"
+			        }
+			]
+		},
+		{
+			"tabName": "sePendingApproval",
+			"listdefName": "/commonservices/listdef/customer/SE/customerPendingClientSEFileUploadList",
+			"permission": "se_uload_access",
+			"index": 2,
+			"selected": "",
+			"commentsRequired": "true",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "secondaryButton deleteHard",
+			        "permission": "se_uload_save",
+			        "localizationKey": "discard"
+		      	},
+				{
+			        "name": "return",
+			        "type": "submit",
+			        "styleClass": "secondaryButton rejectButton",
+			        "permission": "se_uload_approve",
+			        "localizationKey": "return"
+		      	},
+		      	{
+			        "name": "approve",
+			        "type": "submit",
+			        "styleClass": "primaryButton approveButton",
+			        "permission": "se_uload_approve",
+			        "localizationKey": "approve"
+		      	}		      	
+			]
+		},
+		{
+			"tabName": "sePendingBankApproval",
+			"listdefName": "/commonservices/listdef/customer/SE/customerPendingBankSEFileUploadList",
+			"permission": "se_uload_access",
+			"index": 3,
+			"selected": ""
+		}
+	]
+}

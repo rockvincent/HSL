@@ -1,0 +1,1262 @@
+{
+	"draweeName": "drawee_name",
+	"bankComments": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "bo_comment",
+			"field": "text"
+		}
+	},
+	"crossRefParentTnxId": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "cross_references",
+			"field": {
+				"type": "complex",
+				"section": "cross_reference",
+				"field": "tnx_id"
+			}
+		}
+	},
+	"linkedLicenses": {
+		"write_api_field": {
+			"type": "complex",
+			"field": "linked_licenses"
+		},
+		"read_api_field": {
+			"type": "json",
+			"field": "linked_licenses"
+		}
+	},
+"subTnxtype": {
+	 "read_api_field": "sub_tnx_type_code"
+	},	
+  "bankReference": "bo_ref_id",
+	"creationDate": "appl_date",
+	"TENOR_TYPE": "TENOR_TYPE",
+	"entity": "entity",
+	"actionReqCode": "action_req_code",
+	"customerInstructionText": {
+		"write_api_field": "free_format_text",
+		"read_api_field": {
+			"type": "complex",
+			"section": "free_format_text",
+			"field": "text"
+		}
+	},
+	"paymentTenors": {
+		"write_api_field": {
+			"type": "array",
+			"field": "payment_tenors",
+			"data": {
+				"field": "payment_tenor",
+				"columns": {
+					"ecTenorType": "tenor_type",
+					"ecPaymentReference": "tenor_id",
+					"ecDraftText": "draft_text",
+					"ecTenor": "tenor_days_type_sight",
+					"ecTenorOtherDetails": "tenor_type_details_sight",
+					"ecMaturityDate": "maturity_date",
+					"inputValNum": "tenor_days",
+					"inputDays": "tenor_period",
+					"inputFrom": "tenor_from_after",
+					"inputSelect": "tenor_days_type",
+					"inputSelectOther": "tenor_type_details",
+					"ecBaseDate": "tenor_base_date",
+					"paymentCurCode": "payment_cur_code",
+					"paymentAmt": "payment_amt",
+					"amendStatus": "amend_status",
+					"status": "status",
+					"paymentTenorId": "payment_tenor_id"
+				}
+			}
+		},
+		"read_api_field": {
+			"type": "array",
+			"section": "payment_tenors",
+			"field": {
+				"type": "array",
+				"section": "payment_tenor",
+				"fieldsMap": {
+					"ecTenorType": "tenor_type",
+					"ecPaymentReference": "tenor_id",
+					"ecDraftText": "draft_text",
+					"ecTenorClubbed": "",
+					"ecTenor": "tenor_days_type_sight",
+					"ecTenorOtherDetails": "tenor_type_details_sight",
+					"ecMaturityDate": "maturity_date",
+					"inputValNum": "tenor_days",
+					"inputDays": "tenor_period",
+					"inputFrom": "tenor_from_after",
+					"inputSelect": "tenor_days_type",
+					"inputSelectOther": "tenor_type_details",
+					"ecBaseDate": "tenor_base_date",
+					"paymentCurCode": "payment_cur_code",
+					"paymentAmt": "payment_amt",
+					"status": "status",
+					"amendStatus": "amend_status",
+					"paymentTenorId": "payment_tenor_id"
+				}
+			}
+		}
+	},
+	"returnComments": {
+		"write_api_field": "return_comments",
+		"read_api_field": {
+			"type": "complex",
+			"section": "return_comments",
+			"field": "text"
+		}
+	},
+	"subProductCode": "sub_product_code",
+	"templateName": "template_id",
+	"templateDescription": "template_description",
+	"fetchedTemplate": {
+		"read_api_field": "template_id"
+	},
+	"collectionTypeOptions": "ec_type_code",
+	"docsSendMode": "docs_send_mode",
+	"ecCustomerReference": "cust_ref_id",
+	"drawerEntity": "entity",
+	"drawerName": "drawer_name",
+	"drawerFirstAddress": "drawer_address_line_1",
+	"drawerSecondAddress": "drawer_address_line_2",
+	"drawerThirdAddress": "drawer_dom",
+	"drawerFourthAddress": "drawer_address_line_4",
+	"draweeEntity": "drawee_name",
+	"draweeAbbvName": "drawee_abbv_name",
+	"draweeFirstAddress": "drawee_address_line_1",
+	"draweeSecondAddress": "drawee_address_line_2",
+	"draweeThirdAddress": "drawee_dom",
+	"draweeFourthAddress": "drawee_address_line_4",
+	"draweecountry": "drawee_country",
+	"ecDraweeReference": "drawee_reference",
+	"beneficiaryId" : "beneficiary_id",
+	"systemId": "ref_id",
+	"channelsId": {
+		"read_api_field": "ref_id"
+	},
+	"subTnxTypeCode": "sub_tnx_type_code",
+	"tnxTypeCode": "tnx_type_code",
+	"currency": "ec_cur_code",
+	"currencyCode": "ec_cur_code",
+	"outStandingCurrencyCode": "ec_cur_code",
+	"amountCurrency": {
+		"read_api_field": "ec_cur_code"
+	},
+	"collectionAmount": "ec_amt",
+	"ecCurOutstanding": {
+		"read_api_field": "ec_cur_code"
+	},
+	"amount": "ec_amt",
+	"ecCurOutstanding": "ec_cur_code",
+	"ecTermCode": "term_code",
+	"otherECTenorDesc": "tenor_desc",
+	"otherECTenorDescTextArea": "tenor_desc",
+	"ecMultiplePayment": "multi_payment",
+	"coverLetterAtachment": "dir_coll_letter_flag",
+	"billOfXchGeneration": "boe_flag",
+	"ecTenorType": {
+	  "read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_type"
+			}
+		}
+	},
+	"ecPaymentReference": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_id"
+			}
+		}
+	},
+	"paymentTenorId": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "payment_tenor_id"
+			}
+		}
+	},
+	"ecDraftText": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "draft_text"
+			}
+		}
+	},
+	"ecTenor": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_days_type_sight"
+			}
+		}
+	},
+	"ecTenorOtherDetails": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_type_details_sight"
+			}
+		}
+	},
+	"inputValNum": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_days"
+			}
+		}
+	},
+	"inputDays": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_period"
+			}
+		}
+	},
+	"inputFrom": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_from_after"
+			}
+		}
+	},
+	"inputSelect": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_days_type"
+			}
+		}
+	},
+	"inputSelectOther": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_type_details"
+			}
+		}
+	},
+	"ecBaseDate": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_base_date"
+			}
+		}
+	},
+	"ecMaturityDate": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "maturity_date"
+			}
+		}
+	},
+	"ecBolNumber": "bol_number",
+	"ecShippingBy": "shipping_by",
+	"ecShipmentForm": "ship_from",
+	"ecShipmentTo": "ship_to",
+	"incoTermsRules": "inco_term_year",
+	"incoTerms": "inco_term",
+	"namedPlace": "inco_place",
+	"ecdescOfGoodsText": {
+		"write_api_field": "narrative_description_goods",
+		"read_api_field": {
+			"type": "complex",
+			"section": "narrative_description_goods",
+			"field": "text"
+		}
+	},
+	"childRef": {
+		"read_api_field": {
+			"type": "array",
+			"section": "cross_references",
+			"field": {
+				"type": "array",
+				"section": "cross_reference",
+				"field": [
+					"child_ref_id"
+				]
+			}
+		}
+	},
+	"attachments": "attachments",
+	"fileUploadTable": "attachments",
+	"advPaymtBy": "paymt_adv_send_mode",
+	"advAcptDueDate": "accpt_adv_send_mode",
+	"ecOpenOptions": "open_chrg_brn_by_code",
+	"ecOutStdCurOptions": "corr_chrg_brn_by_code",
+	"waiveCharges": "waive_chrg_flag",
+	"noPaymtProtest": "protest_non_paymt",
+	"nonAcptProtest": "protest_non_accpt",
+	"advRefusalBy": "protest_adv_send_mode",
+	"acptByArrvlGoods": "accpt_defd_flag",
+	"insureGoods": "store_goods_flag",
+	"ecNeedReferTo": "needs_refer_to",
+	"ecNeedReferToOptions": "needs_instr_by_code",
+	"ecOtherInst": {
+		"write_api_field": "narrative_additional_instructions",
+		"read_api_field": {
+			"type": "complex",
+			"section": "narrative_additional_instructions",
+			"field": "text"
+		}
+	},
+	"bankNameList": {
+		"write_api_field": "remitting_bank_abbv_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "remitting_bank",
+			"field": "abbv_name"
+		}
+	},
+	"remittingBankName": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "remitting_bank",
+			"field": "name"
+		}
+	},
+	"issuerReferenceList": "drawer_reference",
+	"principalAct": "principal_act_no",
+	"feeAct": "fee_act_no",
+	"forwardContract": "fwd_contract_no",
+	"otherInst": {
+		"write_api_field": "free_format_text",
+		"read_api_field": {
+			"type": "complex",
+			"section": "free_format_text",
+			"field": "text"
+		}
+	},
+	"presentingSwiftCode": {
+		"write_api_field": "presenting_bank_iso_code",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "iso_code"
+		}
+	},
+	"presentingBankName": {
+		"write_api_field": "presenting_bank_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "name"
+		}
+	},
+	"presentingBank": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "name"
+		}
+	},
+	"presentingBankFirstAddress": {
+		"write_api_field": "presenting_bank_address_line_1",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "address_line_1"
+		}
+	},
+	"presentingBankSecondAddress": {
+		"write_api_field": "presenting_bank_address_line_2",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "address_line_2"
+		}
+	},
+	"presentingBankThirdAddress": {
+		"write_api_field": "presenting_bank_dom",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "dom"
+		}
+	},
+	"presentingBankFourthAddress": {
+		"write_api_field": "presenting_bank_address_line_4",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "address_line_4"
+		}
+	},
+	"presentingBankContactPerson": {
+		"write_api_field": "presenting_bank_contact_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "contact_name"
+		}
+	},
+	"presentingBankPhoneNumber": {
+		"write_api_field": "presenting_bank_phone",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "phone"
+		}
+	},
+	"presentingBankdepartment": {
+		"write_api_field": "presenting_bank_department",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "department"
+		}
+	},
+	"presentingBanksubDepartment": {
+		"write_api_field": "presenting_bank_sub_department",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "sub_department"
+		}
+	},
+	"presentingBankstreetName": {
+		"write_api_field": "presenting_bank_street_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "street_name"
+		}
+	},
+	"presentingBankbuildingNumber": {
+		"write_api_field": "presenting_bank_building_number",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "building_number"
+		}
+	},
+	"presentingBankbuildingName": {
+		"write_api_field": "presenting_bank_building_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "building_name"
+		}
+	},
+	"presentingBankfloor": {
+		"write_api_field": "presenting_bank_floor",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "floor"
+		}
+	},
+	"presentingBankpostBox": {
+		"write_api_field": "presenting_bank_post_box",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "post_box"
+		}
+	},
+	"presentingBankroom": {
+		"write_api_field": "presenting_bank_room",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "room"
+		}
+	},
+	"presentingBankpostCode": {
+		"write_api_field": "presenting_bank_post_code",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "post_code"
+		}
+	},
+	"presentingBanktownName": {
+		"write_api_field": "presenting_bank_town_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "town_name"
+		}
+	},
+	"presentingBanktownLocation": {
+		"write_api_field": "presenting_bank_town_location_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "town_location_name"
+		}
+	},
+	"presentingBankdistrictName": {
+		"write_api_field": "presenting_bank_district_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "district_name"
+		}
+	},
+	"presentingBankcountrySubDiv": {
+		"write_api_field": "presenting_bank_country_sub_division",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "country_sub_division"
+		}
+	},
+	"presentingBankLEI": {
+		"write_api_field": "presenting_bank_lei_code",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "lei_code"
+		}
+	},
+	"presentingBankcountry": {
+		"write_api_field": "presenting_bank_country",
+		"read_api_field": {
+			"type": "complex",
+			"section": "presenting_bank",
+			"field": "country"
+		}
+	},
+	"collectingSwiftCode": {
+		"write_api_field": "collecting_bank_iso_code",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "iso_code"
+		}
+	},
+	"collectingBankName": {
+		"write_api_field": "collecting_bank_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "name"
+		}
+	},
+	"collectingBankFirstAddress": {
+		"write_api_field": "collecting_bank_address_line_1",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "address_line_1"
+		}
+	},
+	"collectingBankSecondAddress": {
+		"write_api_field": "collecting_bank_address_line_2",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "address_line_2"
+		}
+	},
+	"collectingBankThirdAddress": {
+		"write_api_field": "collecting_bank_dom",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "dom"
+		}
+	},
+	"collectingBankFourthAddress": {
+		"write_api_field": "collecting_bank_address_line_4",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "address_line_4"
+		}
+	},
+	"collectingBankContactPerson": {
+		"write_api_field": "collecting_bank_contact_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "contact_name"
+		}
+	},
+	"collectingBankPhoneNumber": {
+		"write_api_field": "collecting_bank_phone",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "phone"
+		}
+	},
+	"collectingBankdepartment": {
+		"write_api_field": "collecting_bank_department",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "department"
+		}
+	},
+	"collectingBanksubDepartment": {
+		"write_api_field": "collecting_bank_sub_department",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "sub_department"
+		}
+	},
+	"collectingBankstreetName": {
+		"write_api_field": "collecting_bank_street_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "street_name"
+		}
+	},
+	"collectingBankbuildingNumber": {
+		"write_api_field": "collecting_bank_building_number",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "building_number"
+		}
+	},
+	"collectingBankbuildingName": {
+		"write_api_field": "collecting_bank_building_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "building_name"
+		}
+	},
+	"collectingBankfloor": {
+		"write_api_field": "collecting_bank_floor",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "floor"
+		}
+	},
+	"collectingBankpostBox": {
+		"write_api_field": "collecting_bank_post_box",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "post_box"
+		}
+	},
+	"collectingBankroom": {
+		"write_api_field": "collecting_bank_room",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "room"
+		}
+	},
+	"collectingBankpostCode": {
+		"write_api_field": "collecting_bank_post_code",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "post_code"
+		}
+	},
+	"collectingBanktownName": {
+		"write_api_field": "collecting_bank_town_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "town_name"
+		}
+	},
+	"collectingBanktownLocation": {
+		"write_api_field": "collecting_bank_town_location_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "town_location_name"
+		}
+	},
+	"collectingBankdistrictName": {
+		"write_api_field": "collecting_bank_district_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "district_name"
+		}
+	},
+	"collectingBankcountrySubDiv": {
+		"write_api_field": "collecting_bank_country_sub_division",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "country_sub_division"
+		}
+	},
+	"collectingBankLEI": {
+		"write_api_field": "collecting_bank_lei_code",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "lei_code"
+		}
+	},
+	"collectingBankcountry": {
+		"write_api_field": "collecting_bank_country",
+		"read_api_field": {
+			"type": "complex",
+			"section": "collecting_bank",
+			"field": "country"
+		}
+	},
+	"companyName": {
+		"write_api_field": "company_name",
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "company_full_name"
+		}
+	},
+	"releaseDate": "release_dttm",
+	"type": "lc_type",
+	"systemID": "ref_id",
+	"customerRef": "cust_ref_id",
+	"amendmentNo": "amd_no",
+	"amendmentReqNo": "amd_req_no",
+	"amendCancelRequestDate": "amd_date",
+	"transactionAmount": "tnx_amt",
+	"transactionCurrency": "tnx_cur_code",
+	"applicationDate": "appl_date",
+	"productType": "product_code",
+	"recepientCompany": "company_name",
+	"email": "applicant_email",
+	"TnxTypeCode": "tnx_type_code",
+	"transactionStatus": "transactionStatus",
+	"ecOutstandingAmt": "ec_outstanding_amt",
+	"transmissionMode": "docs_send_mode",
+	"applicantEntity": "entity",
+	"beneficiaryName": "drawee_name",
+	"customerReleaseDate": "release_dttm",
+	"boReleaseDate": "bo_release_dttm",
+	"actionRequired": "action_req_code",
+	"lastAnswerDate": "latest_answer_date",
+	"amendmentRequestDate": "amd_date",
+	"documentAmount": "tnx_amt",
+	"docAmount": "tnx_amt",
+	"documentRef": "doc_ref_no",
+	"requestedDate": "appl_date",
+	"reportingStatus": "prod_stat_code",
+	"imp_bill_ref_id": "imp_bill_ref_id",
+	"transactionType": "tnx_type_code",
+	"subTransactionType": "sub_tnx_type_code",
+	"chargeCurrency": "ec_cur_code",
+	"chargeAmount": "ec_amt",
+	"documentCurrency": "ec_cur_code",
+	"docCurCode": "ec_cur_code",
+	"BankReference": "bo_ref_id",
+	"bankReferenceView": "bo_ref_id",
+	"dateTime": "tnx_val_date",
+	"customerInstructions": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "free_format_text",
+			"field": "text"
+		}
+	},
+	"payments": {
+		"write_api_field": {
+			"type": "complex",
+			"field": "payment_tenors"
+		},
+		"read_api_field": {
+			"type": "json",
+			"field": "payment_tenors"
+		}
+	},
+	"documents": {
+		"write_api_field": {
+			"type": "complex",
+			"field": "documents"
+		},
+		"read_api_field": {
+			"type": "json",
+			"field": "documents"
+		}
+	},
+	"amendmentNarrative": {
+		"write_api_field": "amd_details",
+		"read_api_field": {
+			"type": "complex",
+			"section": "amd_details",
+			"field": "text"
+		}
+	},
+	"feesAndCharges": {
+    "read_api_field": {
+      "type": "array",
+      "section": "charges",
+      "field": {
+        "type": "array",
+        "section": "charge",
+        "fieldsMap": {
+			"feesChargeType": {"name": "chrg_code", "codeId": "N006"},
+			"description": "additional_comment",
+			"cur": "cur_code",
+			"amount": "amt",
+			"Status": {"name": "status", "codeId": "N057"}
+		}
+      }
+    }
+  },
+	"amdNo": "amd_no",
+	"tnxStatCode": "tnx_stat_code",
+	"outstandingAmount": "ec_outstanding_amt",
+	"tnxId": {
+		"read_api_field": "tnx_id"
+	},
+	"transactionEventCurrency": "ec_cur_code",
+	"orgECAmt": {
+		"write_api_field": "org_ec_amt",
+		"read_api_field": "org_lc_amt"
+	},
+	"increaseAmount": "tnx_disp_amt",
+	"decreaseAmount": "tnx_disp_amt",
+	"newECAmt": "newLc_disp_amt",
+	"parentReference": {
+		"write_api_field": "parent_ref_id",
+		"read_api_field": {
+			"type": "complex",
+			"section": "cross_references",
+			"field": {
+				"type": "complex",
+				"section": "cross_reference",
+				"field": "ref_id"
+			}
+		}
+	},
+	"bankAttachmentTable": {
+		"read_api_field": "attachments"
+	},
+	"liabAmount": "ec_liab_amt",
+	"eventReference": "bo_tnx_id",
+	"drawerLEI": "drawer_lei",
+	"drawertownName": {
+		"write_api_field": "drawer_address_town_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "town_name"
+		}
+	},
+	"drawerstreetName": {
+		"write_api_field": "drawer_address_street_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "street_name"
+		}
+	},
+	"drawerpostCode": {
+		"write_api_field": "drawer_address_post_code",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "post_code"
+		}
+	},
+	"drawerdistrictName": {
+		"write_api_field": "drawer_address_district_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "district_name"
+		}
+	},
+	"drawercountrySubDiv": {
+		"write_api_field": "drawer_address_country_sub_division",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "country_sub_division"
+		}
+	},
+	"drawerdepartment": {
+		"write_api_field": "drawer_address_department",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "department"
+		}
+	},
+	"drawercountry": "drawer_country",
+	"drawersubDepartment": {
+		"write_api_field": "drawer_address_sub_department",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "sub_department"
+		}
+	},
+	"drawerbuildingNumber": {
+		"write_api_field": "drawer_address_building_number",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "building_number"
+		}
+	},
+	"drawerbuildingName": {
+		"write_api_field": "drawer_address_building_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "building_name"
+		}
+	},
+	"drawerfloor": {
+		"write_api_field": "drawer_address_floor",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "floor"
+		}
+	},
+	"drawerpostBox": {
+		"write_api_field": "drawer_address_post_box",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "post_box"
+		}
+	},
+	"drawerroom": {
+		"write_api_field": "drawer_address_room",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "room"
+		}
+	},
+	"drawertownLocation": {
+		"write_api_field": "drawer_address_town_location_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawer_address",
+			"field": "town_location_name"
+		}
+	},
+	"draweeLEI": "drawee_lei",
+	"draweetownName": {
+		"write_api_field": "drawee_address_town_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "town_name"
+		}
+	},
+	"draweestreetName": {
+		"write_api_field": "drawee_address_street_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "street_name"
+		}
+	},
+	"draweepostCode": {
+		"write_api_field": "drawee_address_post_code",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "post_code"
+		}
+	},
+	"draweedistrictName": {
+		"write_api_field": "drawee_address_district_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "district_name"
+		}
+	},
+	"draweecountrySubDiv": {
+		"write_api_field": "drawee_address_country_sub_division",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "country_sub_division"
+		}
+	},
+	"draweedepartment": {
+		"write_api_field": "drawee_address_department",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "department"
+		}
+	},
+	"draweecountry": "drawee_country",
+	"draweesubDepartment": {
+		"write_api_field": "drawee_address_sub_department",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "sub_department"
+		}
+	},
+	"draweebuildingNumber": {
+		"write_api_field": "drawee_address_building_number",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "building_number"
+		}
+	},
+	"draweebuildingName": {
+		"write_api_field": "drawee_address_building_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "building_name"
+		}
+	},
+	"draweefloor": {
+		"write_api_field": "drawee_address_floor",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "floor"
+		}
+	},
+	"draweepostBox": {
+		"write_api_field": "drawee_address_post_box",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "post_box"
+		}
+	},
+	"draweeroom": {
+		"write_api_field": "drawee_address_room",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "room"
+		}
+	},
+	"draweetownLocation": {
+		"write_api_field": "drawee_address_town_location_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "drawee_address",
+			"field": "town_location_name"
+		}
+	},
+	"eventDetailsTermCode": "term_code",
+	"eventDetailsMultiplePayment": "multi_payment",
+	"eventDetailsTenorType": {
+	  "read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_type"
+			}
+		}
+	},
+	"eventDetailsPaymentReference": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_id"
+			}
+		}
+	},
+	"eventDetailsDraftText": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "draft_text"
+			}
+		}
+	},
+	"eventDetailsTenor": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_days_type_sight"
+			}
+		}
+	},
+	"eventDetailsTenorOtherDetails": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_type_details_sight"
+			}
+		}
+	},
+	"eventDetailsInputValNum": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_days"
+			}
+		}
+	},
+	"eventDetailsInputDays": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_period"
+			}
+		}
+	},
+	"eventDetailsInputFrom": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_from_after"
+			}
+		}
+	},
+	"eventDetailsInputSelect": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_days_type"
+			}
+		}
+	},
+	"eventDetailsInputSelectOther": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_type_details"
+			}
+		}
+	},
+	"eventDetailsBaseDate": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "tenor_base_date"
+			}
+		}
+	},
+	"eventDetailsMaturityDate": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "payment_tenors",
+			"field": {
+				"type": "complex",
+				"section": "payment_tenor",
+				"field": "maturity_date"
+			}
+		}
+	},
+	"eventDetailsPaymentTenors": {
+		"read_api_field": {
+			"type": "array",
+			"section": "payment_tenors",
+			"field": {
+				"type": "array",
+				"section": "payment_tenor",
+				"fieldsMap": {
+					"eventDetailsTenorType": "tenor_type",
+					"eventDetailsPaymentReference": "tenor_id",
+					"eventDetailsDraftText": "draft_text",
+					"eventDetailstenor": "",
+					"eventDetailsTenor": "tenor_days_type_sight",
+					"eventDetailsTenorOtherDetails": "tenor_type_details_sight",
+					"eventDetailsMaturityDate": "maturity_date",
+					"eventDetailsInputValNum": "tenor_days",
+					"eventDetailsInputDays": "tenor_period",
+					"eventDetailsInputFrom": "tenor_from_after",
+					"eventDetailsInputSelect": "tenor_days_type",
+					"eventDetailsInputSelectOther": "tenor_type_details",
+					"eventDetailsBaseDate": "tenor_base_date",
+					"eventDetailspaymentCurCode": "payment_cur_code",
+					"eventDetailspaymentAmt": "payment_amt",
+					"eventDetailsStatus": "status"
+				}
+			}
+		}
+	},
+	"eventDetailsOtherTenorDesc": "tenor_desc",
+	"ecEventDetailsOutstandingAmount": "ec_outstanding_amt",
+	"ecEventDetailsAcceptedAmount": "tnx_amt",
+	"ecEventDetailsSettledAmount": "tnx_amt"
+}

@@ -1,0 +1,752 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <?xxe-sn 5ftkz5qc7v1 796n4wbk0j20?>
+
+  <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j21?>Introduction</title>
+
+  <section role="ITEM">
+    <?xxe-sn 5ftkz5qc7v1 796n4wbk0j22?>
+
+    <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j23?>Informations Document</title>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j24?>Ce document propose
+    une description détaillée de <xi:include href="../entities_en.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> Release
+    <xi:include href="../entities_fr.xml" xpointer="ent_portal_version"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> la façade pour les
+    utilisateurs sur un site bancaire, travaillant dans les services
+    commerciaux d’une banque. Les fonctions disponibles couvrent l’ensemble
+    des modules offerts dans l’application pour permettre aux banques
+    d’examiner les messages transactionnels envoyés par leurs clients, de les
+    envoyer sous format PDF, d’y répondre ou de générer des messages de
+    rapports basés sur les enregistrements de transaction existants .</para>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j25?>De nouvelles
+    transactions peuvent également être créées telles que la notification de
+    Lettres de crédit d’exportation (Commerciale et Stand-by) aux
+    bénéficiaires ou d’Encaissements documentaires à l’importation aux
+    tirés.</para>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j26?>Nous aborderons les
+    modules suivants dans ce manuel:</para>
+
+    <itemizedlist role="Text">
+      <?xxe-sn 5ftkz5qc7v1 796n4wbk0j27?>
+
+      <listitem>
+        <?xxe-sn 5ftkz5qc7v1 796n4wbk0j28?>
+
+        <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j29?><application><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2a?>Middle-Office</application></para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5ftkz5qc7v1 796n4wbk0j2b?>
+
+        <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2c?><application><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2d?>Modifier
+        le profil</application></para>
+      </listitem>
+    </itemizedlist>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ftkz5qc7v1 796n4wbk0j2e?>
+
+    <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2f?>Public</title>
+
+    <para role="Text"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2g?>Ce manuel s’adresse à
+    un utilisateur d’une banque; il décrit les fonctions de l’utilisateur
+    final dans l’interface utilisateur de la banque.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ftkz5qc7v1 796n4wbk0j2h?>
+
+    <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2i?>Terminologie</title>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2j?>Un système de Portail
+    est utilisé par deux types d’organisations : les banques, et les sociétés
+    clientes des banques. Nous appelons ces dernières « clients ».</para>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2k?>De plus, nous
+    utilisons le terme « Groupe bancaire » en référence aux sites ayant une
+    autorité prédominante sur le système, comme par exemple le siège social
+    d’une banque.</para>
+
+    <para role="Text"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2l?>Les membres du
+    personnel des clients ou des banques sont appelés « utilisateurs ». Un
+    utilisateur ayant des privilèges réservés aux administrateurs est appelé «
+    administrateur ».</para>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2m?>Un système de Portail
+    dispose de deux interfaces utilisateur différentes : une pour un
+    utilisateur chez un client, et l’autre pour un utilisateur dans une banque
+    ou un groupe bancaire.</para>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2n?>L’interface cliente
+    possède une section appelée <emphasis role="bold"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2o?>Services</emphasis>,
+    et l’interface bancaire possède une section appelée <emphasis
+    role="bold"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2p?>Fonctionnalités
+    système</emphasis>, renfermant des fonctions pour l’administration et la
+    configuration du système de Portail. Le reste de l’interface contient des
+    fonctions destinées aux utilisateurs finaux. Les fonctions disponibles
+    pour un utilisateur donné dépendent des privilèges de cet
+    utilisateur.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5ftkz5qc7v1 796n4wbk0j2q?>
+
+      <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2r?>Produits et
+      transactions</title>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2s?>Les produits
+      financiers proposés par une banque tels que lettres de crédit, lettres
+      de crédit Stand-by, garanties d’expédition, prêts, etc. sont considérés
+      comme des « produits ».</para>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j2t?>Les communications
+      entre la banque et le client à propos d’un produit en particulier
+      consistent généralement en une suite de messages. Par exemple, les
+      communications au sujet de toute lettre de crédit porteraient en général
+      sur :</para>
+
+      <itemizedlist>
+        <?xxe-sn 5fzyt1ug0es mfa52s2afpc1?>
+
+        <listitem>
+          <?xxe-sn 5fzyt1ug0es mfa52s2afpc2?>
+
+          <para><?xxe-sn 5fzyt1ug0es mfa52s2afpc3?>La demande initiale du
+          client</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5fzyt1ug0es mfa52s2afpc4?>
+
+          <para><?xxe-sn 5fzyt1ug0es mfa52s2afpc5?>La réponse formelle de la
+          banque</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5fzyt1ug0es mfa52s2afpc6?>
+
+          <para><?xxe-sn 5fzyt1ug0es mfa52s2afpc7?>Une éventuelle demande du
+          client visant à amender la demande</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5fzyt1ug0es mfa52s2afpc8?>
+
+          <para><?xxe-sn 5fzyt1ug0es mfa52s2afpc9?>La réponse formelle de la
+          banque à la demande d’amendement</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5fzyt1ug0es mfa52s2afpca?>
+
+          <para><?xxe-sn 5fzyt1ug0es mfa52s2afpcb?>Éventuellement un message à
+          format libre du client à la banque comportant d’autres
+          discussions</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5fzyt1ug0es mfa52s2afpcc?>
+
+          <para><?xxe-sn 5fzyt1ug0es mfa52s2afpcd?>Réponse de la banque au
+          message à format libre</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5fzyt1ug0es mfa52s2afpce?>
+
+          <para><?xxe-sn 5fzyt1ug0es mfa52s2afpcf?>Autres messages probables à
+          format libre entre le client et la banque</para>
+        </listitem>
+      </itemizedlist>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j39?>Ces messages
+      individuels sont appelés « transactions » ou « événements de
+      transactions ». Ceux envoyés par la banque en réponse au message d’un
+      client sont appelés « messages de rapport » (car la banque « rapporte
+      des faits », et ces messages ne doivent pas être confondus avec les
+      rapports produits grâce au module Définition de Rapports). L’ensemble
+      des messages concernant une instance d’un produit individuel est appelé
+      « fichier » (cela représente un « fichier de documents » qui ne doit pas
+      être confondu avec les fichiers qui peuvent être téléversés et contenant
+      les détails d’une transaction).</para>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3a?>La demande initiale
+      du client est souvent appelée « initiation » du fichier.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5ftkz5qc7v1 796n4wbk0j3b?>
+
+      <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3c?>Identifiant Système</title>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3d?>Lorsqu’un fichier
+      est créé (par exemple, un utilisateur client crée une demande de
+      nouvelle Lettre de crédit) il <xi:include href="../entities_en.xml"
+      xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>lui est
+      attribué un numéro de référence unique appelé Identifiant système. Ce
+      dernier est utilisé pour l’identifier dans l’ensemble du système.</para>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3e?><inlinemediaobject>
+          <?xxe-sn 5ftkz5qc7v1 796n4wbk0j3f?>
+
+          <imageobject>
+            <?xxe-sn 5ftkz5qc7v1 796n4wbk0j3g?>
+
+            <imagedata fileref="../images/CLIENT_systemid.gif"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3h?></imagedata>
+          </imageobject>
+        </inlinemediaobject></para>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3i?>L’identifiant
+      système se compose d’un code produit à 2 caractères décrivant le type de
+      transaction, suivi de l’année et du mois ainsi que d’un numéro unique
+      attribué à ce fichier de transaction.</para>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3j?>Le tableau suivant
+      indique les produits auxquels correspondent les codes
+      produit.<informaltable>
+          <?xxe-sn 5ftkz5qc7v1 796n4wbk0j3k?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5ftkz5qc7v1 796n4wbk0j3l?>
+
+            <colspec colname="c2" colwidth="1.7*"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3m?></colspec>
+
+            <colspec colname="c3" colwidth="6.2*"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3n?></colspec>
+
+            <thead>
+              <?xxe-sn 5ftkz5qc7v1 796n4wbk0j3o?>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j3p?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3q?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3r?>Code
+                Produit</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3s?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3t?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5ftkz5qc7v1 796n4wbk0j3u?>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j3v?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3w?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3x?>Garantie
+                bancaire</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3y?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j3z?>Garantie
+                bancaire</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j40?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j41?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j42?>BK</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j43?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j44?>Services
+                en vrac</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j45?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j46?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j47?>EC</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j48?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j49?>Encaissement
+                documentaire à l’exportation</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j4a?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4b?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4c?>EL</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4d?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4e?>Lettre
+                de crédit d’exportation (notifications)</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j4f?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4g?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4h?>FD</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4i?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4j?>Dépôt
+                à terme</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j4k?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4l?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4m?>FT</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4n?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4o?>Transfert
+                de fonds</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j4p?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4q?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4r?>IC</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4s?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4t?>Encaissement
+                documentaire à l’importation (notifications)</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j4u?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4v?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4w?>FCT</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4x?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j4y?>Facture</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j4z?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j50?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j51?>FP</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j52?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j53?>Facture
+                payable</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j54?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j55?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j56?>LC</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j57?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j58?>Lettre
+                de crédit d’importation</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j59?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5a?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5b?>SE</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5c?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5d?>Services
+                de chèque</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j5e?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5f?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5g?>SG</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5h?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5i?>Garantie,
+                généralement dénommée Garantie d’Expédition</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j5j?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5k?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5l?>SI</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5m?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5n?>Lettre
+                de Crédit Stand-by émise</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j5o?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5p?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5q?>SR</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5r?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5s?>Lettre
+                de Crédit Stand-by reçue (notifications)</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ftkz5qc7v1 796n4wbk0j5t?>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5u?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5v?>TF</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5w?><para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5x?>Financement
+                des opérations commerciales, pour les demandes de financement
+                d’exportation et d’importation (englobant les prêts
+                <type><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5y?>d’importation
+                </type>, <type><?xxe-sn 5ftkz5qc7v1 796n4wbk0j5z?>Préfinancement
+                d’exportation</type>,<type><?xxe-sn 5ftkz5qc7v1 796n4wbk0j60?>Reçu
+                fiduciaire</type>, etc.)</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ftkz5qc7v1 796n4wbk0j61?>
+
+    <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j62?>Permissions</title>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j63?>Les fonctions et
+    installations auxquels vous avez accès en tant qu’utilisateur de banque ou
+    les opérations que vous pouvez effectuer dans chaque section, dépendent
+    des autorisations accordées par l’administrateur de votre
+    banque<xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j64?>Vos permissions sont
+    souvent désignées comme des <emphasis><?xxe-sn 5ftkz5qc7v1 796n4wbk0j65?>privilèges</emphasis>,
+    <emphasis><?xxe-sn 5ftkz5qc7v1 796n4wbk0j66?>une autorité</emphasis> ou
+    une <emphasis><?xxe-sn 5ftkz5qc7v1 796n4wbk0j67?>autorisation</emphasis>.
+    Ces quatre termes sont utilisés de manière interchangeable, mais ne
+    doivent pas être confondus avec <emphasis><?xxe-sn 5ftkz5qc7v1 796n4wbk0j68?>l’authentification</emphasis>,
+    qui désigne votre identifiant de connexion et votre mot de passe.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ftkz5qc7v1 796n4wbk0j69?>
+
+    <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6a?>Formats Dates et
+    Montants</title>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6b?>Lorsqu’une date est
+    saisie dans un champ Date, deux formats dont disponibles. Vous pouvez la
+    saisir au format <replaceable><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6c?>JJ/MM/AAAA</replaceable>
+    ou <replaceable><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6d?>JJMMAA</replaceable> si
+    vous vous trouvez en France, par exemple, ou au format
+    <replaceable><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6e?>MM/JJ/AAAA</replaceable>
+    ou <replaceable><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6f?>MMJJAA</replaceable> si
+    vous vous trouvez aux États-Unis, par exemple.</para>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6g?><informalexample>
+        <?xxe-sn 5ftkz5qc7v1 796n4wbk0j6h?>
+
+        <para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6i?>Par exemple, saisir <literal
+        moreinfo="none"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6j?>180401</literal>
+        affichera <literal moreinfo="none"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6k?>18/04/2001</literal>,
+        ce qui, en France, correspond au 18 avril 2001.</para>
+      </informalexample></para>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6l?>Lorsqu’un montant est
+    saisi, le système formate automatiquement la valeur saisie selon la devise
+    sélectionnée. Vous pouvez saisir le montant soit en utilisant les chiffres
+    après la virgule et les délimiteurs de groupe de votre localisation (par
+    exemple, respectivement [,] et [espace] pour la France, ou [.] et [,] pour
+    Singapour), ou directement sous la forme d’une série de chiffres.</para>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6m?><informalexample>
+        <?xxe-sn 5ftkz5qc7v1 796n4wbk0j6n?>
+
+        <para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6o?>Par exemple, <literal
+        moreinfo="none"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6p?>123456.00</literal>
+        à Singapour affichera <literal moreinfo="none"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6q?>123,456.00</literal>
+        si la devise concernée est associée à 2 chiffres après la
+        virgule.</para>
+      </informalexample></para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ftkz5qc7v1 796n4wbk0j6r?>
+
+    <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6s?>Fonctionnement des boutons
+    Suivant et Précédent du navigateur</title>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6t?>Lorsque vous utilisez
+    les boutons Suivant et Précédent d’un navigateur , le fonctionnement par
+    défaut de ce navigateur est affiché et <xi:include
+    href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>ne fournit aucun message
+    personnalisé.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ftkz5qc7v1 796n4wbk0j6u?>
+
+    <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6v?>Service de scan
+    antivirus</title>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6w?>Ce service fournit
+    une interface depuis <xi:include href="../entities_en.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> vers un
+    scanner antivirus choisi par votre société. Vous pouvez scanner n’importe
+    quelle pièce jointe à la recherche d’éventuels virus avant de la
+    téléverser à partir de n’importe quel écran de transaction dans
+    <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>. Si le logiciel antivirus
+    détecte un virus, le service interrompra le téléversement de la pièce
+    jointe et enverra une notification par courriel à votre Gestionnaire
+    relations clients (GRC).</para>
+
+    <note role="TEXT">
+      <?xxe-sn 5ftkz5qc7v1 796n4wbk0j6x?>
+
+      <para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j6y?>Ce service est activé par
+      <xi:include href="../entities_en.xml" xpointer="ent_appli"
+      xmlns:xi="http://www.w3.org/2001/XInclude"/> l’Administrateur.</para>
+    </note>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ftkz5qc7v1 796n4wbk0j6z?>
+
+    <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j70?>Fonctionnalités
+    courantes</title>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j71?>De nombreuses
+    options, quand elles sont sélectionnées, affichent une page listant les
+    dossiers pertinents . Toutes ces pages de listes ont certaines choses en
+    commun :</para>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j72?><itemizedlist>
+        <?xxe-sn 5ftkz5qc7v1 796n4wbk0j73?>
+
+        <listitem>
+          <?xxe-sn 5ftkz5qc7v1 796n4wbk0j74?>
+
+          <para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j75?>Vous pouvez saisir des
+          critères de recherche dans un groupe de champs en haut de la page et
+          cliquer sur <guibutton role="bold"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j76?>Rechercher</guibutton>
+          afin que la liste n’affiche que les enregistrements correspondants à
+          ces critères. Ces champs représentent les champs les plus importants
+          de l’enregistrement, tout comme les colonnes du tableau.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5ftkz5qc7v1 796n4wbk0j77?>
+
+          <para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j78?>Vous pouvez utiliser des
+          caractères jokers dans ces champs. Le caractère joker est un
+          astérisque (*). Vous pouvez l’utiliser n’importe où dans un
+          champ.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5ftkz5qc7v1 796n4wbk0j79?>
+
+          <para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j7a?>Pour les pages où la liste
+          peut s’avérer très longue, par exemple s’il y a un grand nombre de
+          transactions, la liste ne s’affiche pas tant que vous n’avez pas
+          saisi de critères de recherche et cliqué sur <guibutton
+          role="bold"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j7b?>Recherche</guibutton>.
+          Dans ce genre de cas, saisissez un astérisque dans n’importe quel
+          champ de recherche pour avoir la liste entière.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5ftkz5qc7v1 796n4wbk0j7c?>
+
+          <para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j7d?>Si une société a des
+          entités définies dans son profil, alors une colonne et un champ
+          Critère de recherche pour <emphasis role="bold"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j7e?>Entité</emphasis>apparaît
+          en plus des colonnes et des champs mentionnés dans les descriptions
+          individuelles ci-dessous.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5ftkz5qc7v1 796n4wbk0j7f?>
+
+          <para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j7g?>Vous pouvez cliquer sur les
+          icônes triangulaires dans l’en-tête d’une colonne afin de trier
+          l’affichage de cette colonne par ordre croissant ou décroissant
+          .</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5ftkz5qc7v1 796n4wbk0j7h?>
+
+          <para><?xxe-sn 5ftkz5qc7v1 796n4wbk0j7i?>Il peut y avoir une colonne
+          sur laquelle vous pouvez cliquer pour ouvrir l’enregistrement
+          individuel pour consultation ou modification. Ils sont décrits dans
+          les sections concernant les options individuelles.</para>
+        </listitem>
+      </itemizedlist></para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ftkz5qc7v1 796n4wbk0j7j?>
+
+    <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j7k?>Page d’accueil bancaire du
+    portail Finastra</title>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j7l?>Une fois connecté, la
+    page d’accueil banque s’affichera.</para>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j7m?>Toutes les sections
+    de la page d’accueil banque du portail Finastra sont répertoriées
+    ici:</para>
+
+    <itemizedlist role="TEXT">
+      <?xxe-sn 5fzyt1ug0es mfa52s2afpcg?>
+
+      <listitem>
+        <?xxe-sn 5fzyt1ug0es mfa52s2afpch?>
+
+        <para><?xxe-sn 5fzyt1ug0es mfa52s2afpci?>Bannière du portail
+        Finastra</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5fzyt1ug0es mfa52s2afpcj?>
+
+        <para><?xxe-sn 5fzyt1ug0es mfa52s2afpck?>La barre d’outils</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5fzyt1ug0es mfa52s2afpcl?>
+
+        <para><?xxe-sn 5fzyt1ug0es mfa52s2afpcm?>Applications récentes</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5fzyt1ug0es mfa52s2afpcn?>
+
+        <para><?xxe-sn 5fzyt1ug0es mfa52s2afpco?>Demandes des contreparties en
+        attente</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5fzyt1ug0es mfa52s2afpcp?>
+
+        <para><?xxe-sn 5fzyt1ug0es mfa52s2afpcq?>Listes de navigation</para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j7y?>Dans bien des cas, il
+    existe plusieurs méthodes permettant d’accéder à des fonctions ou options
+    en particulier . Certaines de ces méthodes seront exposées dans le présent
+    guide.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5ftkz5qc7v1 796n4wbk0j7z?>
+
+      <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j80?>La Bannière</title>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j81?>La bannière
+      <xi:include href="../entities_en.xml" xpointer="ent_appli"
+      xmlns:xi="http://www.w3.org/2001/XInclude"/> est identique sur chaque
+      page, le logo de Finastra ou de la banque apparaissant sur le côté
+      gauche.</para>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j82?>Sur la droite, vous
+      pourrez consulter les renseignements de connexion précédente et le lien
+      d’accès au service de dépannage . Ces éléments sont suivis par votre nom
+      de connexion et nom de banque, le lien du profil Gérer le profil pour
+      modifier votre profil, votre mot de passe et la question de sécurité,
+      ainsi que le bouton de déconnexion.</para>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j83?>La bannière étant
+      affichée sur toutes les pages, ces options peuvent être sélectionnées à
+      tout moment.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5ftkz5qc7v1 796n4wbk0j84?>
+
+      <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j85?>La barre d’outils</title>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j86?>La barre d’outils
+      se trouve sous la bannière, dans la page d’accueil. La barre d’outils
+      s’affiche sur toutes les pages du portail client.</para>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j87?>La barre d’outils
+      propose le bouton Accueil <inlinemediaobject>
+          <?xxe-sn 5ftkz5qc7v1 796n4wbk0j88?>
+
+          <imageobject>
+            <?xxe-sn 5ftkz5qc7v1 796n4wbk0j89?>
+
+            <imagedata fileref="../images/icon_home.gif" width="5mm"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8a?></imagedata>
+          </imageobject>
+        </inlinemediaobject>. Quelle que soit la page du portail affichée, un
+      clic sur ce bouton renvoie l’utilisateur à la page d’accueil.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5ftkz5qc7v1 796n4wbk0j8b?>
+
+      <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8c?>Message de bienvenue</title>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8d?>Sous la barre
+      d’outils se trouve le Message d’accueil de la banque.</para>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8e?>Cela pourra changer
+      selon les définitions de la banque.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5ftkz5qc7v1 796n4wbk0j8f?>
+
+      <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8g?>Applications récentes</title>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8h?>Au centre de
+      l’écran, sous la barre d’outils, apparaît une liste de transactions qui
+      ont été achevées par le client mais pas encore exécutées par la banque.
+      Cliquez sur l’identifiant système de chacune pour les traiter, les
+      approuver ou les rejeter.</para>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8i?>Elles sont
+      regroupées selon les entités attribuées à la société de l’utilisateur et
+      fournissent un récapitulatif immédiat des encours pour chaque
+      transaction ayant été conclue et approuvée. Un clic sur l’un quelconque
+      des en-têtes de la liste effectuera un tri de la liste selon la valeur
+      de la colonne .</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5ftkz5qc7v1 796n4wbk0j8j?>
+
+      <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8k?>Activation des contreparties
+      récentes</title>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8l?>Sous les
+      Applications récentes est affichée une liste de toutes les activations
+      en attente pour les contreparties enregistrées. Ce sont des parties
+      supplémentaires associées aux transactions clientes. Cliquez sur chaque
+      identifiant de contrepartie pour les traiter .</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5ftkz5qc7v1 796n4wbk0j8m?>
+
+      <title><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8n?>Liste de navigation</title>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8o?>Au bas de la page,
+      à gauche, s’affiche la liste de navigation .</para>
+
+      <para role="TEXT"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8p?>Cette liste affiche
+      les fonctions, les fonctionnalités et les installations que
+      l’utilisateur est autorisé à utiliser. Notez que tous les articles
+      indiqués ici seront disponibles. Ce document décrit uniquement des
+      fonctions <emphasis role="bold"><?xxe-sn 5ftkz5qc7v1 796n4wbk0j8q?>Middle
+      Office</emphasis>.</para>
+    </section>
+  </section>
+</chapter>
+<?xxe-revisions
+#5 2024-09-16T11:10:56Z anpande2
+#4 2024-09-13T09:15:13Z anpande2
+1sPEAAABgdUNAIITgdUKABmBFV3CoDJ3MnkwMzIzNDMzODc3cDdyN3Q3djd4c4RFAQIToQRDBVMH
+EyFjBGMqQykBAlNJExVjKQECM01zFVMEMwVjIQEBU2ozFWMpAQIzanMVUykBAmOBD3MVQykBATME
+UwgTUXMVMykBAmNekwVzB1P9GpMFcw4TJQEBQwRDKkMEgwVjIAECU0kjFTMpAQJTFTM/MykBAlNC
+gxVjKQECM1GDFRMpAQJjLJMFcwdTonsAhEaHMzyBAbhXOJF0mWSBDXaBCY1ygVudEaV/mhCDOoEq
+d3WBKneSLb0YhQ6tFXeZRYER+TVr+TWCdJJk2m82aLoskFqBCcAkj3PZQ3+SdwmjdoECCcVtgRH5
+NTk=
+
+#3 2024-09-13T08:31:41Z anpande2
+1sPEAAABgdUKAINCgdULAAWCC4EpVG9waWNzkCYBBRMjQ4IrIyhTUEMmM4E/cyZTg0ZzJjOBVHMm
+U4RGEyEzXHMmU4FWcyYzggYTLVOJJnMlM4UXcyVTbzN5cyVDgyBzJWOCCXMlQ4FrcyVjrVNzJ0NQ
+cyVjgntzJUOEMHMnY15zJUOEH3MlY4MDcyVDgyRzJWODL3MnQ4EEcyVjgk5zJ0NecyVjhVFzJUOB
+fHMnY19zJUOBQnMlY5JYcydDcnMlY1ZzJUN+cyVjhTtzJUOBVHMnY1FzJUOCAXMlY4J5cyVDgRNz
+J2NYcyVDgStzJWODP3MnQ1lzJWNgcyVDXiMnUwQTJmMwcyVjgiBzJUOCZnMnY2tzJUOCNXMnY1hz
+JUNbcyVjgmkAgXiOVYJTglKKTHZEgWVEg2xEgXqBAYRzRIECRIF8jD2CJ0SJS0SFPHtEgR5Eg0VE
+gi5EghCwrXlEdUSDILCEVkSBA0SERESDKESDSbCDVUSBKbCCdESBA0SFdrCCIkSBBESBZ7CSfkSB
+F0R7RIEjRIVgsIF6RHZEgiZEgx6wgTlEfUSBULCDZUR+RIEFgQSuUYEmgS9EVUSCRbCDDESBELCC
+W0R9RIEA
+#2 2024-09-13T08:19:55Z anpande2
+1sPEAAABgdULAIE6gdJHAABsR3OMPROESEOCTVOBWWOBZxMhM4FMcyFTgU0zhV1zIUOBT3MhY4IG
+cyFDiR9jhTAzITOBYFODOWOCIoMhM4FjU65jQyFDgnNDhU6TIVOEFzODHGODPVOEc2ODbDOFapMh
+EylDglGTIDOBO1O/AQCMSYRUglmBZYEBghSBgXmBWYGGCoGBfIGCM4krlTuFXYFsg0Vggk+Bb7du
+qSGCf06Fe4QjgXiDSYR/g3hOpzGGQE6CfYFH
+#1 2024-09-13T06:53:15Z anpande2
+1sPEAAABgdJHAHCB0DoAAD8qc4GnUBNvQ4EXU4VUY4FuM2pDghpTgxJjgS0zcUOBRHMhU4M4M3JD
+eVN4Y3QzgjlDgwBTgQRjgk8zcUN0U4MJAIGnXHuBI4VggXt2giaDHoE6fUaBcYNFfoEFgQSBAIJF
+gw2BEIJcfYEA
+?>

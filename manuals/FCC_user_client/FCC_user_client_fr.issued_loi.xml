@@ -1,0 +1,1084 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title><xi:include href="../entities_fr.xml" xpointer="ent_Issued_LOI"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> Module</title>
+
+  <para>Ce module <xi:include href="../entities_fr.xml"
+  xpointer="ent_Issued_LOI" xmlns:xi="http://www.w3.org/2001/XInclude"/> (ou
+  tout simplement Lettre d’Indemnité) vous permet, au nom de votre société (le
+  donneur d’ordre) d’initier des demandes de Lettre d’Indemnité (LOI ou LI),
+  de les soumettre à la Banque Émettrice de votre choix, et par la suite de
+  les modifier, en faire le suivi et les gérer.</para>
+
+  <section>
+    <title>Lettres d’Indemnité</title>
+
+    <para>La Lettre d’Indemnité est souvent utilisée dans les transactions
+    commerciales de produits énergétiques (notamment le pétrole) pour
+    permettre au destinataire de prendre livraison des marchandises sans
+    présenter de Connaissement, et éviter ainsi les délais.</para>
+
+    <para>Dans le secteur du pétrole, les produits changent souvent de mains
+    au cours de l’expédition de sorte que le document de Connaissement n’a pas
+    encore été transmis à l’intermédiaire précédent dans la chaîne. Pour
+    récupérer les marchandises, le destinataire suivant doit donc produire une
+    lettre à l’expéditeur actuel (société qui assurera le transport des
+    marchandises). Le format de la Lettre d’Indemnité doit être acceptable
+    pour les deux parties et doit inclure l’intitulé de la cargaison,
+    l’indemnité de non-production de documents tels que le connaissement, le
+    droit de délivrer des factures, les frais juridiques, le droit applicable,
+    et une obligation de mettre le destinataire de l’indemnité au versement de
+    fonds.</para>
+
+    <para>Du point de vue du <xi:include href="../entities_fr.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> , la
+    Lettre d’Indemnité est très similaire à la Garantie d’Expédition. Les
+    principales différences résident dans le fait que d’une part cette
+    dernière est plus particulièrement utilisée dans le commerce mondial
+    plutôt que pour les produits énergétiques et d’autre part la société
+    d’expédition soumet généralement le formulaire pour obtenir le contreseing
+    de la banque. Dans certains cas, la Lettre d’Indemnité peut également être
+    délivrée par le vendeur à l’acheteur.</para>
+  </section>
+
+  <section>
+    <title>Flux d’une Lettre d’Indemnité</title>
+
+    <para>Le cycle de vie d’une Lettre d’Indemnité commence généralement par
+    une demande d’émission d’un client de la banque. Bien qu’il n’existe pas
+    de communications structurées normalisées du client vers la banque, et de
+    la banque vers le client concernant une Lettre d’Indemnité, de telles
+    communications peuvent être établies et être prises en charge dans
+    <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>, par la fonctionnalité
+    <guimenuitem>Mise à jour LI</guimenuitem> chez le client et la
+    fonctionnalité Reporting de banque à la banque.</para>
+
+    <para>La Lettre d’Indemnité se termine généralement par la soumission à la
+    banque de certains détails ou des documents impliquant l’annulation de la
+    Lettre d’Indemnité (par exemple, la présentation du Connaissement). Cette
+    annulation peut se produire automatiquement une fois que les documents
+    requis sont présentés dans la Lettre de Crédit (LC), pour laquelle la
+    banque fait office de Banque Émettrice.</para>
+  </section>
+
+  <section>
+    <title>Lettre d’indemnité dans <xi:include href="../entities_fr.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+    <para><xi:include href="../entities_fr.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> implémente le volet donneur
+    d’ordre du client - relation avec la banque. La fonction <xi:include
+    href="../entities_fr.xml" xpointer="ent_Issued_LOI"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> module offre les
+    fonctionnalités nécessaires à la soumission d’une nouvelle demande de
+    Lettre d’Indemnité (compatible avec les deux cas exposés plus haut): la
+    Lettre d’Indemnité de l’expéditeur ou celle de l’acheteur) ainsi que la
+    capacité du donneur d’ordre et de la banque à s’engager davantage dans des
+    communications à format libre au sujet de la demande.</para>
+  </section>
+
+  <section>
+    <title>Fonctions</title>
+
+    <para>Le menu de ce module présente les groupes de fonctions suivants.
+    Elles sont toutes présentées essentiellement telles que décrites dans le
+    chapitre <emphasis>Fonctions</emphasis>.</para>
+
+    <variablelist>
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Initiation de
+        LI</guimenuitem></term>
+
+        <listitem>
+          <para>Entrer les conditions souhaitées d’une nouvelle Lettre
+          d’Indemnité et les soumettre à la Banque Émettrice de votre
+          choix.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Mise à jour LI</guimenuitem></term>
+
+        <listitem>
+          <para>Envoyez un message à format libre à la banque émettrice.
+          Similaire à <guimenuitem>Message à l’attention de la
+          banque</guimenuitem> décrit dans le chapitre
+          <emphasis>Fonctions</emphasis>.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+
+    <para>La fonction <guimenuitem role="bold">LI en attente</guimenuitem>,
+    <guimenuitem role="bold">Recherche de LI</guimenuitem>et <guimenuitem
+    role="bold">Maintenance LI</guimenuitem> parties du menu telles que
+    décrites dans le chapitre <emphasis>Fonctions</emphasis>.</para>
+  </section>
+
+  <section>
+    <title>Initiation de LI</title>
+
+    <para>Cette section porte sur les <emphasis role="bold">Initiation de
+    LI</emphasis> parties du menu et les formulaires qu’il utilise.</para>
+
+    <section>
+      <title>Fonctions d’initiation de LI</title>
+
+      <para>Cette partie du menu contient plusieurs fonctions, proposant
+      plusieurs façons de faire une demande de Lettre d’Indemnité
+      émise.</para>
+
+      <section>
+        <title>From Scratch</title>
+
+        <para>Comme décrit au chapitre <emphasis>Fonctions</emphasis>.</para>
+      </section>
+
+      <section id="ILC_copy_from_lc">
+        <title>À partir d’une LC existante</title>
+
+        <para>Créer une initiation de Lettre d’Indemnité à partir d’une Lettre
+        de Crédit Import existante ou d’une Lettre de Crédit Standby émise.
+        Dans cette hypothèse, votre société est généralement l’acheteur et
+        vous faites une demande de Lettre d’Indemnité en faveur de
+        l’expéditeur.</para>
+
+        <para>Cette fonctionnalité permet d’afficher une liste de Lettres de
+        Crédit Import existantes et de Lettres de Crédit Standby émises.
+        «Existantes» signifie celles qui ont été approuvées par la banque. Les
+        deux types se distinguent par le code du produit par lequel commence
+        l’ID système - LC pour une Lettre de Crédit Import, et SI pour une
+        Lettre de Crédit Standby émise.</para>
+
+        <para>Cliquez dans la colonne <guibutton>Identifiant
+        Système</guibutton> colonne pour afficher un formulaire de saisie.
+        Similaire à celui de <guimenuitem>From Scratch</guimenuitem>, mais
+        initialisé avec les données de la Lettre de Crédit existante, et avec
+        des champs supplémentaires.</para>
+      </section>
+
+      <section id="ILC_copy_from_lc">
+        <title>À partir d’une EL existante</title>
+
+        <para>Créer une initiation de Lettre d’Indemnité à partir d’une Lettre
+        de Crédit à l’exportation existante ou d’une Lettre de Crédit Standby
+        reçue. Dans cette hypothèse, votre société est généralement le vendeur
+        et vous faites une demande de Lettre d’Indemnité en faveur de
+        l’acheteur.</para>
+
+        <para>Cette fonction permet d’afficher une liste de Lettres de Crédit
+        Export existantes et de Lettres de Crédit Standby reçues. «Existantes»
+        signifie celles qui ont été approuvées par la banque. Les deux types
+        se distinguent par le code du produit par lequel commence l’ID système
+        - EL pour une Lettre de Crédit Export, et SR pour une Lettre de Crédit
+        Standby reçue.</para>
+
+        <para>Cliquez dans la colonne <guibutton>Identifiant
+        Système</guibutton> colonne pour afficher un formulaire de saisie.
+        Similaire à celui de <guimenuitem>From Scratch</guimenuitem>, mais
+        initialisé avec les données de la Lettre de Crédit existante, et avec
+        des champs supplémentaires.</para>
+      </section>
+
+      <section>
+        <title>Récupérer la version préliminaire</title>
+
+        <para>Comme décrit au chapitre <emphasis>Fonctions</emphasis>.</para>
+      </section>
+
+      <section>
+        <title>Récupérer les éléments non contrôlés</title>
+
+        <para>Comme décrit au chapitre <emphasis>Fonctions</emphasis>.</para>
+      </section>
+    </section>
+
+    <section>
+      <title>Formulaire d’initiation de LI</title>
+
+      <para>Le formulaire affiché par les fonctions LI pour créer une
+      initiation de Lettre d’Indemnité se présente comme suit. Lorsqu’un champ
+      est présent dans certaines fonctions mais pas dans d’autres, cela est
+      indiqué dans le tableau.</para>
+
+      <section role="ITEM">
+        <title>Détails Généraux</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette Lettre
+                d’Indemnité.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel>Référence
+                parent</guilabel></para></entry>
+
+                <entry valign="top"><para>(<inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject>)</para></entry>
+
+                <entry valign="top"><para>Inexistante pour <guimenuitem>From
+                Scratch</guimenuitem>. ID système de la Lettre de Crédit (LC,
+                SI, EL ou SR) à partir de laquelle a été créée cette Lettre
+                d’Indemnité.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                Client</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Nom, pour une utilisation au sein de
+                votre société, pour la LI que vous créez. 34caractères
+                maximum. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                la demande</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date à laquelle la création de la
+                demande de LI a été lancée dans <xi:include
+                href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/>. La date par
+                défaut est le jour ouvrable en cours.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                banque de la LC </guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Inexistante pour <guimenuitem>From
+                Scratch</guimenuitem>. Référence attribuée par le back office
+                de la Banque Émettrice à la Lettre de Crédit sélectionnée une
+                fois que la banque a confirmé l’initiation d’origine de la
+                Lettre de Crédit.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel>Référence de l’affaire
+                </guilabel></para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Facultatif) Numéro de référence de
+                l’affaire associée.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Donneur
+                d’ordre </guimenu><emphasis role="bold"><guimenu
+                moreinfo="none">Détails</guimenu></emphasis></para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Nom et adresse du demandeur et,
+                éventuellement, de l’entité (au sein de la société candidate)
+                faisant la demande. Les différents champs sont décrits
+                ci-dessous. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel
+                role="bold">Entité</guilabel></entry>
+
+                <entry valign="top"><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></entry>
+
+                <entry valign="top">Entité faisant la demande. Ce champ
+                n’apparaît que si votre entreprise possède des entités
+                définies et que vous êtes rattaché à une ou plusieurs entités.
+                Si vous êtes rattaché à plus d’une entité, cliquez sur l’icône
+                de loupe pour en sélectionner une. Si vous êtes rattaché à une
+                seule entité, le champ est prédéfini sur cette entité et ne
+                peut pas être modifié.</entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Nom</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom du demandeur. 35caractères
+                maximum. Par défaut, le nom de votre entreprise.
+                </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Adresse</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> (ligne1)</para></entry>
+
+                <entry valign="top"><para>Adresse du demandeur. Maximum de 3
+                lignes de 35 caractères chacune. Par défaut, l’adresse de
+                votre entreprise. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Référence</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Chaîne polyvalente à utiliser à
+                titre de référence pour les données dans cette section. 34
+                caractères maximum.</para> <note>
+                    <para>Ce champ apparaît uniquement si la banque ne
+                    souhaite pas définir et utiliser des références
+                    spécifiques par banque. Dans le cas contraire, un
+                    <guilabel moreinfo="none">Référence de
+                    l’émetteur</guilabel> à la place, le champ est présent
+                    dans la <guilabel moreinfo="none">Banque
+                    émettrice</guilabel> section).</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu
+                moreinfo="none">Informations relatives au
+                bénéficiaire</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom et adresse du bénéficiaire, et
+                son rôle dans l’affaire. Les différents champs sont décrits
+                ci-dessous. Cliquez sur l’icône de loupe pour définir les
+                <guilabel>Nom</guilabel> et <guilabel>Adresse</guilabel>
+                champs d’une liste de bénéficiaires tenue par votre
+                société.</para></entry>
+              </row>
+
+              <row>
+                <entry><guilabel>Type</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry>Rôle joué par le bénéficiaire dans l’affaire.
+                Sélectionner dans la liste déroulante: <literal>Compagnie de
+                transport</literal>, <literal>Acheteur</literal>, ou
+                <literal>Autre</literal>. Si vous sélectionnez
+                <literal>Autre</literal>, le champ ci-après devient actif -
+                entrez une description du rôle.</entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Nom</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom du bénéficiaire. 35caractères
+                maximum.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Adresse</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> (ligne1)</para></entry>
+
+                <entry valign="top"><para>Adresse du bénéficiaire. Maximum de
+                3 lignes de 35 caractères chacune.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Référence</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Chaîne polyvalente à utiliser à
+                titre de référence pour le bénéficiaire. 34 caractères
+                maximum.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guisubmenu moreinfo="none">Nom de
+                la Banque Émettrice</guisubmenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Banque à qui la demande de Lettre
+                d’Indemnité doit être envoyée. Les différents champs sont
+                décrits ci-dessous.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom de la
+                Banque</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom de la banque Sélectionnez dans
+                la liste déroulante des banques avec lesquelles votre société
+                est en relation.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                de l’émetteur</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>La référence (chaîne polyvalente
+                qui, par exemple, peut identifier la ligne de responsabilité)
+                sous laquelle la transaction doit être enregistrée. La liste
+                déroulante affiche les références définies pour la banque
+                émettrice sélectionnée ci-dessus.</para> <note>
+                    <para>Les références indiquées sont définies et maintenues
+                    par la banque. Si la banque ne souhaite pas définir et
+                    utiliser les références par banque, un champ non
+                    spécifique à la banque <guilabel
+                    moreinfo="none">Référence</guilabel> apparaît dans la
+                    section <guilabel moreinfo="none">Informations relatives
+                    au demandeur</guilabel> .</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Détails du montant</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Montant
+                de la garantie</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Code de devise (trois caractères
+                alphabétiques) et montant (maximum 15 caractères, délimiteurs
+                compris) de la Lettre d’Indemnité. Cliquez sur l’icône de la
+                loupe pour définir le code de la devise.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Détails de la Lettre d’Indemnité</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Contresignature</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indique si un contreseing est
+                nécessaire. Sélectionner dans la liste déroulante:
+                <literal>Oui</literal> ou
+                <literal>Numéro</literal>.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                d’expédition</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Texte à format libre pour décrire le
+                mode d’expédition, ou le nom de la société ou du navire
+                responsable de l’expédition. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Numéro de
+                Connaissement/LTA</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Numéro de référence de
+                connaissement, lettre de transport aérien, ou document
+                similaire contre lequel la garantie est émise. Jusqu’à 20
+                caractères.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Numéro de
+                Connaissement/LTA</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Date de connaissement, lettre de
+                transport aérien, ou document similaire contre lequel la
+                garantie est émise. Jusqu’à 20 caractères.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Description des marchandises</title>
+
+        <para>Vous pouvez cliquer sur le bouton en haut à droite du champ pour
+        sélectionner des phrases prédéfinies à insérer.</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Description des marchandises</guilabel>
+                </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Description des marchandises et/ou
+                services couverts par la Lettre d’Indemnité. Jusqu’à 300
+                lignes de 65 caractères chacune. </para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Instructions pour la banque</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Compte
+                principal</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro du compte que la Banque
+                Émettrice doit utiliser pour débiter tout montant principal au
+                cours de la durée de vie de la transaction.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Compte de
+                frais</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro du compte que la Banque
+                Émettrice doit utiliser pour débiter les frais et commissions
+                liés à la transaction. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Autres
+                informations</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Toute information supplémentaire qui
+                ne rentrerait dans aucun des énoncés ci-dessus. Maximum de 100
+                lignes de 65 caractères chacune.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Informations relatives au téléversement de fichier</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Informations relatives au téléversement de
+                fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Optionnellement, la liste de
+                fichiers dans votre disque dur local fournit des détails
+                supplémentaires relatifs à cette demande de Lettre
+                d’Indemnité. Cliquer <guibutton>Ajouter un fichier</guibutton>
+                pour ajouter un fichier.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+  </section>
+
+  <section>
+    <title>Mise à jour LI</title>
+
+    <para>Cette section porte sur les <guimenuitem>Mise à jour
+    LI</guimenuitem> parties du menu et les formulaires qu’il utilise.
+    Similaire à <guimenuitem>Message à l’attention de la banque</guimenuitem>
+    décrit dans le chapitre <emphasis>Fonctions</emphasis>.</para>
+
+    <section>
+      <title>Fonctions de mise à jour LI</title>
+
+      <para>Cette partie du menu contient plusieurs options de transmission
+      d’un message à format libre destiné à la Banque Émettrice.</para>
+
+      <section>
+        <title>D’une LI existante</title>
+
+        <para>Comme décrit au chapitre <emphasis>Fonctions</emphasis>.</para>
+      </section>
+
+      <section>
+        <title>Récupérer la version préliminaire</title>
+
+        <para>Comme décrit au chapitre <emphasis>Fonctions</emphasis>.</para>
+      </section>
+
+      <section>
+        <title>Récupérer les éléments non contrôlés</title>
+
+        <para>Comme décrit au chapitre <emphasis>Fonctions</emphasis>.</para>
+      </section>
+    </section>
+
+    <section>
+      <title>Formulaire de mise à jour LI</title>
+
+      <para>Le formulaire de saisie des détails du message à format libre se
+      présente comme suit:</para>
+
+      <section role="ITEM">
+        <title>Détails Généraux</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                complets de la transaction</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Bouton à droite de la ligne de
+                titre Détails généraux.) Ouvrez une fenêtre contextuelle pour
+                afficher les détails complets de la Lettre d’Indemnité émise
+                actuelle.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique ayant été
+                généré par <xi:include href="../entities_fr.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette Lettre
+                d’Indemnité lorsque votre société l’a créée.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Référence attribuée par le
+                back-office de la banque à cette Lettre d’Indemnité lorsque la
+                banque l’a approuvée.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Message à format libre</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Message à
+                format libre</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Texte de votre message à l’attention
+                de la banque.</para><para>Jusqu’à 100lignes de 65caractères
+                chacune.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Informations relatives au téléversement de fichier</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Informations relatives au téléversement de
+                fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Optionnellement, la liste de
+                fichiers dans votre disque dur local fournit des détails
+                supplémentaires relatifs à ce message. Cliquer
+                <guibutton>Ajouter un fichier</guibutton> pour ajouter un
+                fichier.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+  </section>
+
+  <section>
+    <title>Demande et maintenance</title>
+
+    <para>La fonction <guimenuitem role="bold">LI en attente</guimenuitem>,
+    <guimenuitem role="bold">Recherche de LI</guimenuitem>et <guimenuitem
+    role="bold">Maintenance LI</guimenuitem> parties du menu telles que
+    décrites dans le chapitre <emphasis>Fonctions</emphasis>.</para>
+  </section>
+</chapter>

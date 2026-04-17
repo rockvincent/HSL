@@ -1,0 +1,1522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Common Services: Secure Email;" role="TOPIC">
+  <title>Courriel Sécurisé</title>
+
+  <para role="TEXT">Cette action concerne la création d’un nouveau record pour
+  l’envoi d’un Email sécurisé. Pour les transactions qui ne sont pas dans les
+  Canaux Corporatifs de Finastra, l’utilisateur/administrateur de la banque
+  peut aller à Middle Office New Secure Email pour envoyer des conseils et des
+  notifications.</para>
+
+  <section condition="TITLE=Secure Email Landing Page;ACCESS=SE_SEEML_GENERAL"
+           id="SE_SEEML_GENERAL" role="TOPIC">
+    <title>Page d’accueil de l’Email sécurisé</title>
+
+    <para role="TEXT">La page d’accueil de l’Email sécurisé affiche une liste
+    de transactions, les transactions sont affichées dans plusieurs onglets en
+    fonction du statut actuel de la transaction. La vue de la page d’accueil
+    est personnalisable en fonction de votre besoin.<note>
+        <para>Vous pouvez personnaliser la liste des colonnes affichées via
+        SDK.</para>
+      </note></para>
+
+    <para role="">L’image suivante illustre la page d’accueil E-mail
+    sécurisé:</para>
+
+    <para role=""><inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="images/secureemail_landing.png" width="165mm"/>
+        </imageobject>
+      </inlinemediaobject></para>
+
+    <para><variablelist role="TEXT">
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Créez un e-mail
+          sécurisé</guimenuitem></term>
+
+          <listitem>
+            <para role="TEXT">Utilisez cette option pour créer une
+            notification par e-mail sécurisé à partir d’un formulaire
+            vide.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+
+    <para role="TEXT">La page de liste des e-mails sécurisés sépare les
+    transactions en fonction de leur statut actuel, par exemple Brouillon, En
+    attente d’approbation, En attente à la banque ou Enquête. Les éléments de
+    ruban suivants vous permettent d’effectuer diverses actions sur une
+    transaction individuelle en fonction de l’onglet dans lequel vous vous
+    trouvez. Les onglets individuels et les fonctionnalités associées sont
+    décrits ci-dessous :</para>
+
+    <para><inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="images/secure_email_ribbon.png" width="165mm"/>
+        </imageobject>
+      </inlinemediaobject></para>
+
+    <para><note>
+        <para>Reportez-vous à la section <emphasis role="bold">Informations
+        sur les actions</emphasis> pour plus de détails sur les actions
+        disponibles sur chacun des éléments de ruban répertoriés.</para>
+      </note><informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Onglet</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Brouillon</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Répertorie toutes les
+              transactions de courrier électronique sécurisées à l’état de
+              brouillon, ainsi que les transactions que le vérificateur a
+              renvoyées pour amélioration.<note>
+                  <para><guimenuitem moreinfo="none">Brouillon</guimenuitem>
+                  L’onglet n’est disponible que pour l’utilisateur du
+                  créateur.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel role="bold">En
+              attente d’approbation</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Répertorie toutes les
+              transactions de courrier électronique sécurisées existantes qui
+              attendent l’approbation du client par un deuxième utilisateur au
+              sein de l’entreprise.<note>
+                  <para><itemizedlist>
+                      <listitem>
+                        <para>L’élément d’action <emphasis
+                        role="bold">Autoriser</emphasis> n’est disponible que
+                        pour un utilisateur vérificateur de contrôle.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para>Un utilisateur disposant d’une autorisation
+                        d’envoi par lots peut sélectionner plusieurs
+                        transactions à <emphasis
+                        role="bold">Approuver</emphasis> ou <emphasis
+                        role="bold">Renvoyer</emphasis> via la case à cocher
+                        fournie pour chaque transaction répertoriée dans cet
+                        onglet.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para>Il est obligatoire de fournir des commentaires
+                        pour retourner une transaction.</para>
+                      </listitem>
+                    </itemizedlist></para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel role="bold">En attente à la
+              Banque</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Répertorie toutes les
+              transactions d’email sécurisé existantes qui sont en attente
+              d’approbation de la banque.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Enquête</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Répertorie toutes les
+              transactions par email sécurisé en statut
+              d'enquête.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT">Le <guiicon>Filtre Avancé</guiicon> vous présente
+    diverses options de filtrage comme <emphasis role="bold">Référence de
+    Canal</emphasis>, <emphasis role="bold">Entité</emphasis>, <emphasis
+    role="bold">Sujet</emphasis>, <emphasis role="bold">Sous-Sujet</emphasis>,
+    <emphasis role="bold">Type de Demande</emphasis> et <emphasis
+    role="bold">Événement</emphasis>. Entrez le critère de recherche pertinent
+    et appliquez le filtre pour lister tous les enregistrements de
+    téléchargement de fichiers pertinents. Vous pouvez également sélectionner
+    la période pour laquelle les données doivent être récupérées.</para>
+
+    <para role="TEXT">Vous pouvez effectuer les actions suivantes sur les
+    enregistrements de prêts listés:<itemizedlist>
+        <listitem>
+          <para><emphasis role="bold">Recherche dans le tableau</emphasis> :
+          Entrez n’importe quel critère de recherche du <guiicon>Filtre
+          Avancé</guiicon> dans la boîte de recherche pour afficher la liste
+          requise de transactions.<note>
+              <para>La portée de cette recherche est limitée au nombre
+              d’enregistrements listés dans l’écran de liste actuel. Par
+              exemple, s’il y a 50 enregistrements affichés sur le nombre
+              total d’enregistrements, alors la recherche se fera uniquement
+              sur les 50 enregistrements listés et non sur le nombre total
+              d’enregistrements. Vous pouvez utiliser l’option de Filtre
+              Avancé pour effectuer une recherche complète sur le nombre total
+              d’enregistrements.</para>
+            </note></para>
+        </listitem>
+
+        <listitem>
+          <para><emphasis role="bold">Télécharger</emphasis>: Téléchargez la
+          liste des transactions affichée sur le tableau de bord. Cliquez sur
+          l’icône Télécharger pour répertorier les formats dans lesquels les
+          fichiers peuvent être téléchargés. Vous pouvez télécharger les
+          données actuelles ou les données complètes.<itemizedlist>
+              <listitem>
+                <para>Données actuelles : Télécharge les transactions
+                affichées à l’écran.</para>
+              </listitem>
+
+              <listitem>
+                <para>Données complètes : Télécharge toutes les transactions
+                disponibles sous un onglet de statut particulier tel que
+                Brouillon, Rejeté et plus encore.</para>
+              </listitem>
+            </itemizedlist></para>
+        </listitem>
+
+        <listitem>
+          <para><emphasis role="bold">Personnaliser la colonne</emphasis>:
+          Vous pouvez personnaliser les colonnes pour répondre à votre besoin.
+          Les personnalisations suivantes sont possibles dans cette
+          fonctionnalité :<itemizedlist>
+              <listitem>
+                <para><emphasis role="bold">Réorganiser les
+                colonnes</emphasis> : Vous pouvez réorganiser les colonnes,
+                cela signifie que les champs d’importance élevée peuvent être
+                affichés en premier, et ainsi de suite.</para>
+              </listitem>
+
+              <listitem>
+                <para><emphasis role="bold">Verrouiller les
+                colonnes</emphasis>: Vous pouvez verrouiller la position d’une
+                colonne dans la page de liste grâce à l’icône de verrouillage
+                affichée devant chaque colonne et déplacer la position des
+                autres colonnes grâce à la fonctionnalité de glisser-déposer
+                également devant chaque colonne.</para>
+              </listitem>
+            </itemizedlist></para>
+        </listitem>
+      </itemizedlist></para>
+
+    <section role="TEXT">
+      <title>Informations sur les actions</title>
+
+      <para>Cette section décrit toutes les actions que vous pouvez effectuer
+      sur les transactions d’Email sécurisé. Les actions sont disponibles dans
+      les onglets pertinents en fonction du ruban sur lequel vous vous
+      trouvez.</para>
+
+      <note>
+        <itemizedlist>
+          <listitem>
+            <para>Les actions sont basées sur le persona de l’utilisateur, par
+            exemple un utilisateur créateur aura l’action <guilabel
+            moreinfo="none">Modifier</guilabel> (mettre à jour une transaction
+            existante), <guilabel role="bold">Visualiser</guilabel> (voir les
+            détails des transactions individuelles), <guilabel
+            role="bold">Détails</guilabel> (voir les détails complets des
+            transactions), <guilabel role="bold">Supprimer</guilabel>
+            (supprimer une transaction brouillon existante).</para>
+          </listitem>
+        </itemizedlist>
+      </note>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Autoriser</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/authorize.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour autoriser la transaction
+              sélectionnée. Vous pouvez choisir d’<guilabel
+              moreinfo="none">Approuver</guilabel> ou de <guilabel
+              moreinfo="none">Retourner</guilabel> la transaction.<note>
+                  <itemizedlist>
+                    <listitem>
+                      <para>L’option pour <emphasis
+                      role="bold">Autoriser</emphasis> une transaction est
+                      disponible uniquement pour l’utilisateur
+                      vérificateur.</para>
+                    </listitem>
+
+                    <listitem>
+                      <para>Il est obligatoire de fournir des commentaires, si
+                      vous choisissez de retourner la transaction.</para>
+                    </listitem>
+                  </itemizedlist>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Correspondance</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/correspondence_action.png"
+                               width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour initier une correspondance avec la
+              banque pour la transaction sélectionnée.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Supprimer</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/dots_icon.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> et cliquez sur Supprimer pour supprimer
+              la transaction sélectionnée. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              role="bold">Détails</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/detail_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour afficher les détails de la
+              transaction sélectionnée. Pour plus d’informations,
+              reportez-vous à la section Détails de la
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Éditer</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/edit_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour modifier la
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Audit des utilisateurs</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/audit_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour afficher la piste d’audit de la
+              transaction. Cette option affiche tous les utilisateurs associés
+              à la transaction depuis son initiation.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              role="bold">Visualiser</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/view_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour afficher le détail d’une transaction
+              individuelle.</para></entry>
+            </row>
+
+            <!--<row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Créer à partir d’un existant</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/createfrom.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour créer une notification par e-mail sécurisée à partir d’une notification existante.</para></entry>
+            </row>-->
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section condition="TITLE=Transaction Details;ACCESS=SE_SEEML_DETAIL_UX"
+           id="SE_SEEML_DETAIL_UX" role="Topic">
+    <title>Détails de la Transaction</title>
+
+    <para>Cette section décrit les informations présentées en cliquant sur le
+    bouton de détails pour une transaction donnée:</para>
+
+    <informaltable role="TEXT">
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="2.0*"/>
+
+        <colspec colname="c3" colwidth="6.0*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+            <entry valign="top"><para role="TEXT">Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="top"><para><guilabel
+            role="bold">Détails</guilabel></para></entry>
+
+            <entry valign="top"><para>Affiche les <guimenu>Détails de la
+            Transaction</guimenu> et les <guimenu>Informations
+            Supplémentaires</guimenu>, qui montrent les pièces jointes du
+            client, le cas échéant. Les informations sont réparties sur deux
+            onglets, les onglets individuels sont décrits
+            ci-dessous:<itemizedlist>
+                <listitem>
+                  <para><emphasis role="bold">Détails de la
+                  Transaction</emphasis>: Affiche les détails de la
+                  transaction qui est ouverte à partir de la page de liste.
+                  L’onglet ouvre les détails en mode lecture seule.</para>
+                </listitem>
+
+                <listitem>
+                  <para><emphasis role="bold">Événements</emphasis>: Affiche
+                  l’historique des événements que la demande d’email sécurisé
+                  a traversés. L’onglet Événements est divisé en trois
+                  sous-onglets: <itemizedlist>
+                      <listitem>
+                        <para><emphasis role="bold">Complété</emphasis>:
+                        Affiche les détails de l’email sécurisé qui est
+                        approuvé par la banque. L’onglet ouvre les détails en
+                        mode lecture seule.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">En attente</emphasis>:
+                        Affiche la demande d’email sécurisé qui est en attente
+                        d’approbation d’un autre utilisateur d’entreprise
+                        (pour répondre au critère de la matrice
+                        d’autorisation) ou d’approbation de la banque.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Brouillon</emphasis>:
+                        Répertorie uniquement les demandes de messagerie
+                        sécurisée enregistrées et non celles envoyées.</para>
+                      </listitem>
+                    </itemizedlist><note>
+                      <itemizedlist>
+                        <listitem>
+                          <para>Ces onglets sont affichés en fonction du
+                          persona de l’utilisateur et des autorisations
+                          attribuées, par exemple, l’utilisateur créateur
+                          verra les trois onglets tandis que l’utilisateur
+                          vérificateur verra uniquement les onglets Complété
+                          et En attente.</para>
+                        </listitem>
+
+                        <listitem>
+                          <para>Si vous vous connectez en tant qu’utilisateur
+                          créateur, vous avez la possibilité de modifier un
+                          brouillon d’e-mail sécurisé, tandis que si vous vous
+                          connectez en tant qu’utilisateur vérificateur, vous
+                          avez l’autorisation de retourner ou d’approuver la
+                          demande.</para>
+                        </listitem>
+                      </itemizedlist>
+                    </note></para>
+
+                  <para>Vous pouvez rechercher un événement, appliquer un
+                  filtre et trier les événements en fonction de vos
+                  besoins.</para>
+
+                  <para><inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="images/new_events.png"
+                                   width="100mm"/>
+                      </imageobject>
+                    </inlinemediaobject></para>
+                </listitem>
+
+                <listitem>
+                  <para><emphasis role="bold">Informations
+                  supplémentaires</emphasis>: Répertorie les « Pièces jointes
+                  client » ajoutées dans le cadre de cette transaction.</para>
+                </listitem>
+              </itemizedlist></para><itemizedlist>
+                <listitem>
+                  <para><guimenu>Parcours</guimenu>: vous pouvez afficher
+                  l’historique des événements subis par la transaction.</para>
+                </listitem>
+              </itemizedlist></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+
+  <section condition="TITLE=Common Services: Contact Helpdesk;ACCESS=CH_01"
+           id="CH" role="TOPIC">
+    <title>Types de demandes d’e-mail sécurisé</title>
+
+    <para>Cette section décrit les différents types de demandes qui peuvent
+    être initiées avec le courrier électronique sécurisé.</para>
+
+    <section role="Topic">
+      <title>Créez un e-mail sécurisé</title>
+
+      <para>Cette section fournit les détails sur la création d’e-mails
+      sécurisés.</para>
+
+      <section condition="TITLE=General Details;ACCESS=SE_SEEML_GD_UX"
+               id="SE_SEEML_GD_UX" role="ITEM">
+        <title>Détails Généraux</title>
+
+        <para role="TEXT">Le formulaire Détails généraux pour l’initiation
+        sécurisée d’un e-mail comprend les champs suivants:</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                <entry valign="top"><para
+                role="TEXT">Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Entité</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Entité du bénéficiaire.
+                Ce champ n’est présent que si la société cliente a des entités
+                définies. Cliquez sur le champ déroulant pour afficher et
+                sélectionner dans une liste d’entités valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Sujet</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Entrez dans le sujet des
+                conseils.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Sous-sujet</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Entrez le sous-sujet du
+                conseil, le cas échéant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Nom de la Banque</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Sélectionnez le nom de
+                la banque dans le menu déroulant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Référence de
+                l'émetteur</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Sélectionnez le numéro
+                de référence de l'émetteur.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Instructions</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Texte de votre message à
+                la banque. Cliquez sur le bouton " à droite de ce champ pour
+                sélectionner des phrases prédéfinies à insérer dans ce
+                message. La taille dépend de la limitation du
+                back-office.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Attachments;ACCESS=SE_SEEML_AT_UX"
+               id="SE_SEEML_AT_UX" role="TOPIC">
+        <title>Pièces Jointes</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                <entry valign="top"><para
+                role="TEXT">Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Téléversement de
+                fichiers</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Téléversez les fichiers
+                de prise en charge soit par la méthode « Glisser-déposer »,
+                soit par « Navigation » vers l’emplacement du fichier. Vous
+                pouvez joindre jusqu’à 5 pièces justificatives de taille 1
+                méga octet chacune. Les types de fichiers pris en charge sont
+                <emphasis>PNG, JPEG, JPG, RTF, CSV, XLS, XLSX, DOCX, TXT, DOC,
+                PDF, GIF, ZIP</emphasis>.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Parcourir</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Bouton Parcourir et
+                champ Glisser-déposer, que vous pouvez éventuellement utiliser
+                pour joindre un fichier à partir de votre disque dur local
+                afin de donner des détails supplémentaires relatifs à ce
+                prélèvement.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Preview;ACCESS=SE_SEEML_PV_UX"
+               id="SE_SEEML_PV_UX" role="Topic">
+        <title>Aperçu</title>
+
+        <para role="TEXT">Cette section s’ouvre en mode lecture seule et
+        affiche tous les détails que vous avez remplis dans le formulaire de
+        demande et vous permet également d’enregistrer ou de soumettre la
+        demande.</para>
+      </section>
+    </section>
+
+    <section condition="TITLE=Common Services: Contact Helpdesk;ACCESS=CH_01"
+             id="CH" role="TOPIC">
+      <title>Contacter le service d’assistance</title>
+
+      <para role="TEXT">La fonction <emphasis role="bold">Contacter le service
+      d’assistance</emphasis> permet à l’utilisateur d’envoyer un e-mail au
+      service d’assistance de la banque, pour obtenir des informations ou du
+      soutien.</para>
+
+      <section role="ITEM">
+        <title>Contacter le service d’assistance - Envoyer un e-mail</title>
+
+        <para role="TEXT">Après avoir sélectionné l’option <emphasis>Contacter
+        le service d’assistance</emphasis> à partir de la page
+        <emphasis>Services communs</emphasis> &gt; <emphasis>Email
+        sécurisé</emphasis>, un formulaire sera affiché demandant les détails
+        de l’e-mail à envoyer.</para>
+
+        <para role="TEXT">Le formulaire affiché par l’option
+        <guimenuitem>Contacter le service d’assistance</guimenuitem> pour
+        envoyer un e-mail est le suivant:</para>
+
+        <section condition="TITLE=General Details;ACCESS=SE_CTCHP_GD_UX"
+                 id="SE_CTCHP_GD_UX" role="ITEM">
+          <title>Détails Généraux</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Entité</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Entité du
+                  bénéficiaire. Ce champ n’est présent que si la société
+                  cliente a défini des entités. Cliquez sur le champ déroulant
+                  pour afficher et sélectionner une liste d’entités
+                  valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Sujet</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Sélectionnez le sujet
+                  dans le menu déroulant.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Sous-sujet</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Entrez le sous-sujet
+                  du conseil, le cas échéant.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Instructions</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Texte de votre message
+                  au service d’assistance de la banque. Cliquez sur le bouton
+                  " à droite de ce champ, pour sélectionner des phrases
+                  prédéfinies à insérer dans ce message. La taille dépend de
+                  la limitation du back office.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section condition="TITLE=Attachments;ACCESS=SE_CTCHP_AT_UX"
+                 id="SE_CTCHP_AT_UX" role="TOPIC">
+          <title>Pièces jointes</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Téléversement de
+                  fichiers</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Téléversez les
+                  fichiers de prise en charge soit par la méthode
+                  « Glisser-déposer », soit par « Navigation » vers
+                  l’emplacement du fichier. Vous pouvez joindre jusqu’à 5
+                  pièces justificatives de taille 1 méga octet chacune. Les
+                  types de fichiers pris en charge sont <emphasis>PNG, JPEG,
+                  JPG, RTF, CSV, XLS, XLSX, DOCX, TXT, DOC, PDF, GIF,
+                  ZIP</emphasis>.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Parcourir</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Bouton Parcourir et
+                  champ Glisser-déposer, que vous pouvez utiliser en option
+                  pour joindre un fichier de votre disque dur local afin de
+                  donner des détails supplémentaires concernant ce
+                  prélèvement.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section condition="TITLE=Preview;ACCESS=SE_CTCHP_PV_UX"
+                 id="SE_CTCHP_PV_UX" role="Topic">
+          <title>Aperçu</title>
+
+          <para role="TEXT">Cette section s’ouvre en mode lecture seule et
+          montre tous les détails que vous avez remplis dans le formulaire de
+          demande et vous permet également d’enregistrer ou de soumettre la
+          demande.</para>
+        </section>
+
+        <section condition="TITLE=Transaction Details;ACCESS=SE_CTCHP_DETAIL_UX"
+                 id="SE_CTCHP_DETAIL_UX" role="Topic">
+          <title>Détails de la transaction</title>
+
+          <para role="TEXT">Cette section décrit les informations présentées
+          en cliquant sur le bouton de détails pour toute transaction
+          donnée:</para>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel
+                  role="bold">Détails</guilabel></para></entry>
+
+                  <entry valign="top"><para>Affiche les <guimenu>Détails de la
+                  transaction</guimenu> et <guimenu>Informations
+                  supplémentaires</guimenu>, qui montrent les pièces jointes
+                  du client, le cas échéant. Les informations sont réparties
+                  sur deux onglets, les onglets individuels sont décrits
+                  ci-dessous:<itemizedlist>
+                      <listitem>
+                        <para><emphasis role="bold">Détails de la
+                        transaction</emphasis>: Affiche les détails de la
+                        transaction qui est ouverte à partir de la page de
+                        liste. L’onglet ouvre les détails en mode lecture
+                        seule.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Événements</emphasis>:
+                        Affiche l’historique des événements que la demande de
+                        courrier électronique sécurisé a traversés. L’onglet
+                        Événements est divisé en trois sous-onglets :
+                        <itemizedlist>
+                            <listitem>
+                              <para><emphasis role="bold">Terminé</emphasis>:
+                              Affiche les détails du courrier électronique
+                              sécurisé qui est approuvé par la banque. L’onglet
+                              ouvre les détails en mode lecture seule.</para>
+                            </listitem>
+
+                            <listitem>
+                              <para><emphasis role="bold">En attente</emphasis>:
+                              Affiche la demande de courrier électronique sécurisé
+                              qui est en attente d’approbation d’un autre
+                              utilisateur d’entreprise (pour répondre au critère
+                              de la matrice d’autorisation) ou d’approbation de la
+                              banque.</para>
+                            </listitem>
+
+                            <listitem>
+                              <para><emphasis role="bold">Brouillon</emphasis> :
+                              Liste uniquement les demandes de courrier
+                              électronique sécurisé enregistrées et non les
+                              demandes soumises.</para>
+                            </listitem>
+                          </itemizedlist><note>
+                            <itemizedlist>
+                              <listitem>
+                                <para>Ces onglets sont affichés en fonction du
+                                profil de l’utilisateur et des permissions
+                                attribuées, c’est-à-dire que l’utilisateur créateur
+                                verra les trois onglets tandis que l’utilisateur
+                                vérificateur ne verra que les onglets Terminé et En
+                                attente.</para>
+                              </listitem>
+
+                              <listitem>
+                                <para>Si vous vous connectez en tant qu’utilisateur
+                                créateur, vous avez accès à la modification d’un
+                                email sécurisé en brouillon, tandis que si vous vous
+                                connectez en tant qu’utilisateur vérificateur, vous
+                                avez les permissions pour soit retourner soit
+                                approuver la demande.</para>
+                              </listitem>
+                            </itemizedlist>
+                          </note></para>
+
+                        <para>Vous pouvez rechercher un événement, appliquer
+                        un filtre et trier les événements selon vos
+                        besoins.</para>
+
+                        <para><inlinemediaobject>
+                            <imageobject>
+                              <imagedata fileref="images/new_events.png"
+                                         width="100mm"/>
+                            </imageobject>
+                          </inlinemediaobject></para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Informations
+                        supplémentaires</emphasis>: Répertorie les « Pièces
+                        jointes client » ajoutées dans le cadre de cette
+                        transaction.</para>
+                      </listitem>
+                    </itemizedlist></para><itemizedlist>
+                      <listitem>
+                        <para><guimenu>Parcours</guimenu>: vous pouvez
+                        afficher l’historique des événements subis par la
+                        transaction.</para>
+                      </listitem>
+                    </itemizedlist></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+      </section>
+    </section>
+
+    <section condition="TITLE=Common Services: Advices and Notification;ACCESS=CH_01"
+             id="CH" role="TOPIC">
+      <title>Conseils et Notification</title>
+
+      <para role="TEXT">La fonction de messagerie sécurisée <emphasis
+      role="bold">Conseils et Notifications</emphasis>, affiche les conseils
+      et les notifications reçus de la banque et vous permet également
+      d’initier une correspondance avec la banque si nécessaire.</para>
+
+      <section role="ITEM">
+        <title>Correspondance - Conseils et Notifications</title>
+
+        <para role="TEXT">Passez le curseur sur la transaction sur laquelle la
+        correspondance doit être initiée. Cliquez sur l’icône
+        <inlinemediaobject>
+            <imageobject>
+              <imagedata fileref="images/correspondence_action.png"
+                         width="5mm"/>
+            </imageobject>
+          </inlinemediaobject> pour ouvrir le formulaire
+        <guimenuitem>Correspondance</guimenuitem>.</para>
+
+        <section condition="TITLE=General Details;ACCESS=SE_ADVNO_GD_UX"
+                 id="SE_ADVNO_GD_UX" role="ITEM">
+          <title>Détails Généraux</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="3.0*"/>
+
+              <colspec colname="c3" colwidth="5.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Référence de Canal</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Affiche la référence
+                  du canal de la transaction sur laquelle le conseil et/ou la
+                  notification de la banque sont reçus.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Entité</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Entité du
+                  bénéficiaire. Ce champ n’est présent que si la société
+                  cliente a des entités définies. Cliquez sur le champ
+                  déroulant pour afficher et sélectionner dans une liste
+                  d’entités valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Date de la demande</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Date de création
+                  initiale de la demande.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Référence Bancaire</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">ID de référence
+                  utilisé par la banque pour identifier cette
+                  demande.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Compte</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Numéro de compte à
+                  partir duquel la demande est créée.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Sujet</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Sujet de
+                  conseil.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Type de Conseil</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Affiche le type de
+                  conseil.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Instructions pour le
+                  Client</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Entrez les
+                  instructions supplémentaires, le cas échéant, qui doivent
+                  être transmises à la banque.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section condition="TITLE=Attachments;ACCESS=SE_ADVNO_AT_UX"
+                 id="SE_ADVNO_AT_UX" role="TOPIC">
+          <title>Pièces jointes</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Téléversement de
+                  fichiers</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Téléversez les
+                  fichiers de prise en charge soit par la méthode
+                  « Glisser-déposer », soit par « Navigation » vers
+                  l’emplacement du fichier. Vous pouvez joindre jusqu’à 5
+                  pièces justificatives de taille 1 méga octet chacune. Les
+                  types de fichiers pris en charge sont <emphasis>PNG, JPEG,
+                  JPG, RTF, CSV, XLS, XLSX, DOCX, TXT, DOC, PDF, GIF,
+                  ZIP</emphasis>.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Parcourir</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Bouton Parcourir et
+                  champ Glisser-déposer, que vous pouvez éventuellement
+                  utiliser pour joindre un fichier à partir de votre disque
+                  dur local afin de donner des détails supplémentaires
+                  relatifs à ce prélèvement.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section condition="TITLE=Preview;ACCESS=SE_ADVNO_PV_UX"
+                 id="SE_ADVNO_PV_UX" role="Topic">
+          <title>Aperçu</title>
+
+          <para role="TEXT">Cette section s’ouvre en mode lecture seule et
+          affiche tous les détails que vous avez remplis dans le formulaire de
+          demande et vous permet également d’enregistrer ou de soumettre la
+          demande.</para>
+        </section>
+
+        <section condition="TITLE=Transaction Details;ACCESS=SE_ADVNO_DETAIL_UX"
+                 id="SE_ADVNO_DETAIL_UX" role="Topic">
+          <title>Détails de la transaction - Conseils et notification</title>
+
+          <para role="Text">Passez le curseur sur la transaction dont la page
+          de détails doit être ouverte. Cliquez sur l’icône des détails pour
+          ouvrir le formulaire de détails.</para>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel
+                  role="bold">Détails</guilabel></para></entry>
+
+                  <entry valign="top"><para>Affiche les détails de la
+                  <guimenu>transaction</guimenu> et <guimenu>les informations
+                  supplémentaires</guimenu>, qui indiquent les pièces jointes
+                  du client, le cas échéant. Les informations sont réparties
+                  sur deux onglets, les onglets individuels sont décrits
+                  ci-dessous :<itemizedlist>
+                      <listitem>
+                        <para><emphasis role="bold">Détails</emphasis> de la
+                        transaction : Affiche les détails de la transaction
+                        ouverte à partir de la page de liste. L’onglet ouvre
+                        les détails en mode lecture seule.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Événements</emphasis> :
+                        Affiche l’historique des événements subis par la
+                        demande de messagerie sécurisée. L’onglet Événements
+                        est divisé en trois onglets : <itemizedlist>
+                            <listitem>
+                              <para><emphasis role="bold">Complété</emphasis> :
+                              Affiche les détails de l’e-mail sécurisé approuvé
+                              par la banque. L’onglet ouvre les détails en mode
+                              lecture seule.</para>
+                            </listitem>
+
+                            <listitem>
+                              <para><emphasis role="bold">En attente</emphasis> :
+                              affiche la demande de messagerie sécurisée en
+                              attente d’approbation d’un autre utilisateur
+                              d’entreprise (pour répondre au critère de matrice
+                              d’autorisation) ou d’approbation de la
+                              banque.</para>
+                            </listitem>
+
+                            <listitem>
+                              <para><emphasis role="bold">Brouillon</emphasis> :
+                              Répertorie uniquement les demandes de messagerie
+                              sécurisée enregistrées et non celles
+                              envoyées.</para>
+                            </listitem>
+                          </itemizedlist><note>
+                            <itemizedlist>
+                              <listitem>
+                                <para>Ces onglets sont affichés en fonction du
+                                persona de l’utilisateur et des autorisations
+                                attribuées, par exemple, l’utilisateur créateur
+                                verra les trois onglets tandis que l’utilisateur
+                                vérificateur verra uniquement les onglets Complété
+                                et En attente.</para>
+                              </listitem>
+
+                              <listitem>
+                                <para>Si vous vous connectez en tant qu’utilisateur
+                                créateur, vous avez la possibilité de modifier un
+                                brouillon d’e-mail sécurisé, tandis que si vous vous
+                                connectez en tant qu’utilisateur vérificateur, vous
+                                avez l’autorisation de retourner ou d’approuver la
+                                demande.</para>
+                              </listitem>
+                            </itemizedlist>
+                          </note></para>
+
+                        <para>Vous pouvez rechercher un événement, appliquer
+                        un filtre et trier les événements en fonction de vos
+                        besoins.</para>
+
+                        <para><inlinemediaobject>
+                            <imageobject>
+                              <imagedata fileref="images/new_events.png"
+                                         width="100mm"/>
+                            </imageobject>
+                          </inlinemediaobject></para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Informations
+                        supplémentaires</emphasis> : Répertorie les « Pièces
+                        jointes client » ajoutées dans le cadre de cette
+                        transaction.</para>
+                      </listitem>
+                    </itemizedlist></para><itemizedlist>
+                      <listitem>
+                        <para><guimenu>Parcours</guimenu> : vous pouvez
+                        afficher l’historique des événements subis par la
+                        transaction.</para>
+                      </listitem>
+                    </itemizedlist></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+      </section>
+    </section>
+
+    <section condition="TITLE=Common Services: Other;ACCESS=CH_01" id="CH"
+             role="TOPIC">
+      <title>Autre</title>
+
+      <para role="TEXT">La fonctionnalité <emphasis
+      role="bold">Autre</emphasis> de l'email sécurisé affiche les autres
+      notifications reçues de la banque et vous permet également d’initier une
+      correspondance avec la banque si nécessaire.</para>
+
+      <section role="ITEM">
+        <title>Correspondance - Autre</title>
+
+        <para role="TEXT">Passez le curseur sur la transaction sur laquelle la
+        correspondance doit être initiée. Cliquez sur l’icône
+        <inlinemediaobject>
+            <imageobject>
+              <imagedata fileref="images/correspondence_action.png"
+                         width="5mm"/>
+            </imageobject>
+          </inlinemediaobject> pour ouvrir le formulaire
+        <guimenuitem>Correspondance</guimenuitem>.</para>
+
+        <section condition="TITLE=General Details;ACCESS=SE_OTHER_GD_UX"
+                 id="SE_OTHER_GD_UX" role="ITEM">
+          <title>Détails Généraux</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="3.0*"/>
+
+              <colspec colname="c3" colwidth="5.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Référence de Canal</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Affiche la référence
+                  du canal de la transaction sur laquelle le conseil et/ou la
+                  notification de la banque sont reçus.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Entité</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Entité du
+                  bénéficiaire. Ce champ n’est présent que si la société
+                  cliente a des entités définies. Cliquez sur le champ
+                  déroulant pour afficher et sélectionner dans une liste
+                  d’entités valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Date de demande</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Date de création
+                  initiale de la demande.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Référence Bancaire</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">ID de référence
+                  utilisé par la banque pour identifier cette
+                  demande.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Compte</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Numéro de compte à
+                  partir duquel la demande est créée.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Sujet</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Sujet de
+                  conseil.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Type de Conseils</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Affiche le type de
+                  conseil.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Instructions pour le
+                  client</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Entrez les
+                  instructions supplémentaires, le cas échéant, qui doivent
+                  être transmises à la banque.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section condition="TITLE=Attachments;ACCESS=SE_OTHER_AT_UX"
+                 id="SE_OTHER_AT_UX" role="TOPIC">
+          <title>Pièces jointes</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Téléversement de
+                  fichiers</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Téléversez les
+                  fichiers de prise en charge soit par la méthode
+                  « Glisser-déposer », soit par « Navigation » vers
+                  l’emplacement du fichier. Vous pouvez joindre jusqu’à 5
+                  pièces justificatives de taille 1 méga octet chacune. Les
+                  types de fichiers pris en charge sont <emphasis>PNG, JPEG,
+                  JPG, RTF, CSV, XLS, XLSX, DOCX, TXT, DOC, PDF, GIF,
+                  ZIP</emphasis>.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Parcourir</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Bouton Parcourir et
+                  champ Glisser-déposer, que vous pouvez éventuellement
+                  utiliser pour joindre un fichier à partir de votre disque
+                  dur local afin de donner des détails supplémentaires
+                  relatifs à ce prélèvement.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section condition="TITLE=Preview;ACCESS=SE_OTHER_PV_UX"
+                 id="SE_OTHER_PV_UX" role="Topic">
+          <title>Aperçu</title>
+
+          <para role="TEXT">Cette section s’ouvre en mode lecture seule et
+          affiche tous les détails que vous avez remplis dans le formulaire de
+          demande et vous permet également d’enregistrer ou de soumettre la
+          demande.</para>
+        </section>
+
+        <section condition="TITLE=Transaction Details;ACCESS=SE_OTHER_DETAIL_UX"
+                 id="SE_OTHER_DETAIL_UX" role="Topic">
+          <title>Détails de l’opération - Autre</title>
+
+          <para role="Text">Passez le curseur sur la transaction dont la page
+          de détails doit être ouverte. Cliquez sur l’icône des détails pour
+          ouvrir le formulaire de détails.</para>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel
+                  role="bold">Détails</guilabel></para></entry>
+
+                  <entry valign="top"><para>Affiche les détails de la
+                  <guimenu>transaction</guimenu> et <guimenu>les informations
+                  supplémentaires</guimenu>, qui indiquent les pièces jointes
+                  du client, le cas échéant. Les informations sont réparties
+                  sur deux onglets, les onglets individuels sont décrits
+                  ci-dessous :<itemizedlist>
+                      <listitem>
+                        <para><emphasis role="bold">Détails</emphasis> de la
+                        transaction : Affiche les détails de la transaction
+                        ouverte à partir de la page de liste. L’onglet ouvre
+                        les détails en mode lecture seule.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Événements</emphasis> :
+                        Affiche l’historique des événements subis par la
+                        demande de messagerie sécurisée. L’onglet Événements
+                        est divisé en trois onglets : <itemizedlist>
+                            <listitem>
+                              <para><emphasis role="bold">Complété</emphasis> :
+                              Affiche les détails de l’e-mail sécurisé approuvé
+                              par la banque. L’onglet ouvre les détails en mode
+                              lecture seule.</para>
+                            </listitem>
+
+                            <listitem>
+                              <para><emphasis role="bold">En attente</emphasis> :
+                              affiche la demande de messagerie sécurisée en
+                              attente d’approbation d’un autre utilisateur
+                              d’entreprise (pour répondre au critère de matrice
+                              d’autorisation) ou d’approbation de la
+                              banque.</para>
+                            </listitem>
+
+                            <listitem>
+                              <para><emphasis role="bold">Brouillon</emphasis> :
+                              Répertorie uniquement les demandes de messagerie
+                              sécurisée enregistrées et non celles
+                              envoyées.</para>
+                            </listitem>
+                          </itemizedlist><note>
+                            <itemizedlist>
+                              <listitem>
+                                <para>Ces onglets sont affichés en fonction du
+                                persona de l’utilisateur et des autorisations
+                                attribuées, par exemple, l’utilisateur créateur
+                                verra les trois onglets tandis que l’utilisateur
+                                vérificateur verra uniquement les onglets Complété
+                                et En attente.</para>
+                              </listitem>
+
+                              <listitem>
+                                <para>Si vous vous connectez en tant qu’utilisateur
+                                créateur, vous avez la possibilité de modifier un
+                                brouillon d’e-mail sécurisé, tandis que si vous vous
+                                connectez en tant qu’utilisateur vérificateur, vous
+                                avez l’autorisation de retourner ou d’approuver la
+                                demande.</para>
+                              </listitem>
+                            </itemizedlist>
+                          </note></para>
+
+                        <para>Vous pouvez rechercher un événement, appliquer
+                        un filtre et trier les événements en fonction de vos
+                        besoins.</para>
+
+                        <para><inlinemediaobject>
+                            <imageobject>
+                              <imagedata fileref="images/new_events.png"
+                                         width="100mm"/>
+                            </imageobject>
+                          </inlinemediaobject></para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Informations
+                        supplémentaires</emphasis> : Répertorie les « Pièces
+                        jointes client » ajoutées dans le cadre de cette
+                        transaction.</para>
+                      </listitem>
+                    </itemizedlist></para><itemizedlist>
+                      <listitem>
+                        <para><guimenu>Parcours</guimenu> : vous pouvez
+                        afficher l’historique des événements subis par la
+                        transaction.</para>
+                      </listitem>
+                    </itemizedlist></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+      </section>
+    </section>
+  </section>
+</section>

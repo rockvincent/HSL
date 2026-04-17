@@ -1,0 +1,67 @@
+<ng-container [formGroup]="form">
+  <div class="p-col-12 editorPadding">
+    <mat-label class="editorLabel">{{ control.key | translate }}
+      <span *ngIf="control.params.required" class="requiredEditor"> *</span>
+    </mat-label>
+    <a class = "alertinfoIcon {{ control.key }}" *ngIf="control.params.required" [dir]="dir">
+      <span class="material-icons" (mouseenter)="op.show($event)" (mouseleave) = "op.hide()">info</span>
+      <p-overlayPanel #op class="previosInfoOLPanel" [dismissable]="true" appendTo="body">
+        <div>
+          {{ alertInfoMsg }}
+        </div>
+      </p-overlayPanel>
+    </a>
+    <angular-editor
+      id="{{ control.key }}"
+      tabindex="0"
+      [config]="editorConfig"
+      formControlName="{{ control.key }}"
+      (keypress)="onEditorCompEventRaised($event, control.key,langCode)"
+      (keypress)="onKeyPress($event)"
+      (focus)="onEditorFocusEventRaised()"
+      (blur)="onEditorBlurEventRaised($event, control.key,langCode)"
+      (paste)="onEditorCompEventRaised($event, control.key,langCode)"
+      (keyup)="saveTextAreaSelectionRange()"
+      (click) = "saveTextAreaSelectionRange()"
+      (input) = "onEditorCompEventRaised($event, control.key,langCode)"
+    >
+    <ng-template #customButtons let-executeCommandFn="executeCommandFn" *ngIf="control.params.addFieldAvailable">
+      <ae-toolbar-set class="toolbar-set autocomplete-filter">
+        <input type="text" matInput 
+        class="angular-editor-button"
+        panelClass="editorSelectPanelClass"
+        placeholder="{{ 'addFieldKey' | translate }}"
+        formControlName="{{ control.params.addFieldKey }}"
+        id="{{ control.params.addFieldKey }}"
+        (keyup)="applyFilter($event.target.value)"
+        [matAutocomplete]="auto">
+        <mat-autocomplete #auto="matAutocomplete" 
+        (optionSelected)="onChange($event, control.params.addFieldKey, control.key, control);"
+        (closed)="onEditorCompEventRaised($event, control.key,langCode)"
+        [displayWith]="displayFn">
+        <mat-option *ngFor="let item of filteredOptions" [value]="item.value">
+          {{item.label}}
+        </mat-option>
+        </mat-autocomplete>
+      </ae-toolbar-set>
+    </ng-template>
+  </angular-editor>
+  
+  <mat-icon
+          *ngIf="control.params.phraseEnabled"
+          id="{{ control.key }}"
+          class="material-icons phraseIcon {{ control.params.phraseIconStyle }} editorPhraseIcon"
+          (click)="onClickMatPhraseIcon($event, control.key)"
+          (keyup)="checkMatPhraseIconClick($event, control.key)"
+          #tooltip="matTooltip"
+          matTooltip="{{ 'phraseTooltip' | translate }}"
+          matTooltipPosition="below"
+          matTooltipClass="mat-tooltip"
+          tabindex="0"
+          >format_quote</mat-icon
+        >
+  <span class="alertErrorMsg" *ngIf="control.errors">
+    {{ editorError }}
+  </span>
+  </div>
+</ng-container>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<module domain="customer_bank" scope="system_features">
+<name>module_ajax</name>
+	<bindingParam>action</bindingParam>
+	<bindingParam>ajaxoption</bindingParam>
+	<methodParam>option</methodParam>
+	<methodParam>company</methodParam>
+	<methodParam>bank</methodParam>
+	<action>
+		<actionCode>DeactivateInactiveUserProfile</actionCode>
+		<permission>no_permission</permission>
+		<ajaxoption>-</ajaxoption>
+		<option>-</option>
+		<action>DeactivateInactiveUserProfile</action>
+	</action>
+	<action>
+		<actionCode>InterfaceProcessing</actionCode>
+		<permission>no_permission</permission>
+		<ajaxoption>-</ajaxoption>
+		<option>-</option>
+		<action>InterfaceProcessing</action>
+	</action>
+		<action>
+		<actionCode>EntityMigrationMultipleSubmission</actionCode>
+		<permission>sy_entity_migration_tnx_access</permission>
+		<ajaxoption>-</ajaxoption>
+		<option>-</option>
+		<action>EntityMigrationMultipleSubmission</action>
+	</action>
+</module>

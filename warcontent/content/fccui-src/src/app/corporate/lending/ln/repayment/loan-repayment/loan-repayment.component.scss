@@ -1,0 +1,145 @@
+@import './../../../../../../styles/variables.scss';
+
+:host::ng-deep .mainSubHeader {
+  font-size: 1.14em;
+  color: #4a4a4a;
+  font-weight: bold;
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+}
+
+:host::ng-deep .currencyView {
+  width: 2.5em;
+  margin-top: 1.2em;
+}
+
+:host::ng-deep .widthForCur{
+  width: 38% !important;
+}
+
+:host ::ng-deep .warningStyle {
+  font-style: italic;
+  color: $GREY-01;
+  font-weight: 500;
+  bottom: 1em;
+  position: relative;
+}
+
+.spinnerStyle {
+  text-align: center;
+  padding: 3em 0em;
+}
+
+@keyframes ui-progress-spinner-color {
+  100%,
+  0% {
+      stroke: #A65494;
+  }
+  26% {
+      stroke: #7262B4;
+  }
+  51% {
+      stroke: #6AA6B4;
+  }
+  76% {
+      stroke: #C6AE74;
+  }
+}
+
+:host ::ng-deep .indicativeFXRateNoteStyle {
+  margin-top: -2.5em;
+  font-weight: 500;
+  line-height: 1.25em;
+  padding: 0;
+}
+
+:host ::ng-deep .indicativeFXRateNoteStyle .form-header {
+  color: $GREY-01;
+}
+
+:host ::ng-deep .radioButtonColStyle {
+  width: 5em;
+}
+
+:host ::ng-deep .radioButtonStyle {
+  visibility: hidden;
+}
+
+:host ::ng-deep .tableRowStyle:hover .radioButtonStyle {
+  visibility: visible;
+}
+
+:host ::ng-deep .remittanceInstLayout .ui-radiobutton .ui-radiobutton-box.ui-state-focus {
+  outline: 0 none;
+  outline-offset: 0;
+  box-shadow: 0 0 0.5em 0.5em #f4f4f7;
+  border-color: #737375;
+}
+
+:host ::ng-deep .remittanceInstLayout .fcc-radio-button .ui-radiobutton .ui-radiobutton-box.ui-state-active.ui-state-focus {
+  background-color: #ffffff !important;
+  color: #ffffff;
+  box-shadow: 0 0 0.5em 0.5em #e9e6f9;
+  border: 2px solid #694ed6;
+}
+
+:host ::ng-deep .ui-table-scrollable-body::-webkit-scrollbar {
+  width: 0.3em;
+  height: 0.6em;
+  overflow-y: scroll;
+}
+:host ::ng-deep .ui-table-scrollable-body::-webkit-scrollbar-thumb {
+  background: $GREY-22;
+  border-radius: 10px;
+}
+:host ::ng-deep .ui-table-wrapper::-webkit-scrollbar {
+  width: 0.3em;
+  height: 0.3em;
+  overflow-y: scroll;
+}
+:host ::ng-deep .ui-table-wrapper::-webkit-scrollbar-thumb {
+  background: $GREY-22;
+  border-radius: 10px;
+}
+:host ::ng-deep .ui-table-scrollable-header{
+  margin-right: 0em;
+  margin-left: 0px;
+}
+[dir="rtl"] :host ::ng-deep .ui-table-scrollable-header{
+  margin-left: 0.3em;
+  margin-right: 0px;
+}
+:host ::ng-deep .ui-table-scrollable-view{
+  background-color: $VIOLET-14;
+}
+:host ::ng-deep .candyStriped .ui-table .ui-table-tbody > tr.highlightRow > td {
+  /* To override the odd or even background stripes in table rows 
+  * we have to use important to highlight the selected row*/
+  background-color:  $GOLD-Y50 !important;
+  pointer-events: none;
+}
+:host ::ng-deep .eyeIconStyle .fieldIconClass{
+ vertical-align: middle;
+}
+:host ::ng-deep .viewRepaymentLabel{
+  text-align: right;
+ }
+[dir="rtl"]:host ::ng-deep .viewRepaymentLabel{
+  text-align: left;
+ }
+:host ::ng-deep .noScheduleMessage{
+  color: $GREY-01;
+}
+:host ::ng-deep .scheduleTableStyle{
+  margin-top: -1em;
+}
+:host ::ng-deep .interestCurView{
+  width: 2.5em;
+  margin-top: 1.2em;
+}
+:host ::ng-deep .principleORInterestPmtNote{
+  margin-top: -2.5em;
+}
+:host ::ng-deep .principleORInterestPmtNote .form-header {
+  color: $GREY-01;
+}

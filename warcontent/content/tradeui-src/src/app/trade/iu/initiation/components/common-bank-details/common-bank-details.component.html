@@ -1,0 +1,1410 @@
+<div *ngIf ="!viewMode  ;else viewContent">
+  <div [formGroup]="formName">
+    <p-panel header="{{ 'BANK_DETAILS_LABEL' | translate }}"[toggleable]="true" [collapsed] ="false">
+    <div *ngIf = "!this.commonData.getIsBankUser() && undertakingType === ''">
+      <div *ngIf="isMT798Enabled" class="field">
+        <label class="label-checkbox">{{'BANK_DETAILS_LEAD_BANK_LABEL' | translate}}&nbsp;</label>
+        <p-checkbox id="{{undertakingType}}leadBankFlag" formControlName = "{{undertakingType}}leadBankFlag" binary="true" (onChange) = "onChecked()"></p-checkbox>
+      </div>
+      <div *ngIf="toDisplayRecipientBank && issuingBankNameOrAbbvName == 'abbv_name'" class="field">
+        <label>{{ bankNameLabel }}<span *ngIf= "commonDataService.getPreviewOption() !== 'SUMMARY'" class="required-field-symbol">*</span>&nbsp;
+        </label>
+        <p-dropdown placeholder=" " [options]="bankTypeObj" id="{{undertakingType}}recipientBankAbbvName"
+          formControlName="{{undertakingType}}recipientBankAbbvName" (onChange)="updateValues();"
+          [styleClass]="validationService.isFieldInvalid(formName.get('recipientBankAbbvName')) ? 'dropDownFieldError' : 'inherit'">
+        </p-dropdown>
+      </div>
+      <div *ngIf="toDisplayRecipientBank && issuingBankNameOrAbbvName == 'name'" class="field">
+        <label>{{ bankNameLabel }}<span *ngIf= "commonDataService.getPreviewOption() !== 'SUMMARY'" class="required-field-symbol">*</span>&nbsp;
+        </label>
+        <p-dropdown placeholder=" " [options]="bankTypeObj" id="{{undertakingType}}recipientBankName"
+          formControlName="{{undertakingType}}recipientBankName" (onChange)="updateValues();"
+          [styleClass]="validationService.isFieldInvalid(formName.get('recipientBankName')) ? 'dropDownFieldError' : 'inherit'">
+        </p-dropdown>
+      </div>
+      <div *ngIf="isMT798Enabled" class="field">
+        <label>{{ bankIdentifier }}&nbsp;</label>
+        <input pInputText type="text" id="{{undertakingType}}leadBankIdentifier" formControlName="{{undertakingType}}leadBankIdentifier"
+        [class.fieldError]="validationService.isFieldInvalid(formName.get('leadBankIdentifier'))">
+        <fcc-common-error-message [control]="formName.get(undertakingType +'leadBankIdentifier')" ></fcc-common-error-message>
+      </div>
+      <div *ngIf="toDisplayRecipientBank" class="field">
+        <label>{{'PARTIESDETAILS_CUST_REFERENCE' | translate }}<span class="required-field-symbol">*</span>&nbsp;</label>
+        <p-dropdown placeholder=" " [options]="referenceObj" id="{{undertakingType}}recipientBankCustomerReference"
+            formControlName="{{undertakingType}}recipientBankCustomerReference" (onChange)="onChangeIssuerReference();"
+            [styleClass]="validationService.isFieldInvalid(formName.get('recipientBankCustomerReference')) ? 'dropDownFieldError' : 'inherit'">
+        </p-dropdown>
+        <fcc-common-error-message [control]="formName.get(undertakingType +'recipientBankCustomerReference')" ></fcc-common-error-message>
+      </div>
+      </div>
+      <div *ngIf = "this.commonData.getIsBankUser()">
+        <div *ngIf="undertakingType === ''">
+          <div class="field" *ngIf="issuingBankNameOrAbbvName == 'abbv_name'">
+            <label>{{ bankNameLabel }}&nbsp;</label>
+            <input pInputText type="text" id="{{undertakingType}}recipientBankAbbvName" formControlName="{{undertakingType}}recipientBankAbbvName" readonly>
+            <input pInputText type="hidden" id="recipientBankAbbvNameHidden" formControlName="recipientBankAbbvNameHidden" readonly>
+          </div>
+          <div class="field" *ngIf="issuingBankNameOrAbbvName == 'name'">
+            <label>{{ bankNameLabel }}&nbsp;</label>
+            <input pInputText type="text" id="{{undertakingType}}recipientBankAbbvName" formControlName="{{undertakingType}}recipientBankName" readonly>
+            <input pInputText type="hidden" id="recipientBankAbbvNameHidden" formControlName="recipientBankAbbvNameHidden" readonly>
+          </div>
+          <div class="field">
+            <label>{{'PARTIESDETAILS_CUST_REFERENCE' | translate }}&nbsp;</label>
+            <input pInputText type="text" id="{{undertakingType}}recipientBankCustomerReference" formControlName="{{undertakingType}}recipientBankCustomerReference" readonly>
+          </div>
+        </div>
+        <div *ngIf="undertakingType === 'cu'">
+            <div class="field">
+                <label><span class="required-field-symbol">*</span>{{ bankNameLabel }}&nbsp;</label>
+                <input pInputText type="text" id="{{undertakingType}}recipientBankAbbvName" formControlName="{{undertakingType}}recipientBankAbbvName"
+                [class.fieldError]="validationService.isFieldInvalid(formName.get('recipientBankAbbvName'))">&nbsp;
+                <a *ngIf="!(commonData.disableTnx)" class="fa fa-search fa-lg" id="{{undertakingType}}recipientBankAbbvNamePopUp" (click)="openBankDialog('issuing', undertakingType)"></a>
+              <fcc-common-error-message [control]="formName.get(undertakingType +'recipientBankAbbvName')" ></fcc-common-error-message>
+            </div>
+            <div class="field">
+                <label>{{'PARTIESDETAILS_SWIFT_CODE' | translate}}&nbsp;</label>
+                <input pInputText type="text" id="{{undertakingType}}issuingBankSwiftCode" formControlName="{{undertakingType}}issuingBankSwiftCode">&nbsp;
+            </div>
+            <div class="field">
+                <label>{{'PARTIESDETAILS_ADDRESS' | translate }}&nbsp;</label>
+                <input pInputText type="text" id="{{undertakingType}}issuingBankAddressLine1" formControlName="{{undertakingType}}issuingBankAddressLine1" (click)="updateValues()">
+                <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankAddressLine1')"></fcc-common-error-message>
+            </div>
+            <div class="field">
+                <label>&nbsp;</label><input pInputText type="text" id="{{undertakingType}}issuingBankAddressLine2" formControlName="{{undertakingType}}issuingBankAddressLine2">
+                <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankAddressLine2')"></fcc-common-error-message>
+            </div>
+            <div class="field">
+                <label>&nbsp;</label><input pInputText type="text" id="{{undertakingType}}issuingBankDom" formControlName="{{undertakingType}}issuingBankDom">
+                <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankDom')"></fcc-common-error-message>
+            </div>
+            <div *ngIf="!swiftMode" class="field">
+                <label>&nbsp;</label><input pInputText type="text" id="{{undertakingType}}issuingBankAddressLine4" formControlName="{{undertakingType}}issuingBankAddressLine4">
+                <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankAddressLine4')" ></fcc-common-error-message>
+            </div>
+            <div class="field">
+                <label>{{'PARTIESDETAILS_REFERENCE' | translate }}&nbsp;</label>
+                <input pInputText type="text" id="{{undertakingType}}recipientBankCustomerReference" formControlName="{{undertakingType}}recipientBankCustomerReference">&nbsp;
+                <fcc-common-error-message [control]="formName.get(undertakingType +'recipientBankCustomerReference')" ></fcc-common-error-message>
+            </div>
+          </div>
+      </div>
+      <div *ngIf="undertakingType === ''">
+          <p-tabView (onChange)="handleChange($event)" [activeIndex]="index">
+            <!-- Tab 1 details -->
+            <p-tabPanel header="{{'BANKDETAILS_ISSUING_BANK_DETAILS' | translate}}">
+                      <div class="field">
+                        <label>{{'ISSUING_INSTRUCTIONS_LABEL' | translate }}<span class="required-field-symbol">*</span>&nbsp;</label>
+                          <p-dropdown [styleClass]="'fcc-dropdown-larger'" placeholder=" " [options]="issuingInstructionsObj" id="{{undertakingType}}issuingBankTypeCode"
+                              formControlName="{{undertakingType}}issuingBankTypeCode" (onChange)="changeIssuingInstructor();"
+                              [styleClass]="validationService.isFieldInvalid(formName.get('issuingBankTypeCode')) ? 'dropDownFieldError' : 'inherit'">
+                          </p-dropdown>
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankTypeCode')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                          <label>{{'PARTIESDETAILS_SWIFT_CODE' | translate}}&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}issuingBankSwiftCode" formControlName="{{undertakingType}}issuingBankSwiftCode"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankSwiftCode'))">&nbsp;
+                          <a *ngIf="!(commonData.disableTnx) && showIssuingSwiftCode" id="{{undertakingType}}issuingBankSwiftCodePopUp" class="fa fa-search fa-lg" (click)="openBankDialog('issuing', undertakingType)"></a>
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankSwiftCode')" ></fcc-common-error-message>
+                        </div>
+                      <div class="field">
+                        <label>{{'PARTIESDETAILS_BANK_NAME' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02'" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBankName" formControlName="{{undertakingType}}issuingBankName"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankName'))">&nbsp;
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankName')" ></fcc-common-error-message>
+                      </div>
+                    <span *ngIf="!isSNAEnabled">
+                      <div class="field">
+                          <label>{{'PARTIESDETAILS_ADDRESS' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02'" class="required-field-symbol">*</span>&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}issuingBankAddressLine1" formControlName="{{undertakingType}}issuingBankAddressLine1"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankAddressLine1'))" (click)="updateValues()">
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankAddressLine1')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                          <label>&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}issuingBankAddressLine2" formControlName="{{undertakingType}}issuingBankAddressLine2"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankAddressLine2'))">
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankAddressLine2')"  ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                          <label>&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}issuingBankDom" formControlName="{{undertakingType}}issuingBankDom"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankDom'))">
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankDom')" ></fcc-common-error-message>
+                      </div>
+                      <div *ngIf="!swiftMode" class="field">
+                          <label>&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}issuingBankAddressLine4" formControlName="{{undertakingType}}issuingBankAddressLine4">
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankAddressLine4')"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankAddressLine4'))" ></fcc-common-error-message>
+                      </div>
+                    </span>
+                    <span *ngIf="isSNAEnabled" class="scroll-sna-fields">
+                      <div class="field">
+                        <label>{{'DEPARTMENT' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('department') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBankdepartment" formControlName="{{undertakingType}}issuingBankdepartment"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankdepartment'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankdepartment')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'SUBDEPARTMENT' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('subDepartment') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBanksubDepartment" formControlName="{{undertakingType}}issuingBanksubDepartment"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBanksubDepartment'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBanksubDepartment')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'STREETNAME' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('streetName') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBankstreetName" formControlName="{{undertakingType}}issuingBankstreetName"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankstreetName'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankstreetName')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'BUILDINGNUMBER' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('buildingNumber') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBankbuildingNumber" formControlName="{{undertakingType}}issuingBankbuildingNumber"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankbuildingNumber'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankbuildingNumber')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'BUILDINGNAME' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('buildingName') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBankbuildingName" formControlName="{{undertakingType}}issuingBankbuildingName"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankbuildingName'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankbuildingName')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'FLOOR' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('floor') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBankfloor" formControlName="{{undertakingType}}issuingBankfloor"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankfloor'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankfloor')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'POSTBOX' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('postBox') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBankpostBox" formControlName="{{undertakingType}}issuingBankpostBox"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankpostBox'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankpostBox')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'ROOM' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('room') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBankroom" formControlName="{{undertakingType}}issuingBankroom"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankroom'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankroom')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'POSTCODE' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('postCode') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBankpostCode" formControlName="{{undertakingType}}issuingBankpostCode"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankpostCode'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankpostCode')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'TOWNNAME' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('townName') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBanktownName" formControlName="{{undertakingType}}issuingBanktownName"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBanktownName'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBanktownName')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'TOWNLOCATIONNAME' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('townLocation') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBanktownLocation" formControlName="{{undertakingType}}issuingBanktownLocation"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBanktownLocation'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBanktownLocation')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'DISTRICTNAME' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('districtName') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBankdistrictName" formControlName="{{undertakingType}}issuingBankdistrictName"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankdistrictName'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankdistrictName')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'COUNTRYSUBDIVISION' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && mandatorySNAFields.indexOf('countrySubDiv') !== -1" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}issuingBankcountrySubDiv" formControlName="{{undertakingType}}issuingBankcountrySubDiv"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('issuingBankcountrySubDiv'))" (click)="updateValues()">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankcountrySubDiv')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'COUNTRY' | translate }}<span *ngIf="formName.get(this.undertakingType + 'issuingBankTypeCode').value === '02' && (mandatorySNAFields.indexOf('Country') !== -1 || mandatorySNAFields.indexOf('country') !== -1)" class="required-field-symbol">*</span>&nbsp;</label>
+                        <input class="input-three-digit" maxlength="2" formControlName="{{undertakingType}}issuingBankCountry" pInputText type="text" oninput="this.value = this.value.toUpperCase()"
+                        (change)="countryValidationService.validateCountry(formName.get(undertakingType + 'issuingBankCountry'))" [class.fieldError]="validationService.isFieldInvalid(formName.get(undertakingType + 'issuingBankCountry'))">
+                        <a class="fa fa-search fa-lg" (click)="openCountryDialog(undertakingType + 'issuingBank')"></a>
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'issuingBankCountry')"></fcc-common-error-message>
+                      </div>
+                    </span>
+              </p-tabPanel>
+               <!-- Tab 2 details -->
+              <p-tabPanel header="{{isAdvisingBankMandatory}}{{ 'BANKDETAILS_TAB_ADVISING_BANK' | translate}}">
+                          <div class="field">
+                            <label>{{'PARTIESDETAILS_SWIFT_CODE' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}advisingSwiftCode" formControlName="{{undertakingType}}advisingSwiftCode"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingSwiftCode'))" (blur)="populateConfirmBankDetails('advising')">&nbsp;
+                            <a *ngIf="!(commonData.disableTnx)" class="fa fa-search fa-lg" id="{{undertakingType}}advisingSwiftCodePopUp" (click)="openBankDialog('advising', undertakingType)"></a>
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingSwiftCode')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'PARTIESDETAILS_BANK_NAME' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}advisingBankName" formControlName="{{undertakingType}}advisingBankName"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankName'))" (ngModelChange)="checkAdvisingBank()"
+                            (blur)="populateConfirmBankDetails('advising')">&nbsp;
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankName')" ></fcc-common-error-message>
+                           </div>
+                           <span *ngIf="!isSNAEnabled">
+                            <div class="field">
+                                <label>{{'PARTIESDETAILS_ADDRESS' | translate }}&nbsp;</label>
+                                <input pInputText type="text" id="{{undertakingType}}advisingBankAddressLine1" formControlName="{{undertakingType}}advisingBankAddressLine1"
+                                [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankAddressLine1'))"
+                                (blur)="populateConfirmBankDetails('advising')">
+                                <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankAddressLine1')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                                <label>&nbsp;</label>
+                                <input pInputText type="text" id="{{undertakingType}}advisingBankAddressLine2" formControlName="{{undertakingType}}advisingBankAddressLine2"
+                                [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankAddressLine2'))"
+                                (blur)="populateConfirmBankDetails('advising')">
+                                <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankAddressLine2')" ></fcc-common-error-message>
+                              </div>
+                            <div class="field">
+                                <label>&nbsp;</label>
+                                <input pInputText type="text" id="{{undertakingType}}advisingBankDom" formControlName="{{undertakingType}}advisingBankDom"
+                                [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankDom'))"
+                                (blur)="populateConfirmBankDetails('advising')">
+                                <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankDom')" ></fcc-common-error-message>
+                            </div>
+                            <div *ngIf="!swiftMode" class="field">
+                                <label>&nbsp;</label>
+                                <input pInputText type="text" id="{{undertakingType}}advisingBankAddressLine4" formControlName="{{undertakingType}}advisingBankAddressLine4"
+                                [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankAddressLine4'))"
+                                (blur)="populateConfirmBankDetails('advising')">
+                                <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankAddressLine4')" ></fcc-common-error-message>
+                            </div>
+                           </span>
+                           <span *ngIf="isSNAEnabled" class="scroll-sna-fields">
+                            <div class="field">
+                              <label>{{'DEPARTMENT' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBankdepartment" formControlName="{{undertakingType}}advisingBankdepartment"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankdepartment'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankdepartment')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'SUBDEPARTMENT' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBanksubDepartment" formControlName="{{undertakingType}}advisingBanksubDepartment"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBanksubDepartment'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBanksubDepartment')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'STREETNAME' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBankstreetName" formControlName="{{undertakingType}}advisingBankstreetName"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankstreetName'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankstreetName')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'BUILDINGNUMBER' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBankbuildingNumber" formControlName="{{undertakingType}}advisingBankbuildingNumber"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankbuildingNumber'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankbuildingNumber')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'BUILDINGNAME' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBankbuildingName" formControlName="{{undertakingType}}advisingBankbuildingName"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankbuildingName'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankbuildingName')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'FLOOR' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBankfloor" formControlName="{{undertakingType}}advisingBankfloor"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankfloor'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankfloor')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'POSTBOX' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBankpostBox" formControlName="{{undertakingType}}advisingBankpostBox"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankpostBox'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankpostBox')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'ROOM' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBankroom" formControlName="{{undertakingType}}advisingBankroom"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankroom'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankroom')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'POSTCODE' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBankpostCode" formControlName="{{undertakingType}}advisingBankpostCode"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankpostCode'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankpostCode')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'TOWNNAME' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBanktownName" formControlName="{{undertakingType}}advisingBanktownName"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBanktownName'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBanktownName')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'TOWNLOCATIONNAME' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBanktownLocation" formControlName="{{undertakingType}}advisingBanktownLocation"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBanktownLocation'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBanktownLocation')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'DISTRICTNAME' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBankdistrictName" formControlName="{{undertakingType}}advisingBankdistrictName"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankdistrictName'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankdistrictName')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'COUNTRYSUBDIVISION' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}advisingBankcountrySubDiv" formControlName="{{undertakingType}}advisingBankcountrySubDiv"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankcountrySubDiv'))"
+                              (blur)="populateConfirmBankDetails('advising')">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankcountrySubDiv')" ></fcc-common-error-message>
+                            </div>
+                            <div class="field">
+                              <label>{{'COUNTRY' | translate }}&nbsp;</label>
+                              <input class="input-three-digit" maxlength="2" formControlName= "{{undertakingType}}advisingBankCountry" pInputText type="text" oninput="this.value = this.value.toUpperCase()"
+                              (change)="countryValidationService.validateCountry(formName.get(undertakingType + 'advisingBankCountry'))" [class.fieldError]="validationService.isFieldInvalid(formName.get('advisingBankCountry'))">
+                              <a class="fa fa-search fa-lg" (click)="openCountryDialog(undertakingType + 'advisingBank')"></a>
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'advisingBankCountry')"></fcc-common-error-message>
+                            </div>
+                           </span>
+                          <div *ngIf="isConfirmingBankMandatory && this.commonDataService.getSubProdCode() === 'STBY'" class="field">
+                                <label class="label-checkbox">{{ 'BANK_DETAILS_CONFIRMATION_REQUIRED' | translate}}&nbsp;</label>
+                                <p-checkbox id="advBankConfReq" formControlName="advBankConfReq" binary="true" (onChange)="toggleAdvConfreq('advising', formName.get('advBankConfReq').value)" [disabled]="false"></p-checkbox>
+                          </div>
+              </p-tabPanel>
+               <!-- Tab 3 details -->
+              <p-tabPanel header="{{'BANKDETAILS_TAB_ADVISE_THRU_BANK' | translate }}">
+                      <div class="field">
+                          <label>{{'PARTIESDETAILS_SWIFT_CODE' | translate }}&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}adviseThruSwiftCode" formControlName="{{undertakingType}}adviseThruSwiftCode"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruSwiftCode'))">&nbsp;
+                          <a *ngIf="!(commonData.disableTnx)" class="fa fa-search fa-lg" id="{{undertakingType}}adviseThruSwiftCodePopUp" (click)="openBankDialog('adviseThru', undertakingType)"
+                          (blur)="populateConfirmBankDetails('adviseThru')"></a>
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruSwiftCode')" ></fcc-common-error-message>
+                        </div>
+                      <div class="field">
+                        <label>{{'PARTIESDETAILS_BANK_NAME' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBankName" formControlName="{{undertakingType}}adviseThruBankName"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankName'))" (ngModelChange)="checkAdvisingBank();"
+                        (blur)="populateConfirmBankDetails('adviseThru')">&nbsp;
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankName')" ></fcc-common-error-message>
+                      </div>
+                    <span *ngIf="!isSNAEnabled">
+                      <div class="field">
+                          <label>{{'PARTIESDETAILS_ADDRESS' | translate }}&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}adviseThruBankAddressLine1" formControlName="{{undertakingType}}adviseThruBankAddressLine1"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankAddressLine1'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankAddressLine1')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                          <label>&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}adviseThruBankAddressLine2" formControlName="{{undertakingType}}adviseThruBankAddressLine2"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankAddressLine2'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankAddressLine2')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                          <label>&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}adviseThruBankDom" formControlName="{{undertakingType}}adviseThruBankDom"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankDom'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankDom')" ></fcc-common-error-message>
+                      </div>
+                      <div *ngIf="!swiftMode" class="field">
+                          <label>&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}adviseThruBankAddressLine4" formControlName="{{undertakingType}}adviseThruBankAddressLine4"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankAddressLine4'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankAddressLine4')" ></fcc-common-error-message>
+                      </div>
+                    </span>
+                    <span *ngIf="isSNAEnabled" class="scroll-sna-fields">
+                      <div class="field">
+                        <label>{{'DEPARTMENT' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBankdepartment" formControlName="{{undertakingType}}adviseThruBankdepartment"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankdepartment'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankdepartment')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'SUBDEPARTMENT' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBanksubDepartment" formControlName="{{undertakingType}}adviseThruBanksubDepartment"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBanksubDepartment'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBanksubDepartment')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'STREETNAME' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBankstreetName" formControlName="{{undertakingType}}adviseThruBankstreetName"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankstreetName'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankstreetName')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'BUILDINGNUMBER' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBankbuildingNumber" formControlName="{{undertakingType}}adviseThruBankbuildingNumber"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankbuildingNumber'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankbuildingNumber')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'BUILDINGNAME' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBankbuildingName" formControlName="{{undertakingType}}adviseThruBankbuildingName"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankbuildingName'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankbuildingName')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'FLOOR' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBankfloor" formControlName="{{undertakingType}}adviseThruBankfloor"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankfloor'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankfloor')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'POSTBOX' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBankpostBox" formControlName="{{undertakingType}}adviseThruBankpostBox"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankpostBox'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankpostBox')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'ROOM' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBankroom" formControlName="{{undertakingType}}adviseThruBankroom"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankroom'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankroom')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'POSTCODE' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBankpostCode" formControlName="{{undertakingType}}adviseThruBankpostCode"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankpostCode'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankpostCode')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'TOWNNAME' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBanktownName" formControlName="{{undertakingType}}adviseThruBanktownName"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBanktownName'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBanktownName')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'TOWNLOCATIONNAME' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBanktownLocation" formControlName="{{undertakingType}}adviseThruBanktownLocation"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBanktownLocation'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBanktownLocation')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'DISTRICTNAME' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBankdistrictName" formControlName="{{undertakingType}}adviseThruBankdistrictName"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankdistrictName'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankdistrictName')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'COUNTRYSUBDIVISION' | translate }}&nbsp;</label>
+                        <input pInputText type="text" id="{{undertakingType}}adviseThruBankcountrySubDiv" formControlName="{{undertakingType}}adviseThruBankcountrySubDiv"
+                        [class.fieldError]="validationService.isFieldInvalid(formName.get('adviseThruBankcountrySubDiv'))" (blur)="populateConfirmBankDetails('adviseThru')">
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankcountrySubDiv')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                        <label>{{'COUNTRY' | translate }}&nbsp;</label>
+                        <input class="input-three-digit" maxlength="2" formControlName="{{undertakingType}}adviseThruBankCountry" pInputText type="text" oninput="this.value = this.value.toUpperCase()"
+                        (change)="countryValidationService.validateCountry(formName.get(undertakingType + 'adviseThruBankCountry'))" [class.fieldError]="validationService.isFieldInvalid(formName.get(undertakingType + 'adviseThruBankCountry'))">
+                        <a class="fa fa-search fa-lg" (click)="openCountryDialog(undertakingType + 'adviseThruBank')"></a>
+                        <fcc-common-error-message [control]="formName.get(undertakingType + 'adviseThruBankCountry')"></fcc-common-error-message>
+                      </div>
+                    </span>
+                    <div *ngIf="isConfirmingBankMandatory && this.commonDataService.getSubProdCode() === 'STBY'" class="field">
+                      <label class="label-checkbox">{{ 'BANK_DETAILS_CONFIRMATION_REQUIRED' | translate}}&nbsp;</label>
+                      <p-checkbox id="adviseThruBankConfReq" formControlName="adviseThruBankConfReq" binary="true" (onChange)="toggleAdvConfreq('adviseThru', formName.get('adviseThruBankConfReq').value)" [disabled]="false"></p-checkbox>
+                    </div>
+              </p-tabPanel>
+              <!-- Tab 4 details -->
+              <p-tabPanel *ngIf="isLocalAdviseThroughMandatory && (this.commonDataService.displayLUSection()
+                            && commonDataService.getPreviewOption() !== 'SUMMARY')"
+                          header="{{'BANKDETAILS_TAB_LOCAL_ADVISE_THROUGH_BANK' | translate }}">
+              <div class="field">
+                    <label>{{'PARTIESDETAILS_SWIFT_CODE' | translate }}&nbsp;</label>
+                    <input pInputText type="text" id="{{undertakingType}}localAdviseThroughSwiftCode" formControlName="{{undertakingType}}localAdviseThroughSwiftCode"
+                    [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughSwiftCode'))">&nbsp;
+                    <a *ngIf="!(commonData.disableTnx)" class="fa fa-search fa-lg" id="{{undertakingType}}localAdviseThroughSwiftCodePopUp" (click)="openBankDialog('localAdviseThrough', undertakingType)"
+                    (blur)="populateConfirmBankDetails('localAdviseThrough')"></a>
+                    <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughSwiftCode')" ></fcc-common-error-message>
+                  </div>
+                <div class="field">
+                  <label>{{'PARTIESDETAILS_BANK_NAME' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughName" formControlName="{{undertakingType}}localAdviseThroughName"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughName'))">&nbsp;
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughName')" ></fcc-common-error-message>
+                </div>
+              <span *ngIf="!isSNAEnabled">
+                <div class="field">
+                    <label>{{'PARTIESDETAILS_ADDRESS' | translate }}&nbsp;</label>
+                    <input pInputText type="text" id="{{undertakingType}}localAdviseThroughAddressLine1" formControlName="{{undertakingType}}localAdviseThroughAddressLine1"
+                    [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughAddressLine1'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                    <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughAddressLine1')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                    <label>&nbsp;</label>
+                    <input pInputText type="text" id="{{undertakingType}}localAdviseThroughAddressLine2" formControlName="{{undertakingType}}localAdviseThroughAddressLine2"
+                    [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughAddressLine2'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                    <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughAddressLine2')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                    <label>&nbsp;</label>
+                    <input pInputText type="text" id="{{undertakingType}}localAdviseThroughDom" formControlName="{{undertakingType}}localAdviseThroughDom"
+                    [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughDom'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                    <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughDom')" ></fcc-common-error-message>
+                </div>
+                <div *ngIf="!swiftMode" class="field">
+                    <label>&nbsp;</label>
+                    <input pInputText type="text" id="{{undertakingType}}localAdviseThroughAddressLine4" formControlName="{{undertakingType}}localAdviseThroughAddressLine4"
+                    [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughAddressLine4'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                    <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughAddressLine4')" ></fcc-common-error-message>
+                </div>
+              </span>
+              <span *ngIf="isSNAEnabled" class="scroll-sna-fields">
+                <div class="field">
+                  <label>{{'DEPARTMENT' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughdepartment" formControlName="{{undertakingType}}localAdviseThroughdepartment"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughdepartment'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughdepartment')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'SUBDEPARTMENT' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughsubDepartment" formControlName="{{undertakingType}}localAdviseThroughsubDepartment"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughsubDepartment'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughsubDepartment')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'STREETNAME' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughstreetName" formControlName="{{undertakingType}}localAdviseThroughstreetName"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughstreetName'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughstreetName')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'BUILDINGNUMBER' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughbuildingNumber" formControlName="{{undertakingType}}localAdviseThroughbuildingNumber"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughbuildingNumber'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughbuildingNumber')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'BUILDINGNAME' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughbuildingName" formControlName="{{undertakingType}}localAdviseThroughbuildingName"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughbuildingName'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughbuildingName')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'FLOOR' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughfloor" formControlName="{{undertakingType}}localAdviseThroughfloor"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughfloor'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughfloor')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'POSTBOX' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughpostBox" formControlName="{{undertakingType}}localAdviseThroughpostBox"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughpostBox'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughpostBox')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'ROOM' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughroom" formControlName="{{undertakingType}}localAdviseThroughroom"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughroom'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughroom')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'POSTCODE' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughpostCode" formControlName="{{undertakingType}}localAdviseThroughpostCode"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughpostCode'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughpostCode')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'TOWNNAME' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughtownName" formControlName="{{undertakingType}}localAdviseThroughtownName"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughtownName'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughtownName')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'TOWNLOCATIONNAME' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughtownLocation" formControlName="{{undertakingType}}localAdviseThroughtownLocation"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughtownLocation'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughtownLocation')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'DISTRICTNAME' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughdistrictName" formControlName="{{undertakingType}}localAdviseThroughdistrictName"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughdistrictName'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughdistrictName')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'COUNTRYSUBDIVISION' | translate }}&nbsp;</label>
+                  <input pInputText type="text" id="{{undertakingType}}localAdviseThroughcountrySubDiv" formControlName="{{undertakingType}}localAdviseThroughcountrySubDiv"
+                  [class.fieldError]="validationService.isFieldInvalid(formName.get('localAdviseThroughcountrySubDiv'))" (blur)="populateConfirmBankDetails('localAdviseThrough')">
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughcountrySubDiv')" ></fcc-common-error-message>
+                </div>
+                <div class="field">
+                  <label>{{'COUNTRY' | translate }}&nbsp;</label>
+                  <input class="input-three-digit" maxlength="2" formControlName="{{undertakingType}}localAdviseThroughCountry" pInputText type="text" oninput="this.value = this.value.toUpperCase()"
+                  (change)="countryValidationService.validateCountry(formName.get(undertakingType + 'localAdviseThroughCountry'))" [class.fieldError]="validationService.isFieldInvalid(formName.get(undertakingType + 'localAdviseThroughCountry'))">
+                  <a class="fa fa-search fa-lg" (click)="openCountryDialog(undertakingType + 'localAdviseThrough')"></a>
+                  <fcc-common-error-message [control]="formName.get(undertakingType + 'localAdviseThroughCountry')"></fcc-common-error-message>
+                </div>
+              </span>
+              <div *ngIf="isConfirmingBankMandatory && this.commonDataService.getSubProdCode() === 'STBY'" class="field">
+                <label class="label-checkbox">{{ 'BANK_DETAILS_CONFIRMATION_REQUIRED' | translate}}&nbsp;</label>
+                <p-checkbox id="localAdviseThroughConfReq" formControlName="localAdviseThroughConfReq" binary="true" (onChange)="toggleAdvConfreq('localAdviseThrough', formName.get('localAdviseThroughConfReq').value)" [disabled]="false"></p-checkbox>
+              </div>
+        </p-tabPanel>
+               <!-- Tab 5 details -->
+              <p-tabPanel *ngIf="isConfirmingBankMandatory && this.commonDataService.getSubProdCode() === 'STBY'" header="{{isMandatory}}{{'BANKDETAILS_TAB_CONFIRMING_BANK' | translate }}" >
+                        <div class="field">
+                          <label>{{'PARTIESDETAILS_SWIFT_CODE' | translate }}&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}confirmingSwiftCode" formControlName="{{undertakingType}}confirmingSwiftCode"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingSwiftCode'))">&nbsp;
+                          <a *ngIf="enableConfirmPopUp && !(commonData.disableTnx)" class="fa fa-search fa-lg" id="{{undertakingType}}confirmingSwiftCodePopUp" (click)="openBankDialog('confirming', undertakingType)"></a>
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingSwiftCode')" ></fcc-common-error-message>
+                        </div>
+                        <div class="field">
+                          <label>{{'PARTIESDETAILS_BANK_NAME' | translate }}&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}confirmingBankName" formControlName="{{undertakingType}}confirmingBankName"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankName'))">&nbsp;
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankName')" ></fcc-common-error-message>
+                        </div>
+                        <span *ngIf="!isSNAEnabled">
+                          <div class="field">
+                              <label>{{'PARTIESDETAILS_ADDRESS' | translate }}&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}confirmingBankAddressLine1" formControlName="{{undertakingType}}confirmingBankAddressLine1"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankAddressLine1'))">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankAddressLine1')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                              <label>&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}confirmingBankAddressLine2" formControlName="{{undertakingType}}confirmingBankAddressLine2"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankAddressLine2'))">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankAddressLine2')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                              <label>&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}confirmingBankDom" formControlName="{{undertakingType}}confirmingBankDom"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankDom'))">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankDom')" ></fcc-common-error-message>
+                          </div>
+                          <div *ngIf="!swiftMode" class="field">
+                              <label>&nbsp;</label>
+                              <input pInputText type="text" id="{{undertakingType}}confirmingBankAddressLine4" formControlName="{{undertakingType}}confirmingBankAddressLine4"
+                              [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankAddressLine4'))">
+                              <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankAddressLine4')" ></fcc-common-error-message>
+                          </div>
+                        </span>
+                        <span *ngIf="isSNAEnabled" class="scroll-sna-fields">
+                          <div class="field">
+                            <label>{{'DEPARTMENT' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBankdepartment" formControlName="{{undertakingType}}confirmingBankdepartment"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankdepartment'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankdepartment')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'SUBDEPARTMENT' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBanksubDepartment" formControlName="{{undertakingType}}confirmingBanksubDepartment"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBanksubDepartment'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBanksubDepartment')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'STREETNAME' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBankstreetName" formControlName="{{undertakingType}}confirmingBankstreetName"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankstreetName'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankstreetName')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'BUILDINGNUMBER' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBankbuildingNumber" formControlName="{{undertakingType}}confirmingBankbuildingNumber"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankbuildingNumber'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankbuildingNumber')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'BUILDINGNAME' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBankbuildingName" formControlName="{{undertakingType}}confirmingBankbuildingName"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankbuildingName'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankbuildingName')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'FLOOR' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBankfloor" formControlName="{{undertakingType}}confirmingBankfloor"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankfloor'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankfloor')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'POSTBOX' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBankpostBox" formControlName="{{undertakingType}}confirmingBankpostBox"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankpostBox'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankpostBox')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'ROOM' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBankroom" formControlName="{{undertakingType}}confirmingBankroom"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankroom'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankroom')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'POSTCODE' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBankpostCode" formControlName="{{undertakingType}}confirmingBankpostCode"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankpostCode'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankpostCode')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'TOWNNAME' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBanktownName" formControlName="{{undertakingType}}confirmingBanktownName"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBanktownName'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBanktownName')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'TOWNLOCATIONNAME' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBanktownLocation" formControlName="{{undertakingType}}confirmingBanktownLocation"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBanktownLocation'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBanktownLocation')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'DISTRICTNAME' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBankdistrictName" formControlName="{{undertakingType}}confirmingBankdistrictName"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankdistrictName'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankdistrictName')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'COUNTRYSUBDIVISION' | translate }}&nbsp;</label>
+                            <input pInputText type="text" id="{{undertakingType}}confirmingBankcountrySubDiv" formControlName="{{undertakingType}}confirmingBankcountrySubDiv"
+                            [class.fieldError]="validationService.isFieldInvalid(formName.get('confirmingBankcountrySubDiv'))">
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankcountrySubDiv')" ></fcc-common-error-message>
+                          </div>
+                          <div class="field">
+                            <label>{{'COUNTRY' | translate }}&nbsp;</label>
+                            <input class="input-three-digit" maxlength="2" formControlName="{{undertakingType}}confirmingBankCountry" pInputText type="text" oninput="this.value = this.value.toUpperCase()"
+                            (change)="countryValidationService.validateCountry(formName.get(undertakingType + 'confirmingBankCountry'))" [class.fieldError]="validationService.isFieldInvalid(formName.get(undertakingType + 'confirmingBankCountry'))">
+                            <a class="fa fa-search fa-lg" (click)="openCountryDialog(undertakingType + 'confirmingBank')"></a>
+                            <fcc-common-error-message [control]="formName.get(undertakingType + 'confirmingBankCountry')"></fcc-common-error-message>
+                          </div>
+                        </span>
+              </p-tabPanel>
+
+               <!-- Tab 6 details -->
+              <p-tabPanel *ngIf="showProcessingBankTab" header="{{isProcessingBankMandatory}}{{'BANKDETAILS_TAB_PROCESSING_BANK' | translate }}">
+                      <div class="field">
+                          <label>{{'PARTIESDETAILS_SWIFT_CODE' | translate }}&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}processingSwiftCode" formControlName="{{undertakingType}}processingSwiftCode"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('processingSwiftCode'))">&nbsp;
+                          <a *ngIf="!(commonData.disableTnx)" class="fa fa-search fa-lg" id="{{undertakingType}}processingSwiftCodePopUp" (click)="openBankDialog('processing', undertakingType)"></a>
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'processingSwiftCode')" ></fcc-common-error-message>
+                        </div>
+                      <div class="field">
+                          <label>{{'PARTIESDETAILS_BANK_NAME' | translate }}&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}processingBankName" formControlName="{{undertakingType}}processingBankName"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('processingBankName'))">&nbsp;
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'processingBankName')" ></fcc-common-error-message>
+                        </div>
+                      <div class="field">
+                          <label>{{'PARTIESDETAILS_ADDRESS' | translate }}&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}processingBankAddressLine1" formControlName="{{undertakingType}}processingBankAddressLine1"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('processingBankAddressLine1'))">
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'processingBankAddressLine1')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                          <label>&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}processingBankAddressLine2" formControlName="{{undertakingType}}processingBankAddressLine2"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('processingBankAddressLine2'))">
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'processingBankAddressLine2')" ></fcc-common-error-message>
+                      </div>
+                      <div class="field">
+                          <label>&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}processingBankDom" formControlName="{{undertakingType}}processingBankDom"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('processingBankDom'))">
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'processingBankDom')" ></fcc-common-error-message>
+                      </div>
+                      <div *ngIf="!swiftMode" class="field">
+                          <label>&nbsp;</label>
+                          <input pInputText type="text" id="{{undertakingType}}processingBankAddressLine4" formControlName="{{undertakingType}}processingBankAddressLine4"
+                          [class.fieldError]="validationService.isFieldInvalid(formName.get('processingBankAddressLine4'))">
+                          <fcc-common-error-message [control]="formName.get(undertakingType + 'processingBankAddressLine4')" ></fcc-common-error-message>
+                      </div>
+                </p-tabPanel>
+            </p-tabView>
+            <p-confirmDialog id="advisingBankErrorDialog" class="lf-confirm-dialog" key='advisingBankErrorDialog' icon="pi pi-exclamation-triangle"></p-confirmDialog>
+        </div>
+        </p-panel>
+        </div>
+    <p-confirmDialog id="confimationReqWarning" appendTo="body" class="lf-confirm-dialog" key='confimationReqWarningDialog' icon="pi pi-exclamation-triangle"></p-confirmDialog>
+  </div>
+  <!--View Bank Details Section-->
+  <ng-template #viewContent>
+  <div *ngIf = "commonDataService.getPreviewOption() !== 'SUMMARY'">
+    <!-- MO inquiry -->
+  <p-panel *ngIf ="'HISTORY' === this.commonDataService.getOption() && this.commonData.getIsBankUser() &&
+  (undertakingType == '' || undertakingType == null || undertakingType == 'bg')"
+   header="{{ 'INQUIRY_HEADER_UNDERTAKING_DETAILS' | translate }}" [toggleable]="true" [collapsed] ="false">
+
+      <div id="bg_amt_code_view_row" *ngIf ="bgRecord['bgAmt'] && bgRecord['bgAmt'] != null && bgRecord['bgAmt'] != ''">
+        <label for="bgAmt" id="bg_amt_label">{{ 'AMOUNTDETAILS_UNDERTAKING_AMOUNT' | translate }}&nbsp;</label>
+        <label class="label-left">{{bgRecord['bgCurCode']}}&nbsp;{{bgRecord['bgAmt']}}</label>
+      </div>
+      <div id="bg_available_amt_view_row" *ngIf ="bgRecord['bgAvailableAmt'] && bgRecord['bgAvailableAmt'] != null && bgRecord['bgAvailableAmt'] != ''">
+        <label for="bgAvailableAmt" id="bg_available_amt_label">{{ 'UNDERTAKING_AVAILABLE_AMOUNT' | translate }}&nbsp;</label>
+        <label class="label-left">{{bgRecord['bgCurCode']}}&nbsp;{{bgRecord['bgAvailableAmt']}}</label>
+      </div>
+      <div id = "recipientBankAbbvNameViewRow" *ngIf ="issuingBankNameOrAbbvName == 'abbv_name' && bgRecord['recipientBank']['abbvName'] && bgRecord['recipientBank']['abbvName'] != null && bgRecord['recipientBank']['abbvName'] != ''">
+        <label for =  "recipientBankAbbvName" id =  "recipientBankAbbvNameLabel">{{ 'RECIPIENT_BANK_NAME' | translate }}&nbsp;</label>
+        <label class = 'label-left'>{{bgRecord['recipientBank']['abbvName'] | translate}}</label>
+      </div>
+      <div id = "recipientBankAbbvNameViewRow" *ngIf ="issuingBankNameOrAbbvName == 'name' && bgRecord['recipientBank']['name'] && bgRecord['recipientBank']['name'] != null && bgRecord['recipientBank']['name'] != ''">
+        <label for =  "recipientBankAbbvName" id =  "recipientBankAbbvNameLabel">{{ 'RECIPIENT_BANK_NAME' | translate }}&nbsp;</label>
+        <label class = 'label-left'>{{bgRecord['recipientBank']['name'] | translate}}</label>
+      </div>
+      <div id = "recipientBankCustomerReferenceViewRow" *ngIf ="bgRecord['recipientBank']['reference'] && bgRecord['recipientBank']['reference'] != null && bgRecord['recipientBank']['reference'] != ''">
+        <label for =  "recipientBankCustomerReference" id =  "recipientBankCustomerReferenceLabel">{{ 'PARTIESDETAILS_CUST_REFERENCE' | translate }}&nbsp;</label>
+        <label class = 'label-left'>{{bgRecord['recipientBank']['reference'] | translate}}</label>
+      </div>
+  </p-panel>
+  <p-panel *ngIf ="!('HISTORY' === this.commonDataService.getOption() && this.commonData.getIsBankUser())"
+  header="{{ 'BANK_DETAILS_LABEL' | translate }}" [toggleable]="true" [collapsed] ="false">
+      <div *ngIf ="undertakingType == '' || undertakingType == null || undertakingType == 'bg'">
+        <div *ngIf="bgRecord['recipientBank'] && commonData.getProductCode() === 'BG'" id = "recipientDetails">
+          <div id = "leadBankFlagViewRow" *ngIf ="bgRecord['leadBankFlag'] && bgRecord['leadBankFlag'] != null && bgRecord['leadBankFlag'] != '' && bgRecord['leadBankFlag'] === 'Y'">
+              <label for =  "leadBankFlag" id =  "leadBankFlagLabel">&nbsp;</label>
+              <label class = 'label-left'><strong>{{'BANK_DETAILS_LEAD_BANK_LABEL' | translate }}</strong></label>
+          </div>
+          <div id = "recipientBankAbbvNameViewRow" *ngIf ="issuingBankNameOrAbbvName == 'abbv_name' && bgRecord['recipientBank']['abbvName'] && bgRecord['recipientBank']['abbvName'] != null && bgRecord['recipientBank']['abbvName'] != ''">
+              <label for =  "recipientBankAbbvName" id =  "recipientBankAbbvNameLabel">{{ 'RECIPIENT_BANK_NAME' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['recipientBank']['abbvName'] | translate}}</label>
+          </div>
+          <div id = "recipientBankAbbvNameViewRow" *ngIf ="issuingBankNameOrAbbvName == 'name' && bgRecord['recipientBank']['name'] && bgRecord['recipientBank']['name'] != null && bgRecord['recipientBank']['name'] != ''">
+            <label for =  "recipientBankAbbvName" id =  "recipientBankAbbvNameLabel">{{ 'RECIPIENT_BANK_NAME' | translate }}&nbsp;</label>
+            <label class = 'label-left'>{{bgRecord['recipientBank']['name'] | translate}}</label>
+          </div>
+          <div id = "recipientBankIsoCodeViewRow" *ngIf ="bgRecord['recipientBank']['isoCode'] && bgRecord['recipientBank']['isoCode'] != null && bgRecord['recipientBank']['isoCode'] != ''">
+              <label for =  "recipientBankIsoCode" id =  "recipientBankIsoCodeLabel">{{ 'BANK_DETAILS_LEAD_BANK_IDENTIFIER' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['recipientBank']['isoCode'] | translate}}</label>
+          </div>
+          <div id = "recipientBankCustomerReferenceViewRow" *ngIf ="bgRecord['recipientBank']['reference'] && bgRecord['recipientBank']['reference'] != null && bgRecord['recipientBank']['reference'] != ''">
+              <label for =  "recipientBankCustomerReference" id =  "recipientBankCustomerReferenceLabel">{{ 'PARTIESDETAILS_CUST_REFERENCE' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['recipientBank']['reference'] | translate}}</label>
+          </div>
+      </div>
+
+        <div *ngIf ="commonData.getProductCode() === 'BR' && bgRecord['advisingBank'] && checkIfBankAvailable('advisingBank')">
+          <div class="indented-header">
+            <h3>{{'BANKDETAILS_TAB_ADVISING_BANK' | translate }}</h3>
+          </div>
+          <div id = "advisingBankDetail">
+            <div id = "advisingBankNameViewRow" *ngIf ="bgRecord['advisingBank']['name'] && bgRecord['advisingBank']['name'] != null && bgRecord['advisingBank']['name'] != ''">
+              <label for =  "advisingBankName" id =  "advisingBankNameLabel">{{ 'PARTIESDETAILS_BANK_NAME' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['advisingBank']['name']}}</label>
+            </div>
+          </div>
+        </div>
+
+      <!--Issuing Bank Tab-->
+    <div *ngIf="bgRecord['issuingBank'] && checkIfBankAvailable('issuingBank')">
+    <div class="indented-header">
+      <h3>{{'BANKDETAILS_ISSUING_BANK_DETAILS' | translate }}</h3>
+    </div>
+    <div id = "issuingBankDetails">
+            <div id = "issuingBankTypeCodeViewRow" *ngIf ="bgRecord['issuingBankTypeCode'] && bgRecord['issuingBankTypeCode'] != null && bgRecord['issuingBankTypeCode'] != ''">
+                <label for =  "issuingBankTypeCode" id =  "issuingBankTypeCodeLabel">{{ 'ISSUING_INSTRUCTIONS_LABEL' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{commonDataService.getIssuingInstructions(bgRecord['issuingBankTypeCode']) | translate}}</label>
+            </div>
+                <div id = "issuingBankSwiftCodeViewRow" *ngIf ="bgRecord['issuingBank']['isoCode'] && bgRecord['issuingBank']['isoCode'] != null && bgRecord['issuingBank']['isoCode'] != ''">
+                    <label for =  "issuingBankSwiftCode" id =  "issuingBankSwiftCodeLabel">{{ 'PARTIESDETAILS_SWIFT_CODE' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['isoCode']}}</label>
+                </div>
+                <div id = "issuingBankNameViewRow" *ngIf ="bgRecord['issuingBank']['name'] && bgRecord['issuingBank']['name'] != null && bgRecord['issuingBank']['name'] != ''">
+                    <label for =  "issuingBankName" id =  "issuingBankNameLabel">{{ 'PARTIESDETAILS_BANK_NAME' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['name']}}</label>
+                </div>
+                <span *ngIf="!isSNAEnabled || (isSNAEnabled && !checkIfDataPresent(bgRecord, 'issuingBank'))">
+                  <div id = "issuingBankAddressLine1ViewRow" *ngIf ="bgRecord['issuingBank']['addressLine1'] && bgRecord['issuingBank']['addressLine1'] != null && bgRecord['issuingBank']['addressLine1'] != ''">
+                      <label for =  "issuingBankAddressLine1" id =  "issuingBankAddressLine1Label">{{ 'PARTIESDETAILS_ADDRESS' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['issuingBank']['addressLine1']}}</label>
+                  </div>
+                  <div id = "issuingBankAddressLine2ViewRow" *ngIf ="bgRecord['issuingBank']['addressLine2'] && bgRecord['issuingBank']['addressLine2'] != null && bgRecord['issuingBank']['addressLine2'] != ''">
+                      <label for =  "issuingBankAddressLine2" id =  "issuingBankAddressLine2Label">&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['issuingBank']['addressLine2']}}</label>
+                  </div>
+                  <div id = "issuingBankDomViewRow" *ngIf ="bgRecord['issuingBank']['dom'] && bgRecord['issuingBank']['dom'] != null && bgRecord['issuingBank']['dom'] != ''">
+                      <label for =  "issuingBankDom" id =  "issuingBankDomLabel">&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['issuingBank']['dom']}}</label>
+                  </div>
+                  <div id = "issuingBankAddressLine4ViewRow" *ngIf ="bgRecord['issuingBank']['addressLine4'] && bgRecord['issuingBank']['addressLine4'] != null && bgRecord['issuingBank']['addressLine4'] != ''">
+                      <label for =  "issuingBankAddressLine4" id =  "issuingBankAddressLine4Label">&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['issuingBank']['addressLine4']}}</label>
+                  </div>
+                </span>
+                <span *ngIf="isSNAEnabled && isSNADataPresent">
+                  <div id = "issuingBankdepartmentViewRow" *ngIf ="bgRecord['issuingBank']['department'] && bgRecord['issuingBank']['department'] != null && bgRecord['issuingBank']['department'] != ''">
+                    <label for =  "issuingBankdepartment" id =  "issuingBankdepartmentLabel">{{ 'DEPARTMENT' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['department']}}</label>
+                  </div>
+                  <div id = "issuingBanksubDepartmentViewRow" *ngIf ="bgRecord['issuingBank']['subDepartment'] && bgRecord['issuingBank']['subDepartment'] != null && bgRecord['issuingBank']['subDepartment'] != ''">
+                    <label for =  "issuingBanksubDepartment" id =  "issuingBanksubDepartmentLabel">{{ 'SUBDEPARTMENT' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['subDepartment']}}</label>
+                  </div>
+                  <div id = "issuingBankstreetNameViewRow" *ngIf ="bgRecord['issuingBank']['streetName'] && bgRecord['issuingBank']['streetName'] != null && bgRecord['issuingBank']['streetName'] != ''">
+                    <label for =  "issuingBankstreetName" id =  "issuingBankstreetNameLabel">{{ 'STREETNAME' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['streetName']}}</label>
+                  </div>
+                  <div id = "issuingBankbuildingNumberViewRow" *ngIf ="bgRecord['issuingBank']['buildingNumber'] && bgRecord['issuingBank']['buildingNumber'] != null && bgRecord['issuingBank']['buildingNumber'] != ''">
+                    <label for =  "issuingBankbuildingNumber" id =  "issuingBankbuildingNumberLabel">{{ 'BUILDINGNUMBER' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['buildingNumber']}}</label>
+                  </div>
+                  <div id = "issuingBankbuildingNameViewRow" *ngIf ="bgRecord['issuingBank']['buildingName'] && bgRecord['issuingBank']['buildingName'] != null && bgRecord['issuingBank']['buildingName'] != ''">
+                    <label for =  "issuingBankbuildingName" id =  "issuingBankbuildingNameLabel">{{ 'BUILDINGNAME' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['buildingName']}}</label>
+                  </div>
+                  <div id = "issuingBankfloorViewRow" *ngIf ="bgRecord['issuingBank']['floor'] && bgRecord['issuingBank']['floor'] != null && bgRecord['issuingBank']['floor'] != ''">
+                    <label for =  "issuingBankfloor" id =  "issuingBankfloorLabel">{{ 'FLOOR' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['floor']}}</label>
+                  </div>
+                  <div id = "issuingBankpostBoxViewRow" *ngIf ="bgRecord['issuingBank']['postBox'] && bgRecord['issuingBank']['postBox'] != null && bgRecord['issuingBank']['postBox'] != ''">
+                    <label for =  "issuingBankpostBox" id =  "issuingBankpostBoxLabel">{{ 'POSTBOX' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['postBox']}}</label>
+                  </div>
+                  <div id = "issuingBankroomViewRow" *ngIf ="bgRecord['issuingBank']['room'] && bgRecord['issuingBank']['room'] != null && bgRecord['issuingBank']['room'] != ''">
+                    <label for =  "issuingBankroom" id =  "issuingBankroomLabel">{{ 'ROOM' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['room']}}</label>
+                  </div>
+                  <div id = "issuingBankpostCodeViewRow" *ngIf ="bgRecord['issuingBank']['postCode'] && bgRecord['issuingBank']['postCode'] != null && bgRecord['issuingBank']['postCode'] != ''">
+                    <label for =  "issuingBankpostCode" id =  "issuingBankpostCodeLabel">{{ 'POSTCODE' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['postCode']}}</label>
+                  </div>
+                  <div id = "issuingBanktownNameViewRow" *ngIf ="bgRecord['issuingBank']['townName'] && bgRecord['issuingBank']['townName'] != null && bgRecord['issuingBank']['townName'] != ''">
+                    <label for =  "issuingBanktownName" id =  "issuingBanktownNameLabel">{{ 'TOWNNAME' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['townName']}}</label>
+                  </div>
+                  <div id = "issuingBanktownLocationNameViewRow" *ngIf ="bgRecord['issuingBank']['townLocationName'] && bgRecord['issuingBank']['townLocationName'] != null && bgRecord['issuingBank']['townLocationName'] != ''">
+                    <label for =  "issuingBanktownLocationName" id =  "issuingBanktownLocationNameLabel">{{ 'TOWNLOCATIONNAME' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['townLocationName']}}</label>
+                  </div>
+                  <div id = "issuingBankdistrictNameViewRow" *ngIf ="bgRecord['issuingBank']['districtName'] && bgRecord['issuingBank']['districtName'] != null && bgRecord['issuingBank']['districtName'] != ''">
+                    <label for =  "issuingBankdistrictName" id =  "issuingBankdistrictNameLabel">{{ 'DISTRICTNAME' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['districtName']}}</label>
+                  </div>
+                  <div id = "issuingBankcountrySubDivisionViewRow" *ngIf ="bgRecord['issuingBank']['countrySubDivision'] && bgRecord['issuingBank']['countrySubDivision'] != null && bgRecord['issuingBank']['countrySubDivision'] != ''">
+                    <label for =  "issuingBankcountrySubDivision" id =  "issuingBankcountrySubDivisionLabel">{{ 'COUNTRYSUBDIVISION' | translate }}&nbsp;</label>
+                    <label class = 'label-left'>{{bgRecord['issuingBank']['countrySubDivision']}}</label>
+                  </div>
+                </span>
+                <div id = "issuingBankcountryViewRow" *ngIf ="bgRecord['issuingBank']['country'] && bgRecord['issuingBank']['country'] != null && bgRecord['issuingBank']['country'] != ''">
+                  <label for =  "issuingBankcountry" id =  "issuingBankcountryLabel">{{ 'COUNTRY' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['issuingBank']['country']}}</label>
+                </div>
+            </div>
+          </div>
+       <!--Advising bank tab-->
+       <div *ngIf="bgRecord['advisingBank'] && checkIfBankAvailable('advisingBank') && adviseBankRequired  && commonData.getProductCode() === 'BG'">
+          <div class="indented-header">
+            <h3>{{'BANKDETAILS_TAB_ADVISING_BANK' | translate }}</h3>
+          </div>
+         <div id = "advisingBankDetails">
+            <div id = "advisingSwiftCodeViewRow" *ngIf ="bgRecord['advisingBank']['isoCode'] && bgRecord['advisingBank']['isoCode'] != null && bgRecord['advisingBank']['isoCode'] != ''">
+                <label for =  "advisingSwiftCode" id =  "advisingSwiftCodeLabel">{{ 'PARTIESDETAILS_SWIFT_CODE' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['isoCode']}}</label>
+            </div>
+            <div id = "advisingBankNameViewRow" *ngIf ="bgRecord['advisingBank']['name'] && bgRecord['advisingBank']['name'] != null && bgRecord['advisingBank']['name'] != ''">
+                <label for =  "advisingBankName" id =  "advisingBankNameLabel">{{ 'PARTIESDETAILS_BANK_NAME' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['name']}}</label>
+            </div>
+            <span *ngIf="!isSNAEnabled || (isSNAEnabled && !checkIfDataPresent(bgRecord, 'advisingBank'))">
+              <div id = "advisingBankAddressLine1ViewRow" *ngIf ="bgRecord['advisingBank']['addressLine1'] && bgRecord['advisingBank']['addressLine1'] != null && bgRecord['advisingBank']['addressLine1'] != ''">
+                  <label for =  "advisingBankAddressLine1" id =  "advisingBankAddressLine1Label">{{ 'PARTIESDETAILS_ADDRESS' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['advisingBank']['addressLine1']}}</label>
+              </div>
+              <div id = "advisingBankAddressLine2ViewRow" *ngIf ="bgRecord['advisingBank']['addressLine2'] && bgRecord['advisingBank']['addressLine2'] != null && bgRecord['advisingBank']['addressLine2'] != ''">
+                  <label for =  "advisingBankAddressLine2" id =  "advisingBankAddressLine2Label">&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['advisingBank']['addressLine2']}}</label>
+              </div>
+              <div id = "advisingBankDomViewRow" *ngIf ="bgRecord['advisingBank']['dom'] && bgRecord['advisingBank']['dom'] != null && bgRecord['advisingBank']['dom'] != ''">
+                  <label for =  "advisingBankDom" id =  "advisingBankDomLabel">&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['advisingBank']['dom']}}</label>
+              </div>
+              <div id = "advisingBankAddressLine4ViewRow" *ngIf ="bgRecord['advisingBank']['addressLine4'] && bgRecord['advisingBank']['addressLine4'] != null && bgRecord['advisingBank']['addressLine4'] != ''">
+                  <label for =  "advisingBankAddressLine4" id =  "advisingBankAddressLine4Label">&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['advisingBank']['addressLine4']}}</label>
+              </div>
+            </span>
+            <span *ngIf="isSNAEnabled && isSNADataPresent">
+              <div id = "advisingBankdepartmentViewRow" *ngIf ="bgRecord['advisingBank']['department'] && bgRecord['advisingBank']['department'] != null && bgRecord['advisingBank']['department'] != ''">
+                <label for =  "advisingBankdepartment" id =  "advisingBankdepartmentLabel">{{ 'DEPARTMENT' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['department']}}</label>
+              </div>
+              <div id = "advisingBanksubDepartmentViewRow" *ngIf ="bgRecord['advisingBank']['subDepartment'] && bgRecord['advisingBank']['subDepartment'] != null && bgRecord['advisingBank']['subDepartment'] != ''">
+                <label for =  "advisingBanksubDepartment" id =  "advisingBanksubDepartmentLabel">{{ 'SUBDEPARTMENT' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['subDepartment']}}</label>
+              </div>
+              <div id = "advisingBankstreetNameViewRow" *ngIf ="bgRecord['advisingBank']['streetName'] && bgRecord['advisingBank']['streetName'] != null && bgRecord['advisingBank']['streetName'] != ''">
+                <label for =  "advisingBankstreetName" id =  "advisingBankstreetNameLabel">{{ 'STREETNAME' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['streetName']}}</label>
+              </div>
+              <div id = "advisingBankbuildingNumberViewRow" *ngIf ="bgRecord['advisingBank']['buildingNumber'] && bgRecord['advisingBank']['buildingNumber'] != null && bgRecord['advisingBank']['buildingNumber'] != ''">
+                <label for =  "advisingBankbuildingNumber" id =  "advisingBankbuildingNumberLabel">{{ 'BUILDINGNUMBER' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['buildingNumber']}}</label>
+              </div>
+              <div id = "advisingBankbuildingNameViewRow" *ngIf ="bgRecord['advisingBank']['buildingName'] && bgRecord['advisingBank']['buildingName'] != null && bgRecord['advisingBank']['buildingName'] != ''">
+                <label for =  "advisingBankbuildingName" id =  "advisingBankbuildingNameLabel">{{ 'BUILDINGNAME' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['buildingName']}}</label>
+              </div>
+              <div id = "advisingBankfloorViewRow" *ngIf ="bgRecord['advisingBank']['floor'] && bgRecord['advisingBank']['floor'] != null && bgRecord['advisingBank']['floor'] != ''">
+                <label for =  "advisingBankfloor" id =  "advisingBankfloorLabel">{{ 'FLOOR' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['floor']}}</label>
+              </div>
+              <div id = "advisingBankpostBoxViewRow" *ngIf ="bgRecord['advisingBank']['postBox'] && bgRecord['advisingBank']['postBox'] != null && bgRecord['advisingBank']['postBox'] != ''">
+                <label for =  "advisingBankpostBox" id =  "advisingBankpostBoxLabel">{{ 'POSTBOX' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['postBox']}}</label>
+              </div>
+              <div id = "advisingBankroomViewRow" *ngIf ="bgRecord['advisingBank']['room'] && bgRecord['advisingBank']['room'] != null && bgRecord['advisingBank']['room'] != ''">
+                <label for =  "advisingBankroom" id =  "advisingBankroomLabel">{{ 'ROOM' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['room']}}</label>
+              </div>
+              <div id = "advisingBankpostCodeViewRow" *ngIf ="bgRecord['advisingBank']['postCode'] && bgRecord['advisingBank']['postCode'] != null && bgRecord['advisingBank']['postCode'] != ''">
+                <label for =  "advisingBankpostCode" id =  "advisingBankpostCodeLabel">{{ 'POSTCODE' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['postCode']}}</label>
+              </div>
+              <div id = "advisingBanktownNameViewRow" *ngIf ="bgRecord['advisingBank']['townName'] && bgRecord['advisingBank']['townName'] != null && bgRecord['advisingBank']['townName'] != ''">
+                <label for =  "advisingBanktownName" id =  "advisingBanktownNameLabel">{{ 'TOWNNAME' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['townName']}}</label>
+              </div>
+              <div id = "advisingBanktownLocationNameViewRow" *ngIf ="bgRecord['advisingBank']['townLocationName'] && bgRecord['advisingBank']['townLocationName'] != null && bgRecord['advisingBank']['townLocationName'] != ''">
+                <label for =  "advisingBanktownLocationName" id =  "advisingBanktownLocationNameLabel">{{ 'TOWNLOCATIONNAME' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['townLocationName']}}</label>
+              </div>
+              <div id = "advisingBankdistrictNameViewRow" *ngIf ="bgRecord['advisingBank']['districtName'] && bgRecord['advisingBank']['districtName'] != null && bgRecord['advisingBank']['districtName'] != ''">
+                <label for =  "advisingBankdistrictName" id =  "advisingBankdistrictNameLabel">{{ 'DISTRICTNAME' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['districtName']}}</label>
+              </div>
+              <div id = "advisingBankcountrySubDivisionViewRow" *ngIf ="bgRecord['advisingBank']['countrySubDivision'] && bgRecord['advisingBank']['countrySubDivision'] != null && bgRecord['advisingBank']['countrySubDivision'] != ''">
+                <label for =  "advisingBankcountrySubDivision" id =  "advisingBankcountrySubDivisionLabel">{{ 'COUNTRYSUBDIVISION' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['advisingBank']['countrySubDivision']}}</label>
+              </div>
+            </span>
+            <div id = "advisingBankcountryViewRow" *ngIf ="bgRecord['advisingBank']['country'] && bgRecord['advisingBank']['country'] != null && bgRecord['advisingBank']['country'] != ''">
+              <label for =  "advisingBankcountry" id =  "advisingBankcountryLabel">{{ 'COUNTRY' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['advisingBank']['country']}}</label>
+            </div>
+            <div id = "advBankConfReqViewRow" *ngIf ="bgRecord['reqConfParty'] && bgRecord['reqConfParty'] != null && bgRecord['reqConfParty'] != '' && bgRecord['reqConfParty'] === 'Advising Bank'">
+                <label for =  "advBankConfReq" id =  "advBankConfReqLabel">&nbsp;</label>
+                <label class = 'label-left'><strong>Confirmation Required</strong></label>
+            </div>
+          </div>
+       </div>
+       <!--Advise thru bank tab-->
+       <div *ngIf="bgRecord['adviseThruBank'] && checkIfBankAvailable('adviseThruBank')">
+            <div class="indented-header">
+              <h3>{{'BANKDETAILS_TAB_ADVISE_THRU_BANK' | translate }}</h3>
+            </div>
+            <div id ="advisingThruBankDetails">
+              <div id = "adviseThruSwiftCodeViewRow" *ngIf ="bgRecord['adviseThruBank']['isoCode'] && bgRecord['adviseThruBank']['isoCode'] != null && bgRecord['adviseThruBank']['isoCode'] != ''">
+                <label for =  "adviseThruSwiftCode" id =  "adviseThruSwiftCodeLabel">{{ 'PARTIESDETAILS_SWIFT_CODE' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['adviseThruBank']['isoCode']}}</label>
+              </div>
+              <div id = "adviseThruBankNameViewRow" *ngIf ="bgRecord['adviseThruBank']['name'] && bgRecord['adviseThruBank']['name'] != null && bgRecord['adviseThruBank']['name'] != ''">
+                <label for =  "adviseThruBankName" id =  "adviseThruBankNameLabel">{{ 'PARTIESDETAILS_BANK_NAME' | translate }}&nbsp;</label>
+                <label class = 'label-left'>{{bgRecord['adviseThruBank']['name']}}</label>
+              </div>
+              <span *ngIf="!isSNAEnabled || (isSNAEnabled && !checkIfDataPresent(bgRecord, 'adviseThruBank'))">
+                <div id = "adviseThruBankAddressLine1ViewRow" *ngIf ="bgRecord['adviseThruBank']['addressLine1'] && bgRecord['adviseThruBank']['addressLine1'] != null && bgRecord['adviseThruBank']['addressLine1'] != ''">
+                  <label for =  "adviseThruBankAddressLine1" id =  "adviseThruBankAddressLine1Label">{{ 'PARTIESDETAILS_ADDRESS' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['addressLine1']}}</label>
+                </div>
+                <div id = "adviseThruBankAddressLine2ViewRow" *ngIf ="bgRecord['adviseThruBank']['addressLine2'] && bgRecord['adviseThruBank']['addressLine2'] != null && bgRecord['adviseThruBank']['addressLine2'] != ''">
+                  <label for =  "adviseThruBankAddressLine2" id =  "adviseThruBankAddressLine2Label">&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['addressLine2']}}</label>
+                </div>
+                <div id = "adviseThruBankDomViewRow" *ngIf ="bgRecord['adviseThruBank']['dom'] && bgRecord['adviseThruBank']['dom'] != null && bgRecord['adviseThruBank']['dom'] != ''">
+                  <label for =  "adviseThruBankDom" id =  "adviseThruBankDomLabel">&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['dom']}}</label>
+                </div>
+                <div id = "adviseThruBankAddressLine4ViewRow" *ngIf ="bgRecord['adviseThruBank']['addressLine4'] && bgRecord['adviseThruBank']['addressLine4'] != null && bgRecord['adviseThruBank']['addressLine4'] != ''">
+                  <label for =  "adviseThruBankAddressLine4" id =  "adviseThruBankAddressLine4Label">&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['addressLine4']}}</label>
+                </div>
+              </span>
+              <span *ngIf="isSNAEnabled && isSNADataPresent">
+                <div id = "adviseThruBankdepartmentViewRow" *ngIf ="bgRecord['adviseThruBank']['department'] && bgRecord['adviseThruBank']['department'] != null && bgRecord['adviseThruBank']['department'] != ''">
+                  <label for =  "adviseThruBankdepartment" id =  "adviseThruBankdepartmentLabel">{{ 'DEPARTMENT' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['department']}}</label>
+                </div>
+                <div id = "adviseThruBanksubDepartmentViewRow" *ngIf ="bgRecord['adviseThruBank']['subDepartment'] && bgRecord['adviseThruBank']['subDepartment'] != null && bgRecord['adviseThruBank']['subDepartment'] != ''">
+                  <label for =  "adviseThruBanksubDepartment" id =  "adviseThruBanksubDepartmentLabel">{{ 'SUBDEPARTMENT' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['subDepartment']}}</label>
+                </div>
+                <div id = "adviseThruBankstreetNameViewRow" *ngIf ="bgRecord['adviseThruBank']['streetName'] && bgRecord['adviseThruBank']['streetName'] != null && bgRecord['adviseThruBank']['streetName'] != ''">
+                  <label for =  "adviseThruBankstreetName" id =  "adviseThruBankstreetNameLabel">{{ 'STREETNAME' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['streetName']}}</label>
+                </div>
+                <div id = "adviseThruBankbuildingNumberViewRow" *ngIf ="bgRecord['adviseThruBank']['buildingNumber'] && bgRecord['adviseThruBank']['buildingNumber'] != null && bgRecord['adviseThruBank']['buildingNumber'] != ''">
+                  <label for =  "adviseThruBankbuildingNumber" id =  "adviseThruBankbuildingNumberLabel">{{ 'BUILDINGNUMBER' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['buildingNumber']}}</label>
+                </div>
+                <div id = "adviseThruBankbuildingNameViewRow" *ngIf ="bgRecord['adviseThruBank']['buildingName'] && bgRecord['adviseThruBank']['buildingName'] != null && bgRecord['adviseThruBank']['buildingName'] != ''">
+                  <label for =  "adviseThruBankbuildingName" id =  "adviseThruBankbuildingNameLabel">{{ 'BUILDINGNAME' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['buildingName']}}</label>
+                </div>
+                <div id = "adviseThruBankfloorViewRow" *ngIf ="bgRecord['adviseThruBank']['floor'] && bgRecord['adviseThruBank']['floor'] != null && bgRecord['adviseThruBank']['floor'] != ''">
+                  <label for =  "adviseThruBankfloor" id =  "adviseThruBankfloorLabel">{{ 'FLOOR' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['floor']}}</label>
+                </div>
+                <div id = "adviseThruBankpostBoxViewRow" *ngIf ="bgRecord['adviseThruBank']['postBox'] && bgRecord['adviseThruBank']['postBox'] != null && bgRecord['adviseThruBank']['postBox'] != ''">
+                  <label for =  "adviseThruBankpostBox" id =  "adviseThruBankpostBoxLabel">{{ 'POSTBOX' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['postBox']}}</label>
+                </div>
+                <div id = "adviseThruBankroomViewRow" *ngIf ="bgRecord['adviseThruBank']['room'] && bgRecord['adviseThruBank']['room'] != null && bgRecord['adviseThruBank']['room'] != ''">
+                  <label for =  "adviseThruBankroom" id =  "adviseThruBankroomLabel">{{ 'ROOM' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['room']}}</label>
+                </div>
+                <div id = "adviseThruBankpostCodeViewRow" *ngIf ="bgRecord['adviseThruBank']['postCode'] && bgRecord['adviseThruBank']['postCode'] != null && bgRecord['adviseThruBank']['postCode'] != ''">
+                  <label for =  "adviseThruBankpostCode" id =  "adviseThruBankpostCodeLabel">{{ 'POSTCODE' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['postCode']}}</label>
+                </div>
+                <div id = "adviseThruBanktownNameViewRow" *ngIf ="bgRecord['adviseThruBank']['townName'] && bgRecord['adviseThruBank']['townName'] != null && bgRecord['adviseThruBank']['townName'] != ''">
+                  <label for =  "adviseThruBanktownName" id =  "adviseThruBanktownNameLabel">{{ 'TOWNNAME' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['townName']}}</label>
+                </div>
+                <div id = "adviseThruBanktownLocationNameViewRow" *ngIf ="bgRecord['adviseThruBank']['townLocationName'] && bgRecord['adviseThruBank']['townLocationName'] != null && bgRecord['adviseThruBank']['townLocationName'] != ''">
+                  <label for =  "adviseThruBanktownLocationName" id =  "adviseThruBanktownLocationNameLabel">{{ 'TOWNLOCATIONNAME' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['townLocationName']}}</label>
+                </div>
+                <div id = "adviseThruBankdistrictNameViewRow" *ngIf ="bgRecord['adviseThruBank']['districtName'] && bgRecord['adviseThruBank']['districtName'] != null && bgRecord['adviseThruBank']['districtName'] != ''">
+                  <label for =  "adviseThruBankdistrictName" id =  "adviseThruBankdistrictNameLabel">{{ 'DISTRICTNAME' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['districtName']}}</label>
+                </div>
+                <div id = "adviseThruBankcountrySubDivisionViewRow" *ngIf ="bgRecord['adviseThruBank']['countrySubDivision'] && bgRecord['adviseThruBank']['countrySubDivision'] != null && bgRecord['adviseThruBank']['countrySubDivision'] != ''">
+                  <label for =  "adviseThruBankcountrySubDivision" id =  "adviseThruBankcountrySubDivisionLabel">{{ 'COUNTRYSUBDIVISION' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['countrySubDivision']}}</label>
+                </div>
+                <div id = "adviseThruBankcountryViewRow" *ngIf ="bgRecord['adviseThruBank']['country'] && bgRecord['adviseThruBank']['country'] != null && bgRecord['adviseThruBank']['country'] != ''">
+                  <label for =  "adviseThruBankcountry" id =  "adviseThruBankcountryLabel">{{ 'COUNTRY' | translate }}&nbsp;</label>
+                  <label class = 'label-left'>{{bgRecord['adviseThruBank']['country']}}</label>
+                </div>
+              </span>
+              <div id = "adviseThruBankConfReqViewRow" *ngIf ="bgRecord['reqConfParty'] && bgRecord['reqConfParty'] != null && bgRecord['reqConfParty'] != '' && bgRecord['reqConfParty'] === 'Advise Thru Bank'">
+                <label for =  "adviseThruBankConfReq" id =  "adviseThruBankConfReqLabel">&nbsp;</label>
+                <label class = 'label-left'><strong>Confirmation Required</strong></label>
+            </div>
+            </div>
+        </div>
+         <!--Local Advise through bank tab-->
+       <div *ngIf="bgRecord['localAdviseThrough'] && checkIfBankAvailable('localAdviseThrough')">
+        <div class="indented-header">
+          <h3>{{'BANKDETAILS_TAB_LOCAL_ADVISE_THROUGH_BANK' | translate }}</h3>
+        </div>
+        <div id ="localAdviseThroughDetails">
+          <div id = "localAdviseThroughSwiftCodeViewRow" *ngIf ="bgRecord['localAdviseThrough']['isoCode'] && bgRecord['localAdviseThrough']['isoCode'] != null && bgRecord['localAdviseThrough']['isoCode'] != ''">
+            <label for =  "localAdviseThroughSwiftCode" id =  "adviseThruSwiftCodeLabel">{{ 'PARTIESDETAILS_SWIFT_CODE' | translate }}&nbsp;</label>
+            <label class = 'label-left'>{{bgRecord['localAdviseThrough']['isoCode']}}</label>
+          </div>
+          <div id = "localAdviseThroughNameViewRow" *ngIf ="bgRecord['localAdviseThrough']['name'] && bgRecord['localAdviseThrough']['name'] != null && bgRecord['localAdviseThrough']['name'] != ''">
+            <label for =  "localAdviseThroughName" id =  "localAdviseThroughNameLabel">{{ 'PARTIESDETAILS_BANK_NAME' | translate }}&nbsp;</label>
+            <label class = 'label-left'>{{bgRecord['localAdviseThrough']['name']}}</label>
+          </div>
+          <span *ngIf="!isSNAEnabled || (isSNAEnabled && !checkIfDataPresent(bgRecord, 'localAdviseThrough'))">
+            <div id = "localAdviseThroughAddressLine1ViewRow" *ngIf ="bgRecord['localAdviseThrough']['addressLine1'] && bgRecord['localAdviseThrough']['addressLine1'] != null && bgRecord['localAdviseThrough']['addressLine1'] != ''">
+              <label for =  "localAdviseThroughAddressLine1" id =  "localAdviseThroughAddressLine1Label">{{ 'PARTIESDETAILS_ADDRESS' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['addressLine1']}}</label>
+            </div>
+            <div id = "localAdviseThroughAddressLine2ViewRow" *ngIf ="bgRecord['localAdviseThrough']['addressLine2'] && bgRecord['localAdviseThrough']['addressLine2'] != null && bgRecord['localAdviseThrough']['addressLine2'] != ''">
+              <label for =  "localAdviseThroughAddressLine2" id =  "localAdviseThroughAddressLine2Label">&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['addressLine2']}}</label>
+            </div>
+            <div id = "localAdviseThroughDomViewRow" *ngIf ="bgRecord['localAdviseThrough']['dom'] && bgRecord['localAdviseThrough']['dom'] != null && bgRecord['localAdviseThrough']['dom'] != ''">
+              <label for =  "localAdviseThroughDom" id =  "localAdviseThroughDomLabel">&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['dom']}}</label>
+            </div>
+            <div id = "localAdviseThroughAddressLine4ViewRow" *ngIf ="bgRecord['localAdviseThrough']['addressLine4'] && bgRecord['localAdviseThrough']['addressLine4'] != null && bgRecord['localAdviseThrough']['addressLine4'] != ''">
+              <label for =  "localAdviseThroughAddressLine4" id =  "localAdviseThroughAddressLine4Label">&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['addressLine4']}}</label>
+            </div>
+          </span>
+          <span *ngIf="isSNAEnabled && isSNADataPresent">
+            <div id = "localAdviseThroughdepartmentViewRow" *ngIf ="bgRecord['localAdviseThrough']['department'] && bgRecord['localAdviseThrough']['department'] != null && bgRecord['localAdviseThrough']['department'] != ''">
+              <label for =  "localAdviseThroughdepartment" id =  "localAdviseThroughdepartmentLabel">{{ 'DEPARTMENT' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['department']}}</label>
+            </div>
+            <div id = "localAdviseThroughsubDepartmentViewRow" *ngIf ="bgRecord['localAdviseThrough']['subDepartment'] && bgRecord['localAdviseThrough']['subDepartment'] != null && bgRecord['localAdviseThrough']['subDepartment'] != ''">
+              <label for =  "localAdviseThroughsubDepartment" id =  "localAdviseThroughsubDepartmentLabel">{{ 'SUBDEPARTMENT' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['subDepartment']}}</label>
+            </div>
+            <div id = "localAdviseThroughstreetNameViewRow" *ngIf ="bgRecord['localAdviseThrough']['streetName'] && bgRecord['localAdviseThrough']['streetName'] != null && bgRecord['localAdviseThrough']['streetName'] != ''">
+              <label for =  "localAdviseThroughstreetName" id =  "localAdviseThroughstreetNameLabel">{{ 'STREETNAME' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['streetName']}}</label>
+            </div>
+            <div id = "localAdviseThroughbuildingNumberViewRow" *ngIf ="bgRecord['localAdviseThrough']['buildingNumber'] && bgRecord['localAdviseThrough']['buildingNumber'] != null && bgRecord['localAdviseThrough']['buildingNumber'] != ''">
+              <label for =  "localAdviseThroughbuildingNumber" id =  "localAdviseThroughbuildingNumberLabel">{{ 'BUILDINGNUMBER' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['buildingNumber']}}</label>
+            </div>
+            <div id = "localAdviseThroughbuildingNameViewRow" *ngIf ="bgRecord['localAdviseThrough']['buildingName'] && bgRecord['localAdviseThrough']['buildingName'] != null && bgRecord['localAdviseThrough']['buildingName'] != ''">
+              <label for =  "localAdviseThroughbuildingName" id =  "localAdviseThroughbuildingNameLabel">{{ 'BUILDINGNAME' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['buildingName']}}</label>
+            </div>
+            <div id = "localAdviseThroughfloorViewRow" *ngIf ="bgRecord['localAdviseThrough']['floor'] && bgRecord['localAdviseThrough']['floor'] != null && bgRecord['localAdviseThrough']['floor'] != ''">
+              <label for =  "localAdviseThroughfloor" id =  "localAdviseThroughfloorLabel">{{ 'FLOOR' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['floor']}}</label>
+            </div>
+            <div id = "localAdviseThroughpostBoxViewRow" *ngIf ="bgRecord['localAdviseThrough']['postBox'] && bgRecord['localAdviseThrough']['postBox'] != null && bgRecord['localAdviseThrough']['postBox'] != ''">
+              <label for =  "localAdviseThroughpostBox" id =  "localAdviseThroughpostBoxLabel">{{ 'POSTBOX' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['postBox']}}</label>
+            </div>
+            <div id = "localAdviseThroughroomViewRow" *ngIf ="bgRecord['localAdviseThrough']['room'] && bgRecord['localAdviseThrough']['room'] != null && bgRecord['localAdviseThrough']['room'] != ''">
+              <label for =  "localAdviseThroughroom" id =  "localAdviseThroughroomLabel">{{ 'ROOM' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['room']}}</label>
+            </div>
+            <div id = "localAdviseThroughpostCodeViewRow" *ngIf ="bgRecord['localAdviseThrough']['postCode'] && bgRecord['localAdviseThrough']['postCode'] != null && bgRecord['localAdviseThrough']['postCode'] != ''">
+              <label for =  "localAdviseThroughpostCode" id =  "localAdviseThroughpostCodeLabel">{{ 'POSTCODE' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['postCode']}}</label>
+            </div>
+            <div id = "localAdviseThroughtownNameViewRow" *ngIf ="bgRecord['localAdviseThrough']['townName'] && bgRecord['localAdviseThrough']['townName'] != null && bgRecord['localAdviseThrough']['townName'] != ''">
+              <label for =  "localAdviseThroughtownName" id =  "localAdviseThroughtownNameLabel">{{ 'TOWNNAME' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['townName']}}</label>
+            </div>
+            <div id = "localAdviseThroughtownLocationNameViewRow" *ngIf ="bgRecord['localAdviseThrough']['townLocationName'] && bgRecord['localAdviseThrough']['townLocationName'] != null && bgRecord['localAdviseThrough']['townLocationName'] != ''">
+              <label for =  "localAdviseThroughtownLocationName" id =  "localAdviseThroughtownLocationNameLabel">{{ 'TOWNLOCATIONNAME' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['townLocationName']}}</label>
+            </div>
+            <div id = "localAdviseThroughdistrictNameViewRow" *ngIf ="bgRecord['localAdviseThrough']['districtName'] && bgRecord['localAdviseThrough']['districtName'] != null && bgRecord['localAdviseThrough']['districtName'] != ''">
+              <label for =  "localAdviseThroughdistrictName" id =  "localAdviseThroughdistrictNameLabel">{{ 'DISTRICTNAME' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['districtName']}}</label>
+            </div>
+            <div id = "localAdviseThroughcountrySubDivisionViewRow" *ngIf ="bgRecord['localAdviseThrough']['countrySubDivision'] && bgRecord['localAdviseThrough']['countrySubDivision'] != null && bgRecord['localAdviseThrough']['countrySubDivision'] != ''">
+              <label for =  "localAdviseThroughcountrySubDivision" id =  "localAdviseThroughcountrySubDivisionLabel">{{ 'COUNTRYSUBDIVISION' | translate }}&nbsp;</label>
+              <label class = 'label-left'>{{bgRecord['localAdviseThrough']['countrySubDivision']}}</label>
+            </div>
+          </span>
+          <div id = "localAdviseThroughcountryViewRow" *ngIf ="bgRecord['localAdviseThrough']['country'] && bgRecord['localAdviseThrough']['country'] != null && bgRecord['localAdviseThrough']['country'] != ''">
+            <label for =  "localAdviseThroughcountry" id =  "localAdviseThroughcountryLabel">{{ 'COUNTRY' | translate }}&nbsp;</label>
+            <label class = 'label-left'>{{bgRecord['localAdviseThrough']['country']}}</label>
+          </div>
+          <div id = "localAdviseThroughConfReqViewRow" *ngIf ="bgRecord['reqConfParty'] && bgRecord['reqConfParty'] != null && bgRecord['reqConfParty'] != '' && bgRecord['reqConfParty'] === 'Local Advise Through Bank'">
+            <label for =  "localAdviseThroughConfReq" id =  "localAdviseThroughConfReqLabel">&nbsp;</label>
+            <label class = 'label-left'><strong>Confirmation Required</strong></label>
+        </div>
+        </div>
+    </div>
+
+        <!--Confirming Bank tab-->
+        <div *ngIf="bgRecord['confirmingBank'] && checkIfBankAvailable('confirmingBank')">
+          <div class="indented-header">
+            <h3>{{'BANKDETAILS_TAB_CONFIRMING_BANK' | translate }}</h3>
+          </div>
+              <div id ="confirmingBankDetails">
+                  <div id = "confirmingSwiftCodeViewRow" *ngIf ="bgRecord['confirmingBank']['isoCode'] && bgRecord['confirmingBank']['isoCode'] != null && bgRecord['confirmingBank']['isoCode'] != ''">
+                      <label for =  "confirmingSwiftCode" id =  "confirmingSwiftCodeLabel">{{ 'PARTIESDETAILS_SWIFT_CODE' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['isoCode']}}</label>
+                  </div>
+                  <div id = "confirmingBankNameViewRow" *ngIf ="bgRecord['confirmingBank']['name'] && bgRecord['confirmingBank']['name'] != null && bgRecord['confirmingBank']['name'] != ''">
+                      <label for =  "confirmingBankName" id =  "confirmingBankNameLabel">{{ 'PARTIESDETAILS_BANK_NAME' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['name']}}</label>
+                  </div>
+                  <span *ngIf="!isSNAEnabled || (isSNAEnabled && !checkIfDataPresent(bgRecord, 'confirmingBank'))">
+                    <div id = "confirmingBankAddressLine1ViewRow" *ngIf ="bgRecord['confirmingBank']['addressLine1'] && bgRecord['confirmingBank']['addressLine1'] != null && bgRecord['confirmingBank']['addressLine1'] != ''">
+                        <label for =  "confirmingBankAddressLine1" id =  "confirmingBankAddressLine1Label">{{ 'PARTIESDETAILS_ADDRESS' | translate }}&nbsp;</label>
+                        <label class = 'label-left'>{{bgRecord['confirmingBank']['addressLine1']}}</label>
+                    </div>
+                    <div id = "confirmingBankAddressLine2ViewRow" *ngIf ="bgRecord['confirmingBank']['addressLine2'] && bgRecord['confirmingBank']['addressLine2'] != null && bgRecord['confirmingBank']['addressLine2'] != ''">
+                        <label for =  "confirmingBankAddressLine2" id =  "confirmingBankAddressLine2Label">&nbsp;</label>
+                        <label class = 'label-left'>{{bgRecord['confirmingBank']['addressLine2']}}</label>
+                    </div>
+                    <div id = "confirmingBankDomViewRow" *ngIf ="bgRecord['confirmingBank']['dom'] && bgRecord['confirmingBank']['dom'] != null && bgRecord['confirmingBank']['dom'] != ''">
+                        <label for =  "confirmingBankDom" id =  "confirmingBankDomLabel">&nbsp;</label>
+                        <label class = 'label-left'>{{bgRecord['confirmingBank']['dom']}}</label>
+                    </div>
+                    <div id = "confirmingBankAddressLine4ViewRow" *ngIf ="bgRecord['confirmingBank']['addressLine4'] && bgRecord['confirmingBank']['addressLine4'] != null && bgRecord['confirmingBank']['addressLine4'] != ''">
+                        <label for =  "confirmingBankAddressLine4" id =  "confirmingBankAddressLine4Label">&nbsp;</label>
+                        <label class = 'label-left'>{{bgRecord['confirmingBank']['addressLine4']}}</label>
+                    </div>
+                  </span>
+                  <span *ngIf="isSNAEnabled && isSNADataPresent">
+                    <div id = "confirmingBankdepartmentViewRow" *ngIf ="bgRecord['confirmingBank']['department'] && bgRecord['confirmingBank']['department'] != null && bgRecord['confirmingBank']['department'] != ''">
+                      <label for =  "confirmingBankdepartment" id =  "confirmingBankdepartmentLabel">{{ 'DEPARTMENT' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['department']}}</label>
+                    </div>
+                    <div id = "confirmingBanksubDepartmentViewRow" *ngIf ="bgRecord['confirmingBank']['subDepartment'] && bgRecord['confirmingBank']['subDepartment'] != null && bgRecord['confirmingBank']['subDepartment'] != ''">
+                      <label for =  "confirmingBanksubDepartment" id =  "confirmingBanksubDepartmentLabel">{{ 'SUBDEPARTMENT' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['subDepartment']}}</label>
+                    </div>
+                    <div id = "confirmingBankstreetNameViewRow" *ngIf ="bgRecord['confirmingBank']['streetName'] && bgRecord['confirmingBank']['streetName'] != null && bgRecord['confirmingBank']['streetName'] != ''">
+                      <label for =  "confirmingBankstreetName" id =  "confirmingBankstreetNameLabel">{{ 'STREETNAME' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['streetName']}}</label>
+                    </div>
+                    <div id = "confirmingBankbuildingNumberViewRow" *ngIf ="bgRecord['confirmingBank']['buildingNumber'] && bgRecord['confirmingBank']['buildingNumber'] != null && bgRecord['confirmingBank']['buildingNumber'] != ''">
+                      <label for =  "confirmingBankbuildingNumber" id =  "confirmingBankbuildingNumberLabel">{{ 'BUILDINGNUMBER' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['buildingNumber']}}</label>
+                    </div>
+                    <div id = "confirmingBankbuildingNameViewRow" *ngIf ="bgRecord['confirmingBank']['buildingName'] && bgRecord['confirmingBank']['buildingName'] != null && bgRecord['confirmingBank']['buildingName'] != ''">
+                      <label for =  "confirmingBankbuildingName" id =  "confirmingBankbuildingNameLabel">{{ 'BUILDINGNAME' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['buildingName']}}</label>
+                    </div>
+                    <div id = "confirmingBankfloorViewRow" *ngIf ="bgRecord['confirmingBank']['floor'] && bgRecord['confirmingBank']['floor'] != null && bgRecord['confirmingBank']['floor'] != ''">
+                      <label for =  "confirmingBankfloor" id =  "confirmingBankfloorLabel">{{ 'FLOOR' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['floor']}}</label>
+                    </div>
+                    <div id = "confirmingBankpostBoxViewRow" *ngIf ="bgRecord['confirmingBank']['postBox'] && bgRecord['confirmingBank']['postBox'] != null && bgRecord['confirmingBank']['postBox'] != ''">
+                      <label for =  "confirmingBankpostBox" id =  "confirmingBankpostBoxLabel">{{ 'POSTBOX' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['postBox']}}</label>
+                    </div>
+                    <div id = "confirmingBankroomViewRow" *ngIf ="bgRecord['confirmingBank']['room'] && bgRecord['confirmingBank']['room'] != null && bgRecord['confirmingBank']['room'] != ''">
+                      <label for =  "confirmingBankroom" id =  "confirmingBankroomLabel">{{ 'ROOM' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['room']}}</label>
+                    </div>
+                    <div id = "confirmingBankpostCodeViewRow" *ngIf ="bgRecord['confirmingBank']['postCode'] && bgRecord['confirmingBank']['postCode'] != null && bgRecord['confirmingBank']['postCode'] != ''">
+                      <label for =  "confirmingBankpostCode" id =  "confirmingBankpostCodeLabel">{{ 'POSTCODE' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['postCode']}}</label>
+                    </div>
+                    <div id = "confirmingBanktownNameViewRow" *ngIf ="bgRecord['confirmingBank']['townName'] && bgRecord['confirmingBank']['townName'] != null && bgRecord['confirmingBank']['townName'] != ''">
+                      <label for =  "confirmingBanktownName" id =  "confirmingBanktownNameLabel">{{ 'TOWNNAME' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['townName']}}</label>
+                    </div>
+                    <div id = "confirmingBanktownLocationNameViewRow" *ngIf ="bgRecord['confirmingBank']['townLocationName'] && bgRecord['confirmingBank']['townLocationName'] != null && bgRecord['confirmingBank']['townLocationName'] != ''">
+                      <label for =  "confirmingBanktownLocationName" id =  "confirmingBanktownLocationNameLabel">{{ 'TOWNLOCATIONNAME' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['townLocationName']}}</label>
+                    </div>
+                    <div id = "confirmingBankdistrictNameViewRow" *ngIf ="bgRecord['confirmingBank']['districtName'] && bgRecord['confirmingBank']['districtName'] != null && bgRecord['confirmingBank']['districtName'] != ''">
+                      <label for =  "confirmingBankdistrictName" id =  "confirmingBankdistrictNameLabel">{{ 'DISTRICTNAME' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['districtName']}}</label>
+                    </div>
+                    <div id = "confirmingBankcountrySubDivisionViewRow" *ngIf ="bgRecord['confirmingBank']['countrySubDivision'] && bgRecord['confirmingBank']['countrySubDivision'] != null && bgRecord['confirmingBank']['countrySubDivision'] != ''">
+                      <label for =  "confirmingBankcountrySubDivision" id =  "confirmingBankcountrySubDivisionLabel">{{ 'COUNTRYSUBDIVISION' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['countrySubDivision']}}</label>
+                    </div>
+                    <div id = "confirmingBankcountryViewRow" *ngIf ="bgRecord['confirmingBank']['country'] && bgRecord['confirmingBank']['country'] != null && bgRecord['confirmingBank']['country'] != ''">
+                      <label for =  "confirmingBankcountry" id =  "confirmingBankcountryLabel">{{ 'COUNTRY' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['confirmingBank']['country']}}</label>
+                    </div>
+                  </span>
+              </div>
+        </div>
+        <!--Processing bank tab-->
+        <div *ngIf="bgRecord['processingBank'] && checkIfBankAvailable('processingBank')">
+              <div class="indented-header">
+                <h3>{{'BANKDETAILS_TAB_PROCESSING_BANK' | translate }}</h3>
+              </div>
+                <div id ="processingBankDetails">
+                  <div id = "processingSwiftCodeViewRow" *ngIf ="bgRecord['processingBank']['isoCode'] && bgRecord['processingBank']['isoCode'] != null && bgRecord['processingBank']['isoCode'] != ''">
+                      <label for =  "processingSwiftCode" id =  "processingSwiftCodeLabel">{{ 'PARTIESDETAILS_SWIFT_CODE' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['processingBank']['isoCode']}}</label>
+                  </div>
+                  <div id = "processingBankNameViewRow" *ngIf ="bgRecord['processingBank']['name'] && bgRecord['processingBank']['name'] != null && bgRecord['processingBank']['name'] != ''">
+                      <label for =  "processingBankName" id =  "processingBankNameLabel">{{ 'PARTIESDETAILS_BANK_NAME' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['processingBank']['name']}}</label>
+                  </div>
+                  <div id = "processingBankAddressLine1ViewRow" *ngIf ="bgRecord['processingBank']['addressLine1'] && bgRecord['processingBank']['addressLine1'] != null && bgRecord['processingBank']['addressLine1'] != ''">
+                      <label for =  "processingBankAddressLine1" id =  "processingBankAddressLine1Label">{{ 'PARTIESDETAILS_ADDRESS' | translate }}&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['processingBank']['addressLine1']}}</label>
+                  </div>
+                  <div id = "processingBankAddressLine2ViewRow" *ngIf ="bgRecord['processingBank']['addressLine2'] && bgRecord['processingBank']['addressLine2'] != null && bgRecord['processingBank']['addressLine2'] != ''">
+                      <label for =  "processingBankAddressLine2" id =  "processingBankAddressLine2Label">&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['processingBank']['addressLine2']}}</label>
+                  </div>
+                  <div id = "processingBankDomViewRow" *ngIf ="bgRecord['processingBank']['dom'] && bgRecord['processingBank']['dom'] != null && bgRecord['processingBank']['dom'] != ''">
+                      <label for =  "processingBankDom" id =  "processingBankDomLabel">&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['processingBank']['dom']}}</label>
+                  </div>
+                  <div id = "processingBankAddressLine4ViewRow" *ngIf ="bgRecord['processingBank']['addressLine4'] && bgRecord['processingBank']['addressLine4'] != null && bgRecord['processingBank']['addressLine4'] != ''">
+                      <label for =  "processingBankAddressLine4" id =  "processingBankAddressLine4Label">&nbsp;</label>
+                      <label class = 'label-left'>{{bgRecord['processingBank']['addressLine4']}}</label>
+                  </div>
+              </div>
+          </div>
+    </div>
+    </p-panel>
+  </div>
+  </ng-template>

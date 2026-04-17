@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ListDef xml for trade bank details Look Up -->
+<listdef ordered="y" default_order="abbv_name" default_order_type="a" page="10">
+
+	
+	<column name="abbv_name" align="left" width="15%" loca_key="ABBVNAME" />
+	<column name="entity" align="left" width="12%" loca_key="ENTITY" columnFilterType="input-multiselect" />
+	<column name="iso_code" align="left" width="15%" loca_key="BICCODE" columnFilterType="input-multiselect" />
+	<column name="name" align="left" width="15%" loca_key="NAME" />
+	<column name="town_name" align="left" width="15%" loca_key="TOWNNAME"  displayProperty="ENABLE_STRUCTURED_ADDRESS" />
+	<column name="country" align="left" width="15%" loca_key="COUNTRY"  displayProperty="ENABLE_STRUCTURED_ADDRESS" />
+	<column name="address_line_1" align="left" width="15%" loca_key="ADDRESSLINE1"  displayProperty="ENABLE_STRUCTURED_ADDRESS" negate="true" />
+	<column name="address_line_2" align="left" width="15%" loca_key="ADDRESSLINE2" displayProperty="ENABLE_STRUCTURED_ADDRESS" negate="true" />
+	<column name="dom" align="left" width="15%" loca_key="ADDRESSLINE3" displayProperty="ENABLE_STRUCTURED_ADDRESS" negate="true" />
+	<column name="contact_name" hidden="y" />
+	<column name="phone" hidden="y" />
+	
+	<!-- Structured Address Fields-->
+	<column name="department" align="left" width="15%" loca_key="DEPARTMENT" displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y"/>
+	<column name="sub_department" align="left" width="15%" loca_key="SUBDEPARTMENT" displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y"/>
+	<column name="street_name" align="left" width="15%" loca_key="STREETNAME"  displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y"/>
+	<column name="building_number" align="left" width="15%" loca_key="BUILDINGNUMBER"  displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y"/>
+	<column name="building_name" align="left" width="15%" loca_key="BUILDINGNAME"  displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y"/>
+	<column name="floor" align="left" width="15%" loca_key="FLOOR"  displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y" />
+	<column name="post_box" align="left" width="15%" loca_key="POSTBOX"  displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y"/>
+	<column name="room" align="left" width="15%" loca_key="ROOM"  displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y"/>
+	<column name="post_code" align="left" width="15%" loca_key="POSTCODE"  displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y"/>
+	<column name="town_location_name" align="left" width="15%" loca_key="TOWNLOCATION"  displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y"/>
+	<column name="district_name" align="left" width="15%" loca_key="DISTRICT"  displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y"/>
+	<column name="country_sub_division" align="left" width="15%" loca_key="COUNTRYSUBDIV"  displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y"/>
+	<column name="lei_code" align="left" width="15%" loca_key="LEICODE"  displayProperty="ENABLE_STRUCTURED_ADDRESS" hidden="y"/>
+	
+	<column name="bank_id" hidden="y">
+		<!-- JavaScript Pass back -->
+			<js-pass-back keyName="column">
+				<array-element index="0" column="iso_code"/>
+				<array-element index="1" column="name"/>
+				<array-element index="2" column="address_line_1"/>
+				<array-element index="3" column="address_line_2"/>
+				<array-element index="4" column="dom"/>
+				<array-element index="5" column="contact_name"/>
+				<array-element index="6" column="phone"/>
+				<array-element index="7" column="department"/>
+				<array-element index="8" column="sub_department"/>
+				<array-element index="9" column="street_name"/>
+				<array-element index="10" column="building_number"/>
+				<array-element index="11" column="building_name"/>
+				<array-element index="12" column="floor"/>
+				<array-element index="13" column="post_box"/>
+				<array-element index="14" column="room"/>
+				<array-element index="15" column="post_code"/>
+				<array-element index="16" column="town_name"/>
+				<array-element index="17" column="town_location_name"/>
+				<array-element index="18" column="district_name"/>
+				<array-element index="19" column="country_sub_division"/>
+				<array-element index="20" column="country"/>
+				<array-element index="21" column="lei_code"/>
+				
+			</js-pass-back>
+	</column>
+	
+
+<!-- parameters -->
+	<parameter
+		name="entity"
+		size="35"
+		max_length="35"
+		loca_key="ENTITY"
+		input="y"
+		default=""
+		type="Entity"/>
+	<parameter
+		name="iso_code"
+		size="11"
+		max_length="11"
+		loca_key="BICCODE"
+		input="y"
+		default=""
+		type="iso_code"/>
+
+	<!-- candidates -->
+	<candidate name="StaticBank">
+		<filter>
+			<criteria>
+				<column name="entity"/>
+				<operator type="like"/>
+				<value type="parameter">
+					entity
+				</value>
+			</criteria>
+			<criteria>
+				<column name="iso_code"/>
+				<operator type="like"/>
+				<value type="parameter">
+					iso_code
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+</listdef>

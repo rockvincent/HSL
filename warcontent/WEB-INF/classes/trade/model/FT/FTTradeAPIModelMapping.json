@@ -1,0 +1,907 @@
+{
+  "transfererName": "applicant_name",
+  "transfererEntity": "entity",
+  "transfererFirstAddress": "applicant_address_line_1",
+  "transfererSecondAddress": "applicant_address_line_2",
+  "transfererThirdAddress": "applicant_dom",
+    "transferertownName": {
+    "write_api_field": "applicant_address_town_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "town_name"
+    }
+  },
+  "transfererstreetName": {
+    "write_api_field": "applicant_address_street_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "street_name"
+    }
+  },
+  "transfererpostCode": {
+    "write_api_field": "applicant_address_post_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "post_code"
+    }
+  },
+  "transfererdistrictName": {
+    "write_api_field": "applicant_address_district_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "district_name"
+    }
+  },
+  "transferercountrySubDiv": {
+    "write_api_field": "applicant_address_country_sub_division",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "country_sub_division"
+    }
+  },
+  "transfererdepartment": {
+    "write_api_field": "applicant_address_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "department"
+    }
+  },
+  "transferercountry": "applicant_country",
+  "transferersubDepartment": {
+    "write_api_field": "applicant_address_sub_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "sub_department"
+    }
+  },
+  "transfererbuildingNumber": {
+    "write_api_field": "applicant_address_building_number",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "building_number"
+    }
+  },
+  "transfererbuildingName": {
+    "write_api_field": "applicant_address_building_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "building_name"
+    }
+  },
+  "transfererfloor": {
+    "write_api_field": "applicant_address_floor",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "floor"
+    }
+  },
+  "transfererpostBox": {
+    "write_api_field": "applicant_address_post_box",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "post_box"
+    }
+  },
+  "transfererroom": {
+    "write_api_field": "applicant_address_room",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "room"
+    }
+  },
+  "transferertownLocation": {
+    "write_api_field": "applicant_address_town_location_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "town_location_name"
+    }
+   },
+  "transfererLEI": "applicant_lei",
+  "beneficiaryLEI": {
+   "write_api_field": "beneficiary_lei",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "beneficiary_lei"
+      }
+    }
+  },
+  "transmissionModeFund": "adv_send_mode",
+  "applicationDate": "appl_date",
+  "customerReference": "cust_ref_id",
+  "orderingAccount": "applicant_act_no",
+  "orderingAct": "applicant_act_no",
+  "orderingCurrency": "applicant_act_cur_code",
+  "transfereeDescription": {
+    "write_api_field": "beneficiary_name",
+    "read_api_field": {
+        "type": "additionalFields",
+        "section": "additionalFields",
+        "field": "beneficiary_name"
+    }
+  },
+  "forwardContract": "fwd_contract_no",
+  "subProductCode": "sub_product_code",
+  "transferTypeOptions" : {
+	 "read_api_field": "sub_product_code"
+	},
+  "companyName": "applicant_name",
+  "systemID": "ref_id",
+  "parentReference": {
+  	"write_api_field": "parent_ref_id",
+  	"read_api_field": {
+  	  "type": "complex",
+      "section": "cross_references",
+      "field": {
+      	"type": "complex",
+        "section": "cross_reference",
+        "field": "ref_id"
+      }
+  	}
+  },
+   "crossRefParentTnxId": {
+  	"read_api_field": {
+  	  "type": "complex",
+      "section": "cross_references",
+      "field": {
+      	"type": "complex",
+        "section": "cross_reference",
+        "field": "tnx_id"
+      }
+  	}
+  },
+  "returnComments": {
+	"write_api_field": "return_comments",
+    "read_api_field": {
+      "type": "complex",
+      "section": "return_comments",
+      "field": "text"
+    }
+  },
+  "transfereeAccount": {
+    "write_api_field": "counterparty_act_no",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "counterparty_act_no"
+      }
+    }
+  },
+  "transfereeAct": {
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "counterparty_act_no"
+      }
+    }
+  },
+  "transfereeReference": {
+    "write_api_field": "counterparty_reference",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "counterparty_reference"
+      }
+    }
+  },
+  "transfereeCurrency": {
+    "write_api_field": "counterparty_cur_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "counterparty_cur_code"
+      }
+    }
+  },
+  "beneficiaryEntity": {
+    "write_api_field": "counterparty_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "counterparty_name"
+      }
+    }
+  },
+  "beneficiaryFirstAddress": {
+    "write_api_field": "counterparty_address_line_1",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "counterparty_address_line_1"
+      }
+    }
+  },
+  "beneficiarySecondAddress": {
+    "write_api_field": "counterparty_address_line_2",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "counterparty_address_line_2"
+      }
+    }
+  },
+  "beneficiaryThirdAddress": {
+    "write_api_field": "counterparty_dom",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "counterparty_dom"
+      }
+    }
+  },
+    "beneficiarytownName": {
+    "write_api_field": "counterparty_address_town_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "town_name"
+      }
+    }
+  },
+  "beneficiarystreetName": {
+    "write_api_field": "counterparty_address_street_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "street_name"
+      }
+    }
+  },
+  "beneficiarypostCode": {
+     "write_api_field": "counterparty_address_post_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "post_code"
+      }
+    }
+  },
+  "beneficiarydistrictName": {
+     "write_api_field": "counterparty_address_district_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "district_name"
+      }
+    }
+  },
+  "beneficiarycountrySubDiv": {
+    "write_api_field": "counterparty_address_country_sub_division",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "country_sub_division"
+      }
+    }
+  },
+  "beneficiarydepartment": {
+    "write_api_field": "counterparty_address_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "department"
+      }
+    }
+  },
+   "beneficiarycountry": {
+     "write_api_field": "beneficiary_country",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "country"
+      }
+    }
+  },
+  "beneficiarysubDepartment": {
+     "write_api_field": "counterparty_address_sub_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "sub_department"
+      }
+    }
+  },
+  "beneficiarybuildingNumber": {
+    "write_api_field": "counterparty_address_building_number",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "building_number"
+      }
+    }
+  },
+  "beneficiarybuildingName": {
+    "write_api_field": "counterparty_address_building_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "building_name"
+      }
+    }
+  },
+  "beneficiaryfloor": {
+    "write_api_field": "counterparty_address_floor",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "floor"
+      }
+    }
+  },
+  "beneficiarypostBox": {
+    "write_api_field": "counterparty_address_post_box",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "post_box"
+      }
+    }
+  },
+  "beneficiaryroom": {
+    "write_api_field": "counterparty_address_room",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "room"
+      }
+    }
+  },
+  "beneficiarytownLocation": {
+    "write_api_field": "counterparty_address_town_location_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "town_location_name"
+      }
+     }
+    },
+    "beneficiaryId": {
+      "write_api_field": "beneficiary_id",
+      "read_api_field": {
+        "type": "complex",
+        "section": "counterparties",
+        "field": {
+          "type": "complex",
+          "section": "counterparty",
+          "field": "beneficiary_id"
+        }
+      }
+    },
+  "beneficiaryAccount": {
+    "write_api_field": "counterparty_act_no",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "counterparty_act_no"
+      }
+    }
+  },
+  "beneficiaryAct": {
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "counterparty_act_no"
+      }
+    }
+  },
+  "beneficiaryCurrency": {
+    "write_api_field": "counterparty_cur_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "counterparties",
+      "field": {
+        "type": "complex",
+        "section": "counterparty",
+        "field": "counterparty_cur_code"
+      }
+    }
+  },
+  "chargeOptions": "open_chrg_brn_by_code",
+  "executionDate": "iss_date",
+  "bankNameList": {
+    "write_api_field": "issuing_bank_abbv_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "abbv_name"
+    }
+  },
+  "issuingBankName": {
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "name"
+    }
+  },
+  "issuerReferenceList": "applicant_reference",
+  "amount": "ft_amt",
+  "currency": "ft_cur_code",
+  "paymentDetalsTransferee": {
+    "write_api_field": "narrative_additional_instructions",
+    "read_api_field": {
+      "type": "complex",
+      "section": "narrative_additional_instructions",
+      "field": "text"
+    }
+  },
+  "feeAct": "fee_act_no",
+  "otherInst": {
+    "write_api_field": "free_format_text",
+    "read_api_field": {
+      "type": "complex",
+      "section": "free_format_text",
+      "field": "text"
+    }
+  },
+  "linkedLicenses": {
+    "write_api_field": {
+      "type": "complex",
+      "field": "linked_licenses"
+    },
+    "read_api_field": {
+      "type": "json",
+      "field": "linked_licenses"
+    }
+  },
+  "ftType": "ft_type",
+  "advisingswiftCode": {
+    "write_api_field": "account_with_bank_iso_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "iso_code"
+    }
+  },
+  "ftadvisingBankName": {
+    "write_api_field": "account_with_bank_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "name"
+    }
+  },
+  "ftadvisingBankFirstAddress": {
+    "write_api_field": "account_with_bank_address_line_1",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "address_line_1"
+    }
+  },
+  "ftadvisingBankSecondAddress": {
+    "write_api_field": "account_with_bank_address_line_2",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "address_line_2"
+    }
+  },
+  "ftadvisingBankThirdAddress": {
+    "write_api_field": "account_with_bank_dom",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "dom"
+    }
+  },
+  "ftadvisingBankdepartment": {
+    "write_api_field": "account_with_bank_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "department"
+    }
+  },
+  "ftadvisingBanksubDepartment": {
+    "write_api_field": "account_with_bank_sub_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "sub_department"
+    }
+  },
+  "ftadvisingBankdistrictName": {
+    "write_api_field": "account_with_bank_district_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "district_name"
+    }
+  },
+  "ftadvisingBankstreetName": {
+    "write_api_field": "account_with_bank_street_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "street_name"
+    }
+  },
+  "ftadvisingBankbuildingNumber": {
+    "write_api_field": "account_with_bank_building_number",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "building_number"
+    }
+  },
+  "ftadvisingBankbuildingName": {
+    "write_api_field": "account_with_bank_building_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "building_name"
+    }
+  },
+  "ftadvisingBankfloor": {
+    "write_api_field": "account_with_bank_floor",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "floor"
+    }
+  },
+  "ftadvisingBankpostBox": {
+    "write_api_field": "account_with_bank_post_box",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "post_box"
+    }
+  },
+  "ftadvisingBankroom": {
+    "write_api_field": "account_with_bank_room",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "room"
+    }
+  },
+  "ftadvisingBankpostCode": {
+    "write_api_field": "account_with_bank_post_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "post_code"
+    }
+  },
+  "ftadvisingBanktownName": {
+    "write_api_field": "account_with_bank_town_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "town_name"
+    }
+  },
+  "ftadvisingBanktownLocation": {
+    "write_api_field": "account_with_bank_town_location_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "town_location_name"
+    }
+  },
+  "ftadvisingBankcountrySubDiv": {
+    "write_api_field": "account_with_bank_country_sub_division",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "country_sub_division"
+    }
+  },
+  "ftadvisingBankLEI": {
+    "write_api_field": "account_with_bank_lei_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "lei_code"
+    }
+  },
+  "ftadvisingBankcountry": {
+    "write_api_field": "account_with_bank_country",
+    "read_api_field": {
+      "type": "complex",
+      "section": "account_with_bank",
+      "field": "country"
+    }
+  },
+  "advThroughswiftCode": {
+    "write_api_field": "pay_through_bank_iso_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "iso_code"
+    }
+  },
+  "ftadviceThroughName": {
+    "write_api_field": "pay_through_bank_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "name"
+    }
+  },
+  "ftadviceThroughFirstAddress": {
+    "write_api_field": "pay_through_bank_address_line_1",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "address_line_1"
+    }
+  },
+  "ftadviceThroughSecondAddress": {
+    "write_api_field": "pay_through_bank_address_line_2",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "address_line_2"
+    }
+  },
+  "ftadviceThroughThirdAddress": {
+    "write_api_field": "pay_through_bank_dom",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "dom"
+    }
+  },
+  "ftadviceThroughdepartment": {
+    "write_api_field": "pay_through_bank_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "department"
+    }
+  },
+  "ftadviceThroughsubDepartment": {
+    "write_api_field": "pay_through_bank_sub_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "sub_department"
+    }
+  },
+  "ftadviceThroughstreetName": {
+    "write_api_field": "pay_through_bank_street_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "street_name"
+    }
+  },
+  "ftadviceThroughbuildingNumber": {
+    "write_api_field": "pay_through_bank_building_number",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "building_number"
+    }
+  },
+  "ftadviceThroughbuildingName": {
+    "write_api_field": "pay_through_bank_building_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "building_name"
+    }
+  },
+  "ftadviceThroughfloor": {
+    "write_api_field": "pay_through_bank_floor",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "floor"
+    }
+  },
+  "ftadviceThroughpostBox": {
+    "write_api_field": "pay_through_bank_post_box",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "post_box"
+    }
+  },
+  "ftadviceThroughroom": {
+    "write_api_field": "pay_through_bank_room",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "room"
+    }
+  },
+  "ftadviceThroughpostCode": {
+    "write_api_field": "pay_through_bank_post_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "post_code"
+    }
+  },
+  "ftadviceThroughtownName": {
+    "write_api_field": "pay_through_bank_town_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "town_name"
+    }
+  },
+  "ftadviceThroughtownLocation": {
+    "write_api_field": "pay_through_bank_town_location_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "town_location_name"
+    }
+  },
+  "ftadviceThroughdistrictName": {
+    "write_api_field": "pay_through_bank_district_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "district_name"
+    }
+  },
+  "ftadviceThroughcountrySubDiv": {
+    "write_api_field": "pay_through_bank_country_sub_division",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "country_sub_division"
+    }
+  },
+  "ftadviceThroughcountry": {
+    "write_api_field": "pay_through_bank_country",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "country"
+    }
+  },
+   "ftadviceThroughLEI": {
+    "write_api_field": "pay_through_bank_lei_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "pay_through_bank",
+      "field": "lei_code"
+    }
+  },
+  "applicantEntity": "entity",
+  "templateName": "template_id",
+  "templateDescription": "template_description",
+  "fetchedTemplate": {
+    "read_api_field" : "template_id"
+  },
+  "channelsId": "ref_id",
+  "applicantName": "applicant_name",
+  "TnxTypeCode": "tnx_type_code",
+  "transactionStatus": "transactionStatus",
+  "transactionType": "tnx_type_code",
+  "releaseDate": "release_dttm",
+  "bankReferenceView": "bo_ref_id",
+  "bankComments": {
+    "read_api_field": {
+      "type": "complex",
+      "section": "bo_comment",
+      "field": "text"
+    }
+  },
+  "customerInstructions": {
+    "read_api_field": {
+      "type": "complex",
+      "section": "free_format_text",
+      "field": "text"
+    }
+  },
+  "attachments": "attachments",
+ "fileUploadTable": {
+    "read_api_field": "attachments"
+  }, 
+   "bankAttachmentTable": {
+  	"read_api_field": "attachments"
+  },
+  "reportingStatus": "prod_stat_code",
+  "feesAndCharges": {
+    "read_api_field": {
+      "type": "array",
+      "section": "charges",
+      "field": {
+        "type": "array",
+        "section": "charge",
+        "fieldsMap": {
+			"feesChargeType": {"name": "chrg_code", "codeId": "N006"},
+			"description": "additional_comment",
+			"cur": "cur_code",
+			"amount": "amt",
+			"Status": {"name": "status", "codeId": "N057"}
+		}
+      }
+    }
+  }
+}

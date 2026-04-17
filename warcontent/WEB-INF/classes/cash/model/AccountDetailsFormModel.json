@@ -1,0 +1,405 @@
+{
+	"screen": "CustomerSystemFeaturesScreen",
+	"accountDetails": {
+		"accountDetailsText": {
+			"name": "accountDetailsText",
+			"type": "text",
+			"rendered": true,
+			"layoutClass": "p-col-10 p-md-9 p-lg-10 p-sm-12 padding_zero form-header-account-details",
+			"styleClass": [
+				"mainSubHeader form-header-account-details"
+			],
+			"groupChildren": [
+				
+				"accountType",
+				"accountNumber",
+				"space1",
+				"accountName",
+				"status"
+			]
+		},
+		
+		"btnAccountSummary": {
+	      "itemId": "btnAccountSummary",
+	      "name": "btnAccountSummary",
+	      "type": "rounded-button",
+	      "styleClass": [
+	        "browseButton","accnt-summary-btn"
+	      ],
+	      "rendered": true
+	    },
+		"accountType": {
+			"name": "accountType",
+			"type": "input-dropdown-filter",
+			"options": [],
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper filter_dropdown_msg padding-bottom-zero padding-top-zero",
+			"styleClass": [
+				"applicant_bene_entity_class"
+			],
+			"previewValueAttr": "shortName",
+			"rendered": true,
+			"previewScreen": true,
+			"grouphead": "accountDetailsText",
+			"dropdownFilterClass": "dropdownFilterStyleClass",
+			"changeEventFlag": true
+		},
+		"accountTypeCode": {
+			"name": "accountTypeCode",
+			"type": "input-text",
+			"rendered": false,
+			"showLabel": false,
+			"previewScreen": false,
+			"hidden" : true
+		},
+		"accountNumber": {
+			"name": "accountNumber",
+			"type": "input-dropdown-filter",
+			"options": [],
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper filter_dropdown_msg account-number padding-bottom-zero padding-top-zero",
+			"styleClass": [
+				"applicant_bene_entity_class"
+			],
+			"previewValueAttr": "shortName",
+			"rendered": true,
+			"previewScreen": true,
+			"grouphead": "accountDetailsText",
+			"changeEventFlag": true
+		},
+		"accountNumberSelectionNote": {
+		  "name": "accountNumberSelectionNote",
+	      "rendered" : false,
+	      "showLabel": false,
+	      "previewScreen" : false,
+	      "type": "text-value",
+	      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero accountNumberSelectionNoteClass",
+	      "styleClass": [
+				"accountNumberSelectionNoteClass"
+			]
+		},
+		"accountName": {
+			"name": "accountName",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"accountNickname": {
+			"name": "accountNickname",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "hideIfEmpty" : true,
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"accountNumberValue": {
+			"name": "accountNumberValue",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"accountTypeValue": {
+			"name": "accountTypeValue",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"accountCurrency": {
+			"name": "accountCurrency",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"status": {
+			"name": "status",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true,
+			"styleClass": [
+			    "text-camelcase"
+			  ]
+		},
+		"bankCustomerNumber": {
+			"name": "bankCustomerNumber",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true,
+			"styleClass": [
+			    "text-camelcase"
+			  ],
+			  "dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["04","05"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"linkedEntityDetails":{
+			"name": "linkedEntityDetails",
+			"type": "text",
+			"rendered": false,
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 p-xs-12 padding_zero",
+			"styleClass": [
+				"mainSubHeader additional-info"
+			],
+			"groupChildren": [
+				"entity",
+				"entityShortName",
+				"accountEntityName"
+			]
+		},
+		"entity": {
+			  "name": "entity",
+			  "columns": ["entityShortName","accountEntityName"],
+			  "columnsHeaderData": ["entityShortName","accountEntityName"],
+			  "label": "hideControl",
+			  "type": "edit-table",
+			  "isListData" : true,
+	          "tableHeader": "entity",
+			  "rendered": false,
+			  "data": [],
+			  "previewScreenViewAction" : true,
+			  "styleClass": [
+			    "paymentsTable"
+			  ],
+			  "layoutClass": "p-col-12 p-xl-12"
+		},
+		"entityShortName": {
+			"name": "entityShortName",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"accountEntityName": {
+			"name": "accountEntityName",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true
+		},
+		"additionalDetails":{
+			"name": "additionalDetails",
+			"type": "text",
+			"rendered": false,
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 p-xs-12 padding_zero",
+			"styleClass": [
+				"mainSubHeader additional-info"
+			],
+			"groupChildren": [
+				"bankLabel",
+				"bankAddress1",
+				"bankAddress2",
+				"debitRate",
+				"creditRate"
+			],
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["01","03","04"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"depositDetails": {
+			"name": "depositDetails",
+			"type": "text",
+			"rendered": false,
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 p-xs-12 padding_zero",
+			"styleClass": [
+				"mainSubHeader additional-info"
+			],
+			"groupChildren": [
+				"bankLabel",
+				"bankAddress1",
+				"bankAddress2",
+				"startDate",
+				"endDate",
+				"principalAmount",
+				"interestRate",
+				"interestAmount",
+				"maturityAmount"
+			],
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["05"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"bankLabel": {
+			"name": "bankLabel",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": true,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["01","03","04","05"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"bankAddress1": {
+			"name": "bankAddress1",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": false,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["01","03","04","05"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"bankAddress2": {
+			"name": "bankAddress2",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": false,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["01","03","04","05"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		
+		"debitRate": {
+			"name": "debitRate",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["01","03"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"creditRate": {
+			"name": "creditRate",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": false,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["01","03"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"description": {
+			"name": "description",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": false,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["01","03","05"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		
+		"startDate": {
+			"name": "startDate",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": false,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["04","05"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"endDate": {
+			"name": "endDate",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": false,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["04","05"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"principalAmount": {
+			"name": "principalAmount",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": false,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["05", "04"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"interestRate": {
+			"name": "interestRate",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": false,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["04","05"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"maturityAmount": {
+			"name": "maturityAmount",
+			"type": "view-mode",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 leftwrapper padding_zero left-padding",
+			"rendered": false,
+			"showLabel": true,
+			"previewScreen": false,
+			"dynamicCriteria": {
+		        "dependControl": "accountTypeCode",
+		        "dependSection": "accountDetails",
+		        "requiredValues":["05"],
+		        "presentSection": "accountDetails"
+		      }
+		},
+		"id": "accountDetailsComponent",
+		"helpId": "GD"
+	}
+}

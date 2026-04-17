@@ -1,0 +1,63 @@
+  <div *ngIf="template">
+    <p class="templateNameHeader">{{template.templateName}}</p>
+    <p class="headerStyle headerFont">{{'alertTemplateDescription' | translate}}</p>
+    <p>{{template.templateDescription}}</p>
+    <div *ngIf="languageDetailsArray">
+      <div *ngFor="let lang of languageDetailsArray">
+        <div *ngFor="let type of lang[1] | keyvalue">
+          <p class="channelHeader headerFont">{{'N050_' + type.key | translate}} ({{'languageLabel_'+lang[0] | translate}})</p>
+          <ng-container *ngIf="type.value.subject">
+            <p class="headerStyle headerFont">{{'subjectOfEmail' | translate}}</p>
+            <p [innerHTML]="getSafeHtml(type.value.subject)"></p>
+          </ng-container>
+          <ng-container *ngIf="type.value.body">
+            <p class="headerStyle headerFont">{{(type.key === '01') ? ('bodyOfEmail' | translate) : ('bodyOfSMS' | translate)}}</p>
+            <p [innerHTML]="getSafeHtml(type.value.body)"></p>
+          </ng-container>
+          <ng-container *ngIf="type.value.signature">
+            <p class="headerStyle headerFont">{{'signatureOfEmail' | translate}}</p>
+            <p [innerHTML]="getSafeHtml(type.value.signature)"></p>
+          </ng-container>
+          <ng-container *ngIf="type.value.logo">
+            <p class="headerStyle headerFont">{{'logo' | translate}}</p>
+            <img [src]="imageToShow" />
+          </ng-container>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+<!-- 
+  <div *ngIf="template">
+    <p class="headerStyle">{{'templateName' | translate}}</p>
+    <p>{{template.templateName}}</p>
+    <p class="headerStyle">{{'alertTemplateDescription' | translate}}</p>
+    <p>{{template.templateDescription}}</p>
+    <div *ngIf="languageDetailsArray">
+      <div *ngFor="let lang of languageDetailsArray">
+        <div *ngFor="let type of lang[1] | keyvalue">
+          <p class="headerStyle">{{'N050_' + type.key | translate}}</p>
+          <ng-container *ngIf="type.value.subject">
+            <p class="headerStyle">{{'subjectOfEmail' | translate}} ({{lang[0] | translate}})</p>
+            <p>{{type.value.subject}}</p>
+          </ng-container>
+          <ng-container *ngIf="type.value.body">
+            <p class="headerStyle">{{(type.key === '01') ? ('bodyOfEmail' | translate) : ('bodyOfSMS' | translate)}} ({{lang[0] | translate}})</p>
+            <p>{{type.value.body}}</p>
+          </ng-container>
+          <ng-container *ngIf="type.value.signature">
+            <p class="headerStyle">{{'signatureOfEmail' | translate}} ({{lang[0] | translate}})</p>
+            <p>{{type.value.signature}}</p>
+          </ng-container>
+          <ng-container *ngIf="type.value.logo">
+            <p class="headerStyle">{{'logo' | translate}} ({{lang[0] | translate}})</p>
+            <p>{{type.value.logo}}</p>
+            <img [src]="imageToShow[lang[0]]" *ngIf="imageToShow[lang[0]]" />
+          </ng-container>
+        </div>
+      </div>
+    </div>
+  </div> -->
+  
+  

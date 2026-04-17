@@ -1,0 +1,913 @@
+﻿﻿﻿<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title>Deploying the Application with WebSphere</title>
+  
+    <para>This manual gives you step-by-step instructions on how to install <xi:include href="../entities_en.xml" xpointer="ent_applisump"
+  xmlns:xi="http://www.w3.org/2001/XInclude" /> to run under WebSphere.</para>
+
+  <section>
+    <title>Creating a New Virtual Host</title>
+
+    <para>To create a new virtual host:</para>
+
+    <orderedlist>
+      <listitem>
+        <para>Log on to the Administrative console using an administrative
+        account.</para>
+      </listitem>
+
+      <listitem>
+        <para>In the left pane, click <guibutton>Environment</guibutton> to
+        expand, and then click <guibutton>Virtual Hosts</guibutton>.</para>
+
+        <para>The <guilabel>Virtual Hosts</guilabel> page appears in the right
+        pane displaying all the virtual hosts defined.</para>
+      </listitem>
+
+      <listitem>
+        <para>Click <guibutton>New</guibutton>.</para>
+
+        <para>The virtual host assistant opens in the right pane.</para>
+      </listitem>
+
+      <listitem>
+        <para>Enter the name of the new virtual host that you want to
+        create.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi1.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Click <guibutton>OK</guibutton>, and then click on the virtual
+        host link that you created.</para>
+      </listitem>
+
+      <listitem>
+        <para>On the next page, in the <guilabel>Additional
+        Properties</guilabel> section, click <guibutton>Host
+        Aliases</guibutton>.</para>
+
+        <para>An empty table appears on the next page.</para>
+      </listitem>
+
+      <listitem>
+        <para>Click <guibutton>New</guibutton> and enter the following
+        information:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para><guilabel>Host Name</guilabel>: The IP address, DNS host
+            name with domain name suffix, or just the DNS host name that is
+            used by a client to access MTP.</para>
+          </listitem>
+
+          <listitem>
+            <para><guilabel>Port</guilabel>: The port for which the Web server
+            has been configured to accept client requests. Specify a port
+            value in conjunction with the host name.</para>
+          </listitem>
+        </itemizedlist>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi2.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Click <guibutton>OK</guibutton>, and then click
+        <guibutton>Save</guibutton> to save to the master
+        configuration.</para>
+      </listitem>
+    </orderedlist>
+  </section>
+
+  <section>
+    <title>Creating a New JDBC Data Provider</title>
+
+    <para>To create a new JDBC Data provider:</para>
+
+    <orderedlist>
+      <listitem>
+        <para>Log on to the Administrative console using an administrative
+        account.</para>
+      </listitem>
+
+      <listitem>
+        <para>In the left pane, click <guibutton>Resources</guibutton> &gt;
+        <guibutton>JDBC</guibutton> &gt; <guibutton>JDBC
+        Providers</guibutton>.</para>
+
+        <para>The JDBC providers table appears in the right pane displaying
+        all the JDBC providers defined.</para>
+
+        <note>
+          <para>If the JDBC provider for your DBMS is not defined, then follow
+          the steps provided in this section. However, If your DBMS provider
+          is defined, then refer the <emphasis>Creating a new JDBC Source
+          </emphasis>section.</para>
+        </note>
+      </listitem>
+
+      <listitem>
+        <para>Click <guibutton>New</guibutton>. The JDBC providers assistant
+        opens in the right pane.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi3.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Select the appropriate information and then click
+        <guibutton>OK</guibutton> to continue.</para>
+      </listitem>
+
+      <listitem>
+        <para>Define the following on the next page:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para><guilabel>Scope</guilabel>: Specify the level to which this
+            resource definition is visible -- the cell, node, or server
+            level.</para>
+          </listitem>
+
+          <listitem>
+            <para><guilabel>Database type</guilabel>: Specify the type DMBS
+            you are using.</para>
+          </listitem>
+
+          <listitem>
+            <para><guilabel>Provider type</guilabel>: Specify the type of
+            driver to be used.</para>
+          </listitem>
+
+          <listitem>
+            <para><guilabel>Implementation type</guilabel>: Select Connection
+            pool data source.</para>
+          </listitem>
+
+          <listitem>
+            <para><guilabel>Name</guilabel>: Specify the name of the resource
+            provider.</para>
+          </listitem>
+
+          <listitem>
+            <para><guilabel>Description</guilabel>: Specify a text description
+            for the resource provider.</para>
+          </listitem>
+        </itemizedlist>
+      </listitem>
+
+      <listitem>
+        <para>Click <guibutton>Next</guibutton> to continue.</para>
+      </listitem>
+
+      <listitem>
+        <para>Update the classpath details and directory location for the
+        driver jar file and click <guibutton>Next</guibutton> to
+        continue.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi4.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Review your setup, click <guibutton>Finish</guibutton> and save
+        your configuration.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi5.jpg" />
+      </imageobject>
+    </mediaobject>
+  </section>
+
+  <section>
+    <title>Creating a New JDBC Data Source</title>
+
+    <para>To create a new JDBC Data source:</para>
+
+    <orderedlist>
+      <listitem>
+        <para>Click to expand <guibutton>Resources</guibutton> &gt;
+        <guibutton>JDBC</guibutton> &gt; <guibutton>Data
+        sources</guibutton>.</para>
+      </listitem>
+
+      <listitem>
+        <para>Choose your scope and click <guibutton>New</guibutton>.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi6.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Click <guibutton>New</guibutton> and enter the following
+        information:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para><guilabel>Name</guilabel> (MTPDATASOURCE): Specifies the
+            display name for the data source.</para>
+          </listitem>
+
+          <listitem>
+            <para><guilabel>JNDI Name</guilabel> (jdbc/MTPDATASOURCE):
+            Specifies the Java Naming and Directory Interface (JNDI) name.
+            This should match the name defined in the torque.properties file
+            under the torque.dsfactory.default.jndi.path variable.</para>
+          </listitem>
+
+          <listitem>
+            <para><guilabel>Component-managed authentication alias and XA
+            recovery authentication alias</guilabel>: This alias is used for
+            connection to the database at run time. If you do not have one
+            defined already, you can select <guilabel>(none)</guilabel> and
+            then click <guibutton>Next</guibutton> to continue.</para>
+          </listitem>
+        </itemizedlist>
+      </listitem>
+
+      <listitem>
+        <para>Click <guibutton>Select an existing JDBC provider
+        </guibutton>and then select the provider you created in the previous
+        step or the appropriate existing provider.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi7.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Click <guibutton>Next</guibutton> to continue.</para>
+      </listitem>
+
+      <listitem>
+        <para>Enter the URL properties consisting of:</para>
+
+        <para><replaceable>jdbc:oracle:thin:@{databasehost}:{port}:{database}</replaceable></para>
+      </listitem>
+
+      <listitem>
+        <para>Select the appropriate driver and click
+        <guibutton>Next</guibutton>.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi8.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Review the setup and then click <guibutton>Finish</guibutton> to
+        complete the setup.</para>
+      </listitem>
+
+      <listitem>
+        <para>Click <guibutton>Save</guibutton> to save to the master
+        configuration.</para>
+
+        <note>
+          <para>The information for the account to use to connect to the
+          database is still missing.</para>
+        </note>
+      </listitem>
+
+      <listitem>
+        <para>On the left side of the page, click
+        <guibutton>Resources</guibutton> &gt; <guibutton>JDBC</guibutton> &gt;
+        <guibutton>JDBC Providers</guibutton> &gt; <guibutton>MTPDATASOURCE
+        JDBC_provider</guibutton> that you’ve just created.</para>
+      </listitem>
+
+      <listitem>
+        <para>On the next page, under <guilabel>Related Items</guilabel>,
+        click <guibutton>JAAS – J2C Authentication Alias</guibutton>.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi9.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Click <guibutton>New</guibutton> and enter the
+        <guilabel>Alias</guilabel>, <guilabel>User ID</guilabel>,
+        <guilabel>Password,</guilabel> and
+        <guilabel>Description</guilabel>.</para>
+      </listitem>
+
+      <listitem>
+        <para>Click <guibutton>OK</guibutton>.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi10.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Save the configuration to the master configuration and return to
+        the JDBC Data Sources.</para>
+      </listitem>
+
+      <listitem>
+        <para>Select the <emphasis>JDBC_provider</emphasis> that you have just
+        created and update <guilabel>Component-managed authentication
+        alias</guilabel> with the alias just created.</para>
+      </listitem>
+
+      <listitem>
+        <para>Update <guilabel>Container-managed authentication</guilabel>
+        with the alias just created and set <guilabel>Mapping-configuraiton
+        alias </guilabel>to
+        <guilabel>DefaultPrincipalMapping</guilabel>.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi11.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Click <guibutton>OK</guibutton> to save to the master
+        configuration and test the connection.</para>
+
+        <note>
+          <para>you should test and make sure the connection works at that
+          stage.</para>
+        </note>
+      </listitem>
+
+      <listitem>
+        <para>Click <guibutton>JDBC Data Source</guibutton> that you have just
+        setup and use the <guibutton>Test Connection </guibutton>button to
+        ensure that the connection details have been entered correctly.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi12.jpg" />
+      </imageobject>
+    </mediaobject>
+  </section>
+
+  <section>
+    <title>Configuring the Application Server</title>
+
+    <para>To configure the application server:</para>
+
+    <orderedlist>
+      <listitem>
+        <para>Log on to the console using an administrative account.</para>
+      </listitem>
+
+      <listitem>
+        <para>Under <guibutton>Servers</guibutton> &gt; <guibutton>Application
+        servers</guibutton>, select the application server on which the
+        application will be deployed.</para>
+      </listitem>
+
+      <listitem>
+        <para>Under <guibutton>Java and Process Management</guibutton> &gt;
+        <guibutton>Process Definition</guibutton> &gt; <guibutton>Java Virtual
+        Machine</guibutton>, append the following arguments to the Generic JVM
+        arguments property:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>Dmtp.appdata.root={customer application data
+            directory}</para>
+          </listitem>
+
+          <listitem>
+            <para>Djava.io.tmpdir={Java temporary directory}</para>
+
+            <para>The Java temporary directory should have read/write
+            permissions.</para>
+          </listitem>
+        </itemizedlist>
+      </listitem>
+    </orderedlist>
+  </section>
+
+  <section>
+    <title>Creating a New Application</title>
+
+    <para>To create a new application:</para>
+
+    <orderedlist>
+      <listitem>
+        <para>Log on to the console using an administrative account.</para>
+      </listitem>
+
+      <listitem>
+        <para>Under <guibutton>Applications</guibutton> &gt;
+        <guibutton>Enterprise Applications</guibutton>, remove all installed
+        applications except the <emphasis>adminconsole</emphasis>.</para>
+
+        <para>This prevents an existing application being mapped to the root
+        of the web context to exist. We are now ready to deploy the
+        <emphasis>Summit</emphasis><emphasis>MTP</emphasis>web application to
+        the root of the web context .</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi13.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Under <guibutton>Applications</guibutton> &gt;
+        <guibutton>Enterprise Applications</guibutton>, click
+        <guibutton>Install</guibutton>.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi14.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Enter the path to the mtp.ear file under <guilabel>Path to the
+        new application,</guilabel> and leave the <guilabel>Context
+        Root</guilabel> field blank as this application is packaged to deploy
+        into the context root.</para>
+      </listitem>
+
+      <listitem>
+        <para>Under <guilabel>How do you want to install the
+        application</guilabel>, select <guilabel>Prompt me only when
+        additional information is required</guilabel>, and then click
+        <guibutton>Next</guibutton> to continue.</para>
+      </listitem>
+
+      <listitem>
+        <para>Use the default settings and click <guibutton>Next</guibutton>
+        to continue.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi15.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Select all servers for the cluster configuration and click
+        <guibutton>Next</guibutton> to continue.</para>
+
+        <para>This screen depends on the WebSphere installation, the name of
+        the server, the number of nodes, and other special WebSphere
+        customizations such as clusters options.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi16.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Select the previously defined virtual host and click
+        <guibutton>Next</guibutton> to continue.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi17.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Review the settings and click <guibutton>Finish</guibutton> to
+        complete the installation and deploy the application.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi18.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>The next page appears indicating that the application is
+        installed successfully. The page also provides an option to
+        permanently save the new WebSphere configuration.</para>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi19.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Click <guibutton>Save</guibutton> to return to the
+        <guibutton>Applications</guibutton> menu.</para>
+
+        <note>
+          <para>Don't start the application at this point, as it needs some
+          additional adjustments first.</para>
+        </note>
+      </listitem>
+    </orderedlist>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi20.jpg" />
+      </imageobject>
+    </mediaobject>
+
+    <orderedlist continuation="continues">
+      <listitem>
+        <para>Click the <guibutton>MTP</guibutton> application to change the
+        Class loader policy settings.</para>
+      </listitem>
+
+      <listitem>
+        <para>Configure the Class loader policy to use
+        <emphasis>MTP</emphasis>libraries first before any libraries bundled
+        with WebSphere or Java.</para>
+      </listitem>
+    </orderedlist>
+
+    <section>
+      <title>Setting up the WAR Class loader Policy of MTP to
+      Application</title>
+
+      <para>To set up the WAR Class loader Policy of MTP to
+      Application:</para>
+
+      <orderedlist>
+        <listitem>
+          <para>Go to <guibutton>Enterprise Applications</guibutton> &gt;
+          <guibutton>MTP</guibutton>.</para>
+        </listitem>
+
+        <listitem>
+          <para>Under <guilabel>Detail Properties</guilabel>, click
+          <guibutton>Class loading and update detection</guibutton>.</para>
+        </listitem>
+      </orderedlist>
+
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="..\images\spi21.jpg" />
+        </imageobject>
+      </mediaobject>
+
+      <orderedlist continuation="continues">
+        <listitem>
+          <para>Under <guilabel>Class loader order</guilabel>, select
+          <guibutton>Classes loaded with application class loader
+          first</guibutton>.</para>
+        </listitem>
+      </orderedlist>
+
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="..\images\spi22.jpg" />
+        </imageobject>
+      </mediaobject>
+
+      <orderedlist continuation="continues">
+        <listitem>
+          <para>Click <guibutton>OK</guibutton> and save the changes to the
+          master configuration.</para>
+        </listitem>
+      </orderedlist>
+    </section>
+
+    <section>
+      <title>Setting up the Class loader Mode of mtp.war to
+      PARENT_LAST</title>
+
+      <para>To set up the class loader mode of mtp.war to PARENT_LAST:</para>
+
+      <orderedlist>
+        <listitem>
+          <para>Go to <guibutton>Enterprise Applications</guibutton> &gt;
+          <guibutton>MTP</guibutton>.</para>
+        </listitem>
+
+        <listitem>
+          <para>Under <guilabel>Modules</guilabel>, click <guibutton>Manage
+          Modules</guibutton>.</para>
+        </listitem>
+      </orderedlist>
+
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="..\images\spi23.jpg" />
+        </imageobject>
+      </mediaobject>
+
+      <orderedlist continuation="continues">
+        <listitem>
+          <para>Click <guibutton>Misys FusionBanking Corporate Channels</guibutton>.</para>
+        </listitem>
+      </orderedlist>
+
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="..\images\spi24.jpg" />
+        </imageobject>
+      </mediaobject>
+
+      <orderedlist continuation="continues">
+        <listitem>
+          <para>Under <guilabel>Class loader order</guilabel>, select
+          <guilabel>Class loaded with application class loader
+          first</guilabel>.</para>
+        </listitem>
+
+        <listitem>
+          <para>Click <guibutton>OK</guibutton> and save the changes to master
+          configuration.</para>
+        </listitem>
+      </orderedlist>
+
+      <mediaobject>
+        <imageobject>
+          <imagedata fileref="..\images\spi25.jpg" />
+        </imageobject>
+      </mediaobject>
+
+      <note>
+        <para>This policy configuration is lost by WebSphere every time the
+        .ear is re-deployed, and thus must be re-applied.</para>
+      </note>
+    </section>
+
+    <section>
+      <title>Setting up JVM properties</title>
+
+      <para>To set up JVM properties:</para>
+
+      <orderedlist>
+        <listitem>
+          <para>Go to <guibutton>Server</guibutton> &gt;
+          <guibutton>Application Servers</guibutton> and click the server
+          where the MTP application is installed.</para>
+        </listitem>
+
+        <listitem>
+          <para>Go to <guibutton>Process and Java Management</guibutton> &gt;
+          <guibutton>Process Definition</guibutton> &gt; <guibutton>Java
+          Virtual Machine</guibutton> and append to the Generic JVM Arguments
+          the following properties:</para>
+
+          <itemizedlist>
+            <listitem>
+              <para>Dmtp.appdata.root (to point to the directory where are
+              stored all application files – configuration files, PSML
+              templates, etc.)</para>
+            </listitem>
+
+            <listitem>
+              <para>Djava.io.tmpdir (to point to a temporary directory with
+              full access)</para>
+            </listitem>
+          </itemizedlist>
+        </listitem>
+      </orderedlist>
+    </section>
+  </section>
+
+  <section>
+    <title>Configuration files</title>
+
+    <para>For the first installation, the following directory structure must
+    be copied onto the hard drive. By default, the location is
+    <replaceable>C:\mtp</replaceable>. If you change this drive letter, you
+    should ensure that the reference to this path is update in all properties
+    files and the web.xml.</para>
+
+    <itemizedlist>
+      <listitem>
+        <para>/appdata/logs, log files (other location possible)</para>
+      </listitem>
+
+      <listitem>
+        <para>/appdata/cache</para>
+      </listitem>
+
+      <listitem>
+        <para>/appdata/config/, configuration files</para>
+      </listitem>
+
+      <listitem>
+        <para>/appdata/config/psml/, structure for the PSML files</para>
+      </listitem>
+
+      <listitem>
+        <para>/appdata/config/psml/templates, copy of templates from the
+        mtp.war/config/psml/templates folder</para>
+      </listitem>
+
+      <listitem>
+        <para>/appdata/config/psml/screen, copy of screens from the
+        mtp.war/config/psml/screen folder</para>
+      </listitem>
+
+      <listitem>
+        <para>/appdata/content/xml, structure of the internal news
+        channels</para>
+      </listitem>
+
+      <listitem>
+        <para>/appdata/tmp, temporary repositories</para>
+      </listitem>
+
+      <listitem>
+        <para>/appdata/templates, copy of templates from the mtp.war/templates
+        folder</para>
+      </listitem>
+    </itemizedlist>
+
+    <para>Be sure that the initial property "applicationRoot" in the web.xml
+    within the archived EAR file is correctly set up to point to the location
+    of the appdata folder location.</para>
+
+    <para>In the folder /mtp/appdata/config/, you should find the
+    configuration files. The following ones should be adjusted to the
+    characteristics of the deployment server:</para>
+
+    <itemizedlist>
+      <listitem>
+        <para>configuration.xml</para>
+      </listitem>
+
+      <listitem>
+        <para>turbine.properties</para>
+      </listitem>
+
+	  <listitem>
+        <para>environment.properties</para>
+      </listitem>
+      
+      <listitem>
+        <para>portal.properties</para>
+      </listitem>
+
+      <listitem>
+        <para>audit.properties</para>
+      </listitem>
+
+      <listitem>
+        <para>log4j.properties</para>
+      </listitem>
+
+      <listitem>
+        <para>torque.properties</para>
+      </listitem>
+
+      <listitem>
+        <para>services.xml</para>
+      </listitem>
+    </itemizedlist>
+
+    <para>In order to simplify this step you can simply search and replace for
+    the existing value strings containing a path to the application server
+    directory.</para>
+
+    <para>The other items to modify in the files are the ones specifying the
+    database to connect to and are found in the Torque.porperties file:</para>
+
+    <para>If you are not using the datasource, please review those
+    lines:</para>
+
+    <informaltable frame="all">
+      <tgroup cols="2">
+        <colspec colname="column-1" colwidth="4644*" />
+
+        <colspec colname="column-2" colwidth="4563*" />
+
+        <tbody>
+          <row>
+            <entry colsep="1"
+            rowsep="1"><para>torque.dsfactory.default.connection.driver</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>The driver to connect to the
+            database instance</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1"
+            rowsep="1"><para>torque.dsfactory.default.connection.url
+            </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>The URL of the database
+            instance</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1"
+            rowsep="1"><para>torque.dsfactory.default.connection.user</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>The name of the connection
+            pool’s owner</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1"
+            rowsep="1"><para>torque.dsfactory.default.connection.password</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Its password</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para>Otherwise the Torque.properties has to be adjusted in order to use
+    this datasource defined in WebShpere, as explained below:</para>
+
+    <para>• Comment out the existing connection properties</para>
+
+    <para><filename>torque.dsfactory.default.connection</filename>.*, the
+    existing factory property</para>
+
+    <para><filename>torque.dsfactory.default.factory</filename>, as well as
+    the</para>
+
+    <para><filename>torque.dsfactory.default.pool</filename>.* properties that
+    become irrelevant.</para>
+
+    <para>• Uncomment and setup the JNDI factory:</para>
+
+    <para>torque.dsfactory.default.factory=org.apache.torque.dsfactory.JndiDataSourceFactory</para>
+
+    <para>torque.dsfactory.default.jndi.path=jdbc/MTPDATASOURCE</para>
+
+    <para>Now you can safely start the MTP application.</para>
+
+    <mediaobject>
+      <imageobject>
+        <imagedata fileref="..\images\spi26.jpg" />
+      </imageobject>
+    </mediaobject>
+  </section>
+</chapter>

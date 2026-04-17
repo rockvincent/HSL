@@ -1,0 +1,823 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=Administration: Introduction;ACCESS=SY_INTRO"
+         role="TOPIC">
+  <?xxe-sn 5gi4v7znw0d 796n4wbk0j15?>
+
+  <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j16?>Introduction</title>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi4v7znw0d 796n4wbk0j17?>
+
+    <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j18?>Document Overview</title>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j19?>This document
+    describes the <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> front-end for users managing
+    the parameters of the system at a customer site. Such users are referred
+    to as called Client Administrators in this document, and should not be
+    confused with the administrators of the system at a bank site.</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j1a?>The main tasks
+    performed by a Client Administrator are: maintenance of their fellow
+    users; adjusting system jurisdiction to suit the characteristics of their
+    company; and maintenance of some static data shared by all users in the
+    company. All these features are available within a single menu in the same
+    page. These functions can be accessed by clicking Administration on the
+    action bar on your home page, and selecting the required function.</para>
+
+    <itemizedlist>
+      <?xxe-sn 5gi4v7znw0d 796n4wbk0j1b?>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j1c?>
+
+        <para><?xxe-sn 5gi4v7znw0d 796n4wbk0j1d?>Change Profile</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j1e?>
+
+        <para><?xxe-sn 5gi4v7znw0d 796n4wbk0j1f?>Entity Maintenance</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j1g?>
+
+        <para><?xxe-sn 5gi4v7znw0d 796n4wbk0j1h?>Jurisdiction
+        Maintenance</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j1i?>
+
+        <para><?xxe-sn 5gi4v7znw0d 796n4wbk0j1j?>User Maintenance</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j1k?>
+
+        <para><?xxe-sn 5gi4v7znw0d 796n4wbk0j1l?>Data Maintenance</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j1m?>
+
+        <para><?xxe-sn 5gi4v7znw0d 796n4wbk0j1n?>Payee Maintenance</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j1o?>
+
+        <para><?xxe-sn 5gi4v7znw0d 796n4wbk0j1p?>Alerts Maintenance</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j1q?>
+
+        <para><?xxe-sn 5gi4v7znw0d 796n4wbk0j1r?>Report Designer</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j1s?>
+
+        <para><?xxe-sn 5gi4v7znw0d 796n4wbk0j1t?>Audit Queries</para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j1u?>In each section, an
+    introduction provides an overview of the function followed by a detailed
+    description of each option available in the module. An option generally
+    corresponds to a sub-menu item.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi4v7znw0d 796n4wbk0j1v?>
+
+    <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j1w?>Terminology</title>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j1x?>A <xi:include
+    href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> system is used by two types
+    of organization: banks, and companies that are customers of banks. We
+    refer to the latter as "customers" or "clients" - we use these two terms
+    interchangeably.</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j1y?>In addition, we use
+    the term "bank group" to mean a site with overriding authority over the
+    system, such as a bank's head office.</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j1z?>A member of the staff
+    of a client or bank is called a "user". A user with special administrator
+    privileges is called an "administrator".</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j20?>A <xi:include
+    href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> system has two different user
+    interfaces: for a user at a client, and for a user at a bank or bank
+    group.</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j21?>Both interfaces have
+    a section called System Features, containing functions for administering
+    and configuring the <xi:include href="../entities_en.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> system.
+    The rest of the interface contains end-user functions. Which functions are
+    available to a given user depends on that user's privileges.</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j22?>The document that a
+    bank can provide, such as Letters of Credit, Standby Letters of Credit,
+    Shipping Guarantees, and so on, are referred to as "products".</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j23?>The communications
+    between bank and client about an individual instance of a product
+    typically consist of a sequences of messages. For example, the
+    communications regarding a Letter of Credit would consist of the client's
+    initial request, the bank's formal response, possibly some free-format
+    messages containing further discussion, and possibly some further
+    responses from the bank.</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j24?>These individual
+    messages are called "transactions" or "transaction events". Those sent by
+    the bank in reply to a client message are called "reporting messages"
+    (because the bank is "reporting back" - they should not be confused with
+    reports produced using the Report Designer module). The whole set of
+    messages concerning one instance of a individual product is called a
+    "file" (this represents a "file of documents" and should not be confused
+    with the files that can be uploaded containing details of a
+    transaction).</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi4v7znw0d 796n4wbk0j25?>
+
+    <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j26?>Audience</title>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j27?>This manual is
+    addressed to an administrator at a client, and describes the administrator
+    functions in the client user interface.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi4v7znw0d 796n4wbk0j28?>
+
+    <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j29?>Access Permissions and
+    Administration</title>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2a?>The Administration
+    module is accessible for all logged-in company users from the company home
+    page. However, different users see different features available, depending
+    on their permissions. User permissions can be fully customized, but the
+    following main categories of user can be highlighted:</para>
+
+    <itemizedlist>
+      <?xxe-sn 5gi4v7znw0d 796n4wbk0j2b?>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j2c?>
+
+        <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2d?>All trade users
+        are given access to the Change Profile module.</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j2e?>
+
+        <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2f?>Senior trade
+        users are responsible for the Data Maintenance module.</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j2g?>
+
+        <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2h?>The administrator
+        user is given access to the Change Profile, Jurisdiction Maintenance
+        and User Maintenance modules. An administrator user may also be given
+        access to the Audit module, in order to monitor the actions carried
+        out by via the application by the users in the company.</para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2i?>When the customer
+    company is initially created, an administrator user is automatically
+    created with the login ID admin and the password, and granted the default
+    permissions required to create and administer additional users.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi4v7znw0d 796n4wbk0j2j?>
+
+    <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j2k?>Administration
+    Terminology</title>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2l?>A Role defines a set
+    of basic permissions (such as create LC, add user and so on) that the
+    system checks before giving a user access to the corresponding
+    functionalities. Roles therefore define user profiles.</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2m?>The Roles are
+    prepared by the bank to match the company jurisdiction organization: basic
+    roles giving access to all trade functionalities can be defined, but fine
+    grained roles can also be tuned and prepared if required by the company,
+    in order to match a more complex company organization.</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2n?>Roles are then
+    granted to users through Administration, who are consequently granted the
+    corresponding permissions. Roles are therefore the perfect way to set up a
+    particular user profile, and are particularly useful to ease and simplify
+    administration tasks.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi4v7znw0d 796n4wbk0j2o?>
+
+    <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j2p?>Date and Amount Formats</title>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2q?>When entering a date
+    in a date field, two formats are available. You can enter it in the form
+    DD/MM/YYYY or DDMMYY if your locale is for instance France, or in the form
+    MM/DD/YYYY or MMDDYY if your locale is for instance the USA.</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2r?>For example, entering
+    180401 produces a display of 18/04/2001, which in a French locale
+    corresponds to 18th April 2001.</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2s?>When you enter an
+    amount, the system automatically formats the value entered according to
+    the currency selected. You can either enter the amount using the decimal
+    and group delimiters of your locale (for example, respectively [,] and
+    [space] for France, or [.] and [,] for Singapore), or directly as a series
+    of digits.</para>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2t?>For example,
+    123456.00 in a Singaporean locale produces a display of 123,456.00 if the
+    currency involved is associated with 2 decimal places.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi4v7znw0d 796n4wbk0j2u?>
+
+    <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j2v?>Forward and Back Browser Buttons
+    Behavior</title>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j2w?>When you use a
+    Browser's Forward and Back buttons, the browser's default behavior is
+    displayed and <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> doesn't provide any
+    customized messages.</para>
+  </section>
+
+  <section>
+    <?xxe-sn 5gi4v7znw0d 796n4wbk0j2x?>
+
+    <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j2y?>Browser to Operating System
+    Compatibility Matrix</title>
+
+    <para><?xxe-sn 5gi4v7znw0d 796n4wbk0j2z?>The matrix lists browser
+    compatibility with various Operating Systems(OS).</para>
+
+    <para><?xxe-sn 5gi4v7znw0d 796n4wbk0j30?>T - Tested</para>
+
+    <para><?xxe-sn 5gi4v7znw0d 796n4wbk0j31?>S - Supported</para>
+
+    <informaltable role="TEXT">
+      <?xxe-sn 5gi4v7znw0d 796n4wbk0j32?>
+
+      <tgroup cols="10">
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j33?>
+
+        <colspec colname="c2" colwidth="81*"><?xxe-sn 5gi4v7znw0d 796n4wbk0j34?></colspec>
+
+        <colspec colname="c3" colwidth="101*"><?xxe-sn 5gi4v7znw0d 796n4wbk0j35?></colspec>
+
+        <colspec colwidth="84*"><?xxe-sn 5gi4v7znw0d 796n4wbk0j36?></colspec>
+
+        <colspec colwidth="88*"><?xxe-sn 5gi4v7znw0d 796n4wbk0j37?></colspec>
+
+        <colspec colwidth="98*"><?xxe-sn 5gi4v7znw0d 796n4wbk0j38?></colspec>
+
+        <colspec colname="c9" colwidth="136*"><?xxe-sn 5gi4v7znw0d 796n4wbk0j39?></colspec>
+
+        <colspec colwidth="125*"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3a?></colspec>
+
+        <colspec colwidth="116*"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3b?></colspec>
+
+        <colspec colwidth="110*"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3c?></colspec>
+
+        <colspec colwidth="61*"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3d?></colspec>
+
+        <thead>
+          <?xxe-sn 5gi4v7znw0d 796n4wbk0j3e?>
+
+          <row>
+            <?xxe-sn 5gi4v7znw0d 796n4wbk0j3f?>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3g?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j3h?>Browser
+            Name</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3i?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j3j?>Applicable
+            Version</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3k?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j3l?>Windows
+            7</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3m?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j3n?>Windows
+            8.1</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3o?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j3p?>Windows
+            10</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3q?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j3r?>macOS
+            10.12 (Sierra)</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3s?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j3t?>macOS
+            10.13 (High Sierra)</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3u?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j3v?>macOS
+            10.14 (Mojave)</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3w?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j3x?>OSX
+            EL Captain</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j3y?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j3z?>iOS
+            (iPad)</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5gi4v7znw0d 796n4wbk0j40?>
+
+          <row>
+            <?xxe-sn 5gi4v7znw0d 796n4wbk0j41?>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j42?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j43?>Chrome</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j44?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j45?>84/85</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j46?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j47?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j48?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j49?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4a?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j4b?>T</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4c?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j4d?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4e?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j4f?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4g?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4h?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4i?></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5gi4v7znw0d 796n4wbk0j4j?>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4k?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j4l?>Firefox</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4m?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j4n?>79</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4o?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j4p?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4q?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j4r?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4s?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j4t?>T</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4u?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j4v?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4w?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j4x?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4y?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j4z?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j50?></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5gi4v7znw0d 796n4wbk0j51?>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j52?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j53?>Microsoft
+            Edge</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j54?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j55?>86</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j56?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j57?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j58?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j59?>T</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5a?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j5b?></para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5c?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5d?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5e?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5f?></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5gi4v7znw0d 796n4wbk0j5g?>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5h?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j5i?>Internet
+            Explorer</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5j?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j5k?>11</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5l?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j5m?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5n?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j5o?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5p?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j5q?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5r?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j5s?></para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5t?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5u?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5v?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5w?></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5gi4v7znw0d 796n4wbk0j5x?>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j5y?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j5z?>Safari</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j60?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j61?>13</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j62?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j63?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j64?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j65?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j66?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j67?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j68?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j69?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j6a?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6b?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j6c?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6d?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j6e?>S</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5gi4v7znw0d 796n4wbk0j6f?>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6g?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j6h?>Safari</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6i?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j6j?>12.1</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6k?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6l?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6m?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6n?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j6o?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6p?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j6q?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6r?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j6s?>S</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6t?></entry>
+
+            <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6u?><para><?xxe-sn 5gi4v7znw0d 796n4wbk0j6v?>S</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi4v7znw0d 796n4wbk0j6w?>
+
+    <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j6x?>Antivirus Scanning
+    Service</title>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j6y?>This service provides
+    an interface from <xi:include href="../entities_en.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> to an
+    antivirus scanner of your company's choice. You can scan any attachment
+    for viruses before uploading it from any transaction screen in <xi:include
+    href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>. <!--If the antivirus software
+    detects a virus, the service will stop the attachment upload and send an
+    email notification to your customer relationship manager (CRM). --></para>
+
+    <note>
+      <?xxe-sn 5gi4v7znw0d 796n4wbk0j6z?>
+
+      <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j70?>This service is
+      enabled by the <xi:include href="../entities_en.xml"
+      xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+      Administrator.</para>
+    </note>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi4v7znw0d 796n4wbk0j71?>
+
+    <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j72?>Common Features</title>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j73?>Many options, when
+    selected, display a page that lists relevant records. These list pages
+    have some things in common:</para>
+
+    <itemizedlist>
+      <?xxe-sn 5gi4v7znw0d 796n4wbk0j74?>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j75?>
+
+        <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j76?>You can enter
+        search criteria in a group of fields at the top of the page and click
+        Search, to make the list show only records that match these criteria.
+        These fields represent the most important fields in the record, as do
+        the columns in the table.</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j77?>
+
+        <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j78?>You can use
+        wildcards in these fields. The wildcard character is an asterisk (*).
+        You can use it anywhere in a field.</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j79?>
+
+        <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j7a?>On pages where
+        the list might be very long - for example, if there are many
+        transactions - the list is not displayed until you have entered the
+        search criteria and clicked Search. In these cases, enter an asterisk
+        in any of the search fields to get the entire list.</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j7b?>
+
+        <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j7c?>If a company has
+        entities defined in its profile, then a column and a search criterion
+        field for Entity appear in addition to the columns and fields
+        mentioned in the individual descriptions below.</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j7d?>
+
+        <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j7e?>You can click the
+        triangular icons in the heading of a column to sort the display on
+        that column in ascending or descending order.</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j7f?>
+
+        <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j7g?>There may be a
+        column where you can click to open the individual record for viewing
+        or editing. These are described in the sections for the individual
+        options.</para>
+      </listitem>
+    </itemizedlist>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi4v7znw0d 796n4wbk0j7h?>
+
+    <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j7i?>Maker-Checker
+    Functionality</title>
+
+    <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j7j?>Maker-Checker is a
+    functionality where a transaction has to be approved by another user
+    before it can be processed. The transaction created by a user (maker), has
+    to be checked and approved by another user (checker) with required
+    permissions. This functionality is permissions driven and users can be
+    assigned either as a maker or a checker, or both. A user can also be
+    assigned as a maker for one transaction and as a checker for another
+    transaction. The maker can view details for all rejected transactions by
+    using Audit Trail.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi4v7znw0d 796n4wbk0j7k?>
+
+      <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j7l?>Maker-Checker Functionality -
+      Client Admin</title>
+
+      <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j7m?>The following is
+      the list of system features functions where Maker-Checker is available
+      for Client Admins:</para>
+
+      <itemizedlist>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j7n?>
+
+        <listitem>
+          <?xxe-sn 5gi4v7znw0d 796n4wbk0j7o?>
+
+          <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j7p?>User: creation,
+          modification, deletion</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5gi4v7znw0d 796n4wbk0j7q?>
+
+          <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j7r?>Authorization
+          Matrix: creation, modification, deletion</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5gi4v7znw0d 796n4wbk0j7s?>
+
+          <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j7t?>User Accounts
+          Access: assignment</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5gi4v7znw0d 796n4wbk0j7u?>
+
+          <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j7v?>Beneficiary
+          Master: creation, modification, deletion is only applicable if the
+          PAB flag is ticked</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5gi4v7znw0d 796n4wbk0j7w?>
+
+          <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j7x?>Reset
+          Password</para>
+        </listitem>
+      </itemizedlist>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi4v7znw0d 796n4wbk0j7y?>
+
+      <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j7z?>Maker-Checker Functionality -
+      Workflow</title>
+
+      <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j80?>The following is
+      the maker-checker workflow:</para>
+
+      <orderedlist>
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j81?>
+
+        <listitem>
+          <?xxe-sn 5gi4v7znw0d 796n4wbk0j82?>
+
+          <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j83?>For each
+          function listed, the following additional columns are displayed for
+          users with Checker permissions:</para>
+
+          <itemizedlist>
+            <?xxe-sn 5gi4v7znw0d 796n4wbk0j84?>
+
+            <listitem>
+              <?xxe-sn 5gi4v7znw0d 796n4wbk0j85?>
+
+              <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j86?>Status -
+              The status is used to indicate the type of pending transaction
+              for checker to validate (Add, Modify and Delete).</para>
+            </listitem>
+
+            <listitem>
+              <?xxe-sn 5gi4v7znw0d 796n4wbk0j87?>
+
+              <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j88?>Maker User
+              Id - The user Id of the creator of the transaction.</para>
+            </listitem>
+          </itemizedlist>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5gi4v7znw0d 796n4wbk0j89?>
+
+          <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8a?>You can modify
+          a transaction by clicking the Edit icon in the right-hand column,
+          view it in non-editable mode by clicking the View icon, or delete it
+          by clicking the Delete icon. If the checker feature for your user ID
+          is enabled for a particular transaction, you can cancel a
+          transaction by clicking on the Cancel icon and review by clicking on
+          the Approve or Reject or Return icon. Clicking on the Approve or
+          Reject or Return icon displays the Approve or Reject or Return
+          form.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5gi4v7znw0d 796n4wbk0j8b?>
+
+          <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8c?>You can review
+          the transaction details and use the buttons at the bottom of the
+          page to process further. You can choose to approve, reject or return
+          the transaction submitted by maker. Refer to the section on Action
+          Buttons for information on button functions. You can enter your
+          comments for returning a transaction in the Comments (for return)
+          text box.</para>
+        </listitem>
+      </orderedlist>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi4v7znw0d 796n4wbk0j8d?>
+
+        <title><?xxe-sn 5gi4v7znw0d 796n4wbk0j8e?>Approve or Reject or Return
+        Form - Action Buttons</title>
+
+        <para role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8f?>The operations
+        that can be performed from this form are listed below. They appear at
+        the bottom of the page. For each of them, a pop-up window will appear
+        to confirm the choice.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi4v7znw0d 796n4wbk0j8g?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5gi4v7znw0d 796n4wbk0j8h?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8i?></colspec>
+
+            <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8j?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi4v7znw0d 796n4wbk0j8k?>
+
+              <row>
+                <?xxe-sn 5gi4v7znw0d 796n4wbk0j8l?>
+
+                <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8m?><para
+                role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8n?>Operation</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8o?><para
+                role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8p?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi4v7znw0d 796n4wbk0j8q?>
+
+              <row>
+                <?xxe-sn 5gi4v7znw0d 796n4wbk0j8r?>
+
+                <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8s?><para
+                role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8t?><guibutton><?xxe-sn 5gi4v7znw0d 796n4wbk0j8u?>Approve
+                </guibutton></para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8v?><para
+                role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8w?>Approve the
+                transaction.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi4v7znw0d 796n4wbk0j8x?>
+
+                <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8y?><para
+                role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j8z?><guibutton><?xxe-sn 5gi4v7znw0d 796n4wbk0j90?>Reject</guibutton></para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j91?><para
+                role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j92?>Reject the
+                transaction.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi4v7znw0d 796n4wbk0j93?>
+
+                <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j94?><para
+                role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j95?><guibutton><?xxe-sn 5gi4v7znw0d 796n4wbk0j96?>Return</guibutton></para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j97?><para
+                role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j98?>Return the
+                transaction to the maker with comments. The transaction is
+                displayed with the status 'Returned' to the maker, and the
+                maker can correct it and submit it again to the checker for a
+                review.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi4v7znw0d 796n4wbk0j99?>
+
+                <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j9a?><para
+                role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j9b?><guibutton><?xxe-sn 5gi4v7znw0d 796n4wbk0j9c?>Cancel
+                </guibutton></para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi4v7znw0d 796n4wbk0j9d?><para
+                role="TEXT"><?xxe-sn 5gi4v7znw0d 796n4wbk0j9e?>Leave the
+                current page and return to the System Features
+                menu.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+  </section>
+</chapter>
+<?xxe-revisions
+#1 2024-09-25T12:25:48Z anpande2
+?>

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" default_order="ref_id"
+	default_order_type="d" page="20">
+	<column name="tnx_id" hidden="y" />
+	<column name="product_code" hidden="y" showCode="y"/>
+	<column name="tnx_stat_code" hidden="y" showCode="y"/>
+	<column name="sub_tnx_stat_code" hidden="y" showCode="y"/>
+	<column name="ref_id" align="left" width="15%"
+		loca_key="REFERENCEID">
+		<js-pass-back keyName="column">
+			<array-element index="0" column="ref_id"/>
+			<array-element index="1" column="tnx_id"/>
+			<array-element index="2" column="tnx_stat_code"/>
+		</js-pass-back>
+	</column>
+	<column name="entity" align="left" width="14%" loca_key="Entity"  columnFilterType="input-multiselect"/>
+	<column name="MainBank@abbv_name" align="left" width="12%" loca_key="BANK_NAME" columnFilterType="input-multiselect"/>
+	<column name="bo_ref_id" align="left" width="14%" loca_key="BO_REFERENCEID"/>
+	<column name="bk_type" align="left" width="10%" loca_key="PRODUCT_GROUP" columnFilterType="input-multiselect"/>
+	<column name="sub_product_code" align="left" width="12%" loca_key="PRODUCT_TYPE" columnFilterType="input-multiselect"
+	showCode="y" isCodeField="y" codeId="N047"/>
+	<column name="record_number" align="left" width="7%" loca_key="NO_OF_RECORDS"/>
+	<column name="cur_code" align="left" width="8%" 	loca_key="CURCODE" columnFilterType="input-multiselect"/>
+	<column name="tnx_amt" align="right" width="12%" loca_key="AMOUNT" />
+	<!-- Parameter -->
+	<parameter
+		name="ref_id"
+		size="20"
+		max_length="20"
+		loca_key="REFERENCEID"
+		hidden="false"
+		input="y"
+		default=""/>
+	<parameter
+		name="entity"
+		size="35"
+		max_length="35"
+		loca_key="ENTITY"
+		input="y"
+		default=""
+		hidden="false"
+		multiple="y"
+		type="Entity"/>
+	<parameter 
+		name="bank_abbv_name" 
+		loca_key="BANK_NAME" 
+		size="20"
+		max_length="65" 
+		input="y"
+		multiple="y"
+		type='Bank'
+		default=""/>
+	<parameter
+		name="bo_ref_id"
+		loca_key="BO_REFERENCEID"
+		size="35"
+		max_length="35"
+		input="y"
+		hidden="false"
+		config_maxLength="" />
+	<parameter
+		name="bk_type"
+		size="5"
+		max_length="5"
+		loca_key="PRODUCT_GROUP"
+		input="y"
+		multiple="y"
+		default=""
+		showCode="y"
+		isCodeField="y"
+		codeId="C820"/>
+	<parameter
+		name="record_number"
+		loca_key="NO_OF_RECORDS"
+		size="35"
+		max_length="35"
+		input="y"
+		hidden="false"
+		config_maxLength="" />
+	<parameter
+		name="cur_code"
+		input="y"
+		size="3"
+		max_length="3"
+		loca_key="CURCODE"
+		multiple="y"
+		default=""
+		hidden="false"
+		type="Currency"/>
+	<!-- candidate -->
+	<candidate name="bulk">
+		<filter>
+			<criteria>
+				<column name="ref_id"/>
+				<operator type="like"/>
+				<value type="parameter">
+					ref_id
+				</value>
+			</criteria>
+			<criteria>
+				<column name="entity"/>
+				<operator type="in"/>
+				<value type="parameter">
+					entity
+				</value>
+			</criteria>
+			<criteria>
+				<column name="MainBank@abbv_name"/>
+				<operator type="in"/>
+				<value type="parameter">
+					bank_abbv_name
+				</value>
+			</criteria>
+			<criteria>
+				<column name="bk_type"/>
+				<operator type="in"/>
+				<value type="parameter">
+					bk_type
+				</value>
+			</criteria>
+			<criteria>
+				<column name="record_number"/>
+				<operator type="equal"/>
+				<value type="parameter">
+					record_number
+				</value>
+			</criteria>
+			<criteria>
+				<column name="bo_ref_id"/>
+				<operator type="equal"/>
+				<value type="parameter">
+					bo_ref_id
+				</value>
+			</criteria>
+			<criteria>
+				<column name="cur_code"/>
+				<operator type="in"/>
+				<value type="parameter">
+				cur_code
+			</value>
+			</criteria>
+			<criteria>
+				<column name="tnx_type_code"/>
+				<operator type="equal"/>
+				<value type="code">
+					N002_NEW
+				</value>
+			</criteria>
+			<criteria>
+				<column name="tnx_stat_code"/>
+				<operator type="equal"/>
+				<value type="code">
+					N004_ACKNOWLEDGED
+				</value>
+			</criteria>
+			<criteria>
+				<column name="prod_stat_code"/>
+				<operator type="not in"/>
+				<value type="vector">
+					<value type="code">
+			  			N005_PENDING
+			  		</value>
+					<value type="code">
+				  		N005_PURGED
+				  	</value>
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+	<filter and="y">
+			<criteria>
+				<column name="bk_type"/>
+				<operator type="not in"/>
+				<value type="vector">
+					<value type="code">
+					N047_RPLN
+					</value>
+					<value type="code">
+					N047_BKFP
+					</value>
+				</value>
+			</criteria>
+		</filter>
+</listdef>

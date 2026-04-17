@@ -1,0 +1,108 @@
+{
+	"productcode" : "N001_IC",
+	"tabs": [
+		{
+			"tabName": "outstanding",
+			"listdefName": "/trade/listdef/customer/IC/customerOutstandingICList",
+			"permission": "ic_access",
+			"index": 0,
+			"selected": "true"
+		},
+		{
+			"tabName": "draft",
+			"listdefName": "/trade/listdef/customer/IC/customerDraftICList",
+			"permission": "ic_access",
+			"index": 1,
+			"selected": "",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission":"ic_save",
+			        "localizationKey": "discard"
+		      	}
+			]
+		},
+		
+		{
+			"tabName": "uaPendingActions",
+			"listdefName": "/trade/listdef/customer/IC/openPendingActionICList",
+			"permission": "ic_save",
+			"index": 2,
+			"selected": ""
+		},
+		{
+			"tabName": "uaPendingApproval",
+			"listdefName": "/trade/listdef/customer/IC/customerPendingClientICList",
+			"permission": "ic_access",
+			"index": 3,
+			"selected": "true",
+			"commentsRequired": "true",
+			"buttonList": [
+			{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "secondaryButton deleteHard",
+			        "permission":"ic_unsigned_maintain",
+			        "localizationKey": "discard"
+		      	},
+				{
+			        "name": "return",
+			        "type": "submit",
+			        "styleClass": "secondaryButton rejectButton",
+			        "permission":"ic_approve",
+			        "localizationKey": "return"
+		      	},
+		      	{
+			        "name": "approve",
+			        "type": "submit",
+			        "styleClass": "primaryButton approveButton",
+			        "permission":"ic_approve",
+			        "localizationKey": "approve"
+		      	}
+			]
+		},
+		{
+			"tabName": "uaPendingBankApproval",
+			"listdefName": "/trade/listdef/customer/IC/customerPendingBankICList",
+			"permission": "ic_access",
+			"index": 4,
+			"selected": ""
+		},
+		{
+			"tabName": "rejected",
+			"listdefName": "/trade/listdef/customer/IC/customerRejectedICList",
+			"permission": "ic_access",
+			"index": 5,
+			"selected": "",
+			"commentsRequired": "false",
+			"buttonList": [
+				{
+			        "name": "deleteClear",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission": "ic_rejected_maintain",
+			        "localizationKey": "deleteClear"
+		      	}
+			]
+		},
+		{
+			"tabName": "closed",
+			"listdefName": "/trade/listdef/customer/IC/customerOtherICList",
+			"permission": "ic_access",
+			"index": 6,
+			"selected": "",
+			"commentsRequired": "false",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission":"ic_purged_maintain",
+			        "localizationKey": "delete"
+		      	}
+			]
+		}
+	]
+}

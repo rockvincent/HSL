@@ -1,0 +1,252 @@
+@import '../../../../styles/variables.scss';
+
+.mat-icons-step
+{
+  margin-left: -11px !important;
+  margin-top: -9px !important;
+}
+div {
+    display: inline-block;
+}
+
+  div.emptyDiv{
+    border-bottom: 1px solid $VIOLET-07;
+    width: 100%;
+    position: absolute;
+    bottom: 48%;
+    left: 15%;
+    text-align: center;
+  }
+  .node-style {
+    width:19%;
+  }
+  .step-card-header-text {
+    width: 100%;
+  }
+  .card-img {
+    position:absolute;
+    top:30%;
+  }
+  .card-img-block{
+    width:30%;
+  }
+  .card-data{
+    padding: 3%;
+    width: 85%;
+  }
+  .step-group{
+    width:60%;
+  }
+
+  div.emptyDivStep{
+    border: 1px solid $VIOLET-07;
+    width: 100%;
+    position: relative;
+    bottom: 3em;
+    left: 85%;
+  }
+
+  .vertical-line {
+    border-left: 2px solid $VIOLET-07;
+    position: absolute;
+    top: 76%;
+    right: 91%;
+    height: 5em;
+  }
+
+  div.boxItem {
+    display: flex;
+    position: relative;
+  }
+  .pt-10 {
+    padding-top: 10px;
+  }
+
+
+  .arrow-right-icon{
+    background-color: $VIOLET-F100 !important;
+  }
+
+  .more_horiz-icon{
+    background-color: $GREEN-01 !important;
+  }
+  
+  .right-align {
+    right: 2em;
+  }
+
+  .left-align {
+    left: 2em;
+  }
+
+  .mat-card::ng-deep.mat-card-header-text {
+    width: 90%;
+  }
+
+  .error_outline-icon{
+    background-color: $RED-100 !important;
+  }
+  .refDetailsClass{
+    font-weight: bold;
+    color: $FUCHSIA-A01 !important;
+    font-size: 12px;
+    padding-top: 0px;
+    margin-top: 0px;
+  }
+
+  .nameClass{
+    color: $CHARCOAL-F50 !important;
+    font-size: 13px;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+  }
+
+  .step{
+    margin-top: 20px;
+  }
+
+  .stepClass{
+    margin-right:10%;
+  }
+  .steps-card {
+    width:20%;
+  }
+
+  .stepHeaderClass{
+    text-align: end;
+    font-size: 12px;
+  }
+
+  .stepHeaderTitleClass{
+    text-align: end;
+    font-weight: bold;
+    font-size: 12px;
+  }
+
+  .stepHeaderAuthorClass{
+    text-align: end;
+    font-size: 12px;
+    color: $VIOLET-F100;
+  }
+
+  .expiry-icon, .closed-icon {
+    background-color: $GREY-A0 !important;
+  }
+
+  .metorline-direction-button-left {
+    float: left;
+    margin-top: 4%;
+    width:5%;
+  }
+
+  .metorline-direction-button-right {
+    float: right;
+    width:5%;
+    margin-top: 4%;
+  }
+  .metroline-cards-primary {
+    background-color:$WHITE-10;
+    width: 88%;
+    align-items: center;
+    padding-top: 1em;
+    padding-bottom: 1em;
+    padding-left: 2.5em;
+  }
+
+  .metroline-cards-secondary {
+    background-color: $WHITE-10;
+    width: 88%;
+    padding-top: 1em;
+    padding-bottom: 1em;
+    padding-left: 2.5em;
+    margin-top: 3em;
+    padding-right: 10px;
+  }
+  .metroline-cards-steps {
+    background-color: $WHITE-10;
+    width: 90%;
+    padding-top: 1em;
+    padding-bottom: 1em;
+    padding-left: 2.5em;
+    margin-top: 3em;
+    padding-right: 10px;
+  }
+  .current-card-shadow-animate {
+    box-shadow: 3px 3px 3px 3px;
+    animation: shadows 2s infinite;
+  }
+  @keyframes shadows {
+    50% {
+      box-shadow: 0px 0px 10px 5px $VIOLET-F75;
+      ;
+    }
+  }
+
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+  
+    height: 120px;
+    overflow: hidden;
+    margin-top: 16px;
+  
+    position: relative;
+  }
+
+
+
+  // * {
+  //   box-sizing: border-box;
+  // }
+  
+  // .container {
+  //   height: 300px;
+  //   width: 400px;
+  //   border: 1px solid #888;
+  //   position: absolute;
+  // }
+  
+  // .notifications-container {
+  //   position: absolute;
+  //   top: 0;
+  //   right: 0;
+  //   height: 100%;
+  //   width: 200px;
+  //   background: rgba( 0, 0, 0, 0.2);
+  //   display: flex;
+  //   flex-flow: column nowrap;
+  //   justify-content: flex-end;
+  //   overflow: hidden;
+  // }
+  
+  // .notif {
+  //   position: relative;
+  //   width: 100%;
+  //   padding: 10px;
+  //   border: 1px solid #ddd;
+  //   border-bottom: none;
+  //   animation: notifAnim 5s forwards;
+  //   background: white;
+  // }
+  
+  // button {
+  //   z-index: 100;
+  //   background: lightcoral;
+  //   color: white;
+  //   border: none;
+  //   padding: 10px;
+  //   font-size: 20px;
+  //   margin: 5px;
+  // }
+  
+  // @keyframes notifAnim {
+  //   0%,
+  //   100% {
+  //     transform: translateY( 100%)
+  //   }
+  //   20%,
+  //   80% {
+  //     transform: translateY( 0);
+  //     margin-top: 0
+  //   }
+  // }

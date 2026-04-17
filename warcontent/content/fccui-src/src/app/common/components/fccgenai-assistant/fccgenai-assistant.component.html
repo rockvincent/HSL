@@ -1,0 +1,92 @@
+<div cdkDrag cdkDragHandle cdkDragRootElement=".cdk-global-overlay-wrapper" class="dialog">
+  <span class="ai-assisstant-icon">
+    <img tabindex="0"  src='{{contextPath}}/content/FCCUI/assets/icons/Ai-Logo.svg' alt="AI Assistant" matTooltipClass="myTooltip" matTooltip="AI Assistant" >
+  </span>
+<mat-icon class="genai-dialog-close" matTooltip="{{'close' | translate}}" (click)="closeDialog()">close</mat-icon>
+<mat-icon class="genai-dialog-minimize" matTooltip="{{'minimize' | translate}}" (click)="maximizeDialog()">remove</mat-icon>
+<div>
+  <div *ngIf="isInitDialog" class="genai-welcome-msg">
+    {{welcomMsg}}
+  </div>
+  
+  <div class="genai-diclaimer"  [ngClass]="{'padding-bottom-disable': isInitDialog, 'padding-bottom-enable': !isInitDialog}">
+   <div>{{disclaimer}}{{disclaimerMsg}}</div> 
+  </div>
+</div>
+
+<div class="genai-assisstant">
+  <div id="genai-assisstant-container" [ngClass]="{'chat-opacity': isLoading}">
+
+
+   <!--  <button class="drag-assisstant" cdkDragLockAxis="x"  cdkDrag cdkDragHandle cdkDragRootElement=".cdk-global-overlay-wrapper">
+        <img tabindex="0" src='{{contextPath}}/content/FCCUI/assets/icons/dragging.svg' alt="Drag right to close" matTooltipClass="myTooltip" matTooltip="Drag right to close" >
+    </button> -->
+
+    <div class="stage" *ngIf="isLoading">
+      <div class="dot-elastic"></div>
+    </div>
+
+    <div class="genai-assisstant-content" id="genai-assisstant-content">
+      <!--<div  *ngIf="isInitDialog" class="summary">
+        <h3>Payment by Letter of Credit</h3>
+        <p>An Import LC is one of the most secure methods of importing goods and it allows you to control shipping dates or facilitates a shipment schedule.  Many Exporters will not provide goods unless they receive payments in advance or are guaranteed payment by a bank. An LC is a conditional payment guarantee provided by an Importer's bank to the Exporter. The payment guarantee is conditional upon the Exporter providing documentary evidence of the shipment of goods in accordance with the terms of the LC. Import LCs are subject to credit approval.</p>
+        <p>The Importer's bank will guarantee the payment to the Exporter either immediately upon receipt of the correct documents or at some future determinable date e.g. 60 days from sight (by the bank) of the shipping documents or 90 days from Bill of Lading date. LCs are issued subject to the Uniform Customs and Practice for Documentary Credits issued by the International Chamber of Commerce.</p>
+      </div> -->
+
+
+      <mat-card *ngFor="let message of chats; let i = index; trackBy: trackMessage ">
+        <div class="assisstant-question" tabindex="0">
+          <div  tabindex="0">      
+          <p>{{message.question}}</p> 
+          </div>
+        </div>
+
+        <div class="assisstant-answer">
+          <div class="chat-icon-reply">
+            <img tabindex="0" src='{{contextPath}}/content/FCCUI/assets/icons/chat-reply.svg' alt="{{chatAssistant}}" matTooltipClass="myTooltip" matTooltip="{{chatAssistant}}" >
+          </div>
+          <div class="chat-reply" tabindex="0">
+            <p>
+              <!-- <span class="participant">{{chatAssistant}}:&nbsp;&nbsp;</span> -->
+              <span *ngIf="i<chats.length-1" [innerHtml]="message.answer"></span>
+              <span *ngIf="i==chats.length-1" class="most-recent-answer" [innerHtml]="lastAnswer"></span>
+            </p>
+          </div>
+        </div>
+        <!-- <div>
+          <button class="like-dislike-icon">
+            <img tabindex="0" src='{{contextPath}}/content/FCCUI/assets/icons/dislike.svg' matTooltipClass="myTooltip" matTooltip="DisLike" >
+        </button>
+        <button class="like-dislike-icon">
+          <img tabindex="0" src='{{contextPath}}/content/FCCUI/assets/icons/like.svg' matTooltipClass="myTooltip" matTooltip="Like" >
+        </button>
+        </div> -->
+      </mat-card>
+    </div>
+    <div class="genai-assisstant-chat" id="genai-assisstant-chat">
+      <!-- <div class="static-query">
+        <mat-chip-set>
+            <mat-chip *ngFor="let question of contextQuestions" (click)="getFromQueries(question)">{{question}}</mat-chip>
+          </mat-chip-set>
+    </div> -->
+      <mat-form-field class="genai-assisstant-textarea" floatLabel="never">
+        <mat-icon class="new-chat-icon"  matTooltip="{{'newchat' | translate}}" (click)="startNewChat()">add</mat-icon>
+        <span class="vertical-line"></span>
+          <textarea matInput
+        cdkTextareaAutosize
+        #autosize="cdkTextareaAutosize"
+        placeholder="{{chatPlaceHolder}}"
+        appearance="outline"
+        cdkAutosizeMinRows="2"
+        cdkFocusInitial
+        [(ngModel)]="questionText" (keydown.enter)="$event.preventDefault();getAiResponse()"></textarea>
+        <div class="pulse-ring" *ngIf="isByVoice && !isVoiceCaptured"></div>
+        <span tabindex="0"><mat-icon  *ngIf="isByVoice && !isVoiceCaptured" class="record-icon" (keydown.enter)="stopRecording()" (click)="stopRecording()">stop</mat-icon></span>
+        <span tabindex="0"><mat-icon  *ngIf="!isByVoice" class="record-icon"  (keydown.enter)="startRecording()" (click)="startRecording()">mic_none</mat-icon></span>
+        <span tabindex="0"><mat-icon  class="send-icon" (click)="getAiResponse()" (keydown.enter)="getAiResponse()">send</mat-icon></span>
+      </mat-form-field>
+      <mat-error *ngIf="isError">{{APIResponseError}}</mat-error>
+    </div>
+  </div>
+</div>
+</div>

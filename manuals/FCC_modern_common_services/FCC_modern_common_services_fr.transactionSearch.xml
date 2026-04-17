@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Transaction Search" id="transaction_Search"
+         role="TOPIC">
+  <title>Recherche de Transactions</title>
+
+  <para role="TEXT">La fonction de recherche de transactions <emphasis
+  role="bold">Recherche de Transactions</emphasis> vous permet de rechercher
+  toutes les transactions qui ont été saisies dans Finastra Corporate
+  Channels, y compris les transactions incomplètes et soumises, ainsi que
+  celles traitées par la banque. Ceux-ci peuvent être modifiés ou soumis à la
+  demande de tout utilisateur auprès des autorités compétentes.</para>
+
+  <note>
+    <para>La disponibilité des cartes décrites dans ce document dépend des
+    autorisations attribuées. Seules les fonctions que vous êtes autorisé à
+    utiliser sont disponibles.</para>
+  </note>
+
+  <section condition="TITLE=Transaction Search Landing Page;ACCESS=transactionSearch"
+           id="transactionSearch" role="TOPIC">
+    <title>Page d’accueil de la recherche d’opérations</title>
+
+    <para role="TEXT">La page d’accueil de la recherche de transactions
+    affiche toutes les transactions disponibles dans les Finastra Corporate
+    Channels. Les transactions sont séparées sur plusieurs cartes en fonction
+    des produits auxquels elles appartiennent.</para>
+
+    <para role="TEXT">La vue de la page d’accueil est personnalisable en
+    fonction de vos besoins. Vous pouvez personnaliser la liste des colonnes
+    affichées à travers le SDK.</para>
+
+    <para role="">L’image suivante illustre la page d’accueil de la recherche
+    de transactions:</para>
+
+    <para role=""><inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="images/transactionsearch_landing.png"
+                     width="165mm"/>
+        </imageobject>
+      </inlinemediaobject></para>
+
+    <para><variablelist role="TEXT">
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Retour au Tableau de
+          bord</guimenuitem></term>
+
+          <listitem>
+            <para role="TEXT">Utilisez cette option pour revenir au tableau de
+            bord global.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+
+    <para role="TEXT">La page de liste de recherche de transactions sépare les
+    transactions en fonction du produit auquel elles appartiennent. Vous
+    pouvez cliquer sur la carte du produit pour voir les transactions pour un
+    produit particulier.</para>
+
+    <para role=""><inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="images/ribbon_transactionsearch.png"
+                     width="165mm"/>
+        </imageobject>
+      </inlinemediaobject><note>
+        <para>Référez-vous à la section <emphasis role="bold">Informations sur
+        l'action</emphasis> pour les détails sur les actions disponibles pour
+        chacun des éléments de ruban répertoriés.</para>
+      </note></para>
+
+    <para role="TEXT">Le <guiicon>Filtre Avancé</guiicon> vous présente
+    diverses options de filtre comme <emphasis role="bold">Référence du
+    Canal</emphasis>, <emphasis role="bold">Référence Client</emphasis>,
+    <emphasis role="bold">Produit</emphasis>, <emphasis
+    role="bold">Devise</emphasis>, <emphasis role="bold">Nom de
+    l’Entité/Demandeur</emphasis>, <emphasis
+    role="bold">Contrepartie</emphasis>, <emphasis role="bold">Date
+    d’Entrée</emphasis>, <emphasis role="bold">Numéro de Compte</emphasis> et
+    <emphasis role="bold">Statut</emphasis>. Entrez le critère de recherche
+    pertinent et appliquez le filtre pour lister tous les enregistrements de
+    téléchargement de fichiers pertinents. Vous pouvez également sélectionner
+    la période pour laquelle les données doivent être récupérées.</para>
+
+    <para role="TEXT">Vous pouvez effectuer les actions suivantes sur les
+    enregistrements listés:<itemizedlist>
+        <listitem>
+          <para><emphasis role="bold">Recherche</emphasis>: Entrez n’importe
+          quel critère de recherche du <guiicon>Filtre Avancé</guiicon> dans
+          la boîte de recherche pour afficher la liste requise de
+          transactions.</para>
+        </listitem>
+
+        <listitem>
+          <para><emphasis role="bold">Téléchargement CSV</emphasis>:
+          Téléchargez la liste des transactions affichées sur le tableau de
+          bord.</para>
+        </listitem>
+
+        <listitem>
+          <para><emphasis role="bold">Filtre de Colonne</emphasis>: Ajoutez la
+          valeur du filtre de colonne pour affiner le critère de recherche
+          pour les transactions listées.</para>
+        </listitem>
+      </itemizedlist></para>
+
+    <section role="TEXT">
+      <title>Informations sur les Actions</title>
+
+      <para>Cette section décrit toutes les actions que vous pouvez effectuer
+      sur les transactions.</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Autoriser</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/authorize.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour autoriser la transaction
+              sélectionnée. <note>
+                  <para><itemizedlist>
+                      <listitem>
+                        <para>L’élément d’action <emphasis
+                        role="bold">Autoriser</emphasis> est disponible
+                        uniquement pour un utilisateur vérificateur.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para>Un utilisateur ayant l’autorisation de
+                        soumission par lots peut sélectionner plusieurs
+                        transactions pour les <emphasis
+                        role="bold">Approuver</emphasis> ou les <emphasis
+                        role="bold">Renvoyer</emphasis> grâce à la case à
+                        cocher fournie pour chaque transaction répertoriée
+                        dans cet onglet.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para>Il est obligatoire de fournir des commentaires
+                        pour retourner une transaction.</para>
+                      </listitem>
+                    </itemizedlist></para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              role="bold">Visualiser</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/view_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour visualiser le détail de chaque
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              role="bold">Détails</guilabel></para></entry>
+
+              <entry valign="top"><para>cliquer sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/detail_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour visualiser les détails de la
+              transaction sélectionnée. Pour plus d’informations, consultez la
+              section Détails de la Transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Supprimer</guilabel></para></entry>
+
+              <entry valign="top"><para>cliquer sur l’icône des trois points
+              verticaux <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/dots_icon.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> suivi de <emphasis
+              role="bold">Supprimer</emphasis> pour supprimer la transaction
+              sélectionnée.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Audit Utilisateur</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/audit_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour voir la piste d’audit de la
+              transaction. Cette option montre tous les utilisateurs associés
+              à la transaction depuis son initiation.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Transaction Details" role="Topic">
+      <title>Détails de la Transaction</title>
+
+      <para>Cette section décrit les informations présentées en cliquant sur
+      le bouton de détails pour une transaction donnée:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para><guilabel
+              role="bold">Détails</guilabel></para></entry>
+
+              <entry valign="top"><para>Affiche les <guimenu>Détails de la
+              Transaction</guimenu> et <guimenu>Informations
+              Supplémentaires</guimenu>, qui montrent les pièces jointes du
+              client, le cas échéant. Les informations sont réparties sur deux
+              onglets, les onglets individuels sont décrits
+              ci-dessous:<itemizedlist>
+                  <listitem>
+                    <para><emphasis role="bold">Détails de la
+                    Transaction</emphasis>: Affiche les détails de la
+                    transaction qui est ouverte à partir de la page de liste.
+                    L’onglet ouvre les détails en mode lecture seule.</para>
+                  </listitem>
+
+                  <listitem>
+                    <para><emphasis role="bold">Informations
+                    Supplémentaires</emphasis>: Répertorie les ‘Pièces jointes
+                    du Client’ ajoutées dans le cadre de cette
+                    transaction.</para>
+                  </listitem>
+                </itemizedlist></para><para>Vous pouvez effectuer l’action
+              suivante sur la transaction ouverte:<itemizedlist>
+                  <listitem>
+                    <para><guimenu>Parcours</guimenu>: Vous pouvez voir
+                    l’historique des événements que la transaction a
+                    traversés.</para>
+                  </listitem>
+
+                  <listitem>
+                    <para><guimenu>Télécharger le PDF</guimenu>: Cliquez sur
+                    l'icône <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="images/download.png" width="5mm"/>
+                        </imageobject>
+                      </inlinemediaobject> pour télécharger la transaction
+                    affichée au format PDF.</para>
+                  </listitem>
+
+                  <listitem>
+                    <para>Cliquez sur le bouton de la page d’accueil en haut
+                    de la page <emphasis role="bold">Détails</emphasis> pour
+                    revenir à la page d’accueil.</para>
+                  </listitem>
+                </itemizedlist></para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+</section>

@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Balances and Transactions: Transaction Notifications"
+         id="transaction_Notification" role="TOPIC">
+  <title>Notifications de Transaction</title>
+
+  <para role="TEXT">La fonction <emphasis role="bold">Notifications de Transaction</emphasis> permet à l’utilisateur d’afficher une liste de transactions que la Banque a rejetées ou auxquelles elle a répondu avec un message (ou notification) concernant son statut ou son contenu.</para>
+
+  <note>
+    <para>La disponibilité des cartes décrites dans ce document dépend des autorisations attribuées. Seules les fonctions que vous êtes autorisé à utiliser sont disponibles.</para>
+  </note>
+
+  <section condition="TITLE=Transaction Notification Landing Page;ACCESS=transactionNotification"
+           id="transactionNotification" role="TOPIC">
+    <title>Page d’Accueil des Notifications de Transaction</title>
+
+    <para>La page d’Accueil des Notifications de Transaction affiche une liste de transactions que la Banque a rejetées ou auxquelles elle a répondu avec un message. Les transactions sont séparées sur plusieurs cartes en fonction des produits auxquels elles appartiennent. La vue de la page d’accueil est personnalisable en fonction de votre besoin.<note>
+        <para>Vous pouvez personnaliser la liste des colonnes affichées via le SDK.</para>
+      </note></para>
+
+    <para>L’image suivante illustre la page d’accueil des notifications de transaction :</para>
+
+    <para><inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="images/transaction_noti.png" width="165mm"/>
+        </imageobject>
+      </inlinemediaobject></para>
+
+    <para><variablelist role="TEXT">
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Retour au tableau de bord</guimenuitem></term>
+
+          <listitem>
+            <para role="TEXT">Utilisez cette option pour revenir au tableau de bord global.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+
+    <para>La page de liste des notifications de transaction sépare les transactions en fonction du produit auquel elles appartiennent. Vous pouvez cliquer sur la fiche du produit pour voir les transactions d’un produit particulier.</para>
+
+    <para><inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="images/notification_ribbon.png" width="165mm"/>
+        </imageobject>
+      </inlinemediaobject><note>
+        <para>Reportez-vous à la section <emphasis role="bold">Informations sur les Actions</emphasis> pour plus de détails sur les actions disponibles sur chacun des éléments de ruban répertoriés.</para>
+      </note></para>
+
+    <para>Le <guiicon>Filtre Avancé</guiicon> vous présente diverses options de filtre comme <emphasis role="bold">Statut</emphasis>, <emphasis role="bold">Référence de Canal</emphasis>, <emphasis role="bold">Événements</emphasis>, <emphasis role="bold">Produit</emphasis>, <emphasis role="bold">Devise</emphasis>, <emphasis role="bold">Référence Bancaire</emphasis>, <emphasis role="bold">Référence Client</emphasis>, <emphasis role="bold">Nom de l’Entité/Demandeur</emphasis> et <emphasis role="bold">Contrepartie</emphasis>. Entrez le critère de recherche pertinent et appliquez le filtre pour lister tous les enregistrements de téléchargement de fichiers pertinents. Vous pouvez également sélectionner la période pour laquelle les données doivent être récupérées.</para>
+
+    <para>Vous pouvez effectuer les actions suivantes sur les enregistrements listés:<itemizedlist>
+        <listitem>
+          <para><emphasis role="bold">Recherche</emphasis> : Entrez n’importe quel critère de recherche du <guiicon>Filtre Avancé</guiicon> dans la boîte de recherche pour afficher la liste requise de transactions.</para>
+        </listitem>
+
+        <listitem>
+          <para><emphasis role="bold">Téléchargement CSV</emphasis> : Téléchargez la liste des transactions affichées sur le tableau de bord.</para>
+        </listitem>
+
+        <listitem>
+          <para><emphasis role="bold">Filtre de Colonne</emphasis> : Ajoutez la valeur du filtre de colonne pour affiner le critère de recherche pour les transactions listées.</para>
+        </listitem>
+      </itemizedlist></para>
+
+    <section role="TEXT">
+      <title>Informations sur les Actions</title>
+
+      <para>Cette section décrit toutes les actions que vous pouvez effectuer sur les transactions.</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              role="bold">Visualiser</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/view_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour Visualiser les détails de chaque transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><guilabel
+              role="bold">Détails</guilabel></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/detail_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour voir les détails de la transaction sélectionnée. Pour plus d’informations, reportez-vous à la section Détails de la Transaction.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Transaction Details" role="Topic">
+      <title>Détails de la Transaction</title>
+
+      <para>Cette section décrit les informations présentées en cliquant sur le bouton de détails pour une transaction donnée:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><guilabel
+              role="bold">Détails</guilabel></entry>
+
+              <entry valign="top"><para>Affiche les <guimenu>Détails de la Transaction</guimenu> et les <guimenu>Informations Supplémentaires</guimenu>, qui montrent les pièces jointes du client, le cas échéant. Les informations sont réparties sur deux onglets, chaque onglet est décrit ci-dessous:<itemizedlist>
+                  <listitem>
+                    <para><emphasis role="bold">Détails de la Transaction</emphasis> : Affiche les détails de la transaction qui est ouverte à partir de la page de liste. L’onglet ouvre les détails en mode lecture seule.</para>
+                  </listitem>
+
+                  <listitem>
+                    <para><emphasis role="bold">Informations Supplémentaires</emphasis> : Liste les ‘Pièces Jointes du Client’ ajoutées dans le cadre de cette transaction.</para>
+                  </listitem>
+                </itemizedlist></para><para>Vous pouvez effectuer l’action suivante sur la transaction ouverte:<itemizedlist>
+                  <listitem>
+                    <para><guimenu>Parcours</guimenu> : Vous pouvez voir l’historique des événements que la transaction a traversés.</para>
+                  </listitem>
+
+                  <listitem>
+                    <para><guimenu>Télécharger PDF</guimenu>: Cliquez sur l'icône
+                    <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="images/download.png" width="5mm"/>
+                        </imageobject>
+                      </inlinemediaobject> pour télécharger la transaction affichée au format PDF.</para>
+                  </listitem>
+
+                  <listitem>
+                    <para>Cliquez sur le bouton de la page d’accueil en haut de la page <emphasis role="bold">Détails</emphasis> pour revenir à la page d’accueil.</para>
+                  </listitem>
+                </itemizedlist></para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+</section>

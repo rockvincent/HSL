@@ -1,0 +1,2013 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=System Features: Jurisdiction Maintenance;PERM=sy_jurisdiction_access;ACCESS=SY_JURIS_B"
+         role="TOPIC">
+  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jav?>
+
+  <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jaw?>Jurisdiction Maintenance</title>
+
+  <section condition="TITLE=Administration: Jurisdiction Maintenance;PERM=access_authorisation_mc;ACCESS=SY_JURIS_B"
+           id="BJM" role="TOPIC">
+    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jax?>
+
+    <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jay?>Overview</title>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jaz?>As an administrator
+    at a bank, you use the <application moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jb0?>Jurisdiction
+    Maintenance</application> module to define the roles used in <xi:include
+    href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> and the authorization matrix
+    used to release transactional reporting messages to the customers.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jb1?>Jurisdiction defines
+    the maximum amount of money that your users are authorized to submit a
+    transaction for. You can assign combination of roles and permissions to
+    your users, which allows them to perform transactions on permitted
+    products and for a set amount. If a user does not have sufficient
+    privileges for submitting a transaction, another user with the necessary
+    privileges can submit the transaction.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jb2?>For <xi:include
+    href="../entities_en.xml" xpointer="ent_Banker_G"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> transactions in trade, you
+    can set the authorization matrix for your users, permitting them to use
+    products or sub products with the tenor and maximum amount limit
+    configured. For example, you can set up the authorization matrix for an
+    Issued Banker's Guarantee (BG) for events such as New, Amend, or Message,
+    for a specific amount and tenor (period). The following illustration is an
+    example for a <xi:include href="../entities_en.xml"
+    xpointer="ent_Banker_G" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    authorization matrix setup:</para>
+
+    <informaltable>
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jb3?>
+
+      <tgroup cols="4">
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jb4?>
+
+        <thead>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jb5?>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jb6?>
+
+            <entry align="center"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jb7?><para><?xxe-sn 5g3kc4tktsz nz18ij6ekln2?>Type</para></entry>
+
+            <entry align="center"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jb8?><para><?xxe-sn 5g3kc4tktsz nz18ij6ekln3?>Sub
+            Product Type</para></entry>
+
+            <entry align="center"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jb9?><para><?xxe-sn 5g3kc4tktsz nz18ij6ekln4?>Tenor</para></entry>
+
+            <entry align="center"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jba?><para><?xxe-sn 5g3kc4tktsz nz18ij6ekln5?>Limit
+            Amount</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jbb?>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jbc?>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbd?><para><?xxe-sn 5fnv95es6ar nz18ij6eklj5?>New</para></entry>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbe?><para><?xxe-sn 5fnv95es6ar nz18ij6eklj6?>Bid
+            Bond</para></entry>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbf?><para><?xxe-sn 5fnv95es6ar nz18ij6eklj7?>0-1
+            Year</para></entry>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbg?><para><?xxe-sn 5fnv95es6ar nz18ij6eklj8?>USD
+            1,00,000</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jbh?>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbi?><para><?xxe-sn 5fnv95es6ar nz18ij6eklj9?>Amend</para></entry>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbj?><para><?xxe-sn 5fnv95es6ar nz18ij6eklja?>Performance</para></entry>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbk?><para><?xxe-sn 5fnv95es6ar nz18ij6ekljb?>Up
+            to 5-Years</para></entry>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbl?><para><?xxe-sn 5fnv95es6ar nz18ij6ekljc?>USD
+            50,00,000</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jbm?>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbn?><para><?xxe-sn 5fnv95es6ar nz18ij6ekljd?>New</para></entry>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbo?><para><?xxe-sn 5fnv95es6ar nz18ij6eklje?>Tender</para></entry>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbp?><para><?xxe-sn 5fnv95es6ar nz18ij6ekljf?>0-6
+            Months</para></entry>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbq?><para><?xxe-sn 5fnv95es6ar nz18ij6ekljg?>USD
+            25,00,000</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbr?>The authorization
+    matrix can be set up for issuance, amendment, message, and also if it is
+    of multiple levels authorization, can be sequential or non
+    sequential.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbs?>For higher
+    transaction amounts, or more hierarchical company organizations, the
+    maximum amount can also be defined for a combination of two roles. In such
+    a case the transaction must first be checked by a user with a <literal
+    moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbt?>controller</literal>
+    profile (<literal moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbu?>role
+    1</literal>), and then signed by a user with a <literal
+    moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbv?>sign</literal> profile
+    (role 2). This authorization jurisdiction system can therefore force a
+    validation by two users as well as the input user (known as a six-eyes
+    validation).</para>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbw?>The authorization
+    amounts are expressed in the company's base currency. Whenever a
+    transaction is submitted, a middle rate conversion is used to compare the
+    transaction amount with these maximum authorization amounts. The rates are
+    fetched from the <xi:include href="../entities_en.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>'s
+    <database moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jbx?>rate
+    table.</database></para>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jby?>As a reminder, two
+    main categories of roles should be highlighted:</para>
+
+    <itemizedlist role="TEXT">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jbz?>
+
+      <listitem>
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jc0?>
+
+        <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jc1?>Some roles will be used
+        internally within the bank, being granted only to the bank
+        middle-office users.</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jc2?>
+
+        <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jc3?>Other roles will be made
+        available to each client company; the company will in turn grant them
+        to their users, according to the jurisdiction they want to set
+        up.</para>
+      </listitem>
+    </itemizedlist>
+
+    <note role="TEXT">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jc4?>
+
+      <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jc5?>A bank group may decide to set
+      up all the roles later used by its banks and their client companies.
+      Even though this approach may look restrictive, a standardization of the
+      roles is highly recommended, since it both speeds up the creation of
+      user accounts and client companies in <xi:include
+      href="../entities_en.xml" xpointer="ent_appli"
+      xmlns:xi="http://www.w3.org/2001/XInclude"/>, and simplifies the
+      <xi:include href="../entities_en.xml" xpointer="ent_System_F"
+      xmlns:xi="http://www.w3.org/2001/XInclude"/> tasks and understanding at
+      the bank level.</para>
+    </note>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jc6?>
+
+    <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jc7?>Jurisdiction Maintenance -
+    Navigation</title>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jc8?>To navigate to the
+    <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jc9?>Jurisdiction
+    Maintenance</emphasis> function, from the toolbar, select
+    <emphasis><?xxe-sn 5d3h1b9ogy5 796n4wbk0jca?>System Features</emphasis>
+    from the home page, then select <emphasis><?xxe-sn 5d3h1b9ogy5 796n4wbk0jcb?>Jurisdiction
+    Maintenance</emphasis> from the left side navigation menu.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jcc?>
+
+    <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jcd?>Jurisdiction Maintenance -
+    Options</title>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jce?>The Jurisdiction
+    Maintenance options are part of the System Features menu. They are as
+    follows:</para>
+
+    <variablelist role="TEXT">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jcf?>
+
+      <varlistentry>
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jcg?>
+
+        <term><?xxe-sn 5d3h1b9ogy5 796n4wbk0jch?><guimenuitem
+        moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jci?>Roles</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jcj?>
+
+          <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jck?>Assign local names to the
+          roles created by the bank, in order to match your company's own
+          naming conventions and facilitate further administration tasks. View
+          and modify roles, a role being a set of basic permissions that can
+          be grouped according to the various needs.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jcl?>
+
+        <term><?xxe-sn 5d3h1b9ogy5 796n4wbk0jcm?><guimenuitem
+        moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jcn?>Authorization</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jco?>
+
+          <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jcp?>Define the properties of
+          each role, overriding the properties defined for it by the bank. You
+          can set limits to the amount that users with particular roles are
+          allowed to process.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+
+  <section condition="TITLE=Jurisdiction Maintenance: Roles; PERM=access_role_mc;ACCESS=JM_ROLES"
+           id="BJM_Roles" role="ITEM">
+    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jcq?>
+
+    <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jcr?>Jurisdiction Maintenance -
+    Roles</title>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jcs?>This option allows a
+    Bank Administrator to assign local names to the roles created by the
+    bank.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jct?>When you select this
+    option, you are presented with a list of all the roles the company can use
+    and their descriptions. Click the <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jcu?>Search
+    Options</emphasis> link to display the fields that can be used to filter
+    the list. You can use <guilabel moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jcv?>Reference,
+    Status </guilabel>and <guilabel><?xxe-sn 5d3h1b9ogy5 796n4wbk0jcw?>Actor</guilabel>
+    fields at the top of the page.</para>
+
+    <note>
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jcx?>
+
+      <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jcy?>Only the <guilabel><?xxe-sn 5d3h1b9ogy5 796n4wbk0jcz?>Reference</guilabel>
+      column is available if maker-checker functionality is not
+      enabled.</para>
+    </note>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jd0?>The list of roles has
+    the following columns:</para>
+
+    <informaltable role="TEXT">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jd1?>
+
+      <tgroup cols="2">
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jd2?>
+
+        <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jd3?></colspec>
+
+        <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jd4?></colspec>
+
+        <thead>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jd5?>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jd6?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jd7?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jd8?>Field</para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jd9?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jda?>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jdb?>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jdc?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdd?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jde?><guilabel
+            moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdf?>Reference</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdg?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdh?>Role
+            name, uniquely identifying it.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jdi?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdj?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdk?><guilabel
+            moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdl?>Description</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdm?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdn?>Role
+            description, if already set up. This will be shown in the
+            <guilabel moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdo?>User
+            Role Definition</guilabel> screens, and can be used to better
+            describe/specify the meaning of a role.</para><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdp?>If
+            no description has been entered, the role name (shown in the
+            <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdq?>Reference</emphasis>
+            column) is used instead.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jdr?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jds?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdt?><guilabel
+            moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdu?>Destination</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdv?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdw?>Shows
+            whether the role can be granted to a bank group user, a bank user
+            or a customer user.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jdx?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdy?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jdz?><guilabel><?xxe-sn 5d3h1b9ogy5 796n4wbk0je0?>Status</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0je1?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0je2?>This
+            indicates the status of the pending record set by the checker.
+            </para><note>
+                <?xxe-sn 5d3h1b9ogy5 796n4wbk0je3?>
+
+                <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0je4?>This column is only
+                available if maker-checker functionality is enabled.</para>
+              </note></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0je5?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0je6?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0je7?><guilabel><?xxe-sn 5d3h1b9ogy5 796n4wbk0je8?>Maker
+            User </guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0je9?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jea?>Displays
+            the user ID of the maker of the transaction.</para><note>
+                <?xxe-sn 5d3h1b9ogy5 796n4wbk0jeb?>
+
+                <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jec?>This column is only
+                available if maker-checker functionality is enabled.</para>
+              </note></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jed?>You can view a role
+    by clicking the <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jee?>View</guiicon>
+    <inlinemediaobject>
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jef?>
+
+        <imageobject>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jeg?>
+
+          <imagedata fileref="../images/icon_popup.gif" role="ICON_POPUP"
+                     width="4.5mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jeh?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon in the right-hand column. If you are a bank
+    group administrator, you can edit it by clicking the <guiicon
+    moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jei?>Edit</guiicon>
+    <inlinemediaobject>
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jej?>
+
+        <imageobject>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jek?>
+
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jel?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon in the right-hand column, or delete it by
+    clicking the <guibutton moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jem?>Delete</guibutton>
+    <inlinemediaobject>
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jen?>
+
+        <imageobject>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jeo?>
+
+          <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                     width="4mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jep?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon (<emphasis><?xxe-sn 5d3h1b9ogy5 796n4wbk0jeq?>Special
+    privileges are required to see the delete option</emphasis>). A last
+    column is showing the various actions that can be undertaken in order to
+    display, alter or delete each role record.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jer?><guiicon
+    moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jes?>Edit</guiicon> and
+    <guibutton moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jet?>Add</guibutton>
+    display the same form, but in the case of <guibutton
+    moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jeu?>Edit</guibutton> it is
+    preset with the existing details of the role. After entering the details,
+    click <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jev?>Submit</emphasis>
+    at the bottom of the form.</para>
+
+    <note>
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jew?>
+
+      <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jex?>The role name
+      uniquely identifies a role, so two roles cannot have the same name. Also
+      take care that if a role is attributed to multiple banks, they will
+      share it, and any role modification should therefore be handled with
+      special care by the banks since it potentially affects all the related
+      branches.</para>
+    </note>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jey?>When a role is
+    modified, all users granted this role will automatically get or lose the
+    added or removed permissions the next time they log in. This is an
+    interesting aspect of the use of roles and profiles: there is no need to
+    update all users individually when a profile has to be amended.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jez?>
+
+      <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jf0?>Role form - Role
+      Details</title>
+
+      <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jf1?>The following input
+      fields are available:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jf2?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jf3?>
+
+          <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jf4?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jf5?></colspec>
+
+          <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jf6?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jf7?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jf8?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jf9?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfa?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfb?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfc?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfd?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfe?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jff?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jfg?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfh?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfi?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfj?>Role
+              Code</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfk?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfl?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jfm?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jfn?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfo?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfp?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfq?>A
+              reminder of the role name, non editable.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jfr?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfs?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jft?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfu?>Role
+              Description</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfv?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfw?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jfx?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jfy?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jfz?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jg0?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jg1?>Role
+              description. Maximum of 30 characters. </para><note>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jg2?>
+
+                  <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jg3?>At the bank level,
+                  the role descriptions are never set, and therefore defaulted
+                  with the role name. Roles descriptions are indeed mostly
+                  useful in customer companies, in order to match the
+                  potential existing profile names.</para>
+                </note></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jg4?>
+
+      <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jg5?>Role form - Action
+      Buttons</title>
+
+      <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jg6?>The operations that
+      can be performed from this form are listed below. They appear at the
+      bottom of the page. For each of them, a pop up window will appear to
+      confirm the choice.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jg7?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jg8?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jg9?></colspec>
+
+          <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jga?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jgb?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jgc?>
+
+              <entry namest="c1" valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgd?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jge?>Operation</para></entry>
+
+              <entry nameend="c2" valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgf?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgg?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jgh?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jgi?>
+
+              <entry valign="middle"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgj?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgk?>
+              <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgl?>Save</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgm?>Save the
+              role in draft state to edit at a later time. <note>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jgn?>
+
+                  <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgo?>For the role to
+                  take effect in the system, you'll have to submit it.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jgp?>
+
+              <entry valign="middle"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgq?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgr?>
+              <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgs?>Submit</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgt?><para><?xxe-sn 5fnv95es6ar nz18ij6ekljh?>Save
+              the new description for the role.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jgu?>
+
+              <entry valign="middle"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgv?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgw?>
+              <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgx?>Cancel</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgy?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jgz?>Leave
+              the current page and return to the System features
+              menu.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jh0?>
+
+              <entry valign="middle"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jh1?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jh2?>
+              <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jh3?>Help</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jh4?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jh5?>Open
+              a pop up window displaying the online help pages.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jh6?>
+
+    <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jh7?>Jurisdiction Maintenance - Roles
+    (Privileged Users)</title>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jh8?>Privileged users have
+    a higher authority level compared to regular Bank Administrators, to allow
+    them to perform more functions. For users with a higher Jurisdiction
+    Maintenance privilege level, the following facilities are
+    available.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jh9?>Click the <guibutton
+    moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jha?>Add a new
+    role</guibutton> button at the bottom of the list to add an authorization.
+    This button will not be available if you do not have the appropriate
+    authority level.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhb?><guiicon
+    moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhc?>Edit</guiicon> and
+    <guibutton moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhd?>Add</guibutton>
+    display the same form, but in the case of <guibutton
+    moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhe?>Add</guibutton> it is
+    blank and in the case of <guibutton moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhf?>Edit</guibutton>
+    it is preset with the existing details of the role. After entering the
+    details, click <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhg?>Submit</emphasis>
+    at the bottom of the form.</para>
+
+    <note>
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jhh?>
+
+      <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhi?>The role name
+      uniquely identifies a role, so two roles cannot have the same name. Also
+      take care that if a role is attributed to multiple banks, they will
+      share it, and any role modification should therefore be handled with
+      special care by the banks since it potentially affects all the related
+      branches.</para>
+    </note>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhj?>When a role is
+    modified, all users granted this role will automatically get or lose the
+    added or removed permissions the next time they log in. This is an
+    interesting aspect of the use of roles and profiles; there is no need to
+    update all users individually when a profile has to be amended.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jhk?>
+
+      <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhl?>Role form - Role
+      Details</title>
+
+      <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhm?>The following input
+      fields are available:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jhn?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jho?>
+
+          <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhp?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhq?></colspec>
+
+          <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhr?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jhs?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jht?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhu?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhv?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhw?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhx?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhy?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jhz?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0ji0?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0ji1?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0ji2?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0ji3?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0ji4?>Role
+              Code</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0ji5?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0ji6?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0ji7?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0ji8?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0ji9?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jia?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jib?>A
+              reminder of the role name, non editable.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jic?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jid?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jie?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jif?>Role
+              Description</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jig?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jih?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jii?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jij?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jik?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jil?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jim?>Role
+              description. Maximum of 30 characters. </para><note>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jin?>
+
+                  <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jio?>At the bank level,
+                  the role descriptions are never set, and therefore defaulted
+                  with the role name. Roles descriptions are indeed mostly
+                  useful in customer companies, in order to match the
+                  potential existing profile names.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jip?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jiq?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jir?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jis?>The following
+              fields are only available to users with special
+              privileges.</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jit?></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jiu?></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jiv?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jiw?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jix?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jiy?>Role
+              Destination</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jiz?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jj0?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jj1?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jj2?>
+
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jj3?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jj4?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jj5?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jj6?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jj7?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jj8?>Shows
+              whether the role can be granted to a bank group user, a bank
+              user or a customer user.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jj9?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jja?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jjb?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jjc?>Role
+              Type</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jjd?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jje?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jjf?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jjg?>
+
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jjh?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jji?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jjj?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jjk?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jjl?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jjm?>Type
+              of role : the role can be a standard role, in which case it
+              includes a set of permissions, or a role dedicated to the
+              jurisdiction matrix (also called an Authorization
+              Level).</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jjn?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jjo?><para><?xxe-sn 5grtrk4h3nx 796n4wbk0jc2?><guilabel><?xxe-sn 5grtrk4h3nx 796n4wbk0jc3?>The
+              following fields are only available to users with special
+              privileges with Maker-Checker enabled.</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jjq?><para><?xxe-sn 5g3kc4tktsz nz18ij6ekln6?></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jjs?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jjt?><para><?xxe-sn 5grtrk4h3nx 796n4wbk0jc4?><guilabel><?xxe-sn 5grtrk4h3nx 796n4wbk0jc5?>Status</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jjv?><para><?xxe-sn 5grtrk4h3nx 796n4wbk0jbs?><inlinemediaobject>
+                  <?xxe-sn 5grtrk4h3nx 796n4wbk0jbt?>
+
+                  <imageobject>
+                    <?xxe-sn 5grtrk4h3nx 796n4wbk0jbu?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5grtrk4h3nx 796n4wbk0jbv?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para> <para><?xxe-sn 5grtrk4h3nx 796n4wbk0jbw?><inlinemediaobject>
+                  <?xxe-sn 5grtrk4h3nx 796n4wbk0jbx?>
+
+                  <imageobject>
+                    <?xxe-sn 5grtrk4h3nx 796n4wbk0jby?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5grtrk4h3nx 796n4wbk0jbz?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jk2?><para><?xxe-sn 5fnv95es6ar nz18ij6eklji?>Select
+              from the drop-down to assign the status to the
+              user.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jk3?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jk4?><para><?xxe-sn 5grtrk4h3nx 796n4wbk0jc0?><guilabel><?xxe-sn 5grtrk4h3nx 796n4wbk0jc1?>Maker
+              User</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jk6?><para><?xxe-sn 5grtrk4h3nx 796n4wbk0jbk?><inlinemediaobject>
+                  <?xxe-sn 5grtrk4h3nx 796n4wbk0jbl?>
+
+                  <imageobject>
+                    <?xxe-sn 5grtrk4h3nx 796n4wbk0jbm?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5grtrk4h3nx 796n4wbk0jbn?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para> <para><?xxe-sn 5grtrk4h3nx 796n4wbk0jbo?><inlinemediaobject>
+                  <?xxe-sn 5grtrk4h3nx 796n4wbk0jbp?>
+
+                  <imageobject>
+                    <?xxe-sn 5grtrk4h3nx 796n4wbk0jbq?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5grtrk4h3nx 796n4wbk0jbr?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkd?><para><?xxe-sn 5fnv95es6ar nz18ij6ekljj?>Select
+              from the drop-down the type of maker user.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jke?>
+
+      <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkf?>Role form - Permissions
+      Attached to the Role</title>
+
+      <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkg?>This section only
+      appears for standard role types. It defines the basic permissions
+      driving the access to functionalities, modules and actions in
+      <xi:include href="../entities_en.xml" xpointer="ent_appli"
+      xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jkh?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jki?>
+
+          <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkj?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkk?></colspec>
+
+          <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkl?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jkm?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jkn?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jko?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkp?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkq?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkr?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jks?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkt?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jku?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jkv?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkw?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkx?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jky?>Upper
+              Section</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jkz?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jl0?></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jl1?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jl2?>List
+              of remaining permissions that could be added to the
+              role.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jl3?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jl4?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jl5?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jl6?>Lower
+              Section</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jl7?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jl8?></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jl9?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jla?>List
+              of permissions included in the role. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jlb?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlc?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jld?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jle?>Add</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlf?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlg?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jlh?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jli?>
+
+                    <imagedata fileref="../images/char_action.gif" width="3mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlj?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlk?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jll?>Grant
+              the permissions selected in the list of available permissions
+              (<guilabel><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlm?>Upper
+              Section</guilabel>) to the user. To select multiple items on a
+              Windows-based PC, hold down <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jln?>Ctrl</emphasis>
+              while selecting them. </para><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlo?>The
+              selected permissions are moved to the list of roles granted to
+              the user (<guilabel><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlp?>Lower
+              Section</guilabel>).</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jlq?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlr?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jls?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlt?>Remove</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlu?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlv?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jlw?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jlx?>
+
+                    <imagedata fileref="../images/char_action.gif" width="3mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jly?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jlz?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jm0?>Remove
+              the permissions selected from the list of role permissions
+              (<guilabel><?xxe-sn 5d3h1b9ogy5 796n4wbk0jm1?>Lower
+              Section</guilabel>).</para><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jm2?>The
+              selected permissions are moved back to the list of available
+              permissions (<guilabel><?xxe-sn 5d3h1b9ogy5 796n4wbk0jm3?>Upper
+              Section</guilabel>).</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jm4?>
+
+      <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jm5?>Role form - Action
+      Buttons</title>
+
+      <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jm6?>The operations that
+      can be performed from this form are listed below. They appear at the
+      bottom of the page. For each of them, a pop up window will appear to
+      confirm the choice.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jm7?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jm8?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jm9?></colspec>
+
+          <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jma?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jmb?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jmc?>
+
+              <entry namest="c1" valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmd?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jme?>Operation</para></entry>
+
+              <entry nameend="c2" valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmf?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmg?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jmh?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jmi?>
+
+              <entry valign="middle"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmj?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmk?>
+              <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jml?>Save</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmm?><para><?xxe-sn 5fnv95es6ar nz18ij6ekljk?>Save
+              the role in draft state to edit at a later time.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jmn?>
+
+              <entry valign="middle"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmo?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmp?>
+              <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmq?>Submit</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmr?><para><?xxe-sn 5fnv95es6ar nz18ij6ekljl?>Save
+              the new description for the role.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jms?>
+
+              <entry valign="middle"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmt?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmu?>
+              <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmv?>Cancel</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmw?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmx?>Leave
+              the current page and return to the System features
+              menu.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jmy?>
+
+              <entry valign="middle"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jmz?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jn0?>
+              <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jn1?>Help</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jn2?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jn3?>Open
+              a pop up window displaying the online help pages.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jn4?>
+
+    <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jn5?>Jurisdiction Maintenance -
+    Authorization</title>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jn6?>You can define the
+    properties for each role from this page. When you select this option, you
+    are presented with a list of all the authorizations defined in the system.
+    The following section describes the authorization matrix.</para>
+
+    <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jn7?>When a transaction is received, a
+    bank user is required to review, approve or reject, and process it. After
+    selecting the appropriate options, and the <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jn8?>Submit</emphasis>
+    button is clicked, the Authorization Matrix is checked for rules that
+    apply to the transaction. The system will check product codes, types,
+    authorizations levels and amounts defined in each rule, to see if the rule
+    matches the transaction.</para>
+
+    <note>
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jn9?>
+
+      <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jna?>All rules will be checked, and
+      if any that match the transaction (and the user privilege and authority
+      levels) are satisfied, the transaction will be submitted and the
+      transaction will be submitted and sent to the bank for processing. If no
+      rules are satisfied, the transaction is placed in a "Pending Authorize"
+      state until a authorized user attempts to submit it.</para>
+    </note>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnb?>You can search the
+    list by entering search criteria in the <guilabel
+    moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnc?>Product</guilabel>,
+    <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnd?>Sub Product,
+    Status</emphasis> and <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jne?>Actor</emphasis>
+    fields at the top of the page.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnf?><note>
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jng?>
+
+        <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnh?>Only <guilabel><?xxe-sn 5d3h1b9ogy5 796n4wbk0jni?>Product</guilabel>
+        and <guilabel><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnj?>Sub
+        Product</guilabel> columns are available if maker-checker
+        functionality is not enabled.</para>
+      </note>The list of authorizations has the following columns:</para>
+
+    <informaltable role="TEXT">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jnk?>
+
+      <tgroup cols="2">
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jnl?>
+
+        <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnm?></colspec>
+
+        <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnn?></colspec>
+
+        <thead>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jno?>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jnp?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnq?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnr?>Field</para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jns?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnt?>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jnu?>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jnv?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnw?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnx?>
+            <guilabel moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jny?>Type</guilabel>
+            </para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jnz?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jo0?>Transaction
+            type (<type><?xxe-sn 5d3h1b9ogy5 796n4wbk0jo1?>*</type>,
+            <type><?xxe-sn 5d3h1b9ogy5 796n4wbk0jo2?>Type</type>,
+            <type><?xxe-sn 5d3h1b9ogy5 796n4wbk0jo3?>Amend</type>,
+            <type><?xxe-sn 5d3h1b9ogy5 796n4wbk0jo4?>Message</type>) that this
+            authorization applies to. Wildcard if it applies to all
+            types.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jo5?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jo6?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jo7?><guilabel
+            moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jo8?>Product/Sub
+            Product Type</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jo9?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0joa?>Product
+            code and sub product code that this authorization applies to.
+            Wildcard if this line applies to all products.</para><note>
+                <?xxe-sn 5d3h1b9ogy5 796n4wbk0job?>
+
+                <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0joc?>Sub product codes are
+                available only for <xi:include href="../entities_en.xml"
+                xpointer="ent_Banker_G"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+              </note></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jod?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0joe?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jof?><guilabel
+            moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jog?>Sub
+            Type</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0joh?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0joi?>The
+            sub type code for amending a <xi:include href="../entities_en.xml"
+            xpointer="ent_Banker_G"
+            xmlns:xi="http://www.w3.org/2001/XInclude"/>. The values are:
+            Release and *. </para><note>
+                <?xxe-sn 5d3h1b9ogy5 796n4wbk0joj?>
+
+                <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jok?>This field is
+                available when you select Amend from Type for <xi:include
+                href="../entities_en.xml" xpointer="ent_Banker_G"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+              </note></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jol?>
+
+            <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jom?><guilabel
+            moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jon?>Product
+            Type/Tenor Type</guilabel></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0joo?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jop?>The
+            type of product and the Tenor, if applicable.<note>
+                <?xxe-sn 5d3h1b9ogy5 796n4wbk0joq?>
+
+                <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jor?>Tenor type is
+                displayed only for product Banker's Guarantee Issued.</para>
+              </note></para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jos?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jot?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jou?><guilabel
+            moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jov?>Account
+            Number</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jow?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jox?>The
+            Account associated with the authorization rule.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0joy?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0joz?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jp0?><guilabel
+            moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jp1?>Verify</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jp2?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jp3?>Indicates
+            if a user with the 'Verify' permission must verify (submit) the
+            transaction.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jp4?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jp5?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jp6?><guilabel
+            moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jp7?>Authorization
+            Level(s)</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jp8?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jp9?>The
+            authorization level(s) (A, B, C, or D) this rule applies
+            to.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jpa?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpb?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpc?><guilabel
+            moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpd?>Send</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpe?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpf?>Only
+            a user with the 'Send' permission can submit the
+            transaction</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jpg?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jph?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpi?><guilabel
+            moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpj?>Ccy</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpk?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpl?>Currency
+            code for the maximum amount. This currency is the base currency of
+            the company.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jpm?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpn?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpo?>
+            <guilabel moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpp?>Amount</guilabel>
+            </para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpq?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpr?>Maximum
+            transaction amount that a user with this role is authorized to
+            submit a transaction for. If a role 2 is given, then after a user
+            with role 1 has prepared a transaction it must be approved by a
+            person with role 2 before it can be sent.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jps?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpt?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpu?><guilabel><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpv?>Status</guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpw?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpx?>This
+            indicates the status of the pending record set by the checker.
+            </para><note>
+                <?xxe-sn 5d3h1b9ogy5 796n4wbk0jpy?>
+
+                <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jpz?>This column is only
+                available if maker-checker functionality is enabled.</para>
+              </note></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jq0?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jq1?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jq2?><guilabel><?xxe-sn 5d3h1b9ogy5 796n4wbk0jq3?>Maker
+            User </guilabel></para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jq4?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jq5?>Displays
+            the user ID of the maker of the transaction.</para><note>
+                <?xxe-sn 5d3h1b9ogy5 796n4wbk0jq6?>
+
+                <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jq7?>This column is only
+                available if maker-checker functionality is enabled.</para>
+              </note></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jq8?>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jq9?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqa?>
+            <guilabel moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqb?>Add a
+            new Authorization</guilabel> </para></entry>
+
+            <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqc?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqd?>Add
+            an authorization.<note role="TEXT">
+                <?xxe-sn 5d3h1b9ogy5 796n4wbk0jqe?>
+
+                <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqf?>The <guilabel
+                moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqg?>Transaction
+                Type</guilabel> and <guilabel moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqh?>Product</guilabel>
+                can be wildcard's. In some configurations, the system may
+                therefore get several lines matching the context of the
+                current transaction. In order to decide which line should
+                apply, a concept of <literal moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqi?>best
+                match</literal> is introduced whereby the definition of the
+                <guilabel moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqj?>Transaction
+                Type</guilabel> has always the priority on the <guilabel
+                moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqk?>Product</guilabel>.</para>
+              </note>.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jql?>You can modify an
+    authorization by clicking the <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqm?>Edit</guiicon>
+    <inlinemediaobject>
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jqn?>
+
+        <imageobject>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jqo?>
+
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqp?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon in the right-hand column, or delete it by
+    clicking the <guibutton moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqq?>Delete</guibutton>
+    <inlinemediaobject>
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jqr?>
+
+        <imageobject>
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jqs?>
+
+          <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                     width="4mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqt?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jqu?>
+
+      <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqv?>Authorization Form -
+      Authorization</title>
+
+      <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqw?><guiicon
+      moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqx?>Edit</guiicon> and
+      <guibutton moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqy?>Add</guibutton>
+      display the same form, but in the case of <guibutton
+      moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jqz?>Add</guibutton> it is
+      blank (except that the <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jr0?>Currency</emphasis>
+      is set to your company's base currency and the <emphasis
+      role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jr1?>Type</emphasis> and
+      <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jr2?>Product</emphasis>
+      fields are set to wildcard) and in the case of <guibutton
+      moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jr3?>Edit</guibutton> it
+      is preset with the existing details of the authorization. After entering
+      the details, click <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jr4?>Submit</emphasis>
+      at the bottom of the form.</para>
+
+      <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jr5?>The form is as
+      follows:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jr6?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jr7?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jr8?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jr9?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jra?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jrb?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jrc?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrd?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jre?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrf?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrg?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrh?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jri?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jrj?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jrk?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrl?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrm?>
+              <guilabel moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrn?>Type</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jro?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrp?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jrq?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jrr?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrs?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrt?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jru?>Transaction
+              type that this authorization is to apply to. Select from the
+              drop-down list: <type><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrv?>New</type>,
+              <type><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrw?>Amend</type>, or
+              <type><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrx?>Message</type>.
+              Wildcard if it applies to all types.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jry?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jrz?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0js0?>
+              <guilabel moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0js1?>Product</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0js2?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0js3?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0js4?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0js5?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0js6?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0js7?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0js8?>Product
+              that this authorization is to apply to. Select from the
+              drop-down list. Wildcard if it applies to all types. The
+              available options are:<programlisting format="linespecific"><?xxe-sn 5d3h1b9ogy5 796n4wbk0js9?>* (All types)
+Banker's Guarantee
+Banker's Guarantee Received
+Bulk Order
+Credit Note
+Credit Note CR
+Export Collection
+Export Letter of Credit
+Factoring 
+Financing Request
+Foreign Exchange
+Fund Transfer
+Import Collection
+Import Letter of Credit
+Import Open Account
+Invoice
+Invoice Payable
+Inward Remittance
+Issued Letter of Indemnity
+Issued Standby LC
+License
+Loan
+Purchase Order
+Purchase Order Apply
+Received Standby LC
+Secure Email
+Shipping Guarantee
+Term Deposit</programlisting></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jsa?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsb?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsc?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsd?>Sub Product
+              Type</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jse?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsf?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jsg?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jsh?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsi?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsj?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsk?>The
+              sub product type for the selected product, if applicable.<note>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jsl?>
+
+                  <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsm?>Sub product type is
+                  available only for <xi:include href="../entities_en.xml"
+                  xpointer="ent_Banker_G"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jsn?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jso?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsp?>
+              <guilabel moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsq?>Product
+              Type</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsr?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jss?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jst?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jsu?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsv?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsw?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsx?>The
+              product type for the selected product, if
+              applicable.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jsy?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jsz?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jt0?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jt1?>Tenor</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jt2?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jt3?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jt4?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jt5?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jt6?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jt7?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jt8?>The
+              period the <xi:include href="../entities_en.xml"
+              xpointer="ent_Banker_G"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> is defined for. It
+              is valid from the date of application to the expiry
+              date.</para><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jt9?>Valid
+              values are:<programlisting><?xxe-sn 5d3h1b9ogy5 796n4wbk0jta?>*
+Upto 1 Year
+From 1 Year to 3 Year 
+From 3 Year to 5 Year
+More than 5 Year</programlisting></para><note>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jtb?>
+
+                  <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jtc?><orderedlist>
+                      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jtd?>
+
+                      <listitem>
+                        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jte?>
+
+                        <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jtf?>Selecting any
+                        of the options starts the period of the application
+                        from 0 days. For example, selecting 'From 1 Year to 3
+                        Year' means from 0 days to 3 years. Similarly,
+                        selecting 'From 3 Year to 5 Year' means from 0 days to
+                        5 years.</para>
+                      </listitem>
+
+                      <listitem>
+                        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jtg?>
+
+                        <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jth?>This field is
+                        displayed only for product <xi:include
+                        href="../entities_en.xml" xpointer="ent_Banker_G"
+                        xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+                      </listitem>
+
+                      <listitem>
+                        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jti?>
+
+                        <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jtj?>This field is
+                        configurable and can be changed as per the bank's
+                        requirement.</para>
+                      </listitem>
+                    </orderedlist></para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jtk?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jtl?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jtm?><guilabel
+              moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jtn?>Sub
+              Type</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jto?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jtp?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jtq?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jtr?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jts?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jtt?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jtu?>The
+              sub type code for amending a BG. Valid values are: Release and
+              *.</para><note>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jtv?>
+
+                  <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jtw?>This field is
+                  available when you select Amend from Type for <xi:include
+                  href="../entities_en.xml" xpointer="ent_Banker_G"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jtx?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jty?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jtz?>
+              <guilabel moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0ju0?>Limit
+              Amount</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0ju1?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0ju2?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0ju3?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0ju4?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0ju5?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0ju6?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0ju7?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0ju8?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0ju9?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jua?>The
+              Currency code and maximum amount authorized for the specified
+              combination of <varname><?xxe-sn 5d3h1b9ogy5 796n4wbk0jub?>type</varname>,
+              <varname><?xxe-sn 5d3h1b9ogy5 796n4wbk0juc?>product</varname>.
+              Click the magnifying glass icon to display and select from a
+              list of valid currency codes.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jud?>
+
+              <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jue?><para><?xxe-sn 5g3kc4tktsz nz18ij6ekln7?><guilabel
+              moreinfo="none"><?xxe-sn 5g3kc4tktsz nz18ij6ekln8?>Verify</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jug?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0juh?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jui?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0juj?>
+
+                    <imagedata fileref="../images/char_check.gif"
+                               role="CHAR_CHECK" width="3mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0juk?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jul?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jum?>Click
+              this box if a user with the 'Verify' permission must verify
+              (submit) the transaction before the authorization matrix is
+              applied.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jun?>
+
+              <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0juo?><para><?xxe-sn 5g3kc4tktsz nz18ij6ekln9?><guilabel
+              moreinfo="none"><?xxe-sn 5g3kc4tktsz nz18ij6eklna?>Send</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0juq?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jur?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jus?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jut?>
+
+                    <imagedata fileref="../images/char_check.gif"
+                               role="CHAR_CHECK" width="3mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0juu?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0juv?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0juw?>Send
+              indicates only a user with the 'Send' permission can submit the
+              transaction, after the authorization matrix has been
+              applied.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jux?>
+
+              <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0juy?><para><?xxe-sn 5g3kc4tktsz nz18ij6eklnb?><guilabel
+              moreinfo="none"><?xxe-sn 5g3kc4tktsz nz18ij6eklnc?>Sequential</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jv0?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jv1?><inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jv2?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jv3?>
+
+                    <imagedata fileref="../images/char_check.gif"
+                               role="CHAR_CHECK" width="3mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jv4?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jv5?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jv6?>If
+              'Sequential' is selected, when multiple authorization levels are
+              required for a transaction, they must be performed in the
+              sequence defined under authorization levels below. Otherwise,
+              all levels must still authorize the transaction but they can be
+              in any order.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jv7?>After entering the
+      details, click <emphasis role="bold"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jv8?>Submit</emphasis>
+      at the bottom of the form.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jv9?>
+
+      <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jva?>Authorization Form -
+      Authorization Level(s)</title>
+
+      <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvb?>This section is
+      used to define authorization Levels. The form is as follows:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jvc?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jvd?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jve?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvf?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvg?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jvh?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jvi?>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvj?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvk?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvl?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvm?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvn?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvo?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jvp?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jvq?>
+
+              <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvr?><para><?xxe-sn 5g3kc4tktsz nz18ij6eklnd?><guilabel
+              moreinfo="none"><?xxe-sn 5g3kc4tktsz nz18ij6eklne?>
+              Authorization Levels</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvt?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvu?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jvv?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jvw?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvx?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvy?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jvz?>Select
+              the authorization level that must be applied to the transaction
+              before it can be sent. When multiple levels are selected, a user
+              defined with each level is required to authorize the transaction
+              before it can be submitted. When multiple authorization levels
+              are selected, and the Sequential check box is ticked, users with
+              each level of authority must authorize the transaction, in the
+              order shown. (a user can have only one authorization level. See
+              <emphasis><?xxe-sn 5d3h1b9ogy5 796n4wbk0jw0?>User
+              Maintenance&gt; Profiles).</emphasis></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jw1?>
+
+              <entry><?xxe-sn 5d3h1b9ogy5 796n4wbk0jw2?><para><?xxe-sn 5g3kc4tktsz nz18ij6eklnf?><guilabel
+              moreinfo="none"><?xxe-sn 5g3kc4tktsz nz18ij6eklng?>Add
+              Authorization Level</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jw4?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jw5?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3h1b9ogy5 796n4wbk0jw6?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3h1b9ogy5 796n4wbk0jw7?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jw8?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jw9?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwa?>Click
+              this button to select additional levels required to authorize a
+              transaction.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3h1b9ogy5 796n4wbk0jwb?>
+
+      <title><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwc?>Authorization Form - Action
+      Buttons</title>
+
+      <para role="TEXT"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwd?>The operations that
+      can be performed from this form are listed below. They appear at the
+      bottom of the page. For each of them, a pop-up window will appear to
+      confirm the choice.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3h1b9ogy5 796n4wbk0jwe?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5d3h1b9ogy5 796n4wbk0jwf?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwg?></colspec>
+
+          <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwh?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jwi?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jwj?>
+
+              <entry namest="c1" valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwk?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwl?>Operation</para></entry>
+
+              <entry nameend="c2" valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwm?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwn?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3h1b9ogy5 796n4wbk0jwo?>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jwp?>
+
+              <entry valign="middle"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwq?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwr?>
+              <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jws?>Save</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwt?><para><?xxe-sn 5fnv95es6ar nz18ij6ekljm?>Save
+              the authorization rule in draft state to edit at a later time.
+              <note>
+                  <?xxe-sn 5fnv95es6ar nz18ij6ekljn?>
+
+                  <para><?xxe-sn 5fnv95es6ar nz18ij6ekljo?>For the
+                  authorization to take effect in the system, you'll have to
+                  submit it.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jww?>
+
+              <entry valign="middle"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwx?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwy?>
+              <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jwz?>Submit</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jx0?><para><?xxe-sn 5fnv95es6ar nz18ij6ekljp?>Save
+              the authorization rule. <note>
+                  <?xxe-sn 5fnv95es6ar nz18ij6ekljq?>
+
+                  <para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jx2?>Transactions
+                  affected but the rule, that have not already be authorized,
+                  will have to be reauthorized according to the new
+                  rule.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jx3?>
+
+              <entry valign="middle"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jx4?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jx5?>
+              <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jx6?>Cancel</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jx7?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jx8?>Leave
+              the current page and return to the System Features
+              menu.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3h1b9ogy5 796n4wbk0jx9?>
+
+              <entry valign="middle"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jxa?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jxb?>
+              <guiicon moreinfo="none"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jxc?>Help</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3h1b9ogy5 796n4wbk0jxd?><para><?xxe-sn 5d3h1b9ogy5 796n4wbk0jxe?>Open
+              a pop-up window displaying the online help pages.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+</chapter>
+<?xxe-revisions
+#4 2024-09-30T08:21:16Z anpande2
+#3 2024-09-18T06:17:38Z msiripur
+1sPEAAABhLwfAIIBhLlBAAaBAXJqa2trNWtzgfFLEylDBBNyEw4zLjMUY4ETcykBAVMEQwUzDnMO
+Uy1DBUMzQwRjLRMEQ1ZDFlMEQzEjNBMEIywBATMEU1cTFQEBUwRzMCM9U4FjMykBAhMMgw5zDoMt
+UwVTMscjLRMEc1ZDFlMEczEjNBMEYy1TBJNXQxYTBHMwIz5DKlOCt0AAgtBEgeI0gfIik32B0h+O
+MYFKRKwggTSBqVz9hlKBn1mBlWCpETeEEopZdeJJi0qCCrAWgrhXLoHJPIIDo1MlhFWBiUHUXut6
+IP1UgZMBnCGBj3aFLpQ7xIEIgdNVJYIKljo49k0AgQeXZSWEVSuBkjo=
+
+#2 2024-07-26T09:50:59Z anpande2
+1sPEAAABhLlBAIE7hLYOAANlTGZ2d3OTRSMHE0BTEiM+IwQTBCNAUwVTDHMIQ4HcJSM9YwRDgfwe
+UzoBAVMWcw4TLWOFH3M6YwRTBRMMcw6DLVOFGXM6UwUTCCNJY5EncznHYyJzDoMtU4g6czkBATME
+QyRzDoMtM51WAIGuAZN+alOB2iiOKkiChwOIP4wcQctYgZB/gfI0+0mM1lSLKBC+Y4LaLoKXQIxU
+xxEQnHikYIYpmF4Qg6NKkg+MVGUQxAqJIoxUZw==
+#1 2024-07-26T09:47:06Z anpande2
+1sPEAAABhK5YADCErlgAABYTc4SbCBMNQ4EUQwkTBUM0U08zLVOQcQCBgzyDl1maLb0BmSaBSZMz
+gQk=
+?>

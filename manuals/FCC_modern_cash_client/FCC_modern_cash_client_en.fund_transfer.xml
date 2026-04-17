@@ -1,0 +1,3313 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Fund Transfer: Cash;PERM=FT_access;" id="Cash_FT_UX"
+         role="TOPIC">
+  <?xxe-sn 5gi7ykm2oy5 796n4wbk0j06?>
+
+  <title><?xxe-sn 5gi7ykm2oy5 796n4wbk0j07?><application><?xxe-sn 5gi7ykm2oy5 796n4wbk0j08?>Fund
+  Transfer</application></title>
+
+  <para role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j09?>You can use this module
+  to initiate a fund transfer for various reasons like national or
+  international trade agreements etc.The Ordering Bank can subsequently send
+  an acknowledgement upon successful completion of fund transfer. This module
+  enables you, on behalf of your company (the applicant) to do four types of
+  transfer: <itemizedlist>
+      <?xxe-sn 5jkhu71ts5p 796n4wbk0j4l?>
+
+      <listitem>
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0j4m?>
+
+        <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j4n?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0j4o?>Internal
+        Transfer</guimenu></para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0j4p?>
+
+        <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j4q?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0j4r?>Third
+        Party Transfer</guimenu></para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0j4s?>
+
+        <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j4t?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0j4u?>Domestic</guimenu></para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0j4v?>
+
+        <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j4w?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0j4x?>International
+        MT 103</guimenu></para>
+      </listitem>
+    </itemizedlist></para>
+
+  <section condition="TITLE=Fund Transfer Landing Page;PERM=FT_access;ACCESS=FT_GENERAL_CASH"
+           role="TOPIC">
+    <?xxe-sn 5gi7ykm2oy5 796n4wbk0j0a?>
+
+    <title><?xxe-sn 5gi7ykm2oy5 796n4wbk0j0b?>Fund Transfer Landing
+    Page</title>
+
+    <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j0c?>The Fund Transfer Landing page
+    displays a list of Fund Transfer transactions made by the user, that are
+    in various stages of their life cycle. The requests are displayed in
+    multiple tabs based on the current status of request. The Landing page
+    view is customizable based on your requirement.<note>
+        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j0d?>
+
+        <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j0e?>You can customise the list of
+        columns displayed through SDK.</para>
+      </note></para>
+
+    <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j0f?>The following image illustrates
+    the Fund Transfer Landing page:</para>
+
+    <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j0g?><inlinemediaobject>
+        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j0h?>
+
+        <imageobject>
+          <?xxe-sn 5gi7ykm2oy5 796n4wbk0j0i?>
+
+          <imagedata fileref="images/ft_landing.png" width="165mm"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j0j?></imagedata>
+        </imageobject>
+      </inlinemediaobject></para>
+
+    <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j0k?><variablelist role="TEXT">
+        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j0l?>
+
+        <varlistentry>
+          <?xxe-sn 5jkhu71ts5p 796n4wbk0iz3?>
+
+          <term><?xxe-sn 5jkhu71ts5p 796n4wbk0iz4?><guimenuitem
+          moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0iz5?>Templates</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 5jkhu71ts5p 796n4wbk0iz6?>
+
+            <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0iz7?>Use this
+            option to Create, Edit and Delete a Fund Transfer template.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist><variablelist role="TEXT">
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0iz8?>
+
+        <varlistentry>
+          <?xxe-sn 5jkhu71ts5p 796n4wbk0iz9?>
+
+          <term><?xxe-sn 5jkhu71ts5p 796n4wbk0iza?><guimenuitem
+          moreinfo="none" role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0izb?>Initiate
+          Fund Transfer</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 5jkhu71ts5p 796n4wbk0izc?>
+
+            <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0izd?>Use this
+            option to initiate a new fund transfer request. Upon clicking, you
+            are prompted to select the 'Fund Transfer Type' to proceed with
+            initiation form. You can select any of <guibutton><?xxe-sn 5jkhu71ts5p 796n4wbk0j4y?>Internal</guibutton>,
+            <guibutton><?xxe-sn 5jkhu71ts5p 796n4wbk0j4z?>Third
+            Party</guibutton>, <guibutton><?xxe-sn 5jkhu71ts5p 796n4wbk0j50?>Domestic</guibutton>,
+            <guibutton><?xxe-sn 5jkhu71ts5p 796n4wbk0j51?>International
+            MT103</guibutton> transfer types. </para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+
+    <para role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j0r?>The Fund Transfer
+    listing page segregates transactions based on their current status like
+    draft, pending approval from client, pending at bank, approved, rejected,
+    recurring and future dated. The following ribbon items enable you to
+    perform various actions on individual transaction or in bulk, based on the
+    tab you are on. Individual tabs and related functionality are described
+    below: <inlinemediaobject>
+        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j0s?>
+
+        <imageobject>
+          <?xxe-sn 5gi7ykm2oy5 796n4wbk0j0t?>
+
+          <imagedata fileref="images/ft_listing.png" width="165mm"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j0u?></imagedata>
+        </imageobject>
+      </inlinemediaobject><note>
+        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j0v?>
+
+        <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j0w?>Refer section <emphasis
+        role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j0x?>Information on
+        Action</emphasis> for details on actions available on each of the
+        listed ribbon items.</para>
+      </note><informaltable role="TEXT">
+        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j0y?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5gi7ykm2oy5 796n4wbk0j0z?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j10?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j11?></colspec>
+
+          <thead>
+            <?xxe-sn 5gi7ykm2oy5 796n4wbk0j12?>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j13?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j14?><para
+              role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j15?>Tab</para></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j16?><para
+              role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j17?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5gi7ykm2oy5 796n4wbk0j18?>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j19?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1a?><emphasis
+              role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1b?>Draft</emphasis></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1c?><para
+              role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1d?>Lists all the
+              Fund Transfer transactions that are in draft state and also the
+              transactions that checker has returned for improvement.<note>
+                  <?xxe-sn 5gi7ykm2oy5 796n4wbk0j1e?>
+
+                  <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1f?><guimenuitem
+                  moreinfo="none"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1g?>Draft</guimenuitem>
+                  tab is available only to maker user.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j1h?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1i?><emphasis
+              role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1j?>Pending
+              Approval</emphasis></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1k?><para
+              role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1l?>Lists all
+              existing Fund Transfer requests that are awaiting client
+              approval from a second user within the corporate.<note>
+                  <?xxe-sn 5gi7ykm2oy5 796n4wbk0j1m?>
+
+                  <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1n?><itemizedlist>
+                      <?xxe-sn 5gi7ykm2oy5 796n4wbk0j1o?>
+
+                      <listitem>
+                        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j1p?>
+
+                        <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1q?>The <emphasis
+                        role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1r?>Authorise</emphasis>
+                        action item is available only for a checker
+                        user.</para>
+                      </listitem>
+
+                      <listitem>
+                        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j1s?>
+
+                        <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1t?>A user with
+                        batch submission permission can select multiple
+                        transactions to <emphasis role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1u?>Approve</emphasis>
+                        or <emphasis role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1v?>Return</emphasis>
+                        though the check-box provided for every transactions
+                        listed in this tab.</para>
+                      </listitem>
+
+                      <listitem>
+                        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j1w?>
+
+                        <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1x?>It is
+                        mandatory to provide the comments to return a
+                        transaction.</para>
+                      </listitem>
+                    </itemizedlist></para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j1y?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j1z?><emphasis
+              role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j20?>Pending at
+              Bank</emphasis></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j21?><para
+              role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j22?>Lists all
+              existing Fund Transfer requests that are awaiting bank
+              approval.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0ize?>
+
+              <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0izf?><emphasis
+              role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0izg?>Approved</emphasis></entry>
+
+              <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0izh?><para
+              role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0izi?>Lists all the
+              transactions approved by the bank.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0izj?>
+
+              <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0izk?><emphasis
+              role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0izl?>Rejected</emphasis></entry>
+
+              <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0izm?><para
+              role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0izn?>Lists all the
+              transactions that are rejected by the bank. The status given to
+              such records is "Not Processed".</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0izo?>
+
+              <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0izp?><emphasis
+              role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0izq?>Recurring</emphasis></entry>
+
+              <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0izr?><para
+              role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0izs?>Lists all the
+              recurring Fund Transfer transactions that are periodically
+              triggered.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j23?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j24?><emphasis
+              role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j25?>Future
+              Dated</emphasis></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j26?><para
+              role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j27?>Lists all the
+              transactions that are to be executed on a future
+              date.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j2s?>The
+    <guiicon><?xxe-sn 5gi7ykm2oy5 796n4wbk0j2t?>Advance Filter</guiicon>
+    presents you with various filter options like <emphasis
+    role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j2u?>Entity</emphasis>,
+    <emphasis role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j2v?>Channel
+    Reference</emphasis>, <emphasis role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j2w?>Transfer
+    Type</emphasis> and more. Enter the relevant search criterion and apply
+    the filter to list all the relevant Fund Transfer requests. You can also
+    select the time frame for which data needs to be fetched. You can also
+    save filter preference by clicking on <guiicon><?xxe-sn 5gi7ykm2oy5 796n4wbk0j2y?>Save
+    as New View</guiicon> and enter the name of new view, you may also select
+    "<emphasis role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j2z?>Make Preference
+    as Default</emphasis>" to set the default preference to newly created
+    view.</para>
+
+    <para role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j30?>You can perform the
+    following actions on the listed cheque requests:<itemizedlist>
+        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j31?>
+
+        <listitem>
+          <?xxe-sn 5gi7ykm2oy5 796n4wbk0j32?>
+
+          <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j33?><emphasis
+          role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j34?>Search</emphasis>:
+          Enter any of the <guiicon><?xxe-sn 5gi7ykm2oy5 796n4wbk0j35?>Advance
+          Filter</guiicon> search criterion in the search box to display the
+          required list of fund transfer transactions.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5gi7ykm2oy5 796n4wbk0j36?>
+
+          <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j37?><emphasis
+          role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j38?>CSV
+          Download</emphasis>: Download the list of fund transfer transactions
+          displayed on the dashboard.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5gi7ykm2oy5 796n4wbk0j39?>
+
+          <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3a?><emphasis
+          role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3b?>Column
+          Filter</emphasis>: Add the column filter value to narrow down the
+          search criterion for the listed fund transfer transactions.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5gi7ykm2oy5 796n4wbk0j3c?>
+
+          <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3d?><emphasis
+          role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3e?>Customize</emphasis>:
+          You can customize the order in which the fund transfer request
+          information is displayed. You can achieve following customizations
+          through this feature:<itemizedlist>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j3f?>
+
+              <listitem>
+                <?xxe-sn 5gi7ykm2oy5 796n4wbk0j3g?>
+
+                <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3h?>Select the columns
+                that you wish to display, un-select the column names to hide
+                the columns.</para>
+              </listitem>
+
+              <listitem>
+                <?xxe-sn 5gi7ykm2oy5 796n4wbk0j3i?>
+
+                <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3j?>Click on lock icon to
+                freeze the position of the column. The frozen columns are
+                placed on the left of screen. You can freeze a maximum of
+                three columns.</para>
+              </listitem>
+
+              <listitem>
+                <?xxe-sn 5gi7ykm2oy5 796n4wbk0j3k?>
+
+                <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3l?>You can drag and drop
+                a column name to rearrange the table columns. Hover over
+                multiple dots icon against each column name to, a hand icon
+                appears, which suggests that the column is ready to be dragged
+                and dropped.</para>
+              </listitem>
+            </itemizedlist><note>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j3m?>
+
+              <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3n?>This feature is
+              available for all the tables of <productname id="ent_appli"
+              role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3o?>Fusion Corporate
+              Channels</productname>.</para>
+            </note></para>
+        </listitem>
+      </itemizedlist></para>
+
+    <section role="TEXT">
+      <?xxe-sn 5gi7ykm2oy5 796n4wbk0j3p?>
+
+      <title><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3q?>Information on Actions</title>
+
+      <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3r?>This section describes all the
+      actions that you can perform on fund transfer transactions. The actions
+      are available in relevant tabs of the ribbon.</para>
+
+      <note>
+        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j3s?>
+
+        <itemizedlist>
+          <?xxe-sn 5gi7ykm2oy5 796n4wbk0j3t?>
+
+          <listitem>
+            <?xxe-sn 5gi7ykm2oy5 796n4wbk0j3u?>
+
+            <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3v?>Actions are based on user
+            persona, like a maker user will have the action <guilabel
+            moreinfo="none"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3w?>Edit</guilabel>
+            (update an existing transaction), <guilabel role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3x?>View</guilabel>
+            (view the details of the individual transactions), <guilabel
+            role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3y?>Details</guilabel>
+            (view the full details of the transactions), <guilabel
+            role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j3z?>Discard</guilabel>
+            (delete an existing draft transaction).</para>
+          </listitem>
+        </itemizedlist>
+      </note>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j40?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5gi7ykm2oy5 796n4wbk0j41?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j42?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j43?></colspec>
+
+          <thead>
+            <?xxe-sn 5gi7ykm2oy5 796n4wbk0j44?>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j45?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j46?><para
+              role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j47?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j48?><para
+              role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j49?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5gi7ykm2oy5 796n4wbk0j4a?>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j4b?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4c?><guilabel
+              moreinfo="none"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4d?>Edit</guilabel></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4e?><para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4f?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5gi7ykm2oy5 796n4wbk0j4g?>
+
+                  <imageobject>
+                    <?xxe-sn 5gi7ykm2oy5 796n4wbk0j4h?>
+
+                    <imagedata fileref="images/edit_action.png" width="5mm"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4i?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to edit the transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j4j?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4k?><para
+              role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4l?><guilabel
+              role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4m?>View</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4n?><para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4o?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5gi7ykm2oy5 796n4wbk0j4p?>
+
+                  <imageobject>
+                    <?xxe-sn 5gi7ykm2oy5 796n4wbk0j4q?>
+
+                    <imagedata fileref="images/view_action.png" width="5mm"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4r?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to view the detail of individual
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j4s?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4t?><guilabel
+              role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4u?>Details</guilabel></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4v?><para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4w?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5gi7ykm2oy5 796n4wbk0j4x?>
+
+                  <imageobject>
+                    <?xxe-sn 5gi7ykm2oy5 796n4wbk0j4y?>
+
+                    <imagedata fileref="images/details_action.png" width="5mm"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j4z?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to see the details of the selected
+              transaction. For detailed information refer section Transaction
+              Details.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j50?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j51?><guilabel
+              role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j52?>User
+              Audit</guilabel></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j53?><para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j54?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5gi7ykm2oy5 796n4wbk0j55?>
+
+                  <imageobject>
+                    <?xxe-sn 5gi7ykm2oy5 796n4wbk0j56?>
+
+                    <imagedata fileref="images/audit_action.png" width="5mm"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j57?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to view the audit trail of transaction.
+              This option shows all the users associated with the transaction
+              since its initiation.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j58?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j59?><guilabel
+              moreinfo="none"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5a?>Discard</guilabel></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5b?><para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5c?>Click
+              on the vertical three dots icon <inlinemediaobject>
+                  <?xxe-sn 5gi7ykm2oy5 796n4wbk0j5d?>
+
+                  <imageobject>
+                    <?xxe-sn 5gi7ykm2oy5 796n4wbk0j5e?>
+
+                    <imagedata fileref="images/discard_action.png" width="5mm"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5f?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> followed by <emphasis
+              role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5g?>Discard</emphasis>
+              to discard the selected transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j5h?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5i?><para
+              role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5j?><guilabel
+              moreinfo="none"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5k?>Authorise</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5l?><para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5m?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5gi7ykm2oy5 796n4wbk0j5n?>
+
+                  <imageobject>
+                    <?xxe-sn 5gi7ykm2oy5 796n4wbk0j5o?>
+
+                    <imagedata fileref="images/authorise.png" width="5mm"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5p?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to authorise the selected transaction.
+              You can either approve or return the transaction.<note>
+                  <?xxe-sn 5gi7ykm2oy5 796n4wbk0j5q?>
+
+                  <itemizedlist>
+                    <?xxe-sn 5gi7ykm2oy5 796n4wbk0j5r?>
+
+                    <listitem>
+                      <?xxe-sn 5gi7ykm2oy5 796n4wbk0j5s?>
+
+                      <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5t?>Option to
+                      <emphasis role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5u?>Approve</emphasis>
+                      or <emphasis role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5v?>Return</emphasis>
+                      a transaction is available only to checker user.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5gi7ykm2oy5 796n4wbk0j5w?>
+
+                      <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5x?>It is mandatory
+                      to provide the comments to return the
+                      transaction.</para>
+                    </listitem>
+                  </itemizedlist>
+                </note> </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0kk4?>
+
+              <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kk5?><para
+              role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kk6?> <guilabel
+              moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kk7?>Delete</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kk8?><para><?xxe-sn 5jkhu71ts5p 796n4wbk0kk9?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5jkhu71ts5p 796n4wbk0kka?>
+
+                  <imageobject>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kkb?>
+
+                    <imagedata fileref="images/discard_action.png" width="5mm"><?xxe-sn 5jkhu71ts5p 796n4wbk0kkc?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to delete the rejected fund transfer
+              events from the list so that it is no longer available in Fusion
+              Corporate Channels.</para> <note>
+                  <?xxe-sn 5jkhu71ts5p 796n4wbk0kkd?>
+
+                  <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kke?>You can select and
+                  clear or delete multiple transactions in a single click,
+                  using the icon <inlinemediaobject>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0kkf?>
+
+                      <imageobject>
+                        <?xxe-sn 5jkhu71ts5p 796n4wbk0kkg?>
+
+                        <imagedata fileref="images/clear_delete_action.png"
+                                   width="15mm"><?xxe-sn 5jkhu71ts5p 796n4wbk0kkh?></imagedata>
+                      </imageobject>
+                    </inlinemediaobject>. The transaction is cleared or
+                  deleted based on the transaction type.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0kkm?>
+
+              <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kkn?><para
+              role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kko?> <guilabel
+              moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kkp?>Cancel</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kkq?><para><?xxe-sn 5jkhu71ts5p 796n4wbk0kkr?>Click
+              on this icon <inlinemediaobject>
+                  <?xxe-sn 5jkhu71ts5p 796n4wbk0kks?>
+
+                  <imageobject>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kkt?>
+
+                    <imagedata fileref="images/cancel_ft.png" width="5mm"><?xxe-sn 5jkhu71ts5p 796n4wbk0kku?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> to cancel a future dated Fund Transfer
+              request. This option is available to both maker and checker
+              user.</para> <note>
+                  <?xxe-sn 5jkhu71ts5p 796n4wbk0kkv?>
+
+                  <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kkw?>You can select and
+                  clear or delete multiple transactions in a single click,
+                  using the icon <inlinemediaobject>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0kkx?>
+
+                      <imageobject>
+                        <?xxe-sn 5jkhu71ts5p 796n4wbk0kky?>
+
+                        <imagedata fileref="images/clear_delete_action.png"
+                                   width="15mm"><?xxe-sn 5jkhu71ts5p 796n4wbk0kkz?></imagedata>
+                      </imageobject>
+                    </inlinemediaobject>. The transaction is cleared or
+                  deleted based on the transaction type.</para>
+                </note></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Transaction Details;PERM=SE_access;ACCESS=FT_TPT_DETAIL_UX"
+             role="Topic">
+      <?xxe-sn 5gi7ykm2oy5 796n4wbk0j5y?>
+
+      <title><?xxe-sn 5gi7ykm2oy5 796n4wbk0j5z?>Transaction Details</title>
+
+      <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j60?>This section describes the
+      information presented on clicking the details button against any given
+      transaction:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j61?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5gi7ykm2oy5 796n4wbk0j62?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j63?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j64?></colspec>
+
+          <thead>
+            <?xxe-sn 5gi7ykm2oy5 796n4wbk0j65?>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j66?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j67?><para
+              role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j68?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j69?><para
+              role="TEXT"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j6a?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5gi7ykm2oy5 796n4wbk0j6b?>
+
+            <row>
+              <?xxe-sn 5gi7ykm2oy5 796n4wbk0j6c?>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j6d?><guilabel
+              role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j6e?>Details</guilabel></entry>
+
+              <entry valign="top"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j6f?><para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j6g?>Displays
+              the Fund Transfer details. The information is spread over three
+              tabs which are described below:<itemizedlist>
+                  <?xxe-sn 5gi7ykm2oy5 796n4wbk0j6h?>
+
+                  <listitem>
+                    <?xxe-sn 5gi7ykm2oy5 796n4wbk0j6i?>
+
+                    <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j6j?><emphasis
+                    role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j6k?>Transaction
+                    Details</emphasis>: Displays the details of Fund transfer
+                    request that is opened from the listing page. The tab
+                    opens details in read-only mode. To facilitate you to
+                    navigate back to landing page and view the overall
+                    transaction journey following one-click buttons are
+                    available on Transaction Details tab: <itemizedlist>
+                        <?xxe-sn 5jkhu71ts5p 796n4wbk0j0t?>
+
+                        <listitem>
+                          <?xxe-sn 5jkhu71ts5p 796n4wbk0j0u?>
+
+                          <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j0v?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0j0w?>Fund
+                          Transfer Landing</guimenu>: Click on this icon to
+                          navigate back to Fund Transfer Landing page.</para>
+                        </listitem>
+
+                        <listitem>
+                          <?xxe-sn 5jkhu71ts5p 796n4wbk0j0x?>
+
+                          <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j0y?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0j0z?>Journey</guimenu>:
+                          Click on this icon to view the history of events
+                          that the transaction has gone through. Furthermore
+                          you can click on any specific event within the
+                          journey to see all that users that acted upon the
+                          transaction.</para>
+                        </listitem>
+                      </itemizedlist></para>
+                  </listitem>
+
+                  <listitem>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0izt?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0izu?><emphasis
+                    role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0izv?>Events</emphasis>:
+                    Displays the history of events that transaction has gone
+                    through. The transactions are either acknowledged by the
+                    bank or a reporting event is initiated by bank that
+                    requires an action from corporate user. You can search an
+                    event executed on transaction, apply filter and sort the
+                    events to suit your need. Events tab is further divided
+                    into three tabs:<itemizedlist>
+                        <?xxe-sn 5jkhu71ts5p 796n4wbk0izw?>
+
+                        <listitem>
+                          <?xxe-sn 5jkhu71ts5p 796n4wbk0izx?>
+
+                          <para><?xxe-sn 5jkhu71ts5p 796n4wbk0izy?><emphasis
+                          role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0izz?>Completed</emphasis>:
+                          Displays the details of transaction that is approved
+                          by the bank. The tab opens details in read-only
+                          mode.</para>
+                        </listitem>
+
+                        <listitem>
+                          <?xxe-sn 5jkhu71ts5p 796n4wbk0j00?>
+
+                          <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j01?><emphasis
+                          role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0j02?>Pending</emphasis>:
+                          Displays transaction that is pending approval from
+                          another corporate user (to meet the authorization
+                          matrix criterion) or approval from bank.</para>
+                        </listitem>
+
+                        <listitem>
+                          <?xxe-sn 5jkhu71ts5p 796n4wbk0j03?>
+
+                          <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j04?><emphasis
+                          role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0j05?>Draft</emphasis>:
+                          Lists only the saved transactions and not the
+                          submitted ones.</para>
+                        </listitem>
+                      </itemizedlist><note>
+                        <?xxe-sn 5jkhu71ts5p 796n4wbk0j06?>
+
+                        <itemizedlist>
+                          <?xxe-sn 5jkhu71ts5p 796n4wbk0j07?>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0j08?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j09?>These tabs
+                            are displayed based on user persona and permissions
+                            assigned, as in, maker user will see all three tabs
+                            while checker user will see Completed and Pending
+                            tabs only.</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0j0a?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j0b?>If you are
+                            login as maker user, you have the access to edit a
+                            draft transaction, while if you login as checker
+                            user, you have permissions to either return or
+                            approve the transaction.</para>
+                          </listitem>
+                        </itemizedlist>
+                      </note></para>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j0c?><inlinemediaobject>
+                        <?xxe-sn 5jkhu71ts5p 796n4wbk0j0d?>
+
+                        <imageobject>
+                          <?xxe-sn 5jkhu71ts5p 796n4wbk0j0e?>
+
+                          <imagedata fileref="images/new_events.png"
+                                     width="80mm"><?xxe-sn 5jkhu71ts5p 796n4wbk0j0f?></imagedata>
+                        </imageobject>
+                      </inlinemediaobject><note>
+                        <?xxe-sn 5jkhu71ts5p 796n4wbk0j0g?>
+
+                        <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j0h?>In case an
+                        action is pending on the corporate user, a <emphasis
+                        role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0j0i?>Respond</emphasis>
+                        button is present against the stated event, that
+                        navigates user to screen to perform the respective
+                        action.</para>
+                      </note></para>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j0j?>If you are
+                    viewing the transaction details of an amended transaction,
+                    you can use the <emphasis role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0j0k?>Comparison</emphasis>
+                    button to see a comparative view of amended transaction
+                    (N) and transaction on which amendment was made
+                    (N-1).</para>
+                  </listitem>
+
+                  <listitem>
+                    <?xxe-sn 5gi7ykm2oy5 796n4wbk0j6o?>
+
+                    <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j6p?><emphasis
+                    role="bold"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j6q?>Additional
+                    Information</emphasis>: Lists the 'Customer Attachments'
+                    added as part of this transaction.</para>
+                  </listitem>
+                </itemizedlist></para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section condition="TITLE=Template;PERM=lc_access;ACCESS=LC_LCSTD_TM_UX"
+           role="TOPIC">
+    <?xxe-sn 5jkhu71ts5p 796n4wbk0j10?>
+
+    <title><?xxe-sn 5jkhu71ts5p 796n4wbk0j11?>Templates</title>
+
+    <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0j12?>Click on <emphasis
+    role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0j13?>Templates</emphasis> icon
+    on the landing page to open the Template Maintenance form. The Template
+    Maintenance form displays a list of templates that the corporate user has
+    created. The list of templates are segregated over the following
+    tabs:<itemizedlist>
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0j14?>
+
+        <listitem>
+          <?xxe-sn 5jkhu71ts5p 796n4wbk0j15?>
+
+          <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j16?>Recently Updated: Lists all
+          the recently updated templates.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5jkhu71ts5p 796n4wbk0j17?>
+
+          <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j18?>Frequently Used: Lists all
+          the frequently used templates.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5jkhu71ts5p 796n4wbk0j19?>
+
+          <para><?xxe-sn 5jkhu71ts5p 796n4wbk0j1a?>All: Lists all the
+          templates.</para>
+        </listitem>
+      </itemizedlist></para>
+
+    <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0j1b?>Click on <emphasis
+    role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0j1c?>Create Template</emphasis>
+    button to create a new template. The system will request a template name
+    to be entered that can be used at a later stage to create further Fund
+    Transfers with similar details. Refer the General Details section of
+    respective transfer types for description of fields.</para>
+  </section>
+
+  <section condition="TITLE=Term Deposit;PERM=TD_access" role="Topic">
+    <?xxe-sn 5gi7ykm2oy5 796n4wbk0j6z?>
+
+    <title><?xxe-sn 5gi7ykm2oy5 796n4wbk0j70?>Initiate Fund Transfer</title>
+
+    <para><?xxe-sn 5gi7ykm2oy5 796n4wbk0j71?>Click on this icon
+    <inlinemediaobject>
+        <?xxe-sn 5gi7ykm2oy5 796n4wbk0j72?>
+
+        <imageobject>
+          <?xxe-sn 5gi7ykm2oy5 796n4wbk0j73?>
+
+          <imagedata fileref="images/ft_initiate.png" width="25mm"><?xxe-sn 5gi7ykm2oy5 796n4wbk0j74?></imagedata>
+        </imageobject>
+      </inlinemediaobject> to initiate a Fund Transfer. Upon clicking you are
+    prompted to select the 'Fund Transfer Type' to proceed with fund transfer
+    initiation form.</para>
+
+    <section condition="TITLE=Internal Fund Transfer;PERM=FT_access;"
+             role="Topic">
+      <?xxe-sn 5jkhu71ts5p 796n4wbk0jbm?>
+
+      <title><?xxe-sn 5jkhu71ts5p 796n4wbk0jbn?>Internal Fund Transfer</title>
+
+      <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jbo?>You can use this
+      option to transfer funds between two accounts both belonging to your
+      company in the same bank.</para>
+
+      <section condition="TITLE=General Details;PERM=TD_access;ACCESS=FT_INT_GD_UX"
+               role="ITEM">
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0jnl?>
+
+        <title><?xxe-sn 5jkhu71ts5p 796n4wbk0jnm?>General Details</title>
+
+        <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jnn?>Initiate a fund
+        transfer request and click on 'Internal' card on the pop-up menu to
+        initiate an Internal Fund Transfer. The General Details form for
+        Internal Fund Transfer initiation form comprises of the following
+        fields:</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5jkhu71ts5p 796n4wbk0jno?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5jkhu71ts5p 796n4wbk0jnp?>
+
+            <colspec colname="c1" colwidth="3.0*"><?xxe-sn 5jkhu71ts5p 796n4wbk0jnq?></colspec>
+
+            <colspec colname="c3" colwidth="5.0*"><?xxe-sn 5jkhu71ts5p 796n4wbk0jnr?></colspec>
+
+            <thead>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0jns?>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jnt?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jnu?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jnv?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jnw?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jnx?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0jny?>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jnz?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jo0?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jo1?><guilabel
+                role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0jo2?>Create
+                From</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jo3?><para><?xxe-sn 5jkhu71ts5p 796n4wbk0jo4?>You
+                can initiate an Internal Fund Transfer from an existing
+                Internal Fund Transfer transaction. You can choose from any of
+                the following two options:<itemizedlist>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0jo5?>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0jo6?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jo7?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0jo8?>Template</guimenu>:
+                      Click on this option to create a new Internal Fund
+                      transfer request using an existing template. Upon using
+                      this function all values from the referred template
+                      shall be populated with exception to transfer date,
+                      currency and amount. The templates are categorized under
+                      the following three sections:<itemizedlist>
+                          <?xxe-sn 5jkhu71ts5p 796n4wbk0jo9?>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0joa?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0job?>Recently
+                            Updated</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0joc?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jod?>Frequently
+                            Used</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0joe?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jof?>All</para>
+                          </listitem>
+                        </itemizedlist></para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0jog?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0joh?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0joi?>Copy
+                      From</guimenu>: Upon selection of this option a list of
+                      existing Internal Fund transfer transactions are
+                      displayed. Select the applicable transaction on which
+                      you wish to base the new fund transfer request.</para>
+                    </listitem>
+                  </itemizedlist></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0joj?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jok?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jol?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jom?>Template
+                Name</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jon?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0joo?>Give name to
+                the template that you are creating for internal transfer.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0jop?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0joq?>This field is
+                    available only for <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0jor?>Create
+                    Template</guimenu> general details screen.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jos?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jot?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jou?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jov?>Description</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jow?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jox?>Provide a
+                description for the template.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0joy?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0joz?>This field is
+                    available only for <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0jp0?>Create
+                    Template</guimenu> general details screen.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jp1?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jp2?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jp3?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jp4?>Entity</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jp5?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jp6?>Enter the name
+                of Entity who is initiating this application. This field is
+                only present if your company has entities defined and you are
+                attached to one or more entities. If you are attached to more
+                than one, click on the drop-down box to select one. If you are
+                attached to only one, the field is preset to that entity and
+                cannot be changed.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jp7?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jp8?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jp9?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpa?>Transfer
+                From</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpb?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpc?>Click on the
+                magnifying glass icon to select an account from which transfer
+                amount will be debited. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jpd?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpe?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpf?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpg?>Transfer
+                To</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jph?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpi?>Click on the
+                magnifying glass icon to select an account to which transfer
+                amount will be credited. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jpj?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpk?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpl?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpm?>Currency</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpn?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpo?>Select the
+                currency in which the funds are to be
+                transferred.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jpp?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpq?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpr?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jps?>Amount</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpt?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpu?>Enter the
+                amount that is to be transferred as part of this fund transfer
+                request</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jpv?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpw?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpx?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpy?>Recurring
+                Transfer</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jpz?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jq0?>Slide the icon
+                to set this payment as recurring transfer. Upon enabling this
+                function you are prompted to fill additional details which
+                allows the system to calculate number of times the fund
+                transfer is to be initiated.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jq1?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jq2?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jq3?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jq4?>Start
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jq5?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jq6?>Click on the
+                calendar icon to select the date on which the recurring
+                payment begins.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jq7?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jq8?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jq9?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqa?>Frequency
+                Mode</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqb?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqc?>Select the unit
+                of periodic recurrences of fund transfer. Available options
+                are: <programlisting><?xxe-sn 5jkhu71ts5p 796n4wbk0jqd?>Daily
+Weekly
+Monthly
+Quarterly
+Yearly</programlisting></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jqe?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqf?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqg?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqh?>End
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqi?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqj?>Click on the
+                calendar icon to select the end date of recurring fund
+                transfer.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0jqk?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jql?>The date is auto
+                    populated if you have entered a value in 'Number of
+                    Transfers' field, conversely you can also set the date on
+                    which you wish the recurring transfer to end. The system
+                    then calculates and auto-populates the 'Number of
+                    Transfers' that will happen during the period.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jqm?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqn?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqo?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqp?>Number of
+                Transfers</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqq?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqr?>Enter the
+                number of fund transfers to be made as part of this
+                transaction.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0jqs?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jqt?>This value is
+                    auto populated if you have selected the end date,
+                    conversely you can set this field value to auto-set the
+                    end date.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jqu?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqv?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqw?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqx?>Transfer
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqy?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jqz?>Set the fund
+                transfer date.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jr0?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jr1?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jr2?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jr3?>Customer
+                Reference</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jr4?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jr5?>Enter a
+                reference name / number for use within your
+                company.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jr6?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jr7?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jr8?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jr9?>Beneficiary
+                Reference</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jra?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jrb?>Enter a
+                beneficiary reference name / number for use within your
+                company.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jrc?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jrd?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jre?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jrf?>Transaction
+                Remarks</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jrg?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jrh?>Enter any
+                additional transaction remarks that are
+                applicable.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jri?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jrj?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jrk?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jrl?>Exchange
+                Rate Details</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jrm?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jrn?>Click on the
+                relevant radio button to mark your preference for currency
+                exchange calculation method. Available options are:
+                <itemizedlist>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0jro?>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0jrp?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jrq?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0jrr?>Use
+                      Prevailing Board Rates</guimenu>: Use this method to
+                      calculate the exchange rate based on the rate available
+                      on the day of fund transfer.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0jrs?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jrt?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0jru?>Use
+                      FX Contract(s)</guimenu>: Use this method to calculate
+                      exchange rate based on a pre-determined exchange value,
+                      as set in the contract.</para>
+                    </listitem>
+                  </itemizedlist><note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0jrv?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jrw?>This field is
+                    available only when you are initiating a Fund Transfer
+                    between accounts that are based on different
+                    currencies.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jrx?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jry?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jrz?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0js0?>Contract
+                Number</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0js1?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0js2?>Enter the
+                contract number based on which the exchange rate is to be
+                calculated.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0js3?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0js4?>This field is
+                    available only when "Exchange Rate Details" is set to "Use
+                    FX Contract(s)".</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0js5?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0js6?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0js7?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0js8?>Amount to
+                Utilise</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0js9?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jsa?>Enter the
+                amount to be utilize out of the mentioned value in the
+                contract.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0jsb?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jsc?>This field is
+                    available only when "Exchange Rate Details" is set to "Use
+                    FX Contract(s)".</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jsj?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jsk?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jsl?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jsm?>Add
+                Attachments</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jsn?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jso?>Upload
+                supporting files either by 'Drag and Drop' method or by
+                'Browsing' to the file location. You can attach up to 5 the
+                supporting documents of size 1 Mega Byte each. The file types
+                supported are <emphasis><?xxe-sn 5jkhu71ts5p 796n4wbk0jsp?>TXT,
+                CSV and XLS</emphasis>.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Preview;PERM=FT_access;ACCESS=FT_INT_PV_UX"
+               role="Topic">
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0jsq?>
+
+        <title><?xxe-sn 5jkhu71ts5p 796n4wbk0jsr?>Preview</title>
+
+        <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jss?>This section
+        opens in read only mode and shows all the details that you have filled
+        in the application form and also allows you to either Save or Submit
+        the application.</para>
+      </section>
+    </section>
+
+    <section condition="TITLE=Domestic Fund Transfer;PERM=FT_access;"
+             role="Topic">
+      <?xxe-sn 5jkhu71ts5p 796n4wbk0jst?>
+
+      <title><?xxe-sn 5jkhu71ts5p 796n4wbk0jsu?>Domestic Fund Transfer</title>
+
+      <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jsv?>You can use this
+      option to transfer funds between accounts of your company in different
+      banks but in the same country.</para>
+
+      <section condition="TITLE=General Details;PERM=FT_access;ACCESS=FT_DOM_GD_UX"
+               role="ITEM">
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0jye?>
+
+        <title><?xxe-sn 5jkhu71ts5p 796n4wbk0jyf?>General Details</title>
+
+        <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jyg?>Initiate a fund
+        transfer request and click on 'Domestic' card on the pop-up menu to
+        initiate a Domestic Fund Transfer. The General Details form for
+        Domestic Fund Transfer initiation form comprises of the following
+        fields:</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5jkhu71ts5p 796n4wbk0jyh?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5jkhu71ts5p 796n4wbk0jyi?>
+
+            <colspec colname="c1" colwidth="3.0*"><?xxe-sn 5jkhu71ts5p 796n4wbk0jyj?></colspec>
+
+            <colspec colname="c3" colwidth="5.0*"><?xxe-sn 5jkhu71ts5p 796n4wbk0jyk?></colspec>
+
+            <thead>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0jyl?>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jym?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jyn?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jyo?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jyp?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jyq?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0jyr?>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jys?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jyt?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jyu?><guilabel
+                role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0jyv?>Create
+                From</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jyw?><para><?xxe-sn 5jkhu71ts5p 796n4wbk0jyx?>You
+                can initiate a Domestic Fund Transfer from an existing
+                Domestic Fund Transfer transaction. You can choose from any of
+                the following two options:<itemizedlist>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0jyy?>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0jyz?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jz0?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0jz1?>Template</guimenu>:
+                      Click on this option to create a new Domestic Fund
+                      transfer request using an existing template. Upon using
+                      this function all values from the referred template
+                      shall be populated with exception to transfer date,
+                      currency and amount. The templates are categorized under
+                      the following three sections:<itemizedlist>
+                          <?xxe-sn 5jkhu71ts5p 796n4wbk0jz2?>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0jz3?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jz4?>Recently
+                            Updated</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0jz5?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jz6?>Frequently
+                            Used</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0jz7?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jz8?>All</para>
+                          </listitem>
+                        </itemizedlist></para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0jz9?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jza?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0jzb?>Copy
+                      From</guimenu>: Upon selection of this option a list of
+                      existing Domestic Fund transfer transactions are
+                      displayed. Select the applicable transaction on which
+                      you wish to base the new fund transfer request.</para>
+                    </listitem>
+                  </itemizedlist></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jzc?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzd?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jze?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzf?>Template
+                Name</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzg?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzh?>Give name to
+                the template that you are creating for domestic transfer.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0jzi?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jzj?>This field is
+                    available only for <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0jzk?>Create
+                    Template</guimenu> general details screen.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jzl?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzm?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzn?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzo?>Description</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzp?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzq?>Provide a
+                description for the template.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0jzr?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0jzs?>This field is
+                    available only for <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0jzt?>Create
+                    Template</guimenu> general details screen.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0jzu?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzv?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzw?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzx?>Entity</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzy?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jzz?>Enter the name
+                of Entity who is initiating this application. This field is
+                only present if your company has entities defined and you are
+                attached to one or more entities. If you are attached to more
+                than one, click on the drop-down box to select one. If you are
+                attached to only one, the field is preset to that entity and
+                cannot be changed.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k00?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k01?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k02?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k03?>Transfer
+                From</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k04?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k05?>Click on the
+                magnifying glass icon to select an account from which transfer
+                amount will be debited. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k06?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k07?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k08?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k09?>Beneficiary
+                Name</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0a?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0b?>Click on the
+                magnifying glass icon to select the beneficiary name, to which
+                amount will be credited.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k0c?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k0d?>If the selected
+                    beneficiary is a Pre-Approved Beneficiary(PAB) then the
+                    details of beneficiary like currency, account, branch code
+                    etc., are auto-populated in respective fields on the
+                    form.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k0e?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0f?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0g?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0h?>Beneficiary
+                Currency</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0i?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0j?>Select the
+                currency of beneficiary account in which the funds are to be
+                transferred.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k0k?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k0l?>This field is
+                    auto-filled if Beneficiary Name selected is a Pre-Approved
+                    Beneficiary.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k0m?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0n?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0o?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0p?>Beneficiary
+                Account</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0q?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0r?>Enter the
+                account number of beneficiary in which amount is to be
+                credited. <note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k0s?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k0t?>This field is
+                    auto-filled if Beneficiary Name selected is a Pre-Approved
+                    Beneficiary.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k0u?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0v?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0w?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0x?>Bank Code/
+                Branch Code</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0y?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k0z?>Enter the bank
+                or branch code of the bank where the account is located. <note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k10?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k11?>This field is
+                    auto-filled if Beneficiary Name selected is a Pre-Approved
+                    Beneficiary.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k12?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k13?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k14?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k15?>Currency</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k16?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k17?>Enter the
+                currency of transfer amount. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k18?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k19?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1a?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1b?>Amount</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1c?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1d?>Enter the
+                transfer amount.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k1e?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1f?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1g?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1h?>Recurring
+                Transfer</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1i?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1j?>Slide the icon
+                to set this payment as recurring transfer. Upon enabling this
+                function you are prompted to fill additional details which
+                allows the system to calculate number of times the fund
+                transfer is to be executed.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k1k?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1l?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1m?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1n?>Start
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1o?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1p?>Click on the
+                calendar icon to select the date on which the recurring
+                payment begins.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k1q?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1r?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1s?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1t?>Frequency
+                Mode</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1u?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1v?>Select the unit
+                of periodic recurrences of fund transfer. Available options
+                are: <programlisting><?xxe-sn 5jkhu71ts5p 796n4wbk0k1w?>Daily
+Weekly
+Monthly
+Quarterly
+Yearly</programlisting></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k1x?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1y?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k1z?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k20?>End
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k21?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k22?>Click on the
+                calendar icon to select the end date of recurring fund
+                transfer.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k23?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k24?>The date is auto
+                    populated if you have entered a value in 'Number of
+                    Transfers' field, conversely you can also set the date on
+                    which you wish the recurring transfer to end. The system
+                    then calculates and auto-populates the 'Number of
+                    Transfers' that will happen during the period.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k25?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k26?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k27?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k28?>Number of
+                Transfers</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k29?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2a?>Enter the
+                number of fund transfers to be made as part of this
+                transaction.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k2b?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k2c?>This value is
+                    auto populated if you have selected the end date,
+                    conversely you can set this field value to auto-set the
+                    end date.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k2d?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2e?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2f?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2g?>Transfer
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2h?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2i?>Set the fund
+                transfer date.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k2j?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2k?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2l?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2m?>Customer
+                Reference</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2n?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2o?>Enter a
+                reference name / number for use within your
+                company.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k2p?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2q?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2r?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2s?>Beneficiary
+                Reference</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2t?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2u?>Enter a
+                beneficiary reference name / number for use within your
+                company.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k2v?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2w?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2x?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2y?>Transaction
+                Remarks</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k2z?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k30?>Enter any
+                additional transaction remarks that are
+                applicable.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k31?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k32?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k33?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k34?>Notify
+                Beneficiary</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k35?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k36?>Slide this icon
+                to indicate that you wish to notify beneficiary of the
+                initiated fund transfer. You can select either of the
+                available radio buttons, <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0k37?>Default
+                Email</guimenu> or <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0k38?>Alternate
+                Email(s)</guimenu>. The beneficiary is notified for every
+                action taken on transaction like initiation submission, bank
+                approval/rejection etc.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k39?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k3a?>If there is no
+                    default email address available for the selected
+                    beneficiary then system throws an error and auto-selects
+                    Alternate Email(s).</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k3b?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k3c?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k3d?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k3e?>Email
+                Address</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k3f?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k3g?>Enter the email
+                address to which you wish to notify about the initiated
+                transaction. You can add up-to 5 email addresses to which
+                notification will be sent. You must add a valid email address
+                and click on '+' icon to add the email address.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k3h?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k3i?>This field is
+                    available only when Alternate Email(s) is selected in
+                    '<guilabel moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k3j?>Notify
+                    Beneficiary</guilabel>' field.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k3k?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k3l?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k3m?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k3n?>Exchange
+                Rate Details</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k3o?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k3p?>Click on the
+                relevant radio button to mark your preference for currency
+                exchange calculation method. Available options are:
+                <itemizedlist>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k3q?>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0k3r?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k3s?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0k3t?>Use
+                      Prevailing Board Rates</guimenu>: Use this method to
+                      calculate the exchange rate based on the rate available
+                      on the day of fund transfer.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0k3u?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k3v?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0k3w?>Use
+                      FX Contract(s)</guimenu>: Use this method to calculate
+                      exchange rate based on a pre-determined exchange value,
+                      as set in the contract.</para>
+                    </listitem>
+                  </itemizedlist><note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k3x?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k3y?>This field is
+                    available only when you are initiating a Fund Transfer
+                    between accounts that are based on different
+                    currencies.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k3z?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k40?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k41?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k42?>Contract
+                Number</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k43?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k44?>Enter the
+                contract number based on which the exchange rate is to be
+                calculated.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k45?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k46?>This field is
+                    available only when "Exchange Rate Details" is set to "Use
+                    FX Contract(s)".</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k47?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k48?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k49?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k4a?>Amount to
+                Utilise</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k4b?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k4c?>Enter the
+                amount to be utilize out of the mentioned value in the
+                contract.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k4d?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k4e?>This field is
+                    available only when "Exchange Rate Details" is set to "Use
+                    FX Contract(s)".</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k4l?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k4m?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k4n?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k4o?>Add
+                Attachments</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k4p?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k4q?>Upload
+                supporting files either by 'Drag and Drop' method or by
+                'Browsing' to the file location. You can attach up to 5 the
+                supporting documents of size 1 Mega Byte each. The file types
+                supported are <emphasis><?xxe-sn 5jkhu71ts5p 796n4wbk0k4r?>TXT,
+                CSV and XLS</emphasis>.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Preview;PERM=FT_access;ACCESS=FT_DOM_PV_UX"
+               role="Topic">
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0jyb?>
+
+        <title><?xxe-sn 5jkhu71ts5p 796n4wbk0jyc?>Preview</title>
+
+        <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0jyd?>This section
+        opens in read only mode and shows all the details that you have filled
+        in the application form and also allows you to either Save or Submit
+        the application.</para>
+      </section>
+    </section>
+
+    <section condition="TITLE=Third Party Transfer;PERM=FT_access;"
+             role="Topic">
+      <?xxe-sn 5jkhu71ts5p 796n4wbk0k4s?>
+
+      <title><?xxe-sn 5jkhu71ts5p 796n4wbk0k4t?>Third Party Transfer</title>
+
+      <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k4u?>You can use this
+      option to transfer funds to an external beneficiary in the same
+      bank.</para>
+
+      <section condition="TITLE=General Details;PERM=FT_access;ACCESS=FT_TPT_GD_UX"
+               role="ITEM">
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0k52?>
+
+        <title><?xxe-sn 5jkhu71ts5p 796n4wbk0k53?>General Details</title>
+
+        <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k54?>Initiate a fund
+        transfer request and click on 'Third Party' card on the pop-up menu to
+        initiate a Third Party Transfer. The General Details form for Third
+        Party Fund Transfer initiation form comprises of the following
+        fields:</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5jkhu71ts5p 796n4wbk0k55?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5jkhu71ts5p 796n4wbk0k56?>
+
+            <colspec colname="c1" colwidth="3.0*"><?xxe-sn 5jkhu71ts5p 796n4wbk0k57?></colspec>
+
+            <colspec colname="c3" colwidth="5.0*"><?xxe-sn 5jkhu71ts5p 796n4wbk0k58?></colspec>
+
+            <thead>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0k59?>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k5a?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k5b?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k5c?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k5d?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k5e?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0k5f?>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k5g?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k5h?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k5i?><guilabel
+                role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0k5j?>Create
+                From</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k5k?><para><?xxe-sn 5jkhu71ts5p 796n4wbk0k5l?>You
+                can initiate a Third Party Fund Transfer from an existing
+                Third Party Transfer transaction. You can choose from any of
+                the following two options:<itemizedlist>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k5m?>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0k5n?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k5o?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0k5p?>Template</guimenu>:
+                      Click on this option to create a new Third Party Fund
+                      transfer request using an existing template. Upon using
+                      this function all values from the referred template
+                      shall be populated with exception to transfer date,
+                      currency and amount. The templates are categorized under
+                      the following three sections:<itemizedlist>
+                          <?xxe-sn 5jkhu71ts5p 796n4wbk0k5q?>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0k5r?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k5s?>Recently
+                            Updated</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0k5t?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k5u?>Frequently
+                            Used</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0k5v?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k5w?>All</para>
+                          </listitem>
+                        </itemizedlist></para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0k5x?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k5y?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0k5z?>Copy
+                      From</guimenu>: Upon selection of this option a list of
+                      existing Third Party transfer transactions are
+                      displayed. Select the applicable transaction on which
+                      you wish to base the new fund transfer request.</para>
+                    </listitem>
+                  </itemizedlist></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k60?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k61?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k62?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k63?>Template
+                Name</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k64?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k65?>Give a name to
+                the template that you are creating for third party
+                transfer.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k66?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k67?>This field is
+                    available only for <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0k68?>Create
+                    Template</guimenu> general details screen.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k69?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6a?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6b?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6c?>Description</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6d?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6e?>Provide a
+                description for the template.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k6f?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k6g?>This field is
+                    available only for <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0k6h?>Create
+                    Template</guimenu> general details screen.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k6i?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6j?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6k?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6l?>Entity</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6m?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6n?>Enter the name
+                of Entity who is initiating this application. This field is
+                only present if your company has entities defined and you are
+                attached to one or more entities. If you are attached to more
+                than one, click on the drop-down box to select one. If you are
+                attached to only one, the field is preset to that entity and
+                cannot be changed.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k6o?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6p?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6q?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6r?>Transfer
+                From</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6s?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6t?>Click on the
+                magnifying glass icon to select an account from which transfer
+                amount will be debited. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k6u?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6v?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6w?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6x?>Beneficiary
+                Name</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6y?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k6z?>Click on the
+                magnifying glass icon to select the beneficiary name, to which
+                amount will be credited.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k70?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k71?>If the selected
+                    beneficiary is a Pre-Approved Beneficiary(PAB) then the
+                    details of beneficiary like currency, account, branch code
+                    etc., are auto-populated in respective fields on the
+                    form.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k72?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k73?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k74?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k75?>Beneficiary
+                Currency</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k76?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k77?>Select the
+                currency of beneficiary account in which the funds are to be
+                transferred.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k78?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k79?>This field is
+                    auto-filled if Beneficiary Name selected is a Pre-Approved
+                    Beneficiary.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k7a?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7b?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7c?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7d?>Beneficiary
+                Account</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7e?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7f?>Enter the
+                account number of beneficiary in which amount is to be
+                credited. <note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k7g?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k7h?>This field is
+                    auto-filled if Beneficiary Name selected is a Pre-Approved
+                    Beneficiary.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k7q?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7r?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7s?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7t?>Currency</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7u?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7v?>Enter the
+                currency of transfer amount.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kkj?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kkk?>If the currency
+                    selected here is different from debit account currency
+                    then <guilabel moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kkl?>Exchange
+                    Rate Details</guilabel> field gets enabled, where you can
+                    choose the currency exchange rate method.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k7w?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7x?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7y?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k7z?>Amount</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k80?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k81?>Enter the
+                transfer amount.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k82?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k83?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k84?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k85?>Recurring
+                Transfer</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k86?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k87?>Slide the icon
+                to set this payment as recurring transfer. Upon enabling this
+                function you are prompted to fill additional details which
+                allows the system to calculate number of times the fund
+                transfer is to be executed.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k88?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k89?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8a?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8b?>Start
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8c?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8d?>Click on the
+                calendar icon to select the date on which the recurring
+                payment begins.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k8e?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8f?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8g?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8h?>Frequency
+                Mode</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8i?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8j?>Select the unit
+                of periodic recurrences of fund transfer. Available options
+                are: <programlisting><?xxe-sn 5jkhu71ts5p 796n4wbk0k8k?>Daily
+Weekly
+Monthly
+Quarterly
+Yearly</programlisting></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k8l?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8m?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8n?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8o?>End
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8p?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8q?>Click on the
+                calendar icon to select the end date of recurring fund
+                transfer.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k8r?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k8s?>The date is auto
+                    populated if you have entered a value in 'Number of
+                    Transfers' field, conversely you can also set the date on
+                    which you wish the recurring transfer to end. The system
+                    then calculates and auto-populates the 'Number of
+                    Transfers' that will happen during the period.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k8t?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8u?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8v?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8w?>Number of
+                Transfers</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8x?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k8y?>Enter the
+                number of fund transfers to be made as part of this
+                transaction.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k8z?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k90?>This value is
+                    auto populated if you have selected the end date,
+                    conversely you can set this field value to auto-set the
+                    end date.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k91?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k92?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k93?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k94?>Transfer
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k95?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k96?>Set the fund
+                transfer date.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k97?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k98?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k99?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9a?>Customer
+                Reference</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9b?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9c?>Enter a
+                reference name / number for use within your
+                company.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k9d?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9e?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9f?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9g?>Beneficiary
+                Reference</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9h?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9i?>Enter a
+                beneficiary reference name / number for use within your
+                company.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k9j?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9k?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9l?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9m?>Transaction
+                Remarks</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9n?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9o?>Enter any
+                additional transaction remarks that are
+                applicable.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k9p?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9q?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9r?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9s?>Notify
+                Beneficiary</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9t?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0k9u?>Slide this icon
+                to indicate that you wish to notify beneficiary of the
+                initiated fund transfer. You can select either of the
+                available radio buttons, <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0k9v?>Default
+                Email</guimenu> or <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0k9w?>Alternate
+                Email(s)</guimenu>. The beneficiary is notified for every
+                action taken on transaction like initiation submission, bank
+                approval/rejection etc.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0k9x?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0k9y?>If there is no
+                    default email address available for the selected
+                    beneficiary then system throws an error and auto-selects
+                    Alternate Email(s).</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0k9z?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0ka0?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0ka1?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0ka2?>Email
+                Address</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0ka3?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0ka4?>Enter the email
+                address to which you wish to notify about the initiated
+                transaction. You can add up-to 5 email addresses to which
+                notification will be sent. You must add a valid email address
+                and click on '+' icon to add the email address.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0ka5?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0ka6?>This field is
+                    available only when Alternate Email(s) is selected in
+                    '<guilabel moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0ka7?>Notify
+                    Beneficiary</guilabel>' field.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0ka8?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0ka9?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kaa?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kab?>Exchange
+                Rate Details</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kac?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kad?>Click on the
+                relevant radio button to mark your preference for currency
+                exchange calculation method. Available options are:
+                <itemizedlist>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kae?>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0kaf?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kag?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0kah?>Use
+                      Prevailing Board Rates</guimenu>: Use this method to
+                      calculate the exchange rate based on the rate available
+                      on the day of fund transfer.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0kai?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kaj?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0kak?>Use
+                      FX Contract(s)</guimenu>: Use this method to calculate
+                      exchange rate based on a pre-determined exchange value,
+                      as set in the contract.</para>
+                    </listitem>
+                  </itemizedlist><note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kal?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kam?>This field is
+                    available only when you are initiating a Fund Transfer
+                    between accounts that are based on different
+                    currencies.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kan?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kao?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kap?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kaq?>Contract
+                Number</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kar?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kas?>Enter the
+                contract number based on which the exchange rate is to be
+                calculated.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kat?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kau?>This field is
+                    available only when "Exchange Rate Details" is set to "Use
+                    FX Contract(s)".</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kav?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kaw?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kax?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kay?>Amount to
+                Utilise</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kaz?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kb0?>Enter the
+                amount to be utilize out of the mentioned value in the
+                contract.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kb1?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kb2?>This field is
+                    available only when "Exchange Rate Details" is set to "Use
+                    FX Contract(s)".</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kb9?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kba?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kbb?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kbc?>Add
+                Attachments</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kbd?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kbe?>Upload
+                supporting files either by 'Drag and Drop' method or by
+                'Browsing' to the file location. You can attach up to 5 the
+                supporting documents of size 1 Mega Byte each. The file types
+                supported are <emphasis><?xxe-sn 5jkhu71ts5p 796n4wbk0kbf?>TXT,
+                CSV and XLS</emphasis>.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Preview;PERM=FT_access;ACCESS=FT_TPT_PV_UX"
+               role="Topic">
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0kbg?>
+
+        <title><?xxe-sn 5jkhu71ts5p 796n4wbk0kbh?>Preview</title>
+
+        <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kbi?>This section
+        opens in read only mode and shows all the details that you have filled
+        in the application form and also allows you to either Save or Submit
+        the application.</para>
+      </section>
+    </section>
+
+    <section condition="TITLE=International MT103;PERM=FT_access" role="Topic">
+      <?xxe-sn 5jkhu71ts5p 796n4wbk0kbj?>
+
+      <title><?xxe-sn 5jkhu71ts5p 796n4wbk0kbk?>International MT103</title>
+
+      <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kbl?>You can use this
+      option to create an International MT103 message for cross-border
+      payments.</para>
+
+      <section condition="TITLE=General Details;PERM=FT_access;ACCESS=FT_MT103_GD_UX"
+               role="ITEM">
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0kbm?>
+
+        <title><?xxe-sn 5jkhu71ts5p 796n4wbk0kbn?>General Details</title>
+
+        <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kbo?>Initiate a fund
+        transfer request and click on 'International MT103' card on the pop-up
+        menu to initiate a MT103 Fund Transfer. The General Details form for
+        MT103 Fund Transfer initiation form comprises of the following
+        fields:</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5jkhu71ts5p 796n4wbk0kbp?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5jkhu71ts5p 796n4wbk0kbq?>
+
+            <colspec colname="c1" colwidth="3.0*"><?xxe-sn 5jkhu71ts5p 796n4wbk0kbr?></colspec>
+
+            <colspec colname="c3" colwidth="5.0*"><?xxe-sn 5jkhu71ts5p 796n4wbk0kbs?></colspec>
+
+            <thead>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0kbt?>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kbu?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kbv?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kbw?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kbx?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kby?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5jkhu71ts5p 796n4wbk0kbz?>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kc0?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kc1?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kc2?><guilabel
+                role="bold"><?xxe-sn 5jkhu71ts5p 796n4wbk0kc3?>Create
+                From</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kc4?><para><?xxe-sn 5jkhu71ts5p 796n4wbk0kc5?>You
+                can initiate an MT103 Transfer from an existing MT message.
+                You can choose from any of the following two
+                options:<itemizedlist>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kc6?>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0kc7?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kc8?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0kc9?>Template</guimenu>:
+                      Click on this option to create a new MT103 transfer
+                      request using an existing template. Upon using this
+                      function all values from the referred template shall be
+                      populated with exception to transfer date, currency and
+                      amount. The templates are categorized under the
+                      following three sections:<itemizedlist>
+                          <?xxe-sn 5jkhu71ts5p 796n4wbk0kca?>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0kcb?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kcc?>Recently
+                            Updated</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0kcd?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kce?>Frequently
+                            Used</para>
+                          </listitem>
+
+                          <listitem>
+                            <?xxe-sn 5jkhu71ts5p 796n4wbk0kcf?>
+
+                            <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kcg?>All</para>
+                          </listitem>
+                        </itemizedlist></para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0kch?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kci?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0kcj?>Copy
+                      From</guimenu>: Upon selection of this option a list of
+                      existing MT103 transactions are displayed. Select the
+                      applicable transaction on which you wish to base the new
+                      fund transfer request.</para>
+                    </listitem>
+                  </itemizedlist></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kck?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kcl?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kcm?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kcn?>Template
+                Name</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kco?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kcp?>Give name to
+                the template that you are creating for MT103 message.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kcq?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kcr?>This field is
+                    available only for <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0kcs?>Create
+                    Template</guimenu> general details screen.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kct?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kcu?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kcv?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kcw?>Description</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kcx?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kcy?>Provide a
+                description for the template.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kcz?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kd0?>This field is
+                    available only for <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0kd1?>Create
+                    Template</guimenu> general details screen.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kd2?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kd3?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kd4?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kd5?>Entity</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kd6?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kd7?>Enter the name
+                of Entity who is initiating this application. This field is
+                only present if your company has entities defined and you are
+                attached to one or more entities. If you are attached to more
+                than one, click on the drop-down box to select one. If you are
+                attached to only one, the field is preset to that entity and
+                cannot be changed.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kd8?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kd9?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kda?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdb?>Transfer
+                From</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdc?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdd?>Click on the
+                magnifying glass icon to select an account from which transfer
+                amount will be debited. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kde?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdf?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdg?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdh?>Beneficiary
+                Name</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdi?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdj?>Click on the
+                magnifying glass icon to select the beneficiary name, to which
+                amount will be credited.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kdk?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kdl?>If the selected
+                    beneficiary is a Pre-Approved Beneficiary(PAB) then the
+                    details of beneficiary like currency, account, branch code
+                    etc., are auto-populated in respective fields on the
+                    form.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0ki3?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0ki4?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0ki5?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0ki6?>Address
+                </guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0ki7?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0ki8?>Enter the
+                address of beneficiary. <note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0ki9?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kia?>This field is
+                    auto-filled if Beneficiary Name selected is a Pre-Approved
+                    Beneficiary.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kib?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kic?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kid?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kie?>Legal
+                Entity Identifier </guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kif?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kig?>The Legal
+                Entity Identifier (LEI) is a 20-character, alpha-numeric code
+                based on the ISO 17442 standard developed by the International
+                Organization for Standardization (ISO). It connects to key
+                reference information that enables clear and unique
+                identification of legal entities participating in financial
+                transactions.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kdu?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdv?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdw?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdx?>Beneficiary
+                Account</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdy?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kdz?>Enter the
+                account number of beneficiary in which amount is to be
+                credited. <note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0ke0?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0ke1?>This field is
+                    auto-filled if Beneficiary Name selected is a Pre-Approved
+                    Beneficiary.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0ke2?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0ke3?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0ke4?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0ke5?>SWIFT BIC
+                Code</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0ke6?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0ke7?>BIC code of the
+                account. This field is validated to ensure that it conforms to
+                the format required for a BIC code.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kih?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kii?>This field is
+                    auto-filled if Beneficiary Name selected is a Pre-Approved
+                    Beneficiary.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kij?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kik?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kil?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kim?>Bank
+                Name</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kin?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kio?>Enter the name
+                of the bank.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kip?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kiq?>This field is
+                    auto-filled if Beneficiary Name selected is a Pre-Approved
+                    Beneficiary.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kir?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kis?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kit?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kiu?>Address</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kiv?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kiw?>Enter the
+                address of the bank.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kix?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kiy?>This field is
+                    auto-filled if Beneficiary Name selected is a Pre-Approved
+                    Beneficiary.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kiz?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kj0?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kj1?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kj2?>Country</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kj3?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kj4?>Enter the
+                country in which bank is located.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kj5?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kj6?>This field is
+                    auto-filled if Beneficiary Name selected is a Pre-Approved
+                    Beneficiary.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kj7?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kj8?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kj9?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kja?>Branch
+                Address</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjb?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjc?>Click on this
+                check-box to enable address fields to fill the branch
+                address..</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kjd?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kje?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjf?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjg?>Intermediary
+                Bank</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjh?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kji?>Slide the icon
+                to fill the details of intermediary bank. The fields that get
+                enabled for intermediary bank are same as for 'beneficiary
+                bank'.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kea?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0keb?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kec?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0ked?>Currency</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kee?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kef?>Enter the
+                currency of transfer amount. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0keg?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0keh?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kei?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kej?>Amount</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kek?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kel?>Enter the
+                transfer amount.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kjj?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjk?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjl?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjm?>Charge
+                Option</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjn?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjo?>Select the
+                party that bears the change for this
+                transaction.<programlisting><?xxe-sn 5jkhu71ts5p 796n4wbk0kjp?>OUR - All charges to be paid by me
+BEN - All charges to be paid by beneficiary
+SHA - Only Bank charges to be paid by me</programlisting></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kjq?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjr?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjs?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjt?>Debit
+                Account for Charges</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kju?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjv?>Select the
+                account from which the charges will be debited in-case you
+                (applicant) have to bear the transaction charges. If you want
+                charges to be deducted from different account than debit
+                account you must select an account from the listed
+                account.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kem?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0ken?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0keo?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kep?>Payment
+                Details to Beneficiaries</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0keq?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0ker?>Enter the
+                details of payment that will be displayed to
+                beneficiary.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kjy?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kjz?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kk0?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kk1?>Instructions
+                to Bank</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kk2?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kk3?>Add
+                instructions for bank, if any.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kes?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0ket?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0keu?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kev?>Processing
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kew?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kex?>Date on which
+                this transaction must be executed.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kfr?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kfs?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kft?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kfu?>Customer
+                Reference</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kfv?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kfw?>Enter a
+                reference name / number for use within your
+                company.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kg3?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kg4?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kg5?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kg6?>Transaction
+                Remarks</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kg7?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kg8?>Enter any
+                additional transaction remarks that are
+                applicable.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kg9?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kga?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgb?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgc?>Notify
+                Beneficiary</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgd?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kge?>Slide this icon
+                to indicate that you wish to notify beneficiary of the
+                initiated fund transfer. You can select either of the
+                available radio buttons, <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0kgf?>Default
+                Email</guimenu> or <guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0kgg?>Alternate
+                Email(s)</guimenu>. The beneficiary is notified for every
+                action taken on transaction like initiation submission, bank
+                approval/rejection etc.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kgh?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kgi?>If there is no
+                    default email address available for the selected
+                    beneficiary then system throws an error and auto-selects
+                    Alternate Email(s).</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kgj?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgk?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgl?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgm?>Email
+                Address</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgn?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgo?>Enter the email
+                address to which you wish to notify about the initiated
+                transaction. You can add up-to 5 email addresses to which
+                notification will be sent. You must add a valid email address
+                and click on '+' icon to add the email address.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kgp?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kgq?>This field is
+                    available only when Alternate Email(s) is selected in
+                    '<guilabel moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgr?>Notify
+                    Beneficiary</guilabel>' field.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kgs?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgt?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgu?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgv?>Exchange
+                Rate Details</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgw?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kgx?>Click on the
+                relevant radio button to mark your preference for currency
+                exchange calculation method. Available options are:
+                <itemizedlist>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kgy?>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0kgz?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kh0?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0kh1?>Use
+                      Prevailing Board Rates</guimenu>: Use this method to
+                      calculate the exchange rate based on the rate available
+                      on the day of fund transfer.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5jkhu71ts5p 796n4wbk0kh2?>
+
+                      <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kh3?><guimenu><?xxe-sn 5jkhu71ts5p 796n4wbk0kh4?>Use
+                      FX Contract(s)</guimenu>: Use this method to calculate
+                      exchange rate based on a pre-determined exchange value,
+                      as set in the contract.</para>
+                    </listitem>
+                  </itemizedlist><note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0kh5?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0kh6?>This field is
+                    available only when you are initiating a Fund Transfer
+                    between accounts that are based on different
+                    currencies.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kh7?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0kh8?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0kh9?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0kha?>Contract
+                Number</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0khb?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0khc?>Enter the
+                contract number based on which the exchange rate is to be
+                calculated.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0khd?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0khe?>This field is
+                    available only when "Exchange Rate Details" is set to "Use
+                    FX Contract(s)".</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0khf?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0khg?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0khh?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0khi?>Amount to
+                Utilise</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0khj?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0khk?>Enter the
+                amount to be utilize out of the mentioned value in the
+                contract.<note>
+                    <?xxe-sn 5jkhu71ts5p 796n4wbk0khl?>
+
+                    <para><?xxe-sn 5jkhu71ts5p 796n4wbk0khm?>This field is
+                    available only when "Exchange Rate Details" is set to "Use
+                    FX Contract(s)".</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5jkhu71ts5p 796n4wbk0kht?>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0khu?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0khv?><guilabel
+                moreinfo="none"><?xxe-sn 5jkhu71ts5p 796n4wbk0khw?>Add
+                Attachments</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5jkhu71ts5p 796n4wbk0khx?><para
+                role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0khy?>Upload
+                supporting files either by 'Drag and Drop' method or by
+                'Browsing' to the file location. You can attach up to 5 the
+                supporting documents of size 1 Mega Byte each. The file types
+                supported are <emphasis><?xxe-sn 5jkhu71ts5p 796n4wbk0khz?>TXT,
+                CSV and XLS</emphasis>.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Preview;PERM=TD_access;ACCESS=FT_MT103_PV_UX"
+               role="Topic">
+        <?xxe-sn 5jkhu71ts5p 796n4wbk0ki0?>
+
+        <title><?xxe-sn 5jkhu71ts5p 796n4wbk0ki1?>Preview</title>
+
+        <para role="TEXT"><?xxe-sn 5jkhu71ts5p 796n4wbk0ki2?>This section
+        opens in read only mode and shows all the details that you have filled
+        in the application form and also allows you to either Save or Submit
+        the application.</para>
+      </section>
+    </section>
+  </section>
+</section>
+<?xxe-revisions
+#2 2024-11-21T10:04:29Z anpande2
+#1 2024-09-25T13:28:30Z anpande2
+1sPEAAABg65AAJ9kgp8AAIJykEOMJSAoVEQpbWl0eS9uZHJhd2FsIHJ1IGluRGJURF9URG9lbnF1
+ciBkVEQyMmEyYzIyaDJrMm0ycD8+UDJySXNzdSdzZGUgU2Vydml0ZWFsb2FTRV9DUUJLUndvNjZu
+NnI2djY2eVRENzc2Nzc3Nzc3Nzc3Zjc3aDc3NzdtN29tYTdzNyA3ODBiZTg4ODggVGVubzg2IHR5
+L21zL2RpcmVjOGRlJyBQJ2FtOGI4OGRyb2ZmaW5vciwgQ0NZaW5wdXQ4aDhqOG44cDh0IEk4dnBh
+Lzh3byBSZW5lb2YgUHJpbmNpcGFsZXN0CkMKOTk5OTk5OTk4dWwgcGFpdG8uOTkiOTlkOWY5OWg5
+aTk5L1c5byw5ICZndDtTdW1tYXI5OV85blVXOTl2OWE5OTlhYWFhYTRhYTZhYWFiYWFkPz4gaG9s
+YWFoYWFqYWFuYXAsb2ZhdGFhYWF6Pz5QYmIxLGIyYmJiYmJiYmJjaT9iZSxiYmFsYgpzgRIjDBMM
+QwlTDDOBEYMMQ04jBlMLQwRjBxMJUwQjDAEFQw0zBBMIAQFDBAEEIwUjBGMJAQETBgEHUwQBAmMF
+YwdTBGMGEwVDBEMIQwTBYwQjBgEBcw0TBhMEuzMIIwdjGVMjgwwTE4MJMwi2UwcTMDMugwxzDVM3
+gwxDISMOYxlDgzGDDFOBQwECM4F6ExZTBEMQcxZjCzMscxbfAQIjDWMPMx1zFkMJEwdDJgEBUxWD
+C0MEgwwjBWMFUwUjB4MEYxcTH1MIYzmDDENsMwVjBUMMIwQTBUMMUwYjBCMGAQJTBBOCRzMEUwYT
+NVOKMHMEAQIzBlMXU4UKAQITClOLA4MMgwozSHMVY4ITgwyTHYMIYywzJLtTNGMEQzUBAlMEYw4z
+PkMEEzEBApMQIwkjGlM/EwRjNDMEgzXTMxQjPiMgcxUBApMQcwmDGiM/IwQzNBMEgzUBAjM+IxYj
+BIMxAQKTEDMIgxtDaSMWcwRDNFMEgzUBBSMFMwwjPhMEgzEBApMQgwyTE0MFIwUzBFMGIwYjCAEE
+EwjKAQgjBAEDIwwzCDMJQwdTgzITBTMFYxCDBSM3UwRTBRMEkwxjVIMMgwlDEEOGdQEDMw0zgVcj
+EWOCLJNRIxRDgRMTBxMEM4tSkxJjBWMnEw1jBzMLIwlDgUiTBGOuYlMlEwhDRQEIM4oFgwxDKgEC
+Y4IdkwQjFDMUM0YTKWMWQykBAXMEgzUBAmOBT1MGMwcjBlMEMwdjRFOBfIMFEyABAlMKkwhDCjMI
+IweDB2MMUzATBCMFEw+TFjMUUxZTBBMTcxUBAiMWYwtTKYMMYzeTFhMpAQFjBHMTcxUBAjMWUwhj
+QXMVUxgjNXMIY4EfIxNDLVMSQ4EDAQJTCDMQY1wTBBMPgwxzI0MmIwlTHXMVu0MmAQIzN3MV4zMa
+gwwzDGNQcxUBAXMEMzDrQwRjGzMRcxXrQzsjFpMEYzHvcyQBAZMEQzMBAXMJEweDJQECM0wBAXMg
+cxUBAmNVAQFzBCMlgwRzM8eDMQEBgwRTOQECQ0QjFnMEgzEBAmMMQwYzBgECUwRDEDMHQ4I7IxaD
+BFM0gwRTMkMEczkBAiMOMwpTMCMWEwSDMcljB2MGMwWDDAEBUwdDB4MGgwVDBCM/EwQjNFMEQzKT
+BHM5AQFjBRMFEwUjUlMEgzEBAoMMQwQjBFMIAQIjBGMEEz4BARMEczPfgzEBATMEcznTkwUBBWM9
+IxaTCXMHgyUBAkMRQwdDCEMGUwYBAiMEMwdDCYMMEwsjCRMGIwTH4qkzBAEEEwSTCzMJIwQjCoMx
+AQFjByMEMwQzByMFYwYBAjMEIwQBAZMF49PiMwUTNCMWcwRjNHMEQzJzBHM5AQJDBlMGYwRjBINR
+AQETIHMVAQJDDyMSYwS7MwtDBQEEYwdTBVMGMwUBCGMFUwYTBTMEYwkBBVMSEwiDByMlcwRjNDME
+QzJzBHM5AQJTRiMWcwlzB4MlAQKDDIMMMwkzKiMWgwRjNIMEQzJzBHM5AQJDRCMWMwSDMQECgwwz
+BjMLgwxjPCMWgwRjNHMgYxaDBHM51iMGAQJjCyNScwSDMQECIw0jFTMMIwUBAhMFkwRjBTMEEwWD
+BAEBEwgTBTMycxUBAkMFAQYzBAEMgwVDBQEEIx7IUwkjBGMHAQEjByMWkwRzCRM4IxaTBDM0EwQz
+MpMEczmjUwQzRHMVAQFjBIMxAQFjDWMUIxAjByMJEwQjBFM/AQFTNwEBEwSDMfNzOQEBQwSDBXNE
+IxYTCXMHgyUBAoMUIwyDCFMPIwQBAkMEAQQjBAEDEwczDhMGEwQzC1MKQwhDChMEUwUjCWMGMwVj
+BxMFUwxTDmMLEyABApMGQwUjCWMEIwtTDAEBgypzFQEBcwQjNGMEMzKDBHM5AQJDUSMWcwlzB4Ml
+AQKDCGNQkyVzCGMogwlDCJMIUx9zFQEBcwSDJgECUy9zFQECMwdTgVxjSgEBYwSDJrtTC0MHAQIj
+ByMvAQH7YwdDBJMEgwQzDQEBQwpDBJMKEx+7kwczCCMMAQUjLGMEkwcBBlMNEwczByMEEwcTM7tj
+LAEBgwRTGoMGAQGTBIMNYyUBAYMEMzAjBiMMMzRTBEMtgwRzGpMEgwQjOBMEgzBTDoMEcw0jDAEB
+IwhzCxMMcxlDJpMIAQIjMwEBcwSDJgECYzdzFQEBUwQjKVMHcwulUwQzCTM/cxXzkzABAZMEMwST
+G2MRcxUBAZMEgztzFQEBUw9DJu9zJAEBgwRzM/ODMQECU0wBAZMJcweDJQECg1UBAYMEIyVzBGM0
+cwSDMetzOQECIwaDUQEBgyBzFQEEMwQzCHMEAQRDBVMGQwWDBJMGcz7rIzSTBDMycwRzOQECIwuD
+BINRAQFzCXMHgyUBAlMEUxCDCCMFIwWDBSM/AQETBCM0gwRjMnMEczkBAoMLY0IjFnMEgzEBAmMI
+3yMFMwQBAkMJIz+DBCM0cyBTFoMEczkBAiNgAQFzBIMxr0MxQ0fzIzSTBCMykwRzOQEFQwcjXbuD
+MQECYwRjBzMEQwb4IwuTBDMIQ1JjG3MVAQJDgVkBAXM332MxAQGTBHM5AQEjYgEBQwlzB4MlAQFT
+FmMJIwuDCFM5EwZTKSMocxXrIzQjIDMWkwRzOQECEwRjBkMEIwQjCGMEowEBI1ITCXMHgyUBAkMM
+kwYBASMRQwYjCCMJUwZTDBMMkwczBTMIIwgTJwEBYykBAVMEUyBzDUMIAQKDQCMWEwSTNHMJcwdT
+JjMEczkBAWMPM0MjFoMEgzEzBENWkyVzCFMogwkzCJMIkx9zFWMEIydjBEMtIxZDBFOBRyMKAQEA
+gcMdgR8SFQ81gR7MFZcQqnCfTINKlA2BxV6OOeJRvE+jJoGjV715nlacdshAgaQn1TOEX8VzkBGS
+W+5ihlKBt0LGcIEUe9F6sBqBiC+CWsRzk0eWZDWMNkccgdNeC4FFPDU2SDVEgwM6HTWDPoFFgV+E
+coVr3yox3/4LhGCXNpU234YngUeBJ495yoQQNY1BnSHna9YX1el2mFvIIoc7NUaWSnongYYihHgL
+gZtULZAl3XGiCokhgZtSlAeDBuquX6cqilSPJoUhNaaLGt+KCTU6yiSmVpVqoA0yjEGJCYp5kQ2r
+fYJ6sKQtgxZEkF5DoAAnyEbRLYJx3FHfsDjYgnHcVEOUPCeeN4Vh3CB6sJ5r2JZogzB7Gq9XJ6wD
+gawPgy6IMHqwNTqgfbxY4yKBvEGBSoNFhDSSC4G6ScxwkTSWbRGgLYQ4oWCCZlaGKJ52jFvLJWGF
+QjWmgTF69gOGV4FngXGJ4ACDGtVTXIEgiYGEE4tyj0+SSmrOechHQoFIsAt5wnNLNYoSLkLKSZIF
+gjuHR5A5gYwhUSeyLYGeM5tj4TGWMJMTgmWBHnqBVDM0gZw6iyzDS8uBlASYUok+gZAbhizOgbty
+gbJLnmSGf9+BoR09gblPNTbOvA/HVH/fvwOBUCzHhDHobnmB4BeBnE7pA4FkF4EFkEkWzXODRjWN
+gw2Bqh4u34GQSoGvL1/foFeBSzWESEHftI5i5gcygdAi35n+aFWznFH+IF4pXoFHhoGFdD7fgQTk
+gnI8SWN638J/hjuBT3t6lgDII4G/IZk54B27WYp0hUQGgWkwUsAvyPhEugaBq2SBU4loesUzgbVC
+jTi3WTW3f70HSLC2K4NCimqBbyp748iCJeJunGaDRIthehqCZ4HLGaQCiQ+B1zmBkR+BhwlJgb4U
+epMVyJp8EYHVUoFVkseGgqoigdFT3hvQFIGFWYE7gdwugcBjNYGWQYdDyVSBpXicC4HRFo441jOE
+SpqB2zglnUp6hnKCkkyB0RCLRYMC6S6SbaJXO6gpgZVD+k2HHMMhhTS0GuY4mciPZ4GMVepOyRbT
+mzjfzVeBKoG5Xd1p3ghg/1SRLYVGl0vdbZ0MgYBTGnWLf5VoVYQPXimBpnk4PsjNKYFR5MeGGjWB
+tlm2XoMhnxrfOFHIgbp1gU+wAXoagfFtmyM1hjODOTCBaV9uvsiLJIHSFCiDSJB6gd5tgSuZI4Kx
+MoKeXkLdUp0NgoQ1VoH3CYGqfrFn37YK/EZWhUwngpthHZhfgYd+G1eNioK3DoVO44F4qBJSR8ie
+X4GxX4GLYt/oKnqB2BaBl3KMRIUwnGGceIHZGvQmjU2WOXqSyIHEPYyJgVeB5k/HhhqIbhwTgqEM
+tAuZGIHBDNk/gZB8jjbIZZAx0hKmSoM3q2eEXpwLgdEDunqvd6JHixiBDIFU/4GgJF+BpXaBAqRs
+k9+ZhTjqGjj+yIHYFIFcXseGGoKgD3F5mzBHi1lAQN8+jmHfpSpNgepWkl2Oi2MBqGyOKL5pgbtz
+IJsKeF+LfYGhLvs3zoFVgaoCfIGIIq1zUJNCfPclgaI/oSuQW+4Xo06TBItbBqoDF/MHDzAqwDqD
+U4FYtB84vvV4X4IJiWhA0G3UlYHgXYQyYsA8eYGzXkDCZpCOxBnfqzLCZp1VYoR0snyXIvIL3+MW
+EgdPgdAi30fZ30pkiSCuSQ96gYwJkseG1k+CcrQp5nqZyIG2SdO434HxdOoCJIpbryGCb+t8n16D
+K9c4PsipT6XT5MeGgrNfgq8tHJghp0M9vRyVH4Mw3zhRyE+BuneBWFJ6gfFrgbQUwE3OcoGJf4Mn
+MIFPX4EXvsiqWJB630WBITeUgWvjg0ESyIGpY7NmmQl64Cm3A+Fos1nCNcMdtoGYF45cgdB934EF
+RZRagRuSyLAn+QfHhoEZvBy5HhwpnSg4gpxL3+aEHYKgf1SzyIoWgcUQxmKCfqdagY4hyVyKBpBe
+x4aCnEqozhWvMIE+gU+RSZJn0Gc1gZlvkDqCCZA22HrmftpJCRRNhTKTLmjkx4RhknXIzymBkmSL
+K996ge8L3mJxeZs2R4tZQF3fgeVeqHlV+juGSPgyR4M7
+
+?>

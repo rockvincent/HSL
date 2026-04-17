@@ -1,0 +1,1431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Common Services: Secure Email;" role="TOPIC">
+  <title>Secure Email</title>
+
+  <para role="TEXT">This action relates to the creation of a new record for
+  Sending a secure Email. For transactions that are not in the Fusion
+  Corporate Channels, the Bank User/ Administrator can go to Middle Office New
+  Secure Email to send advises and notifications.</para>
+
+  <section condition="TITLE=Secure Email Landing Page;ACCESS=SE_SEEML_GENERAL"
+           id="SE_SEEML_GENERAL" role="TOPIC">
+    <title>Secure Email Landing Page</title>
+
+    <para role="TEXT">The Secure Email Landing page displays a list of
+    transactions, the transactions are displayed in multiple tabs based on the
+    current status of transaction. The Landing page view is customizable based
+    on your requirement.<note>
+        <para>You can customize the list of columns displayed through
+        SDK.</para>
+      </note></para>
+
+    <para role="">The following image illustrates the Secure Email landing
+    page:</para>
+
+    <para role=""><inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="images/secureemail_landing.png" width="165mm"/>
+        </imageobject>
+      </inlinemediaobject></para>
+
+    <para><variablelist role="TEXT">
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Create Secure
+          Email</guimenuitem></term>
+
+          <listitem>
+            <para role="TEXT">Use this option to create a new Secure Email
+            notification from a blank form.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+
+    <para role="TEXT">The Secure Email listing page segregates transactions
+    based on their current status like Draft, Pending Approval, Pending at
+    Bank or Inquiry. The following ribbon items enable you to perform various
+    actions on individual transaction based on the tab you are on. Individual
+    tabs and related functionality are described below:</para>
+
+    <para><inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="images/secure_email_ribbon.png" width="165mm"/>
+        </imageobject>
+      </inlinemediaobject></para>
+
+    <para><note>
+        <para>Refer section <emphasis role="bold">Information on
+        Action</emphasis> for details on actions available on each of the
+        listed ribbon items.</para>
+      </note><informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Tab</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Draft</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Lists all the secure email
+              transactions in draft state and also the transactions that
+              checker has returned for improvement.<note>
+                  <para><guimenuitem moreinfo="none">Draft</guimenuitem> tab
+                  is available only to maker user.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              role="bold">Pending Approval</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Lists all existing secure
+              email transactions that are awaiting client approval from a
+              second user within the corporate.<note>
+                  <para><itemizedlist>
+                      <listitem>
+                        <para>The <emphasis role="bold">Authorise</emphasis>
+                        action item is available only for a checker
+                        user.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para>A user with batch submission permission can
+                        select multiple transactions to <emphasis
+                        role="bold">Approve</emphasis> or <emphasis
+                        role="bold">Return</emphasis> though the check-box
+                        provided for every transactions listed in this
+                        tab.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para>It is mandatory to provide the comments to
+                        return a transaction.</para>
+                      </listitem>
+                    </itemizedlist></para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel role="bold">Pending at
+              Bank</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Lists all existing secure
+              email transactions that are awaiting bank
+              approval.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Inquiry</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Lists all the secure email
+              transactions in Inquiry status.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT">The <guiicon>Advance Filter</guiicon> presents you with
+    various filter options like <emphasis role="bold">Channel
+    Reference</emphasis>, <emphasis role="bold">Entity</emphasis>, <emphasis
+    role="bold">Topic</emphasis>, <emphasis role="bold">Sub-Topic</emphasis>,
+    <emphasis role="bold">Request Type</emphasis> and <emphasis
+    role="bold">Event</emphasis>. Enter the relevant search criterion and
+    apply the filter to list all the relevant file upload records. You can
+    also select the time frame for which data needs to be fetched.</para>
+
+    <para role="TEXT">You can perform the following actions on the listed loan
+    records:<itemizedlist>
+        <listitem>
+          <para><emphasis role="bold">Search in table</emphasis>: Enter any of
+          the <guiicon>Advance Filter</guiicon> search criterion in the search
+          box to display the required list of transactions.<note>
+              <para>The scope of this search is limited to the number of
+              records listed in the current listing screen. For example, if
+              there are 50 records displayed of the total number of records,
+              then search will happen only on 50 listed records and not on
+              total number of records. You can use Advance Filter option to do
+              a comprehensive search on total number of records.</para>
+            </note></para>
+        </listitem>
+
+        <listitem>
+          <para><emphasis role="bold">Download</emphasis>: Download the list
+          of transactions displayed on the dashboard. Click on the Download
+          icon to list the formats in which the files can be downloaded. You
+          can download Current Data or Full Data.<itemizedlist>
+              <listitem>
+                <para>Current Data: Downloads the transactions displayed on
+                screen.</para>
+              </listitem>
+
+              <listitem>
+                <para>Full Data: Downloads all the transactions available
+                under a particular status tab like Draft, Rejected and
+                more.</para>
+              </listitem>
+            </itemizedlist></para>
+        </listitem>
+
+        <listitem>
+          <para><emphasis role="bold">Customize Column</emphasis>: You can
+          customize the columns to suite your requirement. Following
+          customizations are possible in this feature:<itemizedlist>
+              <listitem>
+                <para><emphasis role="bold">Reorder the Columns</emphasis>:
+                You can reorder the columns, this implies that fields of high
+                importance can be displayed first and so on.</para>
+              </listitem>
+
+              <listitem>
+                <para><emphasis role="bold">Lock the columns</emphasis>: You
+                can lock a column position in the listing page through lock
+                icon displayed in front of each column and move other column's
+                position through drag and place feature also in front of each
+                column.</para>
+              </listitem>
+            </itemizedlist></para>
+        </listitem>
+      </itemizedlist></para>
+
+    <section role="TEXT">
+      <title>Information on Actions</title>
+
+      <para>This section describes all the actions that you can perform on
+      Secure Email transactions. The actions are available in relevant tabs
+      based on the ribbon you are on.</para>
+
+      <note>
+        <itemizedlist>
+          <listitem>
+            <para>Actions are based on the user persona, like a maker user
+            will have the action <guilabel moreinfo="none">Edit</guilabel>
+            (update an existing transaction), <guilabel
+            role="bold">View</guilabel> (view the details of the individual
+            transactions), <guilabel role="bold">Details</guilabel> (view the
+            full details of the transactions), <guilabel
+            role="bold">Discard</guilabel> (delete an existing draft
+            transaction).</para>
+          </listitem>
+        </itemizedlist>
+      </note>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Field</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Authorise</guilabel></para></entry>
+
+              <entry valign="top"><para>Click on this icon <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/authorize.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> to authorize the selected transaction.
+              You can choose to <guilabel moreinfo="none">Approve</guilabel>
+              or <guilabel moreinfo="none">Return</guilabel> the
+              transaction.<note>
+                  <itemizedlist>
+                    <listitem>
+                      <para>Option to <emphasis
+                      role="bold">Authorise</emphasis> a transaction is
+                      available only to checker user.</para>
+                    </listitem>
+
+                    <listitem>
+                      <para>It is mandatory to provide the comments, if you
+                      choose to return the transaction.</para>
+                    </listitem>
+                  </itemizedlist>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Correspondence</guilabel></para></entry>
+
+              <entry valign="top"><para>Click on this icon <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/correspondence_action.png"
+                               width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> to initiate correspondence with bank for
+              the selected transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Delete</guilabel></para></entry>
+
+              <entry valign="top"><para>Click on this icon <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/dots_icon.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> and click on delete to delete the
+              selected transaction. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              role="bold">Details</guilabel></para></entry>
+
+              <entry valign="top"><para>Click on this icon <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/detail_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> to see the details of the selected
+              transaction. For detailed information refer section Transaction
+              Details.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Edit</guilabel></para></entry>
+
+              <entry valign="top"><para>Click on this icon <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/edit_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> to edit the transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">User Audit</guilabel></para></entry>
+
+              <entry valign="top"><para>Click on this icon <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/audit_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> to view the audit trail of transaction.
+              This option shows all the users associated with the transaction
+              since its initiation.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              role="bold">View</guilabel></para></entry>
+
+              <entry valign="top"><para>Click on this icon <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/view_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> to view the detail of individual
+              transaction.</para></entry>
+            </row>
+
+            <!--<row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Create from Existing</guilabel></para></entry>
+
+              <entry valign="top"><para>Click on this icon <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/createfrom.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> to create a new secure email notification
+              from an existing one.</para></entry>
+            </row>-->
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section condition="TITLE=Transaction Details;ACCESS=SE_SEEML_DETAIL_UX"
+           id="SE_SEEML_DETAIL_UX" role="Topic">
+    <title>Transaction Details</title>
+
+    <para>This section describes the information presented on clicking the
+    details button against any given transaction:</para>
+
+    <informaltable role="TEXT">
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="2.0*"/>
+
+        <colspec colname="c3" colwidth="6.0*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para role="TEXT">Field</para></entry>
+
+            <entry valign="top"><para role="TEXT">Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="top"><para><guilabel
+            role="bold">Details</guilabel></para></entry>
+
+            <entry valign="top"><para>Displays the <guimenu>Transaction
+            Details</guimenu> and <guimenu>Additional Information</guimenu>,
+            which shows customer attachments, if any. The information is
+            spread over two tabs, individual tabs are described
+            below:<itemizedlist>
+                <listitem>
+                  <para><emphasis role="bold">Transaction Details</emphasis>:
+                  Displays the details of transaction that is opened from the
+                  listing page. The tab opens details in read-only
+                  mode.</para>
+                </listitem>
+
+                <listitem>
+                  <para><emphasis role="bold">Events</emphasis>: Displays the
+                  history of events that secure email application has gone
+                  through. Events tab is further divided into three tabs:
+                  <itemizedlist>
+                      <listitem>
+                        <para><emphasis role="bold">Completed</emphasis>:
+                        Displays the details of secure email that is approved
+                        by the bank. The tab opens details in read-only
+                        mode.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Pending</emphasis>:
+                        Displays secure email application that is pending
+                        approval from another corporate user (to meet the
+                        authorization matrix criterion) or approval from
+                        bank.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Draft</emphasis>: Lists
+                        only the saved secure email applications and not the
+                        submitted ones.</para>
+                      </listitem>
+                    </itemizedlist><note>
+                      <itemizedlist>
+                        <listitem>
+                          <para>These tabs are displayed based on user persona
+                          and permissions assigned, as in, maker user will see
+                          all three tabs while checker user will see Completed
+                          and Pending tabs only.</para>
+                        </listitem>
+
+                        <listitem>
+                          <para>If you are login as maker user, you have the
+                          access to edit a draft secure email, while if you
+                          login as checker user, you have permissions to
+                          either return or approve the application.</para>
+                        </listitem>
+                      </itemizedlist>
+                    </note></para>
+
+                  <para>You can search an event, apply filter and sort the
+                  events to suit your need.</para>
+
+                  <para><inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="images/new_events.png"
+                                   width="100mm"/>
+                      </imageobject>
+                    </inlinemediaobject></para>
+                </listitem>
+
+                <listitem>
+                  <para><emphasis role="bold">Additional
+                  Information</emphasis>: Lists the 'Customer Attachments'
+                  added as part of this transaction.</para>
+                </listitem>
+              </itemizedlist></para><itemizedlist>
+                <listitem>
+                  <para><guimenu>Journey</guimenu>: You can view the history
+                  of events that the transaction has gone through.</para>
+                </listitem>
+              </itemizedlist></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+
+  <section condition="TITLE=Common Services: Contact Helpdesk;ACCESS=CH_01"
+           id="CH" role="TOPIC">
+    <title>Secure Email Request Types</title>
+
+    <para>This section describes the various types of requests that can be
+    initiated with Secure Email.</para>
+
+    <section role="Topic">
+      <title>Create Secure Email</title>
+
+      <para>This section provides the details on Secure Email creation.</para>
+
+      <section condition="TITLE=General Details;ACCESS=SE_SEEML_GD_UX"
+               id="SE_SEEML_GD_UX" role="ITEM">
+        <title>General Details</title>
+
+        <para role="TEXT">The General Details form for Secure email initiation
+        comprises of the following fields:</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para role="TEXT">Field</para></entry>
+
+                <entry valign="top"><para
+                role="TEXT">Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Entity</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Entity of the
+                beneficiary. This field is only present if the client company
+                has entities defined. Click on the drop-down field to display
+                and select from a list of valid Entities.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Topic</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Enter the topic of
+                advice.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Sub Topic</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Enter the sub topic of
+                the advice, if any.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Bank Name</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Select the bank name
+                from the drop-down menu.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Issuer's Reference</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Select the Issuer's
+                Reference number.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Instructions</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Text of your message to
+                bank. Click the " button to the right of this field, to select
+                predefined phrases to insert into this message. The size
+                depends on the back office limitation.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Attachments;ACCESS=SE_SEEML_AT_UX"
+               id="SE_SEEML_AT_UX" role="TOPIC">
+        <title>Attachments</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para role="TEXT">Field</para></entry>
+
+                <entry valign="top"><para
+                role="TEXT">Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">File Upload</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Upload supporting files
+                either by 'Drag and Drop' method or by 'Browsing' to the file
+                location. You can attach up to 5 the supporting documents of
+                size 1 Mega Byte each. The file types supported are
+                <emphasis>PNG, JPEG, JPG, RTF, CSV, XLS, XLSX, DOCX, TXT, DOC,
+                PDF, GIF, ZIP</emphasis>.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para role="TEXT"><guilabel
+                moreinfo="none">Browse</guilabel></para></entry>
+
+                <entry valign="top"><para role="TEXT">Browse button and Drag
+                and Drop field, which you can optionally use to attach a file
+                from your local hard disk to give additional details
+                pertaining to this drawdown.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Preview;ACCESS=SE_SEEML_PV_UX"
+               id="SE_SEEML_PV_UX" role="Topic">
+        <title>Preview</title>
+
+        <para role="TEXT">This section opens in read only mode and shows all
+        the details that you have filled in the application form and also
+        allows you to either Save or Submit the application.</para>
+      </section>
+    </section>
+
+    <section condition="TITLE=Common Services: Contact Helpdesk;ACCESS=CH_01"
+             id="CH" role="TOPIC">
+      <title>Contact Helpdesk</title>
+
+      <para role="TEXT">The <emphasis role="bold">Contact Helpdesk</emphasis>
+      function allow the user to send an email to the bank helpdesk, for
+      information or support.</para>
+
+      <section role="ITEM">
+        <title>Contact Helpdesk - Send Email</title>
+
+        <para role="TEXT">After selecting the Contact Helpdesk option from the
+        <emphasis>Common Services</emphasis> &gt; <emphasis>Secure
+        Email</emphasis> page, a form will be displayed requesting the details
+        of the email to be sent.</para>
+
+        <para role="TEXT">The form displayed by the <guimenuitem>Contact
+        Helpdesk</guimenuitem> option for sending an Email, is as
+        follows:</para>
+
+        <section condition="TITLE=General Details;ACCESS=SE_CTCHP_GD_UX"
+                 id="SE_CTCHP_GD_UX" role="ITEM">
+          <title>General Details</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Field</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Entity</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Entity of the
+                  beneficiary. This field is only present if the client
+                  company has entities defined. Click on the drop-down field
+                  to display and select from a list of valid
+                  Entities.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Topic</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Select the topic from
+                  the drop-down menu.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Sub Topic</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Enter the sub topic of
+                  the advice, if any.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Instructions</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Text of your message
+                  to bank helpdesk. Click the " button to the right of this
+                  field, to select predefined phrases to insert into this
+                  message. The size depends on the back office
+                  limitation.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section condition="TITLE=Attachments;ACCESS=SE_CTCHP_AT_UX"
+                 id="SE_CTCHP_AT_UX" role="TOPIC">
+          <title>Attachments</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Field</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">File Upload</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Upload supporting
+                  files either by 'Drag and Drop' method or by 'Browsing' to
+                  the file location. You can attach up to 5 the supporting
+                  documents of size 1 Mega Byte each. The file types supported
+                  are <emphasis>PNG, JPEG, JPG, RTF, CSV, XLS, XLSX, DOCX,
+                  TXT, DOC, PDF, GIF, ZIP</emphasis>.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Browse</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Browse button and Drag
+                  and Drop field, which you can optionally use to attach a
+                  file from your local hard disk to give additional details
+                  pertaining to this drawdown.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section condition="TITLE=Preview;ACCESS=SE_CTCHP_PV_UX"
+                 id="SE_CTCHP_PV_UX" role="Topic">
+          <title>Preview</title>
+
+          <para role="TEXT">This section opens in read only mode and shows all
+          the details that you have filled in the application form and also
+          allows you to either Save or Submit the application.</para>
+        </section>
+
+        <section condition="TITLE=Transaction Details;ACCESS=SE_CTCHP_DETAIL_UX"
+                 id="SE_CTCHP_DETAIL_UX" role="Topic">
+          <title>Transaction Details</title>
+
+          <para role="TEXT">This section describes the information presented
+          on clicking the details button against any given transaction:</para>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Field</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel
+                  role="bold">Details</guilabel></para></entry>
+
+                  <entry valign="top"><para>Displays the <guimenu>Transaction
+                  Details</guimenu> and <guimenu>Additional
+                  Information</guimenu>, which shows customer attachments, if
+                  any. The information is spread over two tabs, individual
+                  tabs are described below:<itemizedlist>
+                      <listitem>
+                        <para><emphasis role="bold">Transaction
+                        Details</emphasis>: Displays the details of
+                        transaction that is opened from the listing page. The
+                        tab opens details in read-only mode.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Events</emphasis>:
+                        Displays the history of events that secure email
+                        application has gone through. Events tab is further
+                        divided into three tabs: <itemizedlist>
+                            <listitem>
+                              <para><emphasis role="bold">Completed</emphasis>:
+                              Displays the details of secure email that is
+                              approved by the bank. The tab opens details in
+                              read-only mode.</para>
+                            </listitem>
+
+                            <listitem>
+                              <para><emphasis role="bold">Pending</emphasis>:
+                              Displays secure email application that is pending
+                              approval from another corporate user (to meet the
+                              authorization matrix criterion) or approval from
+                              bank.</para>
+                            </listitem>
+
+                            <listitem>
+                              <para><emphasis role="bold">Draft</emphasis>: Lists
+                              only the saved secure email applications and not the
+                              submitted ones.</para>
+                            </listitem>
+                          </itemizedlist><note>
+                            <itemizedlist>
+                              <listitem>
+                                <para>These tabs are displayed based on user persona
+                                and permissions assigned, as in, maker user will see
+                                all three tabs while checker user will see Completed
+                                and Pending tabs only.</para>
+                              </listitem>
+
+                              <listitem>
+                                <para>If you are login as maker user, you have the
+                                access to edit a draft secure email, while if you
+                                login as checker user, you have permissions to
+                                either return or approve the application.</para>
+                              </listitem>
+                            </itemizedlist>
+                          </note></para>
+
+                        <para>You can search an event, apply filter and sort
+                        the events to suit your need.</para>
+
+                        <para><inlinemediaobject>
+                            <imageobject>
+                              <imagedata fileref="images/new_events.png"
+                                         width="100mm"/>
+                            </imageobject>
+                          </inlinemediaobject></para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Additional
+                        Information</emphasis>: Lists the 'Customer
+                        Attachments' added as part of this transaction.</para>
+                      </listitem>
+                    </itemizedlist></para><itemizedlist>
+                      <listitem>
+                        <para><guimenu>Journey</guimenu>: You can view the
+                        history of events that the transaction has gone
+                        through.</para>
+                      </listitem>
+                    </itemizedlist></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+      </section>
+    </section>
+
+    <section condition="TITLE=Common Services: Advices and Notification;ACCESS=CH_01"
+             id="CH" role="TOPIC">
+      <title>Advices and Notification</title>
+
+      <para role="TEXT">The <emphasis role="bold">Advices and
+      Notification</emphasis> secure email feature shows the advices and
+      notification received from the bank and also allows you to initiate a
+      correspondence with the bank if need arises.</para>
+
+      <section role="ITEM">
+        <title>Correspondence - Advices and Notification</title>
+
+        <para role="TEXT">Hover the cursor over the transaction on which
+        correspondence is to be initiated. Click on the <inlinemediaobject>
+            <imageobject>
+              <imagedata fileref="images/correspondence_action.png"
+                         width="5mm"/>
+            </imageobject>
+          </inlinemediaobject> icon to open the
+        <guimenuitem>Correspondence</guimenuitem> form.</para>
+
+        <section condition="TITLE=General Details;ACCESS=SE_ADVNO_GD_UX"
+                 id="SE_ADVNO_GD_UX" role="ITEM">
+          <title>General Details</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="3.0*"/>
+
+              <colspec colname="c3" colwidth="5.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Field</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Channel Reference</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Displays the channel
+                  reference of transaction on which Advice and/or Notification
+                  from bank is received.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Entity</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Entity of the
+                  beneficiary. This field is only present if the client
+                  company has entities defined. Click on the drop-down field
+                  to display and select from a list of valid
+                  Entities.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Application Date</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Date when the
+                  application was originally created.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Bank Reference</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Reference ID used by
+                  the bank to identify this application.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Account</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Account number against
+                  which the application is created.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Topic</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Topic of
+                  advice.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">AdvicesType</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Displays the type of
+                  advice.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Customer
+                  Instructions</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Enter the additional
+                  instructions, if any, that must be conveyed to the
+                  bank.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section condition="TITLE=Attachments;ACCESS=SE_ADVNO_AT_UX"
+                 id="SE_ADVNO_AT_UX" role="TOPIC">
+          <title>Attachments</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Field</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">File Upload</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Upload supporting
+                  files either by 'Drag and Drop' method or by 'Browsing' to
+                  the file location. You can attach up to 5 the supporting
+                  documents of size 1 Mega Byte each. The file types supported
+                  are <emphasis>PNG, JPEG, JPG, RTF, CSV, XLS, XLSX, DOCX,
+                  TXT, DOC, PDF, GIF, ZIP</emphasis>.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Browse</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Browse button and Drag
+                  and Drop field, which you can optionally use to attach a
+                  file from your local hard disk to give additional details
+                  pertaining to this drawdown.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section condition="TITLE=Preview;ACCESS=SE_ADVNO_PV_UX"
+                 id="SE_ADVNO_PV_UX" role="Topic">
+          <title>Preview</title>
+
+          <para role="TEXT">This section opens in read only mode and shows all
+          the details that you have filled in the application form and also
+          allows you to either Save or Submit the application.</para>
+        </section>
+
+        <section condition="TITLE=Transaction Details;ACCESS=SE_ADVNO_DETAIL_UX"
+                 id="SE_ADVNO_DETAIL_UX" role="Topic">
+          <title>Transaction Details - Advices and Notification</title>
+
+          <para role="Text">Hover the cursor over the transaction of which
+          details page is to be opened. Click on the details icon to open the
+          details form.</para>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Field</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel
+                  role="bold">Details</guilabel></para></entry>
+
+                  <entry valign="top"><para>Displays the <guimenu>Transaction
+                  Details</guimenu> and <guimenu>Additional
+                  Information</guimenu>, which shows customer attachments, if
+                  any. The information is spread over two tabs, individual
+                  tabs are described below:<itemizedlist>
+                      <listitem>
+                        <para><emphasis role="bold">Transaction
+                        Details</emphasis>: Displays the details of
+                        transaction that is opened from the listing page. The
+                        tab opens details in read-only mode.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Events</emphasis>:
+                        Displays the history of events that secure email
+                        application has gone through. Events tab is further
+                        divided into three tabs: <itemizedlist>
+                            <listitem>
+                              <para><emphasis role="bold">Completed</emphasis>:
+                              Displays the details of secure email that is
+                              approved by the bank. The tab opens details in
+                              read-only mode.</para>
+                            </listitem>
+
+                            <listitem>
+                              <para><emphasis role="bold">Pending</emphasis>:
+                              Displays secure email application that is pending
+                              approval from another corporate user (to meet the
+                              authorization matrix criterion) or approval from
+                              bank.</para>
+                            </listitem>
+
+                            <listitem>
+                              <para><emphasis role="bold">Draft</emphasis>: Lists
+                              only the saved secure email applications and not the
+                              submitted ones.</para>
+                            </listitem>
+                          </itemizedlist><note>
+                            <itemizedlist>
+                              <listitem>
+                                <para>These tabs are displayed based on user persona
+                                and permissions assigned, as in, maker user will see
+                                all three tabs while checker user will see Completed
+                                and Pending tabs only.</para>
+                              </listitem>
+
+                              <listitem>
+                                <para>If you are login as maker user, you have the
+                                access to edit a draft secure email, while if you
+                                login as checker user, you have permissions to
+                                either return or approve the application.</para>
+                              </listitem>
+                            </itemizedlist>
+                          </note></para>
+
+                        <para>You can search an event, apply filter and sort
+                        the events to suit your need.</para>
+
+                        <para><inlinemediaobject>
+                            <imageobject>
+                              <imagedata fileref="images/new_events.png"
+                                         width="100mm"/>
+                            </imageobject>
+                          </inlinemediaobject></para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Additional
+                        Information</emphasis>: Lists the 'Customer
+                        Attachments' added as part of this transaction.</para>
+                      </listitem>
+                    </itemizedlist></para><itemizedlist>
+                      <listitem>
+                        <para><guimenu>Journey</guimenu>: You can view the
+                        history of events that the transaction has gone
+                        through.</para>
+                      </listitem>
+                    </itemizedlist></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+      </section>
+    </section>
+
+    <section condition="TITLE=Common Services: Other;ACCESS=CH_01" id="CH"
+             role="TOPIC">
+      <title>Other</title>
+
+      <para role="TEXT">The <emphasis role="bold">Other</emphasis> secure
+      email feature shows other notifications received from the bank and also
+      allows you to initiate a correspondence with the bank if need
+      arises.</para>
+
+      <section role="ITEM">
+        <title>Correspondence - Other</title>
+
+        <para role="TEXT">Hover the cursor over the transaction on which
+        correspondence is to be initiated. Click on the <inlinemediaobject>
+            <imageobject>
+              <imagedata fileref="images/correspondence_action.png"
+                         width="5mm"/>
+            </imageobject>
+          </inlinemediaobject> icon to open the
+        <guimenuitem>Correspondence</guimenuitem> form.</para>
+
+        <section condition="TITLE=General Details;ACCESS=SE_OTHER_GD_UX"
+                 id="SE_OTHER_GD_UX" role="ITEM">
+          <title>General Details</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="3.0*"/>
+
+              <colspec colname="c3" colwidth="5.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Field</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Channel Reference</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Displays the channel
+                  reference of transaction on which Advice and/or Notification
+                  from bank is received.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Entity</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Entity of the
+                  beneficiary. This field is only present if the client
+                  company has entities defined. Click on the drop-down field
+                  to display and select from a list of valid
+                  Entities.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Application Date</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Date when the
+                  application was originally created.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Bank Reference</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Reference ID used by
+                  the bank to identify this application.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Account</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Account number against
+                  which the application is created.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Topic</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Topic of
+                  advice.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">AdvicesType</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Displays the type of
+                  advice.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Customer
+                  Instructions</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Enter the additional
+                  instructions, if any, that must be conveyed to the
+                  bank.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section condition="TITLE=Attachments;ACCESS=SE_OTHER_AT_UX"
+                 id="SE_OTHER_AT_UX" role="TOPIC">
+          <title>Attachments</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Field</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">File Upload</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Upload supporting
+                  files either by 'Drag and Drop' method or by 'Browsing' to
+                  the file location. You can attach up to 5 the supporting
+                  documents of size 1 Mega Byte each. The file types supported
+                  are <emphasis>PNG, JPEG, JPG, RTF, CSV, XLS, XLSX, DOCX,
+                  TXT, DOC, PDF, GIF, ZIP</emphasis>.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Browse</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Browse button and Drag
+                  and Drop field, which you can optionally use to attach a
+                  file from your local hard disk to give additional details
+                  pertaining to this drawdown.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section condition="TITLE=Preview;ACCESS=SE_OTHER_PV_UX"
+                 id="SE_OTHER_PV_UX" role="Topic">
+          <title>Preview</title>
+
+          <para role="TEXT">This section opens in read only mode and shows all
+          the details that you have filled in the application form and also
+          allows you to either Save or Submit the application.</para>
+        </section>
+
+        <section condition="TITLE=Transaction Details;ACCESS=SE_OTHER_DETAIL_UX"
+                 id="SE_OTHER_DETAIL_UX" role="Topic">
+          <title>Transaction Details - Other</title>
+
+          <para role="Text">Hover the cursor over the transaction of which
+          details page is to be opened. Click on the details icon to open the
+          details form.</para>
+
+          <informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Field</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel
+                  role="bold">Details</guilabel></para></entry>
+
+                  <entry valign="top"><para>Displays the <guimenu>Transaction
+                  Details</guimenu> and <guimenu>Additional
+                  Information</guimenu>, which shows customer attachments, if
+                  any. The information is spread over two tabs, individual
+                  tabs are described below:<itemizedlist>
+                      <listitem>
+                        <para><emphasis role="bold">Transaction
+                        Details</emphasis>: Displays the details of
+                        transaction that is opened from the listing page. The
+                        tab opens details in read-only mode.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Events</emphasis>:
+                        Displays the history of events that secure email
+                        application has gone through. Events tab is further
+                        divided into three tabs: <itemizedlist>
+                            <listitem>
+                              <para><emphasis role="bold">Completed</emphasis>:
+                              Displays the details of secure email that is
+                              approved by the bank. The tab opens details in
+                              read-only mode.</para>
+                            </listitem>
+
+                            <listitem>
+                              <para><emphasis role="bold">Pending</emphasis>:
+                              Displays secure email application that is pending
+                              approval from another corporate user (to meet the
+                              authorization matrix criterion) or approval from
+                              bank.</para>
+                            </listitem>
+
+                            <listitem>
+                              <para><emphasis role="bold">Draft</emphasis>: Lists
+                              only the saved secure email applications and not the
+                              submitted ones.</para>
+                            </listitem>
+                          </itemizedlist><note>
+                            <itemizedlist>
+                              <listitem>
+                                <para>These tabs are displayed based on user persona
+                                and permissions assigned, as in, maker user will see
+                                all three tabs while checker user will see Completed
+                                and Pending tabs only.</para>
+                              </listitem>
+
+                              <listitem>
+                                <para>If you are login as maker user, you have the
+                                access to edit a draft secure email, while if you
+                                login as checker user, you have permissions to
+                                either return or approve the application.</para>
+                              </listitem>
+                            </itemizedlist>
+                          </note></para>
+
+                        <para>You can search an event, apply filter and sort
+                        the events to suit your need.</para>
+
+                        <para><inlinemediaobject>
+                            <imageobject>
+                              <imagedata fileref="images/new_events.png"
+                                         width="100mm"/>
+                            </imageobject>
+                          </inlinemediaobject></para>
+                      </listitem>
+
+                      <listitem>
+                        <para><emphasis role="bold">Additional
+                        Information</emphasis>: Lists the 'Customer
+                        Attachments' added as part of this transaction.</para>
+                      </listitem>
+                    </itemizedlist></para><itemizedlist>
+                      <listitem>
+                        <para><guimenu>Journey</guimenu>: You can view the
+                        history of events that the transaction has gone
+                        through.</para>
+                      </listitem>
+                    </itemizedlist></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+      </section>
+    </section>
+  </section>
+</section>

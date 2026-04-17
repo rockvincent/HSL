@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter id="Recurring_Payment">
+  <title>Paiement récurrent</title>
+
+  <section condition="TITLE=Services Liés au Cash Management: Paiement Récurrent; PERM=ft_recurringpayment_terminate;ACCESS=FT_14_TMI"
+           id="RP" role="TOPIC">
+    <title>Paiement récurrent</title>
+
+    <para role="TEXT">, le <emphasis role="bold">Paiement récurrent</emphasis>
+    la fonction permet de mettre fin à des demandes de paiement effectuées
+    pour la banque au titre de factures provenant de Bénéficiaires
+    inscrits.</para>
+
+    <section role="ITEM">
+      <title>Paiement récurrent - Navigation</title>
+
+      <para role="TEXT">Pour accéder à la <emphasis role="bold">Paiement
+      récurrent</emphasis> fonction, dans la barre d’outils, sélectionner
+      <emphasis>Services de trésorerie</emphasis> &gt; <emphasis>Envoi de
+      fonds</emphasis>. Puis, sélectionner <emphasis>Paiement récurrent
+      </emphasis>dans le menu de navigation de gauche.</para>
+
+      <para role="TEXT">Alternativement, selon la fonction de services de
+      trésorerie déjà sélectionnée, le lien vers la <emphasis
+      role="bold">Paiement récurrent</emphasis> la fonction peut déjà être
+      disponible dans le menu de navigation de gauche .</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Paiement récurrent - Options</title>
+
+      <para role="TEXT">, le <emphasis role="bold">Paiement
+      récurrent</emphasis> la fonction permettant d’accéder au module de
+      paiement récurrent mis à disposition par le portail Trésorerie . Le menu
+      de navigation de gauche propose un certain nombre d’options pour le
+      paiement récurrent.</para>
+
+      <para role="TEXT">Les options suivantes sont disponibles pour le
+      paiement récurrent.</para>
+
+      <para role="TEXT"><variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Mettre fin à
+            </guimenuitem></term>
+
+            <listitem>
+              <para>Mettre fin à un paiement récurrent existant.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Modifier des
+            transactions</guimenuitem></term>
+
+            <listitem>
+              <para>Examiner, compléter, puis soumettre les enregistrements de
+              paiements récurrents déjà créés et sauvegardés par un
+              utilisateur sans avoir été soumis.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Récupérer des éléments non
+            signés</guimenuitem></term>
+
+            <listitem>
+              <para>Examiner, puis soumettre les enregistrements de paiements
+              récurrents d'un utilisateur qui n'ont pas été soumis faute
+              d’habilitation suffisante.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Paiement récurrent - Mettre fin à</title>
+
+      <para role="TEXT">Lorsque l'option Mettre fin à est sélectionnée dans le
+      menu de navigation latéral de la <emphasis>Services de
+      trésorerie</emphasis> &gt; <emphasis>Paiement récurrent</emphasis> page,
+      elle affiche une liste de tous les paiements récurrents actuels dans le
+      système.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Il s’agit de <emphasis role="bold">Identifiant
+      système, entité, réf. bancaire, bénéficiaire </emphasis>, ou <guilabel
+      moreinfo="none">DEV</guilabel>. Pour afficher tous les enregistrements,
+      saisissez un astérisque dans n’importe quel champ de critère.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste de paiements sont
+      les suivantes:</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le numéro de référence unique généré
+                par <xi:include href="..//entities_fr.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>L’entité associée au
+                paiement.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Réf.
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para>L’identifiant que la banque utilise
+                pour ce paiement.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Bénéficiaire</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le bénéficiaire du
+                paiement.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type
+                Produit</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le type de paiement
+                récurrent.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">DEV.</guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise de la LC.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le montant de la LC.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Bénéficiaire Préapprouvé</guilabel>
+                </para></entry>
+
+                <entry valign="top"><para> Le bénéficiaire est-il un
+                bénéficiaire pré-approuvé et autorisé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                transfert</guilabel> </para></entry>
+
+                <entry valign="top"><para>La date du prochain
+                paiement</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Paiement
+                récurrent</guilabel> </para></entry>
+
+                <entry valign="top"><para>La fréquence du
+                paiement.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Pour sélectionner un paiement récurrent auquel il doit
+      être mis fin, cliquer sur le bouton <emphasis role="bold">Identifiant
+      Système</emphasis> du paiement requis , puis compléter les détails de
+      résiliation et cliquer sur le bouton Mettre fin.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Paiement récurrent - Modifier des transactions</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée dans le menu de
+      navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Paiement récurrent</emphasis> page, elle permet de
+      compléter une demande de paiement récurrent entamée et sauvegardée par
+      un utilisateur.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.<indexterm>
+          <primary>Modifier des transactions</primary>
+
+          <secondary>Paiement récurrent</secondary>
+        </indexterm><indexterm>
+          <primary>Paiement récurrent</primary>
+
+          <secondary>Modifier des transactions</secondary>
+        </indexterm> Lorsqu’elle est sélectionnée, cette option présente une
+      liste de demandes de paiements récurrents ayant été établies et
+      sauvegardées par des utilisateurs de la banque, mais pas encore soumises
+      aux clients, soit parce que l’utilisateur à l’origine de la saisie n’a
+      pas tenté de les soumettre, soit parce qu’il ne disposait pas de
+      privilèges suffisants. Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.</para>
+
+      <para role="TEXT">Cliquer sur le lien <emphasis role="bold">Identifiant
+      Système</emphasis> colonne de l'entrée nécessaire pour l'ouvrir aux fins
+      d'autres modifications.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Paiement récurrent - Récupérer des éléments non signés</title>
+
+      <para role="TEXT">Une fois cette option sélectionnée dans le menu de
+      navigation latéral, un utilisateur pourra soumettre et autoriser une
+      demande de paiement récurrent déjà entamée par un utilisateur n'ayant
+      pas pu la soumettre . Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.</para>
+
+      <para role="TEXT">Lorsqu’elle est sélectionnée, cette option présente
+      une liste de demandes de paiements récurrents ayant été établies et
+      sauvegardées par des utilisateurs de la banque, qui n'ont pu être
+      soumises aux clients en raison d'une insuffisance de privilèges de
+      l'utilisateur. Les enregistrements simplement sauvegardés sans tentative
+      de soumission ne sont pas inclus. Cliquer sur le <emphasis
+      role="bold">Options de recherche</emphasis> lien pour afficher les
+      champs utilisables pour filtrer la liste. Ne remplir que les champs
+      requis pour le filtre.</para>
+
+      <para role="TEXT">Cliquer sur le lien <emphasis role="bold">Identifiant
+      Système</emphasis> colonne de l’entrée nécessaire pour l’ouvrir dans un
+      mode non modifiable, afin de consulter les données et d’effectuer la
+      soumission. Lorsque vous cliquez dessus, l’icône <emphasis
+      role="bold">Utilisateurs</emphasis> l’icône affichera l'utilisateur
+      ayant créé la transaction et tous les utilisateurs l’ayant modifiée,
+      autorisée ou vérifiée.</para>
+
+      <para role="TEXT">Si l’autorisation est suffisante dans le profil des
+      utilisateurs , plusieurs dossiers peuvent être soumis en une seule
+      opération directement à partir de la liste. Chaque enregistrement de la
+      liste présente une case qui est cochée en cas de sélection. Un bouton à
+      la fin de la page soumet tous les enregistrements sélectionnés.</para>
+
+      <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+      liste d’enregistrements qui ont été correctement transmis aux clients,
+      ainsi qu’une liste d’enregistrements dont la validation a de nouveau
+      échoué. La liste actualisée des enregistrements non signés est également
+      affichée à ce moment.</para>
+    </section>
+  </section>
+</chapter>

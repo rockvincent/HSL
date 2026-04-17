@@ -1,0 +1,219 @@
+{
+    "bkEntity": "entity",
+    "bkEntityId": "entity",
+    "Bank": {
+    	"write_api_field": "issuing_bank_abbv_name",
+    	"read_api_field": {
+      		"type": "complex",
+      		"section": "issuing_bank",
+      		"field": "abbv_name"
+    	}
+  	},
+  	"fetchedTemplate": {
+    "read_api_field" : "template_id"
+	},
+	"parentRef": "upload_file_id",
+  	"warnignBanner": "serverMessage",
+	"crossRefBrchCode": {
+		"read_api_field": {
+			"type": "complex",
+		  	"section": "cross_references",
+		  	"field": {
+			  "type": "complex",
+				"section": "cross_reference",
+				"field": "brch_code"
+		  	}
+		},
+		"write_api_field": "brch_code"
+	},
+	"crossRefId": {
+		"read_api_field": {
+			"type": "complex",
+		  	"section": "cross_references",
+		  	"field": {
+			  "type": "complex",
+				"section": "cross_reference",
+				"field": "cross_reference_id"
+		  	}
+		},
+		"write_api_field": "cross_ref_cross_reference_id_1"
+	},
+	"crossRefParentRef": {
+		"read_api_field": {
+			"type": "complex",
+		  	"section": "cross_references",
+		  	"field": {
+			  "type": "complex",
+				"section": "cross_reference",
+				"field": "ref_id"
+		  	}
+		},
+		"write_api_field": "cross_ref_ref_id_1"
+	},
+	"crossRefParentTnxId": {
+		"read_api_field": {
+			"type": "complex",
+		  	"section": "cross_references",
+		  	"field": {
+			  "type": "complex",
+				"section": "cross_reference",
+				"field": "tnx_id"
+		  	}
+		},
+		"write_api_field": "cross_ref_tnx_id_1"
+	},
+	"crossRefParentProductCode": {
+		"read_api_field": {
+			"type": "complex",
+		  	"section": "cross_references",
+		  	"field": {
+			  "type": "complex",
+				"section": "cross_reference",
+				"field": "product_code"
+		  	}
+		},
+		"write_api_field": "cross_ref_product_code_1"
+	},
+	"crossRefChildRef": {
+		"read_api_field": {
+			"type": "complex",
+		  	"section": "cross_references",
+		  	"field": {
+			  "type": "complex",
+				"section": "cross_reference",
+				"field": "child_ref_id"
+		  	}
+		},
+		"write_api_field": "cross_ref_child_ref_id_1"
+	},
+	"crossRefChildTnxId": {
+		"read_api_field": {
+			"type": "complex",
+		  	"section": "cross_references",
+		  	"field": {
+			  "type": "complex",
+				"section": "cross_reference",
+				"field": "child_tnx_id"
+		  	}
+		},
+		"write_api_field": "cross_ref_child_tnx_id_1"
+	},
+	"crossRefChildProductCode": {
+		"read_api_field": {
+			"type": "complex",
+		  	"section": "cross_references",
+		  	"field": {
+			  "type": "complex",
+				"section": "cross_reference",
+				"field": "child_product_code"
+		  	}
+		},
+		"write_api_field": "cross_ref_child_product_code_1"
+	},
+	"crossRefTypeCode": {
+		"read_api_field": {
+			"type": "complex",
+		  	"section": "cross_references",
+		  	"field": {
+			  "type": "complex",
+				"section": "cross_reference",
+				"field": "type_code"
+		  	}
+		},
+		"write_api_field": "cross_ref_type_code_1"
+	},
+	"fetchedRefValue":{
+	 "read_api_field": "ref_id"
+	},
+   	"parentReference": {
+	 "read_api_field": "ref_id"
+	},
+	"bkProductGroup":"bk_type",
+	 "bkPayrollType":{
+    	"write_api_field": "payroll_type",
+    	"read_api_field": {
+    		"type": "additionalFields",
+    		"section": "additionalFields",
+    		"field": "payroll_type"
+		}
+	},
+	"bkProductType":"child_sub_product_code",
+	"bkTransferFrom": "applicant_act_name",
+	"bkTransferFromActNumber":"applicant_act_no",
+	"bkPAB": "applicant_act_pab",
+	"bk_cur_code":"bk_cur_code",
+	"bkTransferFromActCurrency":"applicant_act_cur_code", 
+	"bkTransferDate":"value_date",
+	"childProductCode":"child_product_code",
+	"subProductCodeType" : "sub_product_code",
+	"systemID": "ref_id",
+	"bktotalAmtCurCode": "bk_total_amt_cur_code",
+	"bkTotalAmt": "bk_total_amt",
+	"bkHighestAmtCurCode": "bk_highest_amt_cur_code",
+	"bkHighestAmt": "bk_highest_amt",
+  	"totalFTRecords":"record_number",
+  	"bkCustomerReference": "cust_ref_id",
+  	"transactionStatus": "transactionStatus",
+  	"bkBulkDetails": {
+    "write_api_field": "narrative_additional_instructions",
+    "read_api_field": {
+      "type": "complex",
+      "section": "narrative_additional_instructions",
+      "field": "text"
+    }
+  },
+    "applicationDate" : "appl_date",
+    "isPAB": {
+    	"write_api_field": "pre_approved",
+    	"read_api_field": {
+    		"type": "additionalFields",
+    		"section": "additionalFields",
+    		"field": "pre_approved"
+		}
+	},
+    "releaseDate": {
+    "read_api_field": "bo_release_dttm"
+ 	},
+    "boReleaseDate": {
+    "read_api_field": "bo_release_dttm"
+    },
+    "transferType":  "sub_product_code",
+  	"productCode": "product_code",
+	"transactionType": "tnx_type_code",
+	"subTransactionType": "sub_tnx_type_code",
+	"companyName": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "company_full_name"
+		}
+	},
+	"customerReleaseDate": "release_dttm",
+	"channelsId": {
+	 "read_api_field": "ref_id"
+	},
+	"issuingBankName": {
+	    "read_api_field": {
+	      "type": "complex",
+	      "section": "issuing_bank",
+	      "field": "name"
+	    }
+  	},
+  	"reportingStatus": "prod_stat_code",
+  	"bankReferenceView": "bo_ref_id",
+  	"bankComments": {
+    	"read_api_field": {
+      		"type": "complex",
+      		"section": "bo_comment",
+      		"field": "text"
+    	}
+  	},
+  	"subProductCodeBK":  {
+  		"read_api_field": "sub_product_code"
+  	},
+  	"productCodeBK":  {
+  		"read_api_field": "product_code"
+ 	},
+ 	"templateName": "template_id",
+ 	"templateDescription": "template_description"
+}

@@ -1,0 +1,8 @@
+<div class="p-grid grid-style">
+  <div class="p-col-12 text-style">
+    
+    <img class="dialogImage" tabindex="0" src="{{contextPath}}/content/FCCUI/assets/images/{{control?.params?.icon}}.svg"
+     alt= "{{'alert' | translate }}" [attr.aria-label]="'alert' | translate"/>
+    <span tabindex="0" [attr.aria-label]="control?.params?.message">{{control?.params?.message | translate}}</span>
+  </div>
+</div>

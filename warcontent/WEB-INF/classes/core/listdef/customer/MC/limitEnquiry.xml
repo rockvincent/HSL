@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y"
+	default_order_type="a" page="10" hideSearch="true" source="com.finastra.internal.api.genericproduct.details.LimitEnquiryInputSource">
+		
+		<column name="limit_name" align="center" width="10%" loca_key="LIMIT_NAME"></column>
+		<column name="limit_no" align="center" width="10%" loca_key="LIMIT_NO"></column>
+		<column name="parent_child_limit_no" align="center" width="10%" loca_key="PARENT_CHILD_LIMIT"></column>
+		<column name="product_code" align="center" width="10%" loca_key="PROD_CODE"></column>
+		<column name="limit_currency" width="10%" loca_key="LIMIT_CURR"/>
+		<column name="limit_amnt" width="10%" loca_key="LIMIT_AMNT"/>
+		<column name="exp_date" width="10%" loca_key="exp_date"/>
+		<column name="limit_status" width="10%" loca_key="LIMIT_STATUS"/>
+		
+				
+		<parameter name="limit_name" size="15" max_length="35" loca_key="LIMIT_NAME" input="y" default=""/>
+		<parameter name="limit_no" size="15" max_length="35" loca_key="LIMIT_NO" input="y" default=""/>
+		<parameter name="parent_child_limit_no" size="15" max_length="35" loca_key="PARENT_CHILD_LIMIT" input="y" default=""/>
+		<parameter name="product_code" loca_key="PROD_CODE" size="15" max_length="15" input="y"	multiple="y" type="Currency"/>
+		<parameter name="limit_currency" loca_key="LIMIT_CURR" size="3" max_length="3" input="y" multiple="y" type="Currency"/>
+		<parameter name="limit_amnt" size="15" max_length="35" loca_key="LIMIT_AMNT" input="y" default=""/>
+		<parameter name="limit_status" loca_key="LIMIT_STATUS" size="10" max_length="10" input="y"	multiple="y" type="Currency"/>
+		
+	<!-- candidates -->
+	<candidate name="parameter1">
+		<filter>
+			<criteria>
+				<column name="limit_name"/>
+				<operator type="like"/>
+				<value type="parameter">
+					limit_name
+				</value>
+			</criteria>
+			<criteria>
+				<column name="limit_no"/>
+				<operator type="like"/>
+				<value type="parameter">
+					limit_no
+				</value>
+			</criteria>
+			<criteria>
+				<column name="parent_child_limit_no"/>
+				<operator type="like"/>
+				<value type="parameter">
+					parent_child_limit_no
+				</value>
+			</criteria>
+			<criteria>
+				<column name="product_code" />
+				<operator type="in" />
+				<value type="parameter">
+					product_code
+				</value>
+			</criteria>
+			<criteria>
+				<column name="limit_currency" />
+				<operator type="in" />
+				<value type="parameter">
+					limit_currency
+				</value>
+			</criteria>
+			<criteria>
+				<column name="limit_amnt"/>
+				<operator type="like"/>
+				<value type="parameter">
+					limit_amnt
+				</value>
+			</criteria>
+			<criteria>
+				<column name="limit_status" />
+				<operator type="in" />
+				<value type="parameter">
+					limit_status
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+		
+		<parameter name='export_list' file='limitEnquiry' type='export' file_name='limitEnquiry' hidden="true" />
+</listdef>

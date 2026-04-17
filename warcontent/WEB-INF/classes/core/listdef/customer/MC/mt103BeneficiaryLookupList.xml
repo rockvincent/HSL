@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef parentNodePath="accountList/data" ordered="y" default_order="HEADER_BENEFICIARY_ACCOUNT" default_order_type="d" 
+page="10" source="StaticGenericInputSource">
+
+	<column name="HEADER_BENEFICIARY_NAME" align="left" width="12%" loca_key="benificiaryName" columnFilterType="input-multiselect">
+		<js-pass-back keyName="column">
+    		<array-element index="0" column="HEADER_BENEFICIARY_NAME"/>
+    		<array-element index="1" column="HEADER_BENEFICIARY_ACCOUNT"/>
+    		<array-element index="2" column="HEADER_BENEFICIARY_ACCOUNT_CURRENCY"/>
+    		<array-element index="3" column="HEADER_BENEFICIARY_PRE_APPROVED"/>
+    		<array-element index="4" column="ACCOUNT_ID"/>
+    		<array-element index="5" column="EMAIL_ID_1"/>
+    		<array-element index="6" column="EMAIL_ID_2"/>
+    		<array-element index="7" column="BRANCHCODE"/>
+    		<array-element index="8" column="BRANCHNAME"/>
+    		<array-element index="9" column="BANKCODE"/>
+    		<array-element index="10" column="BANKNAME"/>
+    		<array-element index="11" column="ADDRESS_LINE_1"/>
+    		<array-element index="12" column="ADDRESS_LINE_2"/>
+    		<array-element index="13" column="DOM"/>    			
+    		<array-element index="14" column="DEPARTMENT"/>
+			<array-element index="15" column="SUB_DEPARTMENT"/>
+			<array-element index="16" column="BUILDING_NUMBER"/>
+			<array-element index="17" column="BUILDING_NAME"/>
+			<array-element index="18" column="FLOOR"/>
+			<array-element index="19" column="POST_BOX"/>
+			<array-element index="20" column="ROOM"/>
+			<array-element index="21" column="TOWN_LOCATION_NAME"/>
+			<array-element index="22" column="COUNTRY_SUB_DIVISION"/>
+			<array-element index="23" column="DISTRICT_NAME"/>
+			<array-element index="24" column="TOWN_NAME"/>
+			<array-element index="25" column="STREET_NAME"/>
+			<array-element index="26" column="POST_CODE"/>
+			<array-element index="27" column="DISTRICT_NAME"/>
+			<array-element index="28" column="COUNTRY"/>
+			<array-element index="29" column="LEI_CODE"/>
+			<array-element index="30" column="INT_BANK_DEPARTMENT"/>
+			<array-element index="31" column="INT_BANK_SUB_DEPARTMENT"/>
+			<array-element index="32" column="INT_BANK_BUILDING_NUMBER"/>
+			<array-element index="33" column="INT_BANK_BUILDING_NAME"/>
+			<array-element index="34" column="INT_BANK_FLOOR"/>
+			<array-element index="35" column="INT_BANK_POST_BOX"/>
+			<array-element index="36" column="INT_BANK_ROOM"/>
+			<array-element index="37" column="INT_BANK_TOWN_LOCATION_NAME"/>
+			<array-element index="38" column="INT_BANK_COUNTRY_SUB_DIVISION"/>
+			<array-element index="39" column="INT_BANK_DISTRICT_NAME"/>
+			<array-element index="40" column="INT_BANK_TOWN_NAME"/>
+			<array-element index="41" column="INT_BANK_STREET_NAME"/>
+			<array-element index="42" column="INT_BANK_POST_CODE"/>
+			<array-element index="43" column="INT_BANK_DISTRICT_NAME"/>
+			<array-element index="44" column="BANK_DEPARTMENT"/>
+			<array-element index="45" column="BANK_SUB_DEPARTMENT"/>
+			<array-element index="46" column="BANK_BUILDING_NUMBER"/>
+			<array-element index="47" column="BANK_BUILDING_NAME"/>
+			<array-element index="48" column="BANK_FLOOR"/>
+			<array-element index="49" column="BANK_POST_BOX"/>
+			<array-element index="50" column="BANK_ROOM"/>
+			<array-element index="51" column="BANK_TOWN_LOCATION_NAME"/>
+			<array-element index="52" column="BANK_COUNTRY_SUB_DIVISION"/>
+			<array-element index="53" column="BANK_DISTRICT_NAME"/>
+			<array-element index="54" column="BANK_TOWN_NAME"/>
+			<array-element index="55" column="BANK_STREET_NAME"/>
+			<array-element index="56" column="BANK_POST_CODE"/>
+			<array-element index="57" column="BANK_DISTRICT_NAME"/>
+			<array-element index="58" column="BANK_COUNTRY"/>
+			<array-element index="59" column="BANK_ISO_CODE"/>
+			<array-element index="60" column="INTERMEDIARY_BANK_SWIFT_BIC_CODE"/>
+			<array-element index="61" column="INTERMEDIARY_BANK_NAME"/>
+		    <array-element index="62" column="INTERMEDIARY_BANK_ADDRESS_LINE_1"/>
+			<array-element index="63" column="INTERMEDIARY_BANK_ADDRESS_LINE_2"/>
+			<array-element index="64" column="INTERMEDIARY_BANK_ADDRESS_LINE_3"/>
+			<array-element index="65" column="INTERMEDIARY_BANK_DOM"/>
+			<array-element index="66" column="INTERMEDIARY_BANK_COUNTRY"/>
+			<array-element index="67" column="BANK_ADDRESS_LINE_1"/>
+    		<array-element index="68" column="BANK_ADDRESS_LINE_2"/>
+    		<array-element index="69" column="BANK_ADDRESS_LINE_3"/>
+    		<array-element index="70" column="BANK_DOM"/>
+			<array-element index="71" column="BRANCH_NAME"/>
+			<array-element index="72" column="BRANCH_ADDRESS_LINE_1"/>
+			<array-element index="73" column="BRANCH_ADDRESS_LINE_2"/>
+			<array-element index="74" column="BRANCH_DOM"/>
+			<array-element index="75" column="THRESHOLD_CUR_CODE"/>
+			<array-element index="76" column="THRESHOLD_AMT"/>
+			<array-element index="12" column="ADDRESS_LINE_3"/>
+			
+			
+		</js-pass-back>
+	</column>
+	<column name="HEADER_BENEFICIARY_ACCOUNT" align="left" width="10%" loca_key="ftBeneficiaryAccount" columnFilterType="input-multiselect"/> 
+	<column name="HEADER_BENEFICIARY_ACCOUNT_CURRENCY" align="left" width="12%" loca_key="currency" columnFilterType="input-multiselect"/>
+	<column name="BANK_ISO_CODE" align="left" width="12%" loca_key="SWIFT_BIC" columnFilterType="input-multiselect"/>
+	<column name="BANKNAME" align="left" width="12%" loca_key="bankName" columnFilterType="input-multiselect"/>
+	<column name="HEADER_BENEFICIARY_PRE_APPROVED" align="left" width="12%" loca_key="PAB" columnFilterType="input-multiselect"/>
+	<column name="ACCOUNT_ID" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="EMAIL_ID_1" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="EMAIL_ID_2" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="BRANCHCODE" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="BRANCHNAME" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="BANKCODE" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="DEPARTMENT" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="SUB_DEPARTMENT" hidden="y"/>
+	<column name="BUILDING_NUMBER" hidden="y"/>
+	<column name="BUILDING_NAME" hidden="y"/>
+	<column name="FLOOR" hidden="y"/>
+	<column name="POST_BOX" hidden="y"/>
+	<column name="ROOM" hidden="y"/>
+	<column name="TOWN_LOCATION_NAME" hidden="y"/>
+	<column name="COUNTRY_SUB_DIVISION" hidden="y"/>
+	<column name="DISTRICT_NAME" hidden="y"/>
+	<column name="TOWN_NAME" hidden="y"/>
+	<column name="STREET_NAME" hidden="y"/>
+	<column name="POST_CODE" hidden="y"/>
+	<column name="DISTRICT_NAME" hidden="y"/> 
+	<column name="LEI_CODE" hidden="y"/> 
+	<column name="COUNTRY" hidden="y"/> 
+	<column name="INT_BANK_DEPARTMENT" hidden="y"/>
+	<column name="INT_BANK_SUB_DEPARTMENT" hidden="y"/>
+	<column name="INT_BANK_BUILDING_NUMBER" hidden="y"/>
+	<column name="INT_BANK_BUILDING_NAME" hidden="y"/>
+	<column name="INT_BANK_FLOOR" hidden="y"/>
+	<column name="INT_BANK_POST_BOX" hidden="y"/>
+	<column name="INT_BANK_ROOM" hidden="y"/>
+	<column name="INT_BANK_TOWN_LOCATION_NAME" hidden="y"/>
+	<column name="INT_BANK_COUNTRY_SUB_DIVISION" hidden="y"/>
+	<column name="INT_BANK_DISTRICT_NAME" hidden="y"/>
+	<column name="INT_BANK_TOWN_NAME" hidden="y"/>
+	<column name="INT_BANK_STREET_NAME" hidden="y"/>
+	<column name="INT_BANK_POST_CODE" hidden="y"/>
+	<column name="INT_BANK_DISTRICT_NAME" hidden="y"/> 
+	 <column name="BANK_DEPARTMENT" hidden="y"/>
+	<column name="BANK_SUB_DEPARTMENT" hidden="y"/>
+	<column name="BANK_BUILDING_NUMBER" hidden="y"/>
+	<column name="BANK_BUILDING_NAME" hidden="y"/>
+	<column name="BANK_FLOOR" hidden="y"/>
+	<column name="BANK_POST_BOX" hidden="y"/>
+	<column name="BANK_ROOM" hidden="y"/>
+	<column name="BANK_TOWN_LOCATION_NAME" hidden="y"/>
+	<column name="BANK_COUNTRY_SUB_DIVISION" hidden="y"/>
+	<column name="BANK_DISTRICT_NAME" hidden="y"/>
+	<column name="BANK_TOWN_NAME" hidden="y"/>
+	<column name="BANK_STREET_NAME" hidden="y"/>
+	<column name="BANK_POST_CODE" hidden="y"/>
+	<column name="BANK_DISTRICT_NAME" hidden="y"/> 
+	<column name="ADDRESS_LINE_1" hidden="y"/>
+	<column name="ADDRESS_LINE_2" hidden="y"/>
+	<column name="DOM" hidden="y"/>
+	<column name="BANK_ADDRESS_LINE_1" hidden="y"/>
+	<column name="BANK_ADDRESS_LINE_2" hidden="y"/>
+	<column name="BANK_ADDRESS_LINE_3" hidden="y"/>
+	<column name="BANK_DOM" hidden="y"/> 
+	<column name="INTERMEDIARY_BANK_SWIFT_BIC_CODE" hidden="y"/>
+	<column name="INTERMEDIARY_BANK_NAME" hidden="y"/>
+	<column name="INTERMEDIARY_BANK_ADDRESS_LINE_1" hidden="y"/>
+	<column name="INTERMEDIARY_BANK_ADDRESS_LINE_2" hidden="y"/>
+	<column name="INTERMEDIARY_BANK_DOM" hidden="y"/> 
+	<column name="INTERMEDIARY_BANK_COUNTRY" hidden="y"/> 
+	<column name="BRANCH_NAME" hidden="y"/>
+	<column name="BRANCH_ADDRESS_LINE_1" hidden="y"/>
+	<column name="BRANCH_ADDRESS_LINE_2" hidden="y"/>
+	<column name="BRANCH_DOM" hidden="y"/>  
+    <column name="THRESHOLD_CUR_CODE" hidden="y"/>
+	<column name="THRESHOLD_AMT" hidden="y"/> 
+	<column name="BANK_COUNTRY" hidden="y"/>  
+	<column name="ADDRESS_LINE_3" hidden="y"/> 
+	 
+	<!-- parameters -->
+	<parameter
+		name="HEADER_BENEFICIARY_NAME"
+		loca_key="benificiaryName"
+		input="y"
+		default=""/>
+	<parameter
+		name="cur_code"
+		input="y"
+		size="3"
+		max_length="3"
+		loca_key="currency"
+		default=""
+		multiple="y"
+		type="Currency"/>	
+	<parameter
+		name="HEADER_BENEFICIARY_ACCOUNT"
+		loca_key="ftBeneficiaryAccount"
+		input="y"
+		default=""/>
+	<parameter
+		name="BANK_ISO_CODE"
+		loca_key="SWIFT_BIC"
+		input="y"
+		default=""/>
+    <parameter
+		name="BANKNAME"
+		loca_key="bankName"
+		input="y"
+		default=""/>
+	<parameter
+		name="HEADER_BENEFICIARY_PRE_APPROVED"
+		input="y"
+		size="3"
+		max_length="3"
+		loca_key="PAB"
+		default=""
+		multiple="y"
+		type="PAB"/>
+
+	<!-- Candidates -->	
+	<candidate name="Accounts">
+		<filter>
+		<criteria>
+				<column name="HEADER_BENEFICIARY_NAME"/>
+				<operator type="like"/>
+				<value type="parameter">
+					HEADER_BENEFICIARY_NAME
+				</value>
+		</criteria>
+		<criteria>
+				<column name="HEADER_BENEFICIARY_ACCOUNT_CURRENCY"/>
+				<operator type="in"/>
+				<value type="parameter">
+					cur_code
+				</value>
+		</criteria>
+		<criteria>
+				<column name="HEADER_BENEFICIARY_ACCOUNT"/>
+				<operator type="like"/>
+				<value type="parameter">
+					HEADER_BENEFICIARY_ACCOUNT
+				</value>
+		</criteria>
+		<criteria>
+				<column name="BANK_ISO_CODE"/>
+				<operator type="like"/>
+				<value type="parameter">
+					BANK_ISO_CODE
+				</value>
+		</criteria>
+		<criteria>
+				<column name="BANKNAME"/>
+				<operator type="like"/>
+				<value type="parameter">
+					BANKNAME
+				</value>
+		</criteria>
+		<criteria>
+				<column name="HEADER_BENEFICIARY_PRE_APPROVED"/>
+				<operator type="like"/>
+				<value type="parameter">
+					HEADER_BENEFICIARY_PRE_APPROVED
+				</value>
+		</criteria>
+		
+		</filter>
+	</candidate>
+</listdef>

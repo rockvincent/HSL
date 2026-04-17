@@ -1,0 +1,34 @@
+{
+	"productcode" : "templateListingForFTCash",
+	"buttons": [
+		{
+			"buttonName": "createTemplateButton",
+            "permission": "bk_save",
+            "buttonClass": "primaryButton",
+            "routerLink": "productScreen?productCode=BK&tnxTypeCode=01&mode=INITIATE&category=CASH&option=TEMPLATE"
+		}
+	],
+	"tabs": [
+		{
+			"tabName": "recentlyUpdated",
+			"listdefName": "/cash/listdef/customer/BK/recentlyUpdatedTemplateBKMainList",
+			"permission": "bk_access",
+			"index": 0,
+			"selected": "true"
+		},
+		{
+			"tabName": "frequentlyUsed",
+			"listdefName": "/cash/listdef/customer/BK/frequentlyUsedTemplateBKMainList",
+			"permission": "bk_access",
+			"index": 1,
+			"selected": "false"
+		},
+		{
+			"tabName": "allList",
+			"listdefName": "/cash/listdef/customer/BK/allTemplateBKMainList",
+			"permission": "bk_access",
+			"index": 2,
+			"selected": "false"
+		}
+	]
+}

@@ -1,0 +1,83 @@
+{
+	"productcode" : "MODULE_FEE_PAYMENT",
+	"buttons": [
+		{
+			"buttonName": "feePaymentHeader",
+			"permission": "bk_blfp_save",
+			"buttonClass": "primaryButton",
+			"routerLink": "productScreen?productCode=BK&subProductCode=BLFP&tnxTypeCode=01&mode=INITIATE&option=BK_LOAN_FEE_PAYMENT"
+		}
+	],
+	"tabs": [{
+			"tabName": "draft",
+			"permission": "bk_blfp_save",
+			"index": 0,
+			"listdefName": "/loan/listdef/customer/FT/feePaymentDraftListing",
+			"selected": "true",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "permission": "bk_rejected_maintain",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "localizationKey": "delete"
+		      	}
+			]
+		},
+		{
+			"tabName": "uiPendingApproval",
+			"permission": "bk_blfp_access",
+			"index": 0,
+			"listdefName": "/loan/listdef/customer/FT/feePaymentPendingApprovalListing",
+			"selected": "true",
+			"commentsRequired": "true",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "permission": "bk_rejected_maintain",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "localizationKey": "delete"
+		      	}, 
+		      	{
+			        "name": "return",
+			        "type": "submit",
+			        "styleClass": "secondaryButton rejectButton",
+			        "permission": "bk_blfp_approve",
+			        "localizationKey": "return"
+		      	},
+		      	{
+			        "name": "approve",
+			        "type": "submit",
+			        "styleClass": "primaryButton approveButton",
+			        "permission": "bk_blfp_approve",
+			        "localizationKey": "approve"
+		      	}
+			]
+		},
+		{
+			"tabName": "uiPendingBankApproval",
+			"permission": "bk_blfp_access",
+			"index": 2,
+			"listdefName": "/loan/listdef/customer/FT/feePaymentPendingBankListing",
+			"selected": ""
+		},
+		{
+			"tabName": "acknowledged",
+			"permission": "bk_blfp_access",
+			"index": 3,
+			"listdefName": "/loan/listdef/customer/FT/feePaymentAcknowledgedListing",
+			"selected": "",
+			"commentsRequired": "false",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "permission": "bk_rejected_maintain",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "localizationKey": "delete"
+		      	}
+			]
+		}
+	]
+}

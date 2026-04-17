@@ -1,0 +1,49 @@
+{
+    "common":   [
+               	 {
+                    "actionName":"VIEWDETAILS",
+                    "permissions":["ab_account_details_access"],
+                    "permissionSuffix":[],
+                    "url":"/accountDetails",
+                    "urlQueryParams":	{
+						"option": "ACCOUNTS",
+						"operation": "ACCOUNT_DETAILS",               
+						"productCode": "accountDetails",
+						"category": "CASH"
+					},
+                    "urlScreenType": "Angular",
+                    "urlType":"Internal",
+                    "urlLoadType":"",
+                    "imagePath":"/content/FCCUI/assets/icons/Details.svg",
+                    "actionType": "button",
+                    "buttonClass": "primaryButton"
+                },
+                {
+                    "actionName":"VIEWSTATEMENT",
+                    "permissions":["ab_loan_account_statement_access"],
+                    "permissionSuffix":[],
+                    "url":"/accountDetails",
+                    "urlQueryParams":	{
+						"option": "ACCOUNTS",
+						"operation": "ACCOUNT_STATEMENT",               
+						"productCode": "accountStatement",
+						"category": "CASH"
+					},             
+					"urlScreenType": "Angular",
+                    "urlType":"Internal",
+                    "urlLoadType":"",
+                    "imagePath":"/content/FCCUI/assets/icons/view-statement.svg"
+                },
+                 {
+                    "actionName":"DOWNLOADSTATEMENT",
+                    "permissions": ["ab_loan_account_statement_access"],
+                    "permissionSuffix":[],
+                    "urlScreenType": "Angular",
+                    "urlType":"Internal",
+                    "urlLoadType":"",
+                    "actionParam":"",
+                    "subActions": "PDF,CSV,MT940",
+                    "imagePath":"/content/FCCUI/assets/icons/Download_action.svg" 
+                }
+            ]
+}

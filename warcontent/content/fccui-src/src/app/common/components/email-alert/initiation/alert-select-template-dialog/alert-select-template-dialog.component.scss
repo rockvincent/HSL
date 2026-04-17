@@ -1,0 +1,197 @@
+@import '../../../../../../styles/variables.scss';
+
+.popup-container {
+    display: flex;
+    padding-top: 1em;
+  }
+  
+  .template-names {
+    /* Adjust width as needed */
+    flex: 0.4; 
+    min-width: 15em;
+  }
+
+  [dir=rtl] .template-names {
+    /* Adjust width as needed */
+    flex: 0.4; 
+    min-width: 15em;
+  }
+  
+  .selected-template-details {
+    /* Adjust width as needed */
+    flex: 1;
+  }
+  
+  // :host ::ng-deep .templateSelectClass {
+  //   background-color: #ffffff !important;
+  //   padding-top: 10px;
+  // }
+  
+  :host ::ng-deep body .ui-dialog .ui-dialog-content {
+    border: 0px;
+  }
+
+  :host ::ng-deep .buttonAlign {
+    padding-top: 2em;
+    text-align: right;
+  }
+
+  
+  .buttonSpace {
+    margin-left: 2em;
+  }
+
+  .selected {
+    background-color: #e4e4e4;
+  //  color: $primaryColor !important;
+  //  border-right: 0.4em solid $primaryColor !important;
+    border-left: none !important;
+    font-weight: 500 !important;
+  }
+
+  .scrollable {
+      display: inline-block;
+      height: 34em;
+      overflow-y: auto;
+      overflow-x: auto;
+      width: 53em;
+  }
+  .lightBordered{
+    // border: 1px solid #694ed6 !important;
+    //   border-radius: 25px !important;
+    padding-top: 1em;
+    border: 1px solid grey;
+  }
+  .namesStyling{
+    line-height: 2em;
+    padding: 0.5em 0em 0.5em 2em;
+  }
+
+  .leftPadding{
+    padding-left: 2em;
+  }
+
+  :host ::ng-deep .material-icons {
+    font-family: "Material Icons" !important;
+    position: absolute !important;
+    cursor: pointer;
+    bottom: 25% !important;
+    right: 5% !important;
+  }
+
+  :host ::ng-deep [dir=rtl] .material-icons{
+    right: auto !important;
+    left: 3% !important;
+  }
+
+  :host ::ng-deep .search-box .mat-form-field-flex {
+    border: 1px solid #694ed6 !important;
+    border-radius: 25px !important;
+    background-color: transparent !important;
+    padding-top: 0.3em;
+}
+  :host ::ng-deep #idSearchIcon{
+     cursor: default; 
+     color: #694ed6;
+  }
+
+  :host ::ng-deep .mat-form-field {
+    font-size: 14px;
+    width: 90%;
+    padding-left: 2em;
+  }
+  // To align the place holder text
+  :host ::ng-deep .mat-form-field-infix {
+    // bottom: 0.25em !important;
+    padding-left: 1em !important;
+  }
+  [dir=rtl] :host ::ng-deep .mat-form-field-infix {
+    padding-right: 1em !important;
+    padding-left: 0px !important;
+  }
+
+  :host ::ng-deep .mat-form-field-underline{
+    display: none;
+  }
+
+  .noRecordsMessage {
+    padding-top: 10%;
+    padding-left: 30%;
+    color: $CHARCOAL-F75;
+  }
+
+  [dir=rtl] .namesStyling{
+    line-height: 2em;
+    padding: 0.5em 0em 0.5em 2em;
+  }
+
+  [dir=rtl] .leftPadding{
+    padding-right: 2em;
+    padding-left: 0%;
+  }
+
+  [dir=rtl] :host ::ng-deep #idSearchIcon {
+    font-family: "Material Icons" !important;
+    position: absolute !important;
+    cursor: pointer;
+    bottom: 25% !important;
+    right: 90% !important;
+  }
+
+  [dir=rtl] :host ::ng-deep .mat-form-field {
+    font-size: 14px;
+    width: 90%;
+    padding-right: 3em;
+    padding-left: 0%;
+  }
+
+  [dir=rtl] .noRecordsMessage {
+    padding-top: 10%;
+    padding-right: 30%;
+    padding-left: 0%;
+    color: $CHARCOAL-F75;
+  }
+  
+  [dir=rtl] .buttonSpace {
+    margin-right: 2em;
+    margin-left: none;
+  }
+[dir=rtl] .applyButton{
+  margin-right: 79em;
+}
+ 
+[dir=rtl] .cancelButton{
+  margin-right: 67em;
+}
+
+  :host ::ng-deep .templateSelectClass {
+    background-color: $fileuploadclassBackgroundColor !important;
+    color: $fileUploadColor !important;
+    border: none !important;
+  }
+
+  .templateName:nth-child(odd) {
+    background-color: $tableoddrowcolor !important;
+  }
+  
+  .templateName:nth-child(even) {
+    background-color: $tableEvenrowcolor !important;
+  }
+
+  .templateNameHeight {
+    height: 5em;
+    display: flex;
+    align-items: center; /* This will vertically center the text */
+    justify-content: flex-start; /* This will align the text to the left */
+  }
+  
+  .namesStyling:hover {
+    cursor: pointer;
+  }
+  [dir=rtl] .mat-form-field {
+    text-align: left;
+}
+
+.input-with-icon {
+  width: fit-content; 
+}

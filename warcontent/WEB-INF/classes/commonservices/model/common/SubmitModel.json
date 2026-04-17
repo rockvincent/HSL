@@ -1,0 +1,501 @@
+{
+	"components": [
+		{
+			"submitdetailcomponent": {
+				"layoutClass": "p-col-12",
+				"circlebgclass": "circleBackgroundLC LC_background",
+				"isViewIconRequired": {
+					"SE_01": true,
+					"SE_01_SEEML": true,
+					"SE_01_CTCHP": true,
+					"SE_13_SEEML": true,
+					"SE_13_ADVNO": true,
+					"SE_13_OTHER": true
+				},
+				"successmessage": "messageId",
+				"noOfColoums": 4,
+				"Displaykeys": [
+					{
+						"apiMapping": "TnxTypeCode",
+						"label": "event",
+						"feildType": "event",
+						"layoutClass": "p-col-2",
+						"istranslationrequired": true,
+						"rendered": false,
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_SEEML",
+								"SE_13_SEEML",
+								"SE_01_CTCHP",
+								"SE_01_ULOAD",
+								"SE_03_ULOAD",
+								"SE_13_ADVNO",
+								"SE_13_OTHER"
+							]
+						}
+					},
+					{
+						"apiMapping": "Entity",
+						"label": "Entity",
+						"feildType": "text",
+						"layoutClass": "p-col-2",
+						"istranslationrequired": false,
+						"rendered": false,
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_SEEML",
+								"SE_13_SEEML",
+								"SE_01_CTCHP",
+								"SE_01_ULOAD",
+								"SE_03_ULOAD",
+								"SE_13_ADVNO",
+								"SE_13_OTHER"
+							],
+							"ignoreDisplayParams": []
+						}
+					},
+					{
+						"apiMapping": "systemID",
+						"label": "channelsId",
+						"feildType": "text",
+						"layoutClass": "p-col-2",
+						"istranslationrequired": false,
+						"rendered": false,
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_SEEML",
+								"SE_13_SEEML",
+								"SE_01_CTCHP",
+								"SE_03_SEEML",
+								"SE_03_CTCHP",
+								"SE_01_ULOAD",
+								"SE_03_ULOAD",
+								"SE_13_ADVNO",
+								"SE_13_OTHER"
+							]
+						}
+					},
+					{
+						"apiMapping": "topic",
+						"label": "topic",
+						"feildType": "text",
+						"layoutClass": "p-col-2",
+						"istranslationrequired": true,
+						"rendered": false,
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_SEEML",
+								"SE_13_SEEML",
+								"SE_01_CTCHP",
+								"SE_03_SEEML",
+								"SE_03_CTCHP",
+								"SE_13_ADVNO",
+								"SE_13_OTHER"
+							]
+						}
+					},
+					{
+						"apiMapping": "topicHelpDesk",
+						"label": "topicHelpDesk",
+						"feildType": "text",
+						"layoutClass": "p-col-2",
+						"istranslationrequired": true,
+						"rendered": false,
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_SEEML",
+								"SE_01_CTCHP",
+								"SE_03_SEEML",
+								"SE_03_CTCHP"
+							]
+						}
+					},
+					{
+						"apiMapping": "subTopic",
+						"label": "subTopic",
+						"feildType": "text",
+						"layoutClass": "p-col-2",
+						"istranslationrequired": true,
+						"rendered": false,
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_SEEML",
+								"SE_13_SEEML",
+								"SE_01_CTCHP",
+								"SE_03_SEEML",
+								"SE_03_CTCHP"
+							]
+						}
+					},
+					{
+						"apiMapping": "issuingBankName",
+						"label": "bankNameHeader",
+						"feildType": "text",
+						"layoutClass": "p-col-2",
+						"istranslationrequired": false,
+						"rendered": false,
+						"applicablescreen": {
+							"action": [
+								"submit"
+							],
+							"diplayparams": [
+								"SE_01",
+								"SE_01_SEEML",
+								"SE_13_SEEML",
+								"SE_01_CTCHP",
+								"SE_13_ADVNO",
+								"SE_13_OTHER",
+								"SE_01_ULOAD",
+								"SE_03_ULOAD"
+							]
+						}
+					},
+					{
+						"apiMapping": "issuingBankApproveName",
+						"label": "bankNameHeader",
+						"feildType": "text",
+						"layoutClass": "p-col-2",
+						"istranslationrequired": false,
+						"rendered": false,
+						"applicablescreen": {
+							"action": [
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01",
+								"SE_01_SEEML",
+								"SE_13_SEEML",
+								"SE_13_ADVNO",
+								"SE_13_OTHER"
+							]
+						}
+					},
+					{
+						"apiMapping": "fileType",
+						"label": "fileType",
+						"feildType": "text",
+						"layoutClass": "p-col-2",
+						"istranslationrequired": true,
+						"rendered": false,
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_ULOAD"
+							]
+						}
+					},
+					{
+						"apiMapping": "accountNumber",
+						"label": "Account Number",
+						"feildType": "text",
+						"layoutClass": "p-col-2",
+						"istranslationrequired": false,
+						"rendered": false,
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_ULOAD",
+								"SE_03_ULOAD"
+							]
+						}
+					},
+					{
+						"apiMapping": "transactionStatus",
+						"label": "status",
+						"feildType": "transactionStatus",
+						"layoutClass": "p-col-2",
+						"istranslationrequired": true,
+						"rendered": false,
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_SEEML",
+								"SE_13_SEEML",
+								"SE_01_CTCHP",
+								"SE_03_SEEML",
+								"SE_03_CTCHP",
+								"SE_01_ULOAD",
+								"SE_03_ULOAD",
+								"SE_13_ADVNO",
+								"SE_13_OTHER"
+							]
+						}
+					}
+				]
+			}
+		},
+		{
+			"submitButtonComponent": {
+				"layoutClass": "p-grid",
+				"buttons_SE_ADVNO": [
+					{
+						"buttonType": "SEADVNOListing",
+						"buttonName": "SEADVNOListing",
+						"layout": "12",
+						"styleClass": "primaryButton listing",
+						"routerLink": "productListing",
+						"render": false,
+						"permission": "se_advno_access",
+						"queryParams": {
+							"productCode": "SE",
+							"subProductCode": "SEEML",
+							"option": "GENERAL"
+						},
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_13_ADVNO"
+							]
+						}
+					}
+				],
+				"buttons_SE_OTHER": [
+					{
+						"buttonType": "SEOTHERListing",
+						"buttonName": "SEOTHERListing",
+						"layout": "12",
+						"styleClass": "primaryButton listing",
+						"routerLink": "productListing",
+						"render": false,
+						"permission": "se_other_access",
+						"queryParams": {
+							"productCode": "SE",
+							"subProductCode": "SEEML",
+							"option": "GENERAL"
+						},
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_13_OTHER"
+							]
+						}
+					}
+				],
+				"buttons_SE_SEEML": [
+					{
+						"buttonType": "SESEEMLListing",
+						"buttonName": "SESEEMLListing",
+						"layout": "12",
+						"styleClass": "primaryButton listing",
+						"routerLink": "productListing",
+						"render": false,
+						"permission": "no_permission",
+						"queryParams": {
+							"productCode": "SE",
+							"subProductCode": "SEEML",
+							"option": "GENERAL"
+						},
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_SEEML",
+								"SE_13_SEEML"
+							]
+						}
+					},
+					{
+						"buttonType": "initiateSEButton",
+						"buttonName": "initiateSEButton",
+						"layout": "12",
+						"styleClass": "primaryButton newForm",
+						"routerLink": "productScreen",
+						"render": false,
+						"permission": "se_seeml_save",
+						"queryParams": {
+							"productCode": "SE",
+							"subProductCode": "SEEML",
+							"tnxTypeCode": "01",
+							"mode": "INITIATE"
+						},
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_SEEML",
+								"SE_13_SEEML"
+							]
+						}
+					}
+				],
+				"buttons_SE_CTCHP": [
+					{
+						"buttonType": "SECTCHPListing",
+						"buttonName": "SECTCHPListing",
+						"layout": "12",
+						"styleClass": "primaryButton listing",
+						"routerLink": "productListing",
+						"render": true,
+						"permission": "no_permission",
+						"queryParams": {
+							"productCode": "SE",
+							"subProductCode": "SEEML",
+							"option": "GENERAL"
+						},
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_SEEML"
+							]
+						}
+					},
+					{
+						"buttonType": "contactHelpDeskButton",
+						"buttonName": "contactHelpDeskButton",
+						"layout": "12",
+						"styleClass": "primaryButton newForm",
+						"routerLink": "productScreen",
+						"render": false,
+						"permission": "se_ctchp_save",
+						"queryParams": {
+							"productCode": "SE",
+							"subProductCode": "CTCHP",
+							"tnxTypeCode": "01",
+							"mode": "INITIATE"
+						},
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_CTCHP"
+							]
+						}
+					}
+				],
+				"buttons_SE_ULOAD": [
+					{
+						"buttonType": "fileUploadListing",
+						"buttonName": "fileUploadListing",
+						"layout": "12",
+						"styleClass": "primaryButton listing",
+						"routerLink": "productListing",
+						"render": false,
+						"permission": "no_permission",
+						"queryParams": {
+							"productCode": "SE",
+							"subProductCode": "ULOAD",
+							"option": "GENERIC_FILE_UPLOAD"
+						},
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_ULOAD"
+							]
+						}
+					},
+					{
+						"buttonType": "initiateGenericFileUpload",
+						"buttonName": "initiateGenericFileUpload",
+						"layout": "12",
+						"styleClass": "primaryButton newForm",
+						"routerLink": "productScreen",
+						"render": false,
+						"permission": "se_uload_save",
+						"queryParams": {
+							"productCode": "SE",
+							"subProductCode": "ULOAD",
+							"mode": "INITIATE",
+							"tnxTypeCode": "01"
+						},
+						"applicablescreen": {
+							"action": [
+								"submit",
+								"reject",
+								"approve",
+								"return"
+							],
+							"diplayparams": [
+								"SE_01_ULOAD"
+							]
+						}
+					}
+				]
+			}
+		}
+	]
+}

@@ -1,0 +1,1633 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset>
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>trade_ft_regular_beneficiary_user</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Regular Beneficiary Access'</role_complete_name>
+		<ROLE_DESCRIPTION>'Role for definition Beneficiary for Outward Funds transfer (Trade)'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>recurring_payment_terminate</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Recurring Payment - Terminate'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables the customer user to terminate a recurring payment in cash services'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>recurring_payment_terminate_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Recurring Payment - Terminate'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables an entity user to terminate a recurring payment in cash services'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>trade_ft_view_user</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Trade - Fund Transfer Read Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Read Only access for the Customer user for Fund Transfer Product'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>trade_ft_view_user_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Trade - Fund Transfer Read Only Entity'</role_complete_name>
+		<ROLE_DESCRIPTION>'Fund Transfer Product Read Only access to Customer Entity user'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<!-- <gtp_role>
+		<ROLENAME>trade_ft_user_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+	</gtp_role> -->
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>trade_ft_maintain_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Trade - Payments Maintenance'</role_complete_name>
+		<ROLE_DESCRIPTION>'Role to maintain Rejected, Unsigned and Rejected Funds Transfer	(Trade) transaction	at Customer Entity level'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>trade_ft_reference_maintain_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Entity - Set Reference Internal Transfer'</role_complete_name>
+		<ROLE_DESCRIPTION>'Role to maintain Set Entity and Set Reference on Customer Entity for Funds Transfer (Trade) product'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>bank_trade_ft_user</ROLENAME>
+		<ROLEDEST>01</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Payments'</role_complete_name>
+		<ROLE_DESCRIPTION>'Funds Transfer (Trade) Product access to Bank user.'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>trade_ft_reference_maintain</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Set Reference Internal Transfer'</role_complete_name>
+		<ROLE_DESCRIPTION>'Role to maintain Rejected, Unsigned and Rejected Funds Transfer (Trade) transactions at Customer Entity level.'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>postdated_cancel_transaction</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Post Dated - Transaction - Cancel'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables the customer user to cancel a post dated transaction in cash services.'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>postdated_cancel_transaction_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Post Dated - Transaction - Cancel'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables an entity user to cancel a post dated transaction in cash services.'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>trade_ft_user</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Trade- Funds Transfer'</role_complete_name>
+		<ROLE_DESCRIPTION>'Access for the Customer user for Funds Transfer (Trade) Product.'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Trade'</role_scope>
+		<ROLENAME>trade_ft_maintain</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Payments Maintenance'</role_complete_name>
+		<ROLE_DESCRIPTION>'Role to maintain Set Entity and Set Reference on Customer for Funds Transfer	(Trade) Product.'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_permission>
+		<PERMISSION>ft_postdated_transaction_access</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>ft_postdated_transaction_cancel</PERMISSION>
+	</gtp_permission>
+	<!-- MPS-64979 : permission clean up
+	<gtp_permission>
+		<PERMISSION>ft_postdated_access</PERMISSION>
+	</gtp_permission> -->
+	<gtp_permission>
+		<PERMISSION>ft_regular_beneficiary_access</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_permission>
+	<!-- <gtp_permission>
+		<PERMISSION>ft_postdated_cancel</PERMISSION>
+	</gtp_permission> -->
+	<gtp_permission>
+		<PERMISSION>ft_recurringpayment_terminate</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>ft_purged_maintain</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>tradeadmin_ft_access</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>ft_recurringpayment_access</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>ft_unsigned_maintain</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>tradeadmin_ft_create_reporting</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>ft_rejected_maintain</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>ft_entity_maintain</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>ft_reference_maintain</PERMISSION>
+	</gtp_permission>
+	<!-- <gtp_role_permission>
+		<ROLENAME>trade_ft_user</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission> -->
+	<!-- <gtp_role_permission>
+		<ROLENAME>trade_ft_user</ROLENAME>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_role_permission> -->
+	<!-- <gtp_role_permission>
+		<ROLENAME>trade_ft_user</ROLENAME>
+		<PERMISSION>cust_sy_access</PERMISSION>
+	</gtp_role_permission> -->
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_maintain_entity</ROLENAME>
+		<PERMISSION>ft_entity_maintain</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_reference_maintain</ROLENAME>
+		<PERMISSION>ft_reference_maintain</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bankgroup_trade_user</ROLENAME>
+		<PERMISSION>tradeadmin_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bankgroup_trade_user</ROLENAME>
+		<PERMISSION>tradeadmin_ft_create_reporting</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>postdated_cancel_transaction</ROLENAME>
+		<PERMISSION>ft_postdated_transaction_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>postdated_cancel_transaction</ROLENAME>
+		<PERMISSION>ft_postdated_transaction_cancel</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_maintain</ROLENAME>
+		<PERMISSION>ft_purged_maintain</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_maintain</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_maintain</ROLENAME>
+		<PERMISSION>ft_ttpt_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_maintain</ROLENAME>
+		<PERMISSION>ft_tint_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_maintain</ROLENAME>
+		<PERMISSION>trade_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_maintain</ROLENAME>
+		<PERMISSION>ft_unsigned_maintain</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_maintain</ROLENAME>
+		<PERMISSION>ft_rejected_maintain</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_maintain_entity</ROLENAME>
+		<PERMISSION>ft_rejected_maintain</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_maintain_entity</ROLENAME>
+		<PERMISSION>ft_unsigned_maintain</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_regular_beneficiary_user</ROLENAME>
+		<PERMISSION>ft_regular_beneficiary_access</PERMISSION>
+	</gtp_role_permission>
+	<!-- <gtp_role_permission>
+		<ROLENAME>trade_ft_user_entity</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_user_entity</ROLENAME>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_user_entity</ROLENAME>
+		<PERMISSION>cust_sy_access</PERMISSION>
+	</gtp_role_permission> -->
+	<gtp_role_permission>
+		<ROLENAME>trade_ft_reference_maintain_entity</ROLENAME>
+		<PERMISSION>ft_reference_maintain</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>recurring_payment_terminate</ROLENAME>
+		<PERMISSION>ft_recurringpayment_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>recurring_payment_terminate</ROLENAME>
+		<PERMISSION>ft_recurringpayment_terminate</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>recurring_payment_terminate_entity</ROLENAME>
+		<PERMISSION>ft_recurringpayment_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>recurring_payment_terminate_entity</ROLENAME>
+		<PERMISSION>ft_recurringpayment_terminate</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bank_trade_ft_user</ROLENAME>
+		<PERMISSION>sy_phrase_admin</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bank_trade_ft_user</ROLENAME>
+		<PERMISSION>sy_beneficiary_admin</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bank_trade_ft_user</ROLENAME>
+		<PERMISSION>sy_bank_admin</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bank_trade_ft_user</ROLENAME>
+		<PERMISSION>bank_sy_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bank_trade_ft_user</ROLENAME>
+		<PERMISSION>sy_data_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bank_trade_ft_user</ROLENAME>
+		<PERMISSION>tradeadmin_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bank_trade_ft_user</ROLENAME>
+		<PERMISSION>tradeadmin_create_reporting</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bank_trade_ft_user</ROLENAME>
+		<PERMISSION>tradeadmin_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bank_trade_ft_user</ROLENAME>
+		<PERMISSION>tradeadmin_ft_create_reporting</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bank_trade_ft_user</ROLENAME>
+		<PERMISSION>tradeadmin_product_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>bank_trade_ft_user</ROLENAME>
+		<PERMISSION>tradeadmin_product_save_submit</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>postdated_cancel_transaction_entity</ROLENAME>
+		<PERMISSION>ft_postdated_transaction_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>postdated_cancel_transaction_entity</ROLENAME>
+		<PERMISSION>ft_postdated_transaction_cancel</PERMISSION>
+	</gtp_role_permission>
+
+	<!-- Roles and Permissions for Internal Transfer-->
+	<gtp_permission>
+		<PERMISSION>ft_int_approve</PERMISSION>
+	</gtp_permission>
+	<gtp_permission>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_permission>
+	
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_int_user_initiate</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Internal Transfer - Initiator'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables the customer user to initiate the Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_int_sender_only</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Internal Transfer - Sender Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports Send action as per setup under Authorization matrix for Fund Transfer events'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_int_verifier_only</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Internal Transfer - Verifier Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports verify action as per setup under Authorization matrix for Fund Transfer events'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_int_approver</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Internal Transfer - Approver'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables a Customer user to approve pending Fund Transfer request'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_int_user_initiate_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Internal Transfer - Initiator - Entity'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables the customer user to initiate specific Entity covering the Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_int_sender_entity_only</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Internal Transfer - Sender - Entity Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports send action as per setup under Authorization matrix for a specific Entity covering Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_int_verifier_entity_only</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Internal Transfer - Verifier - Entity Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports Verify action as per setup under Authorization matrix for a specific Entity covering Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_int_approver_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Internal Transfer - Approver - Entity'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables a Customer user to approve pending Fund Transfer request'</ROLE_DESCRIPTION>
+	</gtp_role>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_user_initiate</ROLENAME>
+		<PERMISSION>ft_int_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_user_initiate</ROLENAME>
+		<PERMISSION>ft_int_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_user_initiate</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_user_initiate</ROLENAME>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_user_initiate</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_sender_only</ROLENAME>
+		<PERMISSION>ft_int_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_sender_only</ROLENAME>
+		<PERMISSION>ft_int_send</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_sender_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_sender_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_sender_only</ROLENAME>
+		<PERMISSION>ft_int_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_verifier_only</ROLENAME>
+		<PERMISSION>ft_int_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_verifier_only</ROLENAME>
+		<PERMISSION>ft_int_verify</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_verifier_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_verifier_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_verifier_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_verifier_only</ROLENAME>
+		<PERMISSION>ft_int_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_approver</ROLENAME>
+		<PERMISSION>ft_int_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_approver</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_approver</ROLENAME>
+		<PERMISSION>ft_int_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_approver</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_approver</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_int_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_int_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_user_initiate_entity</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_int_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_int_send</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_sender_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_sender_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_int_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_int_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_int_verify</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_verifier_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_verifier_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_int_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_approver_entity</ROLENAME>
+		<PERMISSION>ft_int_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_approver_entity</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_approver_entity</ROLENAME>
+		<PERMISSION>ft_int_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_approver_entity</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_int_approver_entity</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<!-- Roles and Permissions for Third Party Transfer-->
+
+	<gtp_permission>
+		<PERMISSION>ft_tpt_approve</PERMISSION>
+	</gtp_permission>
+	
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_tpt_user_initiate</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Third Party Transfer - Initiator'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables the customer user to initiate the Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_tpt_sender_only</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Third Party Transfer - Sender Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports Send action as per setup under Authorization matrix for Fund Transfer events'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_tpt_verifier_only</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Third Party Transfer - Verifier Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports verify action as per setup under Authorization matrix for Fund Transfer events'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_tpt_approver</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Third Party Transfer - Approver'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables a Customer user to approve pending Fund Transfer request'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_tpt_user_initiate_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Third Party Transfer - Initiator - Entity'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables the customer user to initiate specific Entity covering the Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_tpt_sender_entity_only</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Third Party Transfer - Sender - Entity Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports send action as per setup under Authorization matrix for a specific Entity covering Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_tpt_verifier_entity_only</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Third Party Transfer - Verifier - Entity Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports Verify action as per setup under Authorization matrix for a specific Entity covering Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_tpt_approver_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Third Party Transfer - Approver - Entity'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables a Customer user to approve pending Fund Transfer request'</ROLE_DESCRIPTION>
+	</gtp_role>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_user_initiate</ROLENAME>
+		<PERMISSION>ft_tpt_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_user_initiate</ROLENAME>
+		<PERMISSION>ft_tpt_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_user_initiate</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_user_initiate</ROLENAME>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_user_initiate</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_sender_only</ROLENAME>
+		<PERMISSION>ft_tpt_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_sender_only</ROLENAME>
+		<PERMISSION>ft_tpt_send</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_sender_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_sender_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_sender_only</ROLENAME>
+		<PERMISSION>ft_tpt_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_verifier_only</ROLENAME>
+		<PERMISSION>ft_tpt_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_verifier_only</ROLENAME>
+		<PERMISSION>ft_tpt_verify</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_verifier_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_verifier_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_verifier_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_verifier_only</ROLENAME>
+		<PERMISSION>ft_tpt_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_approver</ROLENAME>
+		<PERMISSION>ft_tpt_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_approver</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_approver</ROLENAME>
+		<PERMISSION>ft_tpt_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_approver</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_approver</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_tpt_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_tpt_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_user_initiate_entity</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_tpt_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_tpt_send</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_sender_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_sender_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_tpt_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_tpt_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_tpt_verify</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_verifier_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_verifier_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_tpt_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_approver_entity</ROLENAME>
+		<PERMISSION>ft_tpt_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_approver_entity</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_approver_entity</ROLENAME>
+		<PERMISSION>ft_tpt_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_approver_entity</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_tpt_approver_entity</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<!-- Roles and Permissions for Domestic Transfer-->
+
+	<gtp_permission>
+		<PERMISSION>ft_dom_approve</PERMISSION>
+	</gtp_permission>
+
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_dom_user_initiate</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Domestic Transfer - Initiator'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables the customer user to initiate the Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>	
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_dom_sender_only</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Domestic Transfer - Sender Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports Send action as per setup under Authorization matrix for Fund Transfer events'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_dom_verifier_only</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Domestic Transfer - Verifier Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports verify action as per setup under Authorization matrix for Fund Transfer events'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_dom_approver</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Domestic Transfer - Approver'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables a Customer user to approve pending Fund Transfer request'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_dom_user_initiate_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Domestic Transfer - Initiator - Entity'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables the customer user to initiate specific Entity covering the Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_dom_sender_entity_only</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Domestic Transfer - Sender - Entity Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports send action as per setup under Authorization matrix for a specific Entity covering Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_dom_verifier_entity_only</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Domestic Transfer - Verifier - Entity Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports Verify action as per setup under Authorization matrix for a specific Entity covering Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_dom_approver_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Domestic Transfer - Approver - Entity'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables a Customer user to approve pending Fund Transfer request'</ROLE_DESCRIPTION>
+	</gtp_role>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_user_initiate</ROLENAME>
+		<PERMISSION>ft_dom_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_user_initiate</ROLENAME>
+		<PERMISSION>ft_dom_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_user_initiate</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_user_initiate</ROLENAME>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_user_initiate</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_sender_only</ROLENAME>
+		<PERMISSION>ft_dom_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_sender_only</ROLENAME>
+		<PERMISSION>ft_dom_send</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_sender_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_sender_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_sender_only</ROLENAME>
+		<PERMISSION>ft_dom_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_verifier_only</ROLENAME>
+		<PERMISSION>ft_dom_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_verifier_only</ROLENAME>
+		<PERMISSION>ft_dom_verify</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_verifier_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_verifier_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_verifier_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_verifier_only</ROLENAME>
+		<PERMISSION>ft_dom_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_approver</ROLENAME>
+		<PERMISSION>ft_dom_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_approver</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_approver</ROLENAME>
+		<PERMISSION>ft_dom_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_approver</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_approver</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_dom_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_dom_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_user_initiate_entity</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_dom_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_dom_send</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_sender_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_sender_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_dom_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_dom_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_dom_verify</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_verifier_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_verifier_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_dom_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_approver_entity</ROLENAME>
+		<PERMISSION>ft_dom_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_approver_entity</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_approver_entity</ROLENAME>
+		<PERMISSION>ft_dom_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_approver_entity</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_dom_approver_entity</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<!-- Roles and Permissions for India Domestic Transfer-->
+	<gtp_permission>
+		<PERMISSION>ft_mups_approve</PERMISSION>
+	</gtp_permission>
+	
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_mups_user_initiate</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - India Domestic Transfer - Initiator'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables the customer user to initiate the Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_mups_sender_only</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - India Domestic Transfer - Sender Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports Send action as per setup under Authorization matrix for Fund Transfer events'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_mups_verifier_only</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - India Domestic Transfer - Verifier Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports verify action as per setup under Authorization matrix for Fund Transfer events'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_mups_approver</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - India Domestic Transfer - Approver'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables a Customer user to approve pending Fund Transfer request'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_mups_user_initiate_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - India Domestic Transfer - Initiator - Entity'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables the customer user to initiate specific Entity covering the Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_mups_sender_entity_only</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - India Domestic Transfer - Sender - Entity Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports send action as per setup under Authorization matrix for a specific Entity covering Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_mups_verifier_entity_only</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - India Domestic Transfer - Verifier - Entity Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports Verify action as per setup under Authorization matrix for a specific Entity covering Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_mups_approver_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - India Domestic Transfer - Approver - Entity'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables a Customer user to approve pending Fund Transfer request'</ROLE_DESCRIPTION>
+	</gtp_role>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_user_initiate</ROLENAME>
+		<PERMISSION>ft_mups_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_user_initiate</ROLENAME>
+		<PERMISSION>ft_mups_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_user_initiate</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_user_initiate</ROLENAME>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_user_initiate</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_sender_only</ROLENAME>
+		<PERMISSION>ft_mups_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_sender_only</ROLENAME>
+		<PERMISSION>ft_mups_send</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_sender_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_sender_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_sender_only</ROLENAME>
+		<PERMISSION>ft_mups_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_verifier_only</ROLENAME>
+		<PERMISSION>ft_mups_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_verifier_only</ROLENAME>
+		<PERMISSION>ft_mups_verify</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_verifier_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_verifier_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_verifier_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_verifier_only</ROLENAME>
+		<PERMISSION>ft_mups_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_approver</ROLENAME>
+		<PERMISSION>ft_mups_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_approver</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_approver</ROLENAME>
+		<PERMISSION>ft_mups_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_approver</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_approver</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_mups_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_mups_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_user_initiate_entity</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_mups_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_mups_send</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_sender_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_sender_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_mups_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_mups_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_mups_verify</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_verifier_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_verifier_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_mups_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_approver_entity</ROLENAME>
+		<PERMISSION>ft_mups_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_approver_entity</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_approver_entity</ROLENAME>
+		<PERMISSION>ft_mups_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_approver_entity</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_mups_approver_entity</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<!-- Roles and Permissions for Singapore Domestic Transfer-->
+	<gtp_permission>
+		<PERMISSION>ft_meps_approve</PERMISSION>
+	</gtp_permission>
+	
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_meps_user_initiate</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Singapore Domestic Transfer - Initiator'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables the customer user to initiate the Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>	
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_meps_sender_only</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Singapore Domestic Transfer - Sender Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports Send action as per setup under Authorization matrix for Fund Transfer events'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_meps_verifier_only</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Singapore Domestic Transfer - Verifier Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports verify action as per setup under Authorization matrix for Fund Transfer events'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_meps_approver</ROLENAME>
+		<ROLEDEST>03</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Singapore Domestic Transfer - Approver'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables a Customer user to approve pending Fund Transfer request'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_meps_user_initiate_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Singapore Domestic Transfer - Initiator - Entity'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables the customer user to initiate specific Entity covering the Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_meps_sender_entity_only</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Singapore Domestic Transfer - Sender - Entity Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports send action as per setup under Authorization matrix for a specific Entity covering Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_meps_verifier_entity_only</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Singapore Domestic Transfer - Verifier - Entity Only'</role_complete_name>
+		<ROLE_DESCRIPTION>'Supports Verify action as per setup under Authorization matrix for a specific Entity covering Fund Transfer'</ROLE_DESCRIPTION>
+	</gtp_role>
+	<gtp_role>
+		<role_scope>'Cash'</role_scope>
+		<ROLENAME>cash_ft_meps_approver_entity</ROLENAME>
+		<ROLEDEST>04</ROLEDEST>
+		<ROLETYPE>01</ROLETYPE>
+		<OWNER_ID>2</OWNER_ID>
+		<role_complete_name>'Cash - Singapore Domestic Transfer - Approver - Entity'</role_complete_name>
+		<ROLE_DESCRIPTION>'Enables a Customer user to approve pending Fund Transfer request'</ROLE_DESCRIPTION>
+	</gtp_role>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_user_initiate</ROLENAME>
+		<PERMISSION>ft_meps_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_user_initiate</ROLENAME>
+		<PERMISSION>ft_meps_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_user_initiate</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_user_initiate</ROLENAME>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_user_initiate</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_sender_only</ROLENAME>
+		<PERMISSION>ft_meps_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_sender_only</ROLENAME>
+		<PERMISSION>ft_meps_send</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_sender_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_sender_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_sender_only</ROLENAME>
+		<PERMISSION>ft_meps_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_verifier_only</ROLENAME>
+		<PERMISSION>ft_meps_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_verifier_only</ROLENAME>
+		<PERMISSION>ft_meps_verify</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_verifier_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_verifier_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_verifier_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_verifier_only</ROLENAME>
+		<PERMISSION>ft_meps_approve</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_approver</ROLENAME>
+		<PERMISSION>ft_meps_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_approver</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_approver</ROLENAME>
+		<PERMISSION>ft_meps_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_approver</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_approver</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_meps_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_meps_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_user_initiate_entity</ROLENAME>
+		<PERMISSION>ft_save</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_user_initiate_entity</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_meps_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_meps_send</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_sender_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_sender_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_sender_entity_only</ROLENAME>
+		<PERMISSION>ft_meps_approve</PERMISSION>
+	</gtp_role_permission>
+
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_meps_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_meps_verify</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_verifier_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_verifier_entity_only</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_verifier_entity_only</ROLENAME>
+		<PERMISSION>ft_meps_approve</PERMISSION>
+	</gtp_role_permission>	
+	
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_approver_entity</ROLENAME>
+		<PERMISSION>ft_meps_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_approver_entity</ROLENAME>
+		<PERMISSION>cash_ft_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_approver_entity</ROLENAME>
+		<PERMISSION>ft_meps_approve</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_approver_entity</ROLENAME>
+		<PERMISSION>ft_access</PERMISSION>
+	</gtp_role_permission>
+	<gtp_role_permission>
+		<ROLENAME>cash_ft_meps_approver_entity</ROLENAME>
+		<PERMISSION>cash_ft_access</PERMISSION>
+	</gtp_role_permission>	
+</dataset>

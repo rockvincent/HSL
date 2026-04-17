@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" default_order="ref_id" default_order_type="d" page="20" data_key="ref_id">
+
+	<column name="ref_id" align="left" width="15%"
+		loca_key="CHANNEL_REFERENCE"/>
+	<column name="entity" align="left" width="12%" loca_key="ENTITY"
+		columnFilterType="input-multiselect" />
+	<column name="ObjectDataString@upload_file_type" align="left"
+		width="12%" loca_key="FileType" columnFilterType="input-multiselect" />
+	<column name="applicant_act_no" align="left" width="12%"
+		loca_key="ACCOUNT_NUMBER" columnFilterType="input-multiselect" />
+	<column alias="name" align="left" loca_key="USER_NAME" isColumnSortDisabled="y" isClubbedField="y"
+		clubbedFieldsList="Inputter@first_name, Inputter@last_name"
+		width="12%" />
+	<column name="inp_dttm" align="left" width="12%"
+		loca_key="LAST_MODIFY_DATE" />
+	<column name="action" align="right" width="14%" loca_key="ACTIONS">
+		<url action="y">
+			<parameter name="PRODUCT_CODE" column="product_code"/>
+			<parameter name="SUB_PRODUCT_CODE" column="sub_product_code"/>
+			<parameter name="TRANSACTION_TYPE_CODE" column="tnx_type_code"/>
+			<parameter name="TRANSACTION_STAT_CODE" business_code="N004_INCOMPLETE"/>
+			<parameter name="ACTION_FILTER" value="VEAR"/>
+		</url>
+	</column>
+	
+
+	<!-- hidden columns -->
+	<column name="tnx_id" hidden="y"/>
+	<column name="tnx_type_code" showCode="y" isColumnSortDisabled="y" isCodeField="y" codeId="N002" hidden="y"/>
+	<column name="sub_tnx_type_code" showCode="y" isColumnSortDisabled="y" hidden="y" isCodeField="y" codeId="N003"/>
+	<column name="product_code" hidden="y" showCode="y" />
+	<column name="sub_product_code" hidden="y" showCode="y"/>
+	<column name="prod_stat_code" hidden="y" showCode="y" />
+	<column name="tnx_stat_code" hidden="y" showCode="y" />
+	<column name="Inputter@last_name" hidden="y" />
+	<column name="Inputter@first_name" hidden="y" />
+	
+	<!-- Parameters -->
+	<parameter name="ref_id" size="20"
+		loca_key="CHANNEL_REFERENCE" input="y" default="" />
+	<parameter name="entity" size="35" max_length="35"
+		loca_key="ENTITY" input="y" default="" multiple="y" type="Entity" />
+	<parameter name="file_type" size="35" max_length="35"
+		loca_key="FileType" type="CLIENTFileUploadAvaliableFileType" input="y"
+		multiple="y" default="" isCodeField="y" codeId="P651" />
+	<parameter name="applicant_act_no" size="20"
+		loca_key="ACCOUNT_NUMBER" input="y" multiple="y" default=""
+		type="AccountNo" />
+	<parameter name="lastModifiedDate" type="range" input="y"
+		loca_key="LAST_MODIFY_DATE" default="blank" />
+
+	<!-- pending files -->
+	<candidate name="secure_email">
+		<filter>
+			<criteria>
+				<column name="tnx_stat_code" />
+				<operator type="equal" />
+				<value type="code">
+					N004_INCOMPLETE
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+
+	<!-- in progress files -->
+	<candidate name="secure_email">
+		<filter>
+			<criteria>
+				<column name="tnx_stat_code" />
+				<operator type="equal" />
+				<value type="code">
+					N004_ACKNOWLEDGED
+				</value>
+			</criteria>
+			<criteria>
+				<column name="prod_stat_code" />
+				<operator type="equal" />
+				<value type="code">
+					N005_INPROGRESS
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+
+	<!-- Common filters -->
+	<filter>
+		<criteria>
+			<column name="ref_id" />
+			<operator type="like" />
+			<value type="parameter">
+				ref_id
+			</value>
+		</criteria>
+		<criteria>
+			<column name="ObjectDataString@upload_file_type" />
+			<operator type="like" />
+			<value type="parameter">
+				file_type
+			</value>
+		</criteria>
+		<criteria>
+			<column name="applicant_act_no" />
+			<operator type="like" />
+			<value type="parameter">
+				applicant_act_no
+			</value>
+		</criteria>
+		<criteria>
+			<column name="entity" />
+			<operator type="like" />
+			<value type="parameter">
+				entity
+			</value>
+		</criteria>
+		<criteria>
+			<column name="applicant_name" />
+			<operator type="like" />
+			<value type="parameter">
+				applicant_name
+			</value>
+		</criteria>
+		<criteria>
+			<column name="inp_dttm" />
+			<operator type="supOrEqual" />
+			<value type="parameter">
+				lastModifiedDate@from
+			</value>
+		</criteria>
+		<criteria>
+			<column name="inp_dttm" />
+			<operator type="infOrEqual" />
+			<value type="parameter">
+				lastModifiedDate@to
+			</value>
+		</criteria>
+		<criteria>
+			<column name="sub_product_code" />
+			<operator type="in" />
+			<value type="vector">
+				<value type="code">
+					N047_ULOAD
+				</value>
+			</value>
+		</criteria>
+	</filter>
+</listdef>

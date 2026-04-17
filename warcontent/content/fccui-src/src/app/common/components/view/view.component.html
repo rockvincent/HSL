@@ -1,0 +1,34 @@
+<div *ngIf="operation === 'PREVIEW' && !showSpinner" [ngClass]="dir === 'rtl' ? 'p-col-12 p-md-9 p-lg-12 view-rtol' : 'p-col-12'">
+  <div dir={{dir}} class="p-grid pageTitleBar">
+    <div class="p-col-9"><span><bdi>{{ displayCode | translate}}</bdi>: {{referenceId}}{{decodeName(templateAlertName)}}{{decodeName(companyAlertName)}}</span></div>
+    <div class="p-col-3" *ngIf="getProductCode()">
+      <em tabindex="0" (keyup)="OnEnterKey($event)" class="fa fa-file-pdf-o pdfIcon" aria-hidden="true" title="{{'pdfDownload'| translate}}"
+        (click)="downloadPDF()"></em>
+        <ng-container *ngIf="commonService.PDFClickableTitle">
+          <a class="downloadPDFText" (click)="downloadPDF()">{{pdfDownload}}</a>
+      </ng-container>
+    </div>
+  </div>
+  <div *ngIf="checkCashBulk(queryParams) && showBanner" class="p-col-6 p-grid grid-style borderStyleForBanner">
+    <div class="text-style">
+      <img class="dialogImage" tabindex="0" src="{{contextPath}}/content/FCCUI/assets/images/Alert.svg"
+       alt= "{{'alert' | translate }}" [attr.aria-label]="'alert' | translate"/>
+      <span tabindex="0" [attr.aria-label]="">{{ warningMessage() }}</span>
+    </div>
+  </div>
+  <ng-container *ngIf="productCode != adminBulkUploadTemplateProduct; else adminComponent">
+    <fcc-product-component [inputParams]="params" [secondInputParams]="paramsForSecondCard" class="transactionTab"></fcc-product-component>
+  </ng-container>
+  <ng-template  #adminComponent>
+    <fcc-admin-component [inputParams]="params" [secondInputParams]="paramsForSecondCard" class="transactionTab"></fcc-admin-component>
+  </ng-template>
+</div>
+
+<div *ngIf="showSpinner" class="spinnerStyle spinner">
+  <p-progressSpinner
+    [style]="{ width: '4em', height: '4em' }"
+    strokeWidth="5"
+    fill="transparent"
+    animationDuration=".5s"
+  ></p-progressSpinner>
+</div>

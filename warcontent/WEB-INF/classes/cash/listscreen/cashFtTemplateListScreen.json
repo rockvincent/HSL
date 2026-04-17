@@ -1,0 +1,38 @@
+{
+	"productcode" : "templateListingForFTCash",
+	"buttons": [
+		{
+			"buttonName": "createTemplateButton",
+            "permission": "ft_save",
+            "buttonClass": "primaryButton",
+            "routerLink": "",
+            "listdefPopupEnable": "true",
+			"buttonDescription":"initiateFundTransferDescrip",
+			"productCode": "FT",
+			"dataSource": "paramData"
+		}
+	],
+	"tabs": [
+		{
+			"tabName": "recentlyUpdated",
+			"listdefName": "/cash/listdef/customer/FT/ftTemplateRecentlyUpdatedList",
+			"permission": "ft_access",
+			"index": 0,
+			"selected": "true"
+		},
+		{
+			"tabName": "frequentlyUsed",
+			"listdefName": "/cash/listdef/customer/FT/ftTemplateFrequentlyUsedList",
+			"permission": "ft_access",
+			"index": 1,
+			"selected": "false"
+		},
+		{
+			"tabName": "allList",
+			"listdefName": "/cash/listdef/customer/FT/ftTemplateAllList",
+			"permission": "ft_access",
+			"index": 2,
+			"selected": "false"
+		}
+	]
+}

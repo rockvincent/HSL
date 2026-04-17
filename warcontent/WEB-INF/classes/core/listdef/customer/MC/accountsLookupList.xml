@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef parentNodePath="accountList/data" ordered="y" default_order="ACCOUNTNOTEMP" default_order_type="d" 
+page="10" source="StaticGenericInputSource">
+
+	<column name="ACCOUNTNOTEMP" align="left" width="12%" loca_key="ACCOUNT_NO" columnFilterType="input-multiselect">
+		<js-pass-back keyName="column">
+    		<array-element index="0" column="ACCOUNTNOTEMP"/>
+    		<array-element index="1" column="PAB"/>
+			<array-element index="2" column="CURCODE"/>
+			<array-element index="3" column="ACCOUNT_TYPE_DESCRIPTION"/>
+			<array-element index="4" column="REFERENCE"/>
+			<array-element index="5" column="ACCT_NAME"/>
+		</js-pass-back>
+	</column>
+	<column name="CURCODE" align="left" width="10%" loca_key="CURCODE" columnFilterType="input-multiselect"/> 
+	<column name="ACCOUNT_TYPE_DESCRIPTION" align="left" width="12%" loca_key="ACCOUNT_TYPE" columnFilterType="input-multiselect"/>
+	<column name="PAB" align="left" width="12%" loca_key="PAB" columnFilterType="input-multiselect"/>
+	<column name="REFERENCE" hidden="y"/>
+	<column name="ACCT_NAME" hidden="y"/>
+	
+	
+	
+	 
+	<!-- parameters -->
+	<parameter
+		name="ACCOUNTNOTEMP"
+		loca_key="ACCOUNT_NO"
+		input="y"
+		max_length="35"
+		size="35"
+		default=""
+		/>
+	<parameter
+		name="cur_code"
+		input="y"
+		size="3"
+		max_length="3"
+		loca_key="CURCODE"
+		default=""
+		multiple="y"
+		type="Currency"/>	
+	<parameter
+		name="ACCOUNT_TYPE_DESCRIPTION"
+		input="y"
+		size="3"
+		max_length="3"
+		loca_key="ACCOUNT_TYPE"
+		default=""
+		multiple="y"
+		type="AccountNo"/>
+	<parameter
+		name="PAB"
+		input="y"
+		size="3"
+		max_length="3"
+		loca_key="PAB"
+		default=""
+		multiple="y"
+		type="PAB"/>
+	
+	<!-- Candidates -->	
+	<candidate name="Accounts">
+		<filter>
+		<criteria>
+				<column name="ACCOUNTNOTEMP"/>
+				<operator type="like"/>
+				<value type="parameter">
+					ACCOUNTNOTEMP
+				</value>
+		</criteria>
+		<criteria>
+				<column name="CURCODE"/>
+				<operator type="in"/>
+				<value type="parameter">
+					cur_code
+				</value>
+		</criteria>
+		<criteria>
+				<column name="ACCOUNT_TYPE_DESCRIPTION"/>
+				<operator type="in"/>
+				<value type="parameter">
+					ACCOUNT_TYPE_DESCRIPTION
+				</value>
+		</criteria>
+		<criteria>
+				<column name="PAB"/>
+				<operator type="like"/>
+				<value type="parameter">
+					PAB
+				</value>
+		</criteria>
+		
+		</filter>
+	</candidate>
+</listdef>

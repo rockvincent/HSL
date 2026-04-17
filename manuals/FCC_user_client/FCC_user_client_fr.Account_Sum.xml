@@ -1,0 +1,489 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter id="Account_Summary">
+  <title>Synthèse des comptes</title>
+
+  <section condition="TITLE=Account Services: Account Summary;PERM=ab_account_summary_access"
+           id="ASu" role="TOPIC">
+    <title>Synthèse des comptes</title>
+
+    <para role="TEXT">La fonction <emphasis role="bold">Synthèse de
+    comptes</emphasis> permet à l'utilisateur de consulter une synthèse des
+    soldes de comptes qu'il est autorisé à utiliser.</para>
+
+    <para>Lorsque cette option est sélectionnée à partir du menu, un menu de
+    navigation sur la gauche de l'écran apparaitra avec les fonctions
+    connexes. Le système affichera la liste et la synthèse des comptes pour
+    lesquels l'utilisateur dispose d'une autorisation.</para>
+
+    <para>Ce menu permet un certain nombre de fonctions comme suit:</para>
+
+    <para role="TEXT"><variablelist>
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Synthèse des
+          Comptes</guimenuitem></term>
+
+          <listitem>
+            <para role="TEXT">Affiche les soldes à la date du jour selon le
+            fuseau horaire de l'utilisateur</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Relevé de
+          Compte</guimenuitem></term>
+
+          <listitem>
+            <para role="TEXT">Affiche la synthèse des transaction d'un
+            compte</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Détails des
+          Comptes</guimenuitem></term>
+
+          <listitem>
+            <para role="TEXT">Affiche les détails d'un compte lié à la nature
+            du produit du compte</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Solde
+          Prévisionnel</guimenuitem></term>
+
+          <listitem>
+            <para role="TEXT">Affiche le solde de tous les comptes
+            intermédiaire quelle que soit la devise ou l'entité</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Aperçu Régional des
+          Comptes</guimenuitem></term>
+
+          <listitem>
+            <para role="TEXT">Affiche le solde des comptes clients liés à la
+            compagnie grâce au module "Relation de Confiance" établie par un
+            administrateur de la banque. <note>
+                À partir de ce menu, Synthèse des comptes et Solde prévionnelle seront abordés dans cette section. Relevé de compte, Détails des comptes et Aperçu Régional des Comptes seront abordés dans une autre section
+              </note></para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+
+    <section role="ITEM">
+      <title>Synthèse des comptes - Navigation</title>
+
+      <para role="TEXT">Pour accéder à la fonction <emphasis
+      role="bold">Synthèse de comptes</emphasis> à partir de la barre
+      d’outils, sélectionner <emphasis>Services de compte</emphasis> &gt;
+      <emphasis>Synthèse des comptes</emphasis>.</para>
+
+      <para role="TEXT">Lorsque la fonction <emphasis role="bold">Synthèse des
+      comptes</emphasis> est sélectionnée, le système affichera une liste des
+      comptes pour lesquels l'utilisateur dispose d'autorisations, ainsi
+      qu'une synthèse de leurs soldes courants. Le solde s'affiche pour la
+      date du jour selon le fuseau horaire défini pour l'utilisateur au format
+      JJ Mois AAAA.</para>
+
+      <para>Il existe trois (3) types de listes, une pour chaque nature de
+      compte</para>
+
+      <orderedlist>
+        <listitem>
+          <para><emphasis role="bold">Liste de comptes (au JJ Mois
+          AAAA)</emphasis></para>
+
+          <para>Liste des comptes épargnes et les comptes courants</para>
+        </listitem>
+
+        <listitem>
+          <para><emphasis role="bold">Liste des dépôts fixes/structurés&amp;
+          Investissements structurés </emphasis></para>
+
+          <para>Listes de comptes de prêts et d'investissements</para>
+        </listitem>
+
+        <listitem>
+          <para><emphasis role="bold">Liste de comptes externes
+          </emphasis></para>
+
+          <para>Listes des comptes non détenus par la banque principale</para>
+        </listitem>
+      </orderedlist>
+
+      <para>L'utilisateur peut utiliser les champs qui se trouvent en haut de
+      la page pour filtrer la liste. Ces filtres sont <emphasis
+      role="bold">Compagnie, Entité, Numéro de Compte</emphasis> et <emphasis
+      role="bold">Montant converti en </emphasis>.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste de comptes sont
+      les suivantes: (tous les champs ne s'affichent pas pour tous les
+      comptes)<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Compte</guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise, le numéro et les
+                descriptions du compte. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Devise</guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise de tenue du compte. (non
+                affiché pour les comptes d'investissements et de dépôts à
+                terme)</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Solde du
+                grand livre</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le solde du grand livre du compte,
+                le cas échéant, dans la monnaie locale. <note>
+                     Non affiché pour les comptes d'investissements et de dépôts à terme
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Solde
+                disponible</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le solde disponible sur le compte,
+                le cas échéant. <note>
+                     Non affiché pour les comptes d'investissements et de dépôts à terme
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Solde
+                disponible converti</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le solde disponible sur le compte,
+                le cas échéant, dans la devise demandée.<note>
+                     Non affiché pour les comptes d'investissements et de dépôts à terme
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Montant
+                principal</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le montant principal des dépôts à
+                terme et investissement <note>
+                    Uniquement pour les comptes d'investissement et de dépôts à terme
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Montant
+                principal converti</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le solde disponible sur le compte,
+                le cas échéant, dans la devise demandée. <note>
+                    Uniquement pour les comptes d'investissement et de dépôts à terme
+                  </note></para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para>L'Utilisateur peut cliquer sur un Numéro de Compte sous la colonne
+      <type>Compte</type> pour accéder au relevé de compte spécifique.</para>
+
+      <para>Pour la <emphasis role="bold">Liste des Comptes
+      Courants</emphasis> et <emphasis role="bold">Liste des Comptes
+      Externes</emphasis> l'utilisateur sera redirigé vers la page des "Relevé
+      de Compte". Pour plus de détails veuillez vous référer à la section
+      relative au "Relevé de Comptes"</para>
+
+      <para>Pour la <emphasis role="bold">Liste des Comptes de Dépôts à Terme
+      Fixe</emphasis> l'utilisateur pourra accéder aux détails principaux du
+      compte sélectionné à savoir <empahsis> Le Numéro de compte, Témoin
+      actif, Nature du compte, Description</empahsis> et
+      <emphasis>Devise</emphasis></para>
+
+      <para role="TEXT">Il y a également un bouton de téléchargement
+      permettant d’enregistrer les résultats dans un fichier sur le PC.
+      Cliquer sur ce bouton, puis sélectionner l’option nécessaire dans la
+      liste affichée. Les options sont les suivantes:</para>
+
+      <itemizedlist role="TEXT">
+        <listitem>
+          <para><type>CSV</type> télécharge la liste sur le PC sous forme de
+          fichier .csv.</para>
+        </listitem>
+
+        <listitem>
+          <para><type>Tableur</type> télécharge la liste sur le PC sous forme
+          de <productname class="trade">fichier compatible avec</productname>
+          Microsoft Excel.</para>
+        </listitem>
+      </itemizedlist>
+
+      <para role="TEXT">Utiliser l’option <guilabel>CSV</guilabel> ou
+      <guilabel>Tableur</guilabel> l'option pour exporter la liste en tant que
+      rapport davantage personnalisable dans divers outils de productivité.
+      Lorsque le navigateur affiche l'invite <literal
+      moreinfo="none">Téléchargement de fichier</literal> invite, sauvegarder
+      le fichier (le nom par défaut sera <filename
+      moreinfo="none">enattenteIP.xxx</filename>) ou l’ouvrir directement pour
+      lancer <productname>Excel</productname> si cette application est
+      disponible sur le poste de travail.</para>
+
+      <para role="TEXT">Trois listes de comptes sont mises à
+      disposition:</para>
+
+      <itemizedlist role="TEXT">
+        <listitem>
+          <para>Une Liste de Compte Courant.</para>
+        </listitem>
+
+        <listitem>
+          <para>Une Liste de Dépôts fixes/structurés &amp; Investissements
+          structurés (pour les comptes d'investissement et de dépôt à
+          terme.)</para>
+        </listitem>
+
+        <listitem>
+          <para>Une Liste de Comptes Externes (pour les comptes bancaires
+          externes.)</para>
+        </listitem>
+      </itemizedlist>
+    </section>
+
+    <section role="ITEM">
+      <title>Solde Prévisionnel</title>
+
+      <para>Cette fonction permet à l'utilisateur d'avoir accès aux comptes
+      intermédiaires quelle que soit la devise ou l'entité</para>
+
+      <section role="ITEM">
+        <title>Solde Prévisionnel - Navigation</title>
+
+        <para>Pour accéder à cette fonction, l'utilisateur doit sélectionner,
+        à partir du menu <emphasis>Services des Comptes &gt; Synthèse des
+        Comptes &gt; Solde Prévisionnel.</emphasis></para>
+
+        <para>L'utilisateur peut également accéder à cette fonction si
+        <emphasis>Synthèse des Comptes, Relevé de Compte, Détails des
+        Comptes</emphasis> ou <emphasis>Aperçu Régional des Comptes</emphasis>
+        ont déjà été sélectionnés, en cliquant sur "Solde Prévisionnel" dans
+        le menu à gauche de l'écran.</para>
+      </section>
+
+      <section role="ITEM">
+        <title>Solde Prévisionnel - Sélection</title>
+
+        <para>Lorsque cette fonction est sélectionnée, une <emphasis
+        role="bold">Liste des Comptes</emphasis> s'affiche. L'utilisateur peut
+        cliquer sur <emphasis role="ITEM">Option de Recherche</emphasis> pour
+        afficher des champs qui permettant de réduire la liste des
+        comptes.</para>
+
+        <para>Ces champs sont <emphasis role="bold">Numéro de compte, Entité,
+        Devise</emphasis> ou <emphasis role="bold">Jusqu'au</emphasis></para>
+
+        <para role="TEXT">Les colonnes renvoyées dans la liste de comptes sont
+        les suivantes : (tous les champs ne s'affichent pas pour tous les
+        comptes)<informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="8.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Titre
+                  de Compte</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Nom, Devise, Numéro et Type de
+                  compte comme précisé dans le back office.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Numéro
+                  de Compte</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Numéro de référence du
+                  compte</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Devise</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Devise associée au
+                  compte</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para>L'utilisateur peut sélectionner un dossier pour voir la synthèse
+        et le solde d'activité lié au compte</para>
+      </section>
+
+      <section>
+        <title>Solde prévisionnel - Synthèse du Solde Prévisionnel</title>
+
+        <para role="TEXT">Les colonnes renvoyées pour la synthèse du solde
+        prévisionnel sont les suivantes<informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="8.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date
+                  d'effet</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Date de la transaction. Par
+                  exemple, dépôt et retrait lié au compte</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Dépôt</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Montant déposé sur le compte à la
+                  date d'effet</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Retrait</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Montant retiré du compte à la date
+                  d'effet</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Net</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Montant net disponible sur le
+                  compte à la date d'effet</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Solde</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Solde net disponible sur le compte
+                  à la date d'effet</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Solde Prévisionnel - Activité du Solde Prévisionnel</title>
+
+        <para role="TEXT">Les colonnes renvoyées pour l'activité du solde
+        prévisionnel sont les suivantes<informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="8.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Réf.
+                  banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Référence ID de la
+                  transaction</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Description</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Description de dépôt ou
+                  retrait</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date
+                  d'effet</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Date effective du dépôt ou
+                  retrait</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date
+                  d'initiation</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Date à laquelle le dépôt ou
+                  retrait a été initié</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Dépôt</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Date à laquelle le dépôt ou
+                  retrait a été crédité</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Retrait</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Date à laquelle le dépôt ou
+                  retrait a été débité</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+    </section>
+  </section>
+</chapter>

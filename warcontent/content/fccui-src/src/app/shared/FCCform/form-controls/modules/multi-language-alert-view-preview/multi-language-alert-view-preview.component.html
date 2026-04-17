@@ -1,0 +1,16 @@
+<ng-container *ngFor="let language of languages; index as i">
+    <span *ngIf="i !== 0"><br></span>
+    <ng-container>
+        {{languageLabel | translate}}: <b>{{getLanguageLabel(language)}}</b><br>
+    </ng-container>
+    <ng-container *ngFor="let alertTemplate of alertTemplateValueMap | keyvalue : returnZero">
+        <ng-container *ngIf="show(alertTemplate.key, language)">
+            <span><b>{{alertTemplate.key | translate}}</b></span> <br>
+            <span [innerHTML]="getEditorControlValue(alertTemplate.value)"></span><br>
+        </ng-container>
+    </ng-container>
+</ng-container>
+<ng-container *ngIf="showLogo">
+    <span><b>{{LogoImageLandingpage | translate}}</b>:</span><br>
+    <span>{{logoFileName}}</span><br>
+</ng-container>

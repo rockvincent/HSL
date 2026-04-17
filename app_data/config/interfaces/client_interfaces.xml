@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<!-- Misys Trade Portal Interfaces Schema Copyright (c) 2000-2014 Misys (http://www.misys.com) 
+	All Rights Reserved. -->
+<interfaces xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:noNamespaceSchemaLocation="http://www.misys.com/portal/interfaces/xsd/interfaces.xsd">
+<!-- Do not change the standard interface files. Instead, put you own interfaces in this file to override the standard values. -->
+
+	<interface name="sendsmsnextauthoriserparam" description="Notify Next Authoriser by Email when transaction is in uncontrolled mode">
+		<component name="environmentreader">
+			<component name="filter">
+				<properties>
+					<property name="script">(${sendmailnextauthoriser.enable} ==true) &amp;&amp; '02' == event.tnx_stat_code</property>
+				</properties>
+					<component name="genericmailformatter">
+						<properties>
+							<property name="alerttype">09</property>
+						</properties>
+						<component name="genericSendMail"/>
+					</component>
+			</component>
+		</component>		
+	</interface>
+	
+	<interface name="sendesmsnotification" description="First Time Customer login info by SMS">
+		<component name="environmentreader">
+				<component name="usersmsformatter">
+					<properties>
+							<property name="messsage.notificationText" description="key of localized text for sms">USER_FIRST_LOGIN_SMS_NOTIFICATION_TEXT</property>
+					</properties>
+					<!-- *** TODO :::  Include the SMS component need to be triggered *** -->
+				</component>
+		</component>		
+	</interface>
+</interfaces>

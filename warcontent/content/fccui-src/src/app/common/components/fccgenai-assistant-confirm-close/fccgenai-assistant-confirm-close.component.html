@@ -1,0 +1,11 @@
+
+<!-- <h2 mat-dialog-title>Confirmation Dialog</h2> -->
+ <div class="fcc-assist-confirm-container">
+  <div tabindex="0" class="dialog-content">
+    {{closeaiconfirm}}
+  </div>
+  <div class="dialog-actions" mat-dialog-actions>
+    <button tabindex="0" mat-button class="dialog-button secondaryButton ui-button" (click)="closeDialog('ok')">{{yesCancel}}</button>
+    <button tabindex="0" mat-button class="dialog-button primaryButton ui-button" (click)="closeDialog('cancel')">{{noCancel}}</button>
+  </div>
+ </div>

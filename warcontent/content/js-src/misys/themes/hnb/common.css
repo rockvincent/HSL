@@ -1,0 +1,994 @@
+/**Common Css Rules**/
+
+/* Font Family Import */
+/* BEGIN Regular */
+@font-face {
+    font-family: 'Archivo';
+    src: url('./fonts/Archivo/Archivo-BoldItalic.ttf') format('truetype');
+    font-weight: bold;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Archivo';
+    src: url('./fonts/Archivo/Archivo-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Archivo';
+    src: url('./fonts/Archivo/Archivo-Italic.ttf') format('truetype');
+    font-weight: 300;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Archivo';
+    src: url('./fonts/Archivo/Archivo-MediumItalic.ttf') format('truetype');
+    font-weight: 500;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Archivo';
+    src: url('./fonts/Archivo/Archivo-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Archivo';
+    src: url('./fonts/Archivo/Archivo-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Archivo';
+    src: url('./fonts/Archivo/Archivo-SemiBoldItalic.ttf') format('truetype');
+    font-weight: 600;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Archivo';
+    src: url('./fonts/Archivo/Archivo-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+/* END Archivo */
+
+body,
+.portlet-font,
+.dojoxGrid,
+h1, h2, h3, h4, h5, h6, p, span, label {
+	font-family: 'Archivo' !important;
+}
+
+:root {
+  --main-bg-color: #0061AF;
+  --sec-bg-color: #EBF6FF;
+  --third-bg-color: #CADAE9;
+  --forth-bg-color: #f7fbff;
+}
+
+#layout {
+	background: none;
+}
+
+.footer {
+	background: none;
+	padding: 60px 30px;
+}
+
+.footer-body a{
+	color: var(--main-bg-color) !important;
+}
+
+.footerDiv2 {
+	font-size: 11px;
+	text-align: left;
+}
+
+.build-version {
+	float: right;
+}
+
+.hnb #layout {
+	background-color: #FFFFFF;
+	background: none;
+}
+
+BODY.hnb {
+	color: #414141;
+}
+
+.hnb .footer {
+	background: none;
+}
+
+.hnb .panel1 {
+	background-color: #0061AF;
+}
+
+.multi-select:focus > option:checked {
+	box-shadow: 0 0 10px 100px var(--main-bg-color) inset !important;
+}
+
+.base .dijitMenuBar {
+	background: transparent;
+}
+
+.hnb .dijitMenuBar .dijitMenuItemLabel {
+	background: transparent;
+}
+
+.hnb .bookmarkMenu .dijitDropDownButton .dijitButtonNode {
+	background-color: transparent;
+}
+
+.hnb .dojoxGrid {
+	border: none !important;
+}
+
+.hnb .dojoxGridMasterHeader {
+	background: none !important;
+	border: none !important;
+}
+
+.hnb .dojoxGridHeader th.dojoxGridCell {
+	background-color: var(--main-bg-color);
+	/* vertical-align: bottom; */
+	border: none;
+	font-weight: 700;
+	color: #fff;
+	font-size: 1em;
+	border-right: 1px solid #e3e3e3;
+	border-top: none !important;
+	border-bottom: .065em solid #d7d6d7 !important;
+}
+
+.hnb .dojoxGridHeader th:first-child {
+	border-left: 1px solid #e3e3e3;
+}
+
+.hnb .dojoxGridRowTable tr {
+    background: none;
+}
+
+.hnb .dojoxGridRow tr>td.dojoxGridCell {
+	background-color: #fff;
+	border: 0 solid #c8c8c8;
+	border-right: 1px solid #e3e3e3;
+	border-top: 0px solid rgb(215, 214, 215);
+	border-bottom: 1px solid #d7d6d7 !important;
+
+}
+
+.hnb .dojoxGridRow tr>td:first-child {
+	border-left: 1px solid #e3e3e3;
+}
+
+.hnb .dojoxGridRow.dojoxGridRowOdd tr>td.dojoxGridCell {
+	background-color: var(--sec-bg-color);
+	border: 0 solid #c8c8c8;
+	border-right: 1px solid #e3e3e3;
+	border-top: 0px solid rgb(215, 214, 215);
+	border-bottom: 1px solid #d7d6d7 !important;
+
+}
+
+.hnb .dojoxGridRow.dojoxGridRowOdd tr>td:first-child {
+	border-left: 1px solid #e3e3e3;
+}
+
+.hnb .dojoxGridRow tr:hover>td.dojoxGridCell, .hnb .dojoxGridRow tr:hover>td.dojoxGridCell>a {
+	background-color: var(--third-bg-color);
+	font-weight: 600;
+}
+
+.hnb .dojoxGrid .dojoxGridMasterView .dojoxGridView, .hnb .dojoxGrid .dojoxGridMasterHeader .dojoxGridHeader {
+	left: 0px !important;
+}
+
+.hnb .dojoxGridHeader:first-child .dojoxGridRowTable {
+    border-left-width: thin;
+    border-left: 1px solid white;
+}
+
+.hnb .dojoxGridCell {
+    padding-left: 5px !important;
+}
+
+.hnb .dojoxGridHeader:first-child {
+    margin-left: 0px;
+}
+
+.hnb .toplevel-header h2 {
+	background: #FBFBFE;
+	color: #4a4a4a;
+	font-size: 1.2em;
+	line-height: 1.3em;
+	color: #0061AF;
+	/*padding: 10px 6px 6px*/;
+}
+.hnb .indented-header h3 {
+	color: #0061AF;
+}
+/* .portlet-section-body {
+	background: #FBFBFE;	
+} */
+.dijitButton .dijitButtonNode, .saveButton .dijitButtonNode, .submitButton .dijitButtonNode, .saveTemplateButton .dijitButtonNode, .cancelButton .dijitButtonNode, .helpButton .dijitButtonNode {
+    color: #ffffff !important;
+    border-radius: 1.125em !important;
+    min-width: 3.25em !important;
+    line-height: 1.25em !important;
+    font-size: small !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    outline: 0 !important;
+    border: none !important;
+    display: inline-block !important;
+    text-decoration: none !important;
+    vertical-align: baseline !important;
+    text-align: center !important;
+    background-color: #0061AF !important;
+    width: auto;
+    background-image: none !important;
+}
+
+.dijitButtonDisabled > .dijitButtonNode,
+.dijitDisabled > .dijitButtonNode {
+	color: #777777 !important;
+    background-color: #efefef !important;
+}
+
+.opacityClass{
+	opacity: 0.5;
+}
+
+.imgButton.dijitButton .dijitButtonNode{
+	border: none !important;
+    background: transparent !important;
+    border-radius: 0 !important;
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0.15) !important;
+    padding: 2px 4px 4px 4px !important;
+    transition-property: background-color !important;
+    margin: 0 !important;
+    line-height: normal !important;
+    vertical-align: middle !important;
+    text-align: center !important;
+    white-space: nowrap !important;
+}
+
+.indented-header h3, #event-summary .attachments-container .toplevel-header h2 {
+	background-color: #fafafa;
+	color: #4a4a4a;
+	padding: 10px 6px;
+}
+
+.portlet-section-header .portlet-title {
+	color: #666;
+	border-bottom: 1px solid #D7D7D7;
+}
+
+.hnb .dijitTabContainerTop-tabs {
+	border-bottom: 1px solid #eaeaea;
+}
+
+.hnb .dijitTabContainerTop-tabs .dijitTab {
+	margin-right: 0px;
+}
+
+.hnb .dijitTabContainerTop-tabs .dijitTabContent {
+	background-image: none;
+	background-color: #fafafa;
+	color: #4a4a4a;
+	border-color: #eaeaea;
+	background-color: #fafafa;
+}
+
+.hnb .dijitTabContainerTop-tabs .dijitTabChecked .dijitTabContent {
+	background-color: #0061AF;
+	color: #fff;
+	padding-top: 3px;
+}
+
+.hnb .attachments thead th {
+	background: #0061AF;
+}
+
+.hnb .valueaddedservice .dojoxGridCell {
+	background: none repeat scroll 0 0 #0061AF !important;
+}
+
+.hnb .entityReferencesTableCellHeader {
+	background: none repeat scroll 0 0 #0061AF;
+}
+
+.hnb .userAccountsTableCellHeader {
+	background: none repeat scroll 0 0 #0061AF;
+}
+
+.hnb .userAccountsTableCellSelectAll {
+	background: none repeat scroll 0 0 #0061AF;
+}
+
+.hnb .valueaddedservice thead th {
+	background: none repeat scroll 0 0 #0061AF;
+}
+
+.hnb .userEntityTableCellHeader {
+	background: none repeat scroll 0 0 #0061AF;
+}
+
+.hnb .factoringTableCellHeader {
+	background: none repeat scroll 0 0 #0061AF;
+}
+
+.hnb .multiSubmissionListHeader {
+	background: none repeat scroll 0 0 #0061AF;
+}
+
+.hnb .bookmarkMenu .dijitDropDownButtonActive .dijitButtonNode {
+	background-color: #0061AF;
+}
+
+.hnb .dijitDialogTitleBar {
+	background: #0061AF;
+}
+
+.hnb .portalMenu {
+	border: 1px solid #0061AF;
+}
+
+.hnb #layout, .hnb .footer {
+	background: none;
+}
+
+/* Left Menu */
+#MenuBuilder {
+	margin-top: 15px;
+}
+
+@media screen and (min-width: 768px) and (max-width: 820px) {
+	#MenuBuilder {
+	 margin-top: 75px !important;
+}
+}
+@media screen and (min-width: 1024px) and (max-width: 1180px) {
+	#MenuBuilder {
+	 margin-top: 26px !important;
+}
+}
+#MenuBuilder .dijitTree.dijitTreeContainer {
+	border: 1px solid #e3e3e3;
+	box-shadow: 1px 1px 1px 0px #e3e3e3, -1px -1px 1px 0px #e3e3e3;
+	border-radius: 2px;
+	padding: 4px;
+}
+
+#MenuBuilder .dijitTree.dijitTreeContainer:hover {
+	border: 1px solid #b4a6ae;
+	box-shadow: 1px 1px 1px 0px #b4a6ae, -1px -1px 1px 0px #b4a6ae;
+}
+
+.hnb .tree-product-menu-container .dijitTreeRow {
+	background-color: #fff;
+	color: #4a4a4a;
+	border-bottom: 0px solid #D9D3F5;
+	font-size: 100%;
+	font-weight: 600;
+}
+
+.hnb .tree-product-menu-container .dijitTreeNode .dijitTreeRow {
+	border-left: 5px solid transparent;
+	padding-right: 5px !important;
+}
+
+.hnb .tree-product-menu-container .dijitTreeNode .dijitTreeRow.dijitTreeRowHover
+	{
+	background-color: var(--forth-bg-color);
+	border-top: 0px solid transparent;
+	border-bottom: 0px solid transparent;
+	border-left: 5px solid #EBF6FF;
+}
+
+.hnb .tree-product-menu-container .dijitTreeNode .dijitTreeRow.dijitTreeRowSelected
+	{
+	border-top: 0px solid transparent;
+	border-bottom: 0px solid transparent;
+	border-left: 5px solid #0061AF;
+	color: #0061AF;
+	background-color: var(--sec-bg-color);
+}
+
+.hnb .tree-product-menu-container .dijitTreeContainer .dijitTreeNode .dijitTreeContainer .dijitTreeNode .dijitTreeContainer
+	{
+	background: none repeat scroll 0 0 #fff;
+}
+
+.hnb .tree-product-menu-container .dijitTreeContainer .dijitTreeNode .dijitTreeContainer .dijitTreeNode .dijitTreeContainer .dijitTreeNode .dijitTreeRow
+	{
+	background: none repeat scroll 0 0 #fff;
+	color: #4a4a4a;
+	margin-left: 20px;
+	margin-right: 10px;
+	padding-left: 10px !important;
+	border-radius: 0px;
+}
+
+.hnb .tree-product-menu-container .dijitTreeContainer .dijitTreeNode .dijitTreeContainer .dijitTreeNode .dijitTreeContainer .dijitTreeNode .dijitTreeRow.dijitTreeRowSelected
+	{
+	background-color: var(--third-bg-color);
+	border-left: 0px !important;
+	color: #0061AF;
+	margin-left: 20px;
+	margin-right: 10px;
+	padding-left: 10px !important;
+	border-radius: 0px;
+	font-weight: 600;
+}
+
+.hnb .tree-product-menu-container .dijitTreeContainer .dijitTreeNode .dijitTreeContainer .dijitTreeNode .dijitTreeContainer .dijitTreeNode .dijitTreeRow.dijitTreeRowSelected.dijitTreeRowHover
+	{
+	background-color: var(--forth-bg-color);
+	color: #0061AF;
+	margin-left: 20px;
+	margin-right: 10px;
+	padding-left: 10px !important;
+	border-radius: 0px;
+	font-weight: 600;
+}
+
+.hnb .tree-product-menu-container .dijitTreeContainer .dijitTreeNode .dijitTreeContainer .dijitTreeNode .dijitTreeContainer .dijitTreeNode .dijitTreeRow.dijitTreeRowHover
+	{
+	background-color: var(--forth-bg-color);
+	color: #4a4a4a;
+	margin-left: 20px;
+	margin-right: 10px;
+	padding-left: 10px !important;
+	border-radius: 0px;
+}
+
+.hnb .tree-product-menu-container .dijitTreeExpando.dijitTreeExpandoOpened
+	{
+	background: url("images/leftmenu-arrow-up.png") no-repeat 0px -3px;
+}
+
+.hnb .tree-product-menu-container .dijitTreeExpando.dijitTreeExpandoClosed
+	{
+	background: url("images/leftmenu-arrow-down.png") no-repeat 0px 0px;
+}
+
+@media print {
+	body {
+		zoom: 50%;
+	}
+}
+
+.NoAsterik .required-field-symbol {
+	display: none !important;
+}
+
+.attachments td {
+	word-break: break-all;
+	white-space: normal;
+}
+/* MPS-56007  - The links have to be underlined*/
+.hnb table.dojoxGridRowTable a:link {
+	color: #333 !important;
+	font-weight: normal;
+}
+
+#searchInput {
+	background-image: url(images/search.png);
+	background-position: 10px 8px;
+	background-repeat: no-repeat;
+	font-size: 14px;
+	padding: 8px 20px 8px 40px;
+	border: 2px solid #0061AF;
+	width: 40em;
+	font-weight: 300;
+	margin: 18px 5px 18px 0px;
+}
+
+#searchInput:focus {
+	outline: 0px;
+}
+
+#searchInput::placeholder {
+	color: #C0C0C0;
+}
+
+.menulist {
+	float: left;
+	overflow: auto;
+	z-index: 10;
+	position: absolute;
+	text-align: left;
+	background-color: #0061AF;
+	margin-top: -18px;
+	color: white;
+	font-size: 0.875em;
+	font-weight: bold;
+	margin-left: 35px;
+}
+
+#menuUL {
+	padding-right: 6px;
+	padding-left: 6px;
+	max-height: 210px;
+}
+
+#menuUL a:link {
+	color: white;
+}
+
+#menuUL a:hover {
+	font-weight: bold;
+}
+
+#menuUL a:visited {
+	color: white;
+}
+
+#transIDdiv {
+	float: left;
+	overflow: auto;
+	z-index: 10;
+	position: absolute;
+	text-align: left;
+	background-color: #0061AF;
+	margin-top: -20px;
+	color: white;
+	width: 18em;
+	font-size: 0.875em;
+	margin-left: 35px;
+}
+
+#transIDinnerdiv {
+	padding-left: 6px;
+	padding-right: 6px;
+	max-height: 175px;
+}
+
+#transIDinnerdiv a {
+	font-weight: bold;
+}
+
+#transIDinnerdiv a:hover {
+	cursor: pointer;
+	font-weight: bold;
+	color: #fff;
+}
+
+#actionUL {
+	float: left;
+	overflow: auto;
+	z-index: 10;
+	position: absolute;
+	text-align: left;
+	background-color: #0061AF;
+	margin-top: -20px;
+	color: white;
+	display: none;
+	margin-left: 35px;
+}
+
+#actionUL ul {
+	padding-right: 6px;
+	padding-left: 6px;
+	font-weight: bold;
+}
+
+#actionUL li {
+	font-size: 12.4px;
+}
+
+#actionULTrade {
+	float: left;
+	overflow: auto;
+	z-index: 10;
+	position: absolute;
+	text-align: left;
+	background-color: #0061AF;
+	margin-top: -20px;
+	color: white;
+	display: none;
+	margin-left: 35px;
+}
+
+#actionULTrade ul {
+	padding-right: 6px;
+	padding-left: 6px;
+	font-weight: bold;
+}
+
+#actionULTrade li {
+	font-size: 12.4px;
+}
+
+/* MPS-56056 - Start - Accessibility - Keyboard focus has a low visibility */
+.hnb a:focus, .hnb h2:focus, .hnb h1:focus, .hnb td:focus,
+	.hnb div .dijitTextBoxFocused, .hnb  .languagesImage:focus,
+	.dijitButtonFocused .dijitButtonText, span.dojoxGridInactiveSwitch:focus,
+	.dijitDownArrowButton:focus, .dijitTreeLabelFocused, .hnb div.collapsingImgSpan:focus
+	{
+	outline-color: #0061AF;
+	outline-width: 0px;
+	outline-style: solid;
+}
+
+.hnb .dojoxGridCellFocus {
+	border: 1px solid #0061AF !important;
+}
+/* End - Accessibility - Keyboard focus has a low visibility */
+/** MPS-56519 **/
+.hnb .seeAllBtn {
+	top: 5px;
+	position: relative;
+	margin: 0px;
+}
+
+.hnb #_group_label, .hnb #td-fx-section .label {
+	/*  width:170px;  */
+	
+}
+
+#column-dialog-template .dijitDialogPaneContent,
+	#parameter-dialog-template .dijitDialogPaneContent,
+	#aggregate-dialog-template .dijitDialogPaneContent {
+	height: 170px !important;
+	overflow-y: scroll;
+}
+
+#parameter-dialog-template .dijitDialogPaneContent .dijitDialogPaneActionBar,
+	#aggregate-dialog-template .dijitDialogPaneContent .dijitDialogPaneActionBar
+	{
+	position: sticky;
+	top: 225px;
+}
+
+#column-dialog-template .dijitDialogPaneContent .dijitDialogPaneActionBar {
+	top: 225px;
+}
+
+.landingdashboard .ui-card {
+	background-image: url('images/landing-footer.png') !important;
+}
+
+#layout {
+	height: 100%;
+}
+
+#footerright {
+	display: none;
+}
+
+#layoutRootDiv {
+	height: 100%;
+}
+
+#layoutRetDiv {
+	height: 100%;
+}
+
+.hnb #reporting_popup #standby-narrative label.big-textarea-wrapper-label
+	{
+	vertical-align: top;
+}
+
+.hnb #reporting_popup #standby-narrative .content.textareacontent.textareawordwrap
+	{
+	display: inline;
+}
+
+.hnb #reporting_popup #letterofcredit-narrative label.big-textarea-wrapper-label
+	{
+	vertical-align: top;
+}
+
+.hnb #reporting_popup #letterofcredit-narrative .content.textareacontent.textareawordwrap
+	{
+	display: inline;
+}
+
+.hnb #reporting_popup #chkBoxAlignPopup .content, .hnb #reporting_popup #lead-bank-check-box .content
+	{
+	margin-left: 0% !important;
+}
+
+.hnb #view #irrevocable .content {
+	position: relative;
+	top: 5px;
+	right: 40px;
+}
+
+.hnb #view #transferable .content, .hnb #view #nontransferable .content
+	{
+	position: relative;
+	top: 5px;
+	right: 80px;
+}
+
+.hnb #view #standby .content {
+	position: relative;
+	top: 5px;
+	right: 100px;
+}
+
+.hnb #view #revolving .content {
+	position: relative;
+	top: 5px;
+	right: 110px;
+}
+
+#default #GTPRootPortlet .portlet-section-header h1 {
+	color: #4a4a4a;
+	border-bottom: 2px solid #4a4a4a;
+}
+
+
+#helpDesk {
+	color: #0061AF;
+}
+
+.hnb .dijitButton.homepageButtons .dijitButtonNode {
+	border: none;
+	padding: 6px 6px 6px 6px;
+	background-image: none;
+	background-position: center top;
+	background-repeat: repeat-x;
+	background-color: transparent;
+	-moz-border-radius: 20px;
+	border-radius: 20px;
+	-webkit-box-shadow: none;
+	-moz-box-shadow: none;
+	box-shadow: none;
+	font-size: 1.3em;
+	color: #0061AF;
+	font-weight: 600;
+}
+
+.hnb .dijitButton.homepageButtons.dijitButtonHover.dijitHover .dijitButtonNode
+	{
+	background-color: rgba(158, 158, 158, .2);
+}
+
+.homepage a, .homepage a:hover, .homepage a:visited {
+	color: #0061AF !important;
+}
+
+.homepage td>a, .homepage td>a:visited {
+	color: #069 !important;
+}
+
+.homepage td>a:hover {
+	color: #666 !important;
+}
+
+.userHeaderContent {
+	margin-right: 0em;
+}
+
+#toc {
+	background-color: #0061AF;
+	margin-bottom: 4px;
+	opacity: 1 !important;
+}
+
+#toccontent ul {
+	padding-left: 0px;
+}
+
+#toccontent li {
+	margin-bottom: 4px;
+}
+
+.hnb .dojoxFloatingPaneTitle {
+	background-color: #cecece;
+	background-image: none;
+	color: #4a4a4a;
+	font-weight: bold;
+}
+
+.dojoxGridInactiveSwitch, .dojoxGridInactived {
+    color: #707070;
+}
+
+.hnb .tasksBox .dijitButton .dijitButtonNode {
+	border: 1px solid #0061AF;
+	background-color: #0061AF;
+	border-radius: 20px;
+	color: #fff;
+	padding: 4px 15px 6px 15px;
+	background-image: none;
+	-moz-border-radius: 20px;
+	border-radius: 20px;
+	-webkit-box-shadow: none;
+	-moz-box-shadow: none;
+	box-shadow: none;
+}
+
+/* Homepage calendar css Start */
+#TradeCalendarPortlet .dijitCalendarMonthLabel, #MenuBuilder .dijitCalendarMonthLabel {
+    color: #4a4a4a;
+}
+
+#MenuBuilder .dijitCalendar, #TradeCalendarPortlet .dijitCalendar {
+    border: 1px solid #d6d6d6;
+}
+
+.hnb #TradeCalendarPortlet .dijitCalendarPreviousMonth .dijitCalendarDateLabel, .hnb #TradeCalendarPortlet .dijitCalendarNextMonth .dijitCalendarDateLabel,
+.hnb #MenuBuilder .dijitCalendarPreviousMonth .dijitCalendarDateLabel, .hnb #MenuBuilder .dijitCalendarNextMonth .dijitCalendarDateLabel {
+    color: #4a4a4a;
+    border-color: var(--third-bg-color);
+    background: #D1E9FF;
+}
+
+.hnb #TradeCalendarPortlet .dijitCalendarPreviousMonth, .hnb #TradeCalendarPortlet .dijitCalendarNextMonth,
+.hnb #MenuBuilder .dijitCalendarPreviousMonth, .hnb #MenuBuilder .dijitCalendarNextMonth {
+    background-color: var(--third-bg-color);
+    background-image: none;
+    border-bottom: solid 1px #d3d3d3;
+}
+
+#MenuBuilder .dijitCalendarDayLabelTemplate, #TradeCalendarPortlet .dijitCalendarDayLabelTemplate {
+    background: #D1E9FF !important;
+}
+
+.hnb #MenuBuilder .dijitCalendarCurrentDate, .hnb #TradeCalendarPortlet .dijitCalendarCurrentDate {
+    background-color: #866DDD;
+}
+
+.hnb #MenuBuilder .dijitCalendarCurrentDate .dijitCalendarDateLabel,
+.hnb #TradeCalendarPortlet .dijitCalendarCurrentDate .dijitCalendarDateLabel {
+    color: #fff;
+    background: #0061AF;
+}
+
+.hnb #TradeCalendarPortlet .dijitCalendarSelectedYear, .hnb #TradeCalendarPortlet .dijitCalendarSelectedDate,
+	.hnb #default .dijitCalendarSelectedYear, .hnb #default .dijitCalendarSelectedDate,
+	.hnb #MenuBuilder .dijitCalendarSelectedYear, .hnb #MenuBuilder .dijitCalendarSelectedDate
+	{
+	background-color: #0061AF;
+	color: white;
+}
+
+.hnb #MenuBuilder .dijitCalendarContainer th, .hnb #TradeCalendarPortlet .dijitCalendarContainer th
+	{
+	background: #ffffff;
+}
+
+.hnb #MenuBuilder .dijitCalendarHoveredDate .dijitCalendarDateLabel,
+.hnb #TradeCalendarPortlet .dijitCalendarHoveredDate .dijitCalendarDateLabel {
+  background-color: #EBF6FF;
+  border: solid 1px #EBF6FF;
+}
+
+.hnb #MenuBuilder .dijitCalendarNextYearHover, .hnb #MenuBuilder .dijitCalendarPreviousYearHover,
+.hnb #TradeCalendarPortlet .dijitCalendarNextYearHover, .hnb #TradeCalendarPortlet .dijitCalendarPreviousYearHover {
+  background-color: var(--sec-bg-color);
+}
+/* Homepage calendar css End */
+
+
+.hnb  body {
+	font-family:"Archivo" !important;
+}
+
+body {
+	display: none;
+	font: "Archivo" !important;
+	line-height: 1.125em;
+	background: #ffffff;
+	color: #414141;
+	-webkit-text-size-adjust: 100%;
+	-ms-text-size-adjust: 100%;
+	margin: 0px;
+}
+
+.hnb  .portlet-font {
+	font-family:"Archivo";
+}
+
+.hnb  .content {
+    font-family:"Archivo";
+}
+
+.hnb  .dojoxGrid {
+	font-family:"Archivo";
+}
+
+.hnb  .corpLending {
+	font-family:"Archivo";
+}
+
+/* Changed */
+.hnb  #DashboardPortlet {
+	font-family:"Archivo";
+}
+
+.hnb #DashboardPortlet .dashboard_btn {
+	font-family:"Archivo";
+}
+
+.hnb .view_textaera {
+    font-family:"Archivo";
+}
+
+.hnb #GTPRootPortlet .portlet-section-header .portlet-title, .hnb #LoanProductOverview .portlet-section-header .portlet-title, .hnb #default #GTPRootPortlet .portlet-section-header .portlet-title, 
+*:not(angular-editor *) {
+    font-family: "Archivo";
+}
+
+#tableHeader {
+	background-color: #0061AF;
+    color: #FFFFFF;
+}
+#tableRow {
+    background-color: #D9D3F5;
+    color: #414141;
+ }
+
+.hnbcolor {
+	background-color: #F3F3FC;
+    color: #414141;
+}
+.referenceTable {
+	background-color: #FBFAFE;
+    color: #414141;
+}
+.permissions {
+	background-color: #FFFFFF;
+}
+
+#popupscreen .toplevel-header h2 {
+	padding: 2px 4px 0 4px;
+}
+
+#GTPRootPortlet .column-wrapper label, #GTPRootPortlet .column-wrapper .label {
+    width: 170px !important;
+}
+
+#GTPRootPortlet .inlineBlockNoLabel .label, #GTPRootPortlet .inlineBlockNoLabel label {
+    width: 0 !important;
+    margin-right: 0 !important;
+}
+
+.userAccountsTableCellOdd {
+    background: none repeat scroll 0 0 #FBFAFE;
+    color: #414141;
+}
+
+#BankDefaultContent .para .icon img {
+    width: 116px;
+    height: 64px;
+    margin-left: -26px;
+}
+
+#BankDefaultContent .para .paracontent {
+    margin-left: 80px;
+}
+
+.amendNarrativeButtons {
+	margin-left:  221px !important;
+}
+
+.amendNarrativeButtons .dijit.dijitReset.dijitInline.dijitButton {
+    margin-left: 0.2em;
+}
+
+.hnb span.dijit.dijitReset.dijitInline.noprint.noborder.imgButton.dijitButton {
+    margin-right: -0.5em;
+}

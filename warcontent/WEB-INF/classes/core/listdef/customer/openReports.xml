@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ListDef xml for Reports Look Up -->
+<listdef ordered="y" default_order="report_id" default_order_type="a" distinct="n" page="200">
+
+	
+	<column name="report_id" hidden="y" />
+	<column name="name" align="left" width="40%" loca_key="name"/>
+	<column name="description" align="left" width="40%" loca_key="ABBVNAME"/>
+	<parameter
+		name="report_id"
+		loca_key="REPORT"
+		input="y"
+		default=""/>
+	<parameter
+		name="description"
+		loca_key="ABBVNAME"
+		input="y"
+		default=""/>	<!-- candidates -->
+	<candidate name="Report">
+		<filter>
+			<criteria>
+				<column name="executable_flag"/>
+				<operator type="equal"/>
+				<value type="code">
+					N034_YES
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+</listdef>

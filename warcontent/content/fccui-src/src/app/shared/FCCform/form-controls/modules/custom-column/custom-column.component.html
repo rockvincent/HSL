@@ -1,0 +1,150 @@
+<div class="p-grid column-custom-grid">
+    <div class="p-col-5">
+        <div class="search-box">
+            <h4>{{'BULKFIELDLISTHEADER'|translate}}</h4>
+            <span class="wildsearchwrapper">
+              <input type="text" id="searchBox" [attr.maxLength]="35" class="wildsearch" #searchStringLeft  pInputText  placeholder="{{'globalfilter' | translate }}"
+              (keyup)="applyColumnFilter($event.target.value)"
+              aria-label="Search content in table">
+            </span>
+        </div>
+
+        <!-- Left section code -->
+        <section class="left-container">
+            <!-- Iterate over Map keys to create multiple mat-tables -->
+            <ng-container *ngFor="let tableName of dynamicTableleft.keys()">
+              <mat-table [dataSource]="dynamicTableleft.get(tableName).dataSource">
+                <!-- Define column checkbox dynamically based on data-->
+                <ng-container matColumnDef="select">
+                    <mat-header-cell class="checkbox-alignment" *matHeaderCellDef>
+                        <ng-container *ngIf="isHeaderCheckboxVisible(tableName) && isRightTableItemSelected()">
+                            <mat-checkbox (change)="$event ? toggleAllRowsLeft(tableName) : null"
+                            (keyup.enter)="$event ? toggleAllRowsLeft(tableName) : null"
+                            [checked]="dynamicTableleft.get(tableName).selection.hasValue() && isAllSelectedLeft(tableName)"
+                            [indeterminate]="dynamicTableleft.get(tableName).selection.hasValue() && !isAllSelectedLeft(tableName)"
+                            [aria-label]="checkboxLabelLeft(tableName)">
+                            </mat-checkbox>
+                        </ng-container>
+                    </mat-header-cell>
+                    <mat-cell *matCellDef="let row" class="checkbox-alignment">
+                      <mat-checkbox (click)="$event.stopPropagation()" *ngIf="isRightTableItemSelected()"
+                                    (keyup.enter)="$event ? dynamicTableleft.get(tableName).selection.toggle(row) : null"
+                                    (change)="$event ? dynamicTableleft.get(tableName).selection.toggle(row) : null"
+                                    [checked]="dynamicTableleft.get(tableName).selection.isSelected(row)"
+                                    [aria-label]="checkboxLabelLeft(tableName, row)">
+                      </mat-checkbox>
+                    </mat-cell>
+                  </ng-container>
+                <!-- Define columns dynamically based on the data -->
+                <ng-container  [matColumnDef]="dynamicTableleft.get(tableName).columns[0]">
+                  <mat-header-cell *matHeaderCellDef class="header-cell">{{tableName | translate}}</mat-header-cell>
+                  <mat-cell [attr.title]="row.displayKey | translate" class="left-cell-text" *matCellDef="let row">{{ row.displayKey | translate}}</mat-cell>
+                </ng-container>
+          
+                <!-- Create header row dynamically -->
+                <mat-header-row *matHeaderRowDef="dynamicTableleft.get(tableName).columns"></mat-header-row>
+                <!-- Create data rows dynamically -->
+                <mat-row *matRowDef="let row; columns: dynamicTableleft.get(tableName).columns"></mat-row>
+                 <!-- Row shown when there is no matching data. -->
+                <tr class="mat-row mat-row-no-data" *matNoDataRow>
+                  <td class="mat-cell" colspan="4">{{'noData' | translate}}</td>
+                </tr>
+              </mat-table>
+            </ng-container>
+          </section>
+    </div>
+
+    <!-- Buttons specific code -->
+    <div class="p-col-2 cust-action-items">
+      <button mat-stroked-button 
+        class="column-customize-button button-left p-col-10"
+        (keyup.enter)="onClickAddRecords($event)"
+        [disabled]="disableAddBtn()"
+        (click)="onClickAddRecords($event)">
+      {{'addBtn'| translate}}
+    </button>
+    <div class="display-icon" [dir]="langDir">
+      <mat-icon svgIcon="exhange_icon"></mat-icon>
+    </div>
+      <button mat-stroked-button 
+        (click)="onClickRemoveRecords()"
+        [disabled]="disableRemoveBtn()"
+        (keyup.enter)="onClickRemoveRecords()"
+        class="column-customize-button button-right p-col-10">
+      {{'removeBtn'| translate}}
+    </button>
+    </div>
+
+    <!-- Right side section code -->
+    <div class="p-col-5">
+        <div class="search-box">
+          <h4>{{'BULKSELECTEDLISTHEADER'|translate}}</h4>
+          <span class="wildsearchwrapper">
+            <input type="text" id="searchBox" [attr.maxLength]="35" class="wildsearch" #searchStringRight  pInputText  placeholder="{{'globalfilter' | translate }}"
+            (keyup)="applySelectedColumnFilter($event.target.value)"
+            aria-label="Search content in table">
+          </span>
+      </div>
+        <section class="right-container">
+            <!-- Iterate over Map keys to create multiple mat-tables -->
+            <ng-container *ngFor="let tableName of dynamicTableRight.keys()">
+                <mat-table [dataSource]="dynamicTableRight.get(tableName).dataSource"
+                            cdkDropList
+                            [cdkDropListData]="dynamicTableRight.get(tableName).dataSource"
+                            (cdkDropListDropped)="onColumnDrop($event, tableName)">
+                  <!-- Define columns dynamically based on the data -->
+                  <ng-container matColumnDef="select">
+                      <mat-header-cell class="checkbox-alignment" *matHeaderCellDef>
+                        <ng-container *ngIf="checkForRequiredField(tableName)  && isLeftTableItemSelected()">
+                            <mat-checkbox (change)="$event ? toggleAllRowsRight(tableName) : null"
+                                (keyup.enter)="$event ? toggleAllRowsRight(tableName) : null"
+                                [checked]="dynamicTableRight.get(tableName).selection.hasValue() && isAllSelectedRight(tableName)"
+                                [indeterminate]="dynamicTableRight.get(tableName).selection.hasValue() && !isAllSelectedRight(tableName)"
+                                [aria-label]="checkboxLabelRight(tableName)">
+                            </mat-checkbox>
+                        </ng-container>
+                      </mat-header-cell>
+                      <mat-cell *matCellDef="let row" class="checkbox-alignment">
+                        <ng-container *ngIf="row.mandatory == 'N' && isLeftTableItemSelected()">
+                            <mat-checkbox (click)="$event.stopPropagation()"
+                                (keyup.enter)="$event ? dynamicTableRight.get(tableName).selection.toggle(row) : null"
+                                (change)="$event ? dynamicTableRight.get(tableName).selection.toggle(row) : null"
+                                [checked]="dynamicTableRight.get(tableName).selection.isSelected(row)"
+                                [aria-label]="checkboxLabelRight(tableName, row)">
+                            </mat-checkbox>
+                        </ng-container>
+                      </mat-cell>
+                    </ng-container>
+                  <!-- Define columns dynamically based on the data -->
+                  <ng-container  [matColumnDef]="dynamicTableRight.get(tableName).columns[0]">
+                    <mat-header-cell *matHeaderCellDef class="header-cell">{{tableName | translate}}</mat-header-cell>
+                    <mat-cell *matCellDef="let row; let i = index;" class="right-cell-row">
+                      <div class="right-cell-text" (keydown)="handleKeyDown($event, dynamicTableRight.get(tableName), i)">
+                          <mat-icon
+                            id="{{row.displayKey}}"
+                            [ngClass]="dynamicTableRight.get(tableName).selection.hasValue() ? 'disable-drag' : 'enable-drag'"
+                            class="material-icons" aria-hidden="true" tabindex="0" 
+                            svgIcon="drag_indicator">
+                          </mat-icon>
+                        <span [dir]="langDir" [attr.title]="row.displayKey | translate">{{ row.displayKey | translate }}</span>
+                      </div>
+                      <span *ngIf="row.mandatory == 'Y'" class="mandatory-filed">*</span>
+                    </mat-cell>
+                  </ng-container>
+            
+                  <!-- Create header row dynamically -->
+                  <mat-header-row *matHeaderRowDef="dynamicTableRight.get(tableName).columns"></mat-header-row>
+                  <!-- Create data rows dynamically -->
+                  <mat-row *matRowDef="let row; columns: dynamicTableRight.get(tableName).columns"
+                          cdkDragLockAxis="y"
+                          tabindex="0"
+                          [cdkDragDisabled]="dynamicTableRight.get(tableName).selection.hasValue()"
+                          cdkDrag></mat-row>
+                  <tr class="mat-row mat-row-no-data" *matNoDataRow>
+                    <td class="mat-cell" colspan="4">{{'noData' | translate}}</td>
+                  </tr>        
+                </mat-table>
+              </ng-container>
+          </section>
+    </div>
+</div>

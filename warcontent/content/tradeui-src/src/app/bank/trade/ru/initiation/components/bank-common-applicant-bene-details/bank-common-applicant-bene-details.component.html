@@ -1,0 +1,381 @@
+<p-panel id="{{type}}DetailsPanel" *ngIf="this.commonDataService.getOption()!== 'SUMMARY'" header=" {{ this.header | translate }} "  [toggleable]="true" [collapsed]="false">
+<div *ngIf="!viewMode  ;else view_content">
+  <div form [formGroup]="ruCommonApplicantBeneDetailsForm">
+    <div id="entityRow" *ngIf="(type === 'beneficiary' || (commonDataService.getProductCode() === 'BG' && type === 'applicant'))" class="field">
+      <label for="entity" id="entityLabel">{{ 'PARTIESDETAILS_ENTITY' | translate }}&nbsp;</label>
+      <input id="entity" formControlName="entity" type="text" readonly pInputText/>
+      <a *ngIf="((this.commonDataService.getOption() === 'EXISTING' || this.isExistingDraftMenu) &&
+      ((!(commonDataService.disableTnx) && type === 'applicant' && commonDataService.getProductCode() !== 'BG') ||
+        (!(commonDataService.disableTnx) && type === 'beneficiary' && commonDataService.getProductCode() !== 'BR')))
+        || (!(commonDataService.disableTnx) && this.commonDataService.getOption() !== 'EXISTING')"
+         class="fa fa-search fa-lg" id="entitySearch" (click)="openEntityDialog()"></a>
+    </div>
+    <div id="{{type}}AbbvNameRow" *ngIf="(type === 'beneficiary'|| (commonDataService.getProductCode() === 'BG' && type === 'applicant'))"class="field">
+      <label for="{{type}}AbbvName" id="{{type}}AbbvNameLabel">{{ 'BENEFICIARY_RECIPIENT' | translate }}<span class="required-field-symbol">*</span>&nbsp;</label>
+      <input id="{{type}}AbbvName" formControlName="{{type}}AbbvName" id="{{type}}AbbvName" type="text" pInputText />
+      <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'AbbvName')"></fcc-common-error-message>
+    </div>
+    <div id="{{type}}NameRow"class="field">
+        <label for="{{type}}Name">{{ 'NAME' | translate }}<span class="required-field-symbol">*</span>&nbsp;</label>
+        <input pInputText formControlName="{{type}}Name" id="{{type}}Name" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'Name'))">
+        <a *ngIf="!(commonDataService.disableTnx) && type === 'applicant' && commonDataService.getProductCode() !== 'BG'" class="fa fa-search fa-lg" id="applicantSearch" (click)="openBeneficiaryDialog()"></a>
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'Name')"></fcc-common-error-message>
+    </div>
+    <div *ngIf="!SNAEnabled">
+      <div id="{{type}}AddressLine1Row" class="field">
+        <label for="{{type}}AddressLine1">{{ 'ADDRESS' | translate }}<span class="required-field-symbol">*</span>&nbsp;</label>
+        <input pInputText formControlName="{{type}}AddressLine1" id="{{type}}AddressLine1" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'AddressLine1'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'AddressLine1')"></fcc-common-error-message>
+    </div>
+    <div id="{{type}}AddressLine2Row" class="field">
+        <label for="{{type}}AddressLine2" >&nbsp;</label>
+        <input pInputText formControlName="{{type}}AddressLine2" id="{{type}}AddressLine2" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'AddressLine2'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'AddressLine2')"></fcc-common-error-message>
+    </div>
+    <div id="{{type}}DomRow" class="field">
+        <label for="{{type}}Dom" >&nbsp;</label>
+        <input pInputText formControlName="{{type}}Dom" id="{{type}}Dom" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'Dom'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'Dom')"></fcc-common-error-message>
+    </div>
+    <div id="{{type}}AddressLine4Row" class="field">
+        <label for="{{type}}AddressLine4">&nbsp;</label>
+        <input pInputText formControlName="{{type}}AddressLine4" id="{{type}}AddressLine4" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'AddressLine4'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'AddressLine4')"></fcc-common-error-message>
+    </div>
+    </div>
+    <div *ngIf="SNAEnabled" class="scroll-sna-fields">
+      <div id="{{type}}department" class="field">
+        <label for="{{type}}department">{{ 'DEPARTMENT' | translate }}<span *ngIf="mandatorySNAFields.indexOf('department') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}department" id="{{type}}department" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'department'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'department')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}subDepartment" class="field">
+        <label for="{{type}}subDepartment">{{ 'SUBDEPARTMENT' | translate }}<span *ngIf="mandatorySNAFields.indexOf('subDepartment') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}subDepartment" id="{{type}}subDepartment" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'subDepartment'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'subDepartment')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}streetName" class="field">
+        <label for="{{type}}streetName">{{ 'STREETNAME' | translate }}<span *ngIf="mandatorySNAFields.indexOf('streetName') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}streetName" id="{{type}}streetName" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'streetName'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'streetName')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}buildingNumber" class="field">
+        <label for="{{type}}buildingNumber">{{ 'BUILDINGNUMBER' | translate }}<span *ngIf="mandatorySNAFields.indexOf('buildingNumber') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}buildingNumber" id="{{type}}buildingNumber" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'buildingNumber'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'buildingNumber')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}buildingName" class="field">
+        <label for="{{type}}buildingName">{{ 'BUILDINGNAME' | translate }}<span *ngIf="mandatorySNAFields.indexOf('buildingName') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}buildingName" id="{{type}}buildingName" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'buildingName'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'buildingName')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}floor" class="field">
+        <label for="{{type}}floor">{{ 'FLOOR' | translate }}<span *ngIf="mandatorySNAFields.indexOf('floor') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}floor" id="{{type}}floor" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'floor'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'floor')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}postBox" class="field">
+        <label for="{{type}}postBox">{{ 'POSTBOX' | translate }}<span *ngIf="mandatorySNAFields.indexOf('postBox') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}postBox" id="{{type}}postBox" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'postBox'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'postBox')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}room" class="field">
+        <label for="{{type}}room">{{ 'ROOM' | translate }}<span *ngIf="mandatorySNAFields.indexOf('room') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}room" id="{{type}}room" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'room'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'room')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}postCode" class="field">
+        <label for="{{type}}postCode">{{ 'POSTCODE' | translate }}<span *ngIf="mandatorySNAFields.indexOf('postCode') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}postCode" id="{{type}}postCode" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'postCode'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'postCode')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}townName" class="field">
+        <label for="{{type}}townName">{{ 'TOWNNAME' | translate }}<span *ngIf="mandatorySNAFields.indexOf('townName') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}townName" id="{{type}}townName" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'townName'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'townName')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}townLocation" class="field">
+        <label for="{{type}}townLocation">{{ 'TOWNLOCATIONNAME' | translate }}<span *ngIf="mandatorySNAFields.indexOf('townLocation') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}townLocation" id="{{type}}townLocation" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'townLocation'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'townLocation')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}districtName" class="field">
+        <label for="{{type}}districtName">{{ 'DISTRICTNAME' | translate }}<span *ngIf="mandatorySNAFields.indexOf('districtName') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}districtName" id="{{type}}districtName" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'districtName'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'districtName')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}countrySubDiv" class="field">
+        <label for="{{type}}countrySubDiv">{{ 'COUNTRYSUBDIVISION' | translate }}<span *ngIf="mandatorySNAFields.indexOf('countrySubDiv') !== -1" class="required-field-symbol">*</span></label>
+        <input pInputText formControlName="{{type}}countrySubDiv" id="{{type}}countrySubDiv" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'countrySubDiv'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'countrySubDiv')"></fcc-common-error-message>
+      </div>
+      <div id="{{type}}Country" class="field">
+        <label for="{{type}}Country">{{ 'COUNTRY' | translate }}<span *ngIf="(mandatorySNAFields.indexOf('Country') !== -1 || mandatorySNAFields.indexOf('country') !== -1)" class="required-field-symbol">*</span></label>
+        <input class="input-three-digit" maxlength="2" formControlName="{{type}}Country" pInputText type="text" oninput="this.value = this.value.toUpperCase()"
+        (change)="countryValidationService.validateCountry(ruCommonApplicantBeneDetailsForm.get(type+'Country'))" [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'Country'))">
+        <a class="fa fa-search fa-lg" (click)="openCountryDialog(type)"></a>
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'Country')"></fcc-common-error-message>
+      </div>
+    </div>
+    <div *ngIf="LEIEnabled" id="{{type}}LEI" class="field">
+      <label for="{{type}}LEI" >{{ 'LEICODE' | translate }}</label>
+      <input pInputText formControlName="{{type}}LEI" id="{{type}}LEI" type="text" (blur)="transformLEIValue(type)"
+      [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'LEI'))">
+      <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'LEI')"></fcc-common-error-message>
+    </div>
+    <div id="{{type}}ReferenceRow" class="field"  *ngIf="commonDataService.getProductCode() === 'BR'">
+        <label for="{{type}}Reference" id="{{type}}referencelabel" >{{ 'PARTIESDETAILS_REFERENCE' | translate }}&nbsp;</label>
+        <input pInputText formControlName="{{type}}Reference" id="{{type}}Reference" type="text"
+        [class.fieldError]="validationService.isFieldInvalid(ruCommonApplicantBeneDetailsForm.get(type+'Reference'))">
+        <fcc-common-error-message [control]="ruCommonApplicantBeneDetailsForm.get(type+'Reference')"></fcc-common-error-message>
+    </div>
+    <input type="hidden" formControlName="beneficiaryId"/>
+    <fcc-iu-common-alt-applicant-details *ngIf="jsonContent && (commonDataService.getProductCode() === 'BG')" [bgRecord]="jsonContent" (formReady)="addToForm('altApplicantDetailsFormSection', $event)">
+    </fcc-iu-common-alt-applicant-details>
+
+    </div>
+  </div>
+  <ng-template #view_content>
+    <div *ngIf="type === 'beneficiary' && this.commonDataService.getOption()!== 'SUMMARY'" id="beneficiaryDetails">
+      <div id="entityViewRow" *ngIf="jsonContent['entity'] !=null && jsonContent['entity'] != ''">
+          <label for="entity" id="entityLabel">{{ 'PARTIESDETAILS_ENTITY' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent['entity']}}</label>
+      </div>
+      <div id="beneficiaryAbbvNameViewRow" *ngIf="jsonContent['beneficiaryAbbvName'] !=null && jsonContent['beneficiaryAbbvName'] != ''">
+          <label for="beneficiaryAbbvName" id="beneficiaryAbbvNameLabel">{{ 'BENEFICIARY_RECIPIENT' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent['beneficiaryAbbvName']}}</label>
+      </div>
+      <div id="beneficiaryNameViewRow" *ngIf= "jsonContent['beneficiaryName'] !=null && jsonContent['beneficiaryName'] != ''">
+          <label for="beneficiaryName" id="beneficiaryNameLabel">{{ 'NAME' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent['beneficiaryName']}}</label>
+      </div>
+      <span *ngIf="!SNAEnabled || (SNAEnabled && !checkIfDataPresent(jsonContent, 'beneficiaryAddress'))">
+        <div id="beneficiaryAddressLine1ViewRow"*ngIf= "jsonContent['beneficiaryAddressLine1'] !=null && jsonContent['beneficiaryAddressLine1'] != ''">
+          <label for="beneficiaryAddressLine1" id="beneficiaryAddressLine1Label">{{ 'ADDRESS' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent['beneficiaryAddressLine1']}}</label>
+      </div>
+      <div id="beneficiaryAddressLine2ViewRow" *ngIf= "jsonContent['beneficiaryAddressLine2'] !=null && jsonContent['beneficiaryAddressLine2'] != ''">
+          <label for="beneficiaryAddressLine2" id="beneficiaryAddressLine2Label">&nbsp;</label>
+          <label class="label-left">{{jsonContent['beneficiaryAddressLine2']}}</label>
+      </div>
+      <div id="beneficiaryDomViewRow"*ngIf= "jsonContent['beneficiaryDom'] !=null && jsonContent['beneficiaryDom'] != ''">
+          <label for="beneficiaryDom" id="beneficiaryDomLabel" >&nbsp;</label>
+          <label class="label-left">{{jsonContent['beneficiaryDom']}}</label>
+      </div>
+      <div id="beneficiaryAddressLine4ViewRow" *ngIf= "jsonContent['beneficiaryAddressLine4'] !=null && jsonContent['beneficiaryAddressLine4'] != ''">
+          <label for="beneficiaryAddressLine4" id="beneficiaryAddressLine4Label">&nbsp;</label>
+          <label class="label-left">{{jsonContent['beneficiaryAddressLine4']}}</label>
+      </div>
+      </span>
+
+      <span *ngIf="SNAEnabled && isDataPresent">
+        <div id="beneficiarydepartmentViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.department !=null && jsonContent.beneficiaryAddress.department != ''">
+          <label for="beneficiarydepartment" id="beneficiarydepartmentLabel">{{ 'DEPARTMENT' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent.beneficiaryAddress.department}}</label>
+      </div>
+      <div id="beneficiarysubDepartmentViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.subDepartment !=null && jsonContent.beneficiaryAddress.subDepartment != ''">
+        <label for="beneficiarysubDepartment" id="beneficiarysubDepartmentLabel">{{ 'SUBDEPARTMENT' | translate }}&nbsp;</label>
+        <label class="label-left">{{jsonContent.beneficiaryAddress.subDepartment}}</label>
+    </div>
+    <div id="beneficiarystreetNameViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.streetName !=null && jsonContent.beneficiaryAddress.streetName != ''">
+      <label for="beneficiarystreetName" id="beneficiarystreetNameLabel">{{ 'STREETNAME' | translate }}&nbsp;</label>
+      <label class="label-left">{{jsonContent.beneficiaryAddress.streetName}}</label>
+  </div>
+  <div id="beneficiarybuildingNumberViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.buildingNumber !=null && jsonContent.beneficiaryAddress.buildingNumber != ''">
+    <label for="beneficiarybuildingNumber" id="beneficiarybuildingNumberLabel">{{ 'BUILDINGNUMBER' | translate }}&nbsp;</label>
+    <label class="label-left">{{jsonContent.beneficiaryAddress.buildingNumber}}</label>
+  </div>
+  <div id="beneficiarybuildingNameViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.buildingName !=null && jsonContent.beneficiaryAddress.buildingName != ''">
+    <label for="beneficiarybuildingName" id="beneficiarybuildingNameLabel">{{ 'BUILDINGNAME' | translate }}&nbsp;</label>
+    <label class="label-left">{{jsonContent.beneficiaryAddress.buildingName}}</label>
+  </div>
+  <div id="beneficiaryfloorViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.floor !=null && jsonContent.beneficiaryAddress.floor != ''">
+    <label for="beneficiaryfloor" id="beneficiaryfloorLabel">{{ 'FLOOR' | translate }}&nbsp;</label>
+    <label class="label-left">{{jsonContent.beneficiaryAddress.floor}}</label>
+  </div>
+  <div id="beneficiarypostBoxViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.postBox !=null && jsonContent.beneficiaryAddress.postBox != ''">
+    <label for="beneficiarypostBox" id="beneficiarypostBoxLabel">{{ 'POSTBOX' | translate }}&nbsp;</label>
+    <label class="label-left">{{jsonContent.beneficiaryAddress.postBox}}</label>
+  </div>
+  <div id="beneficiaryroomViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.room !=null && jsonContent.beneficiaryAddress.room != ''">
+    <label for="beneficiaryroom" id="beneficiaryroomLabel">{{ 'ROOM' | translate }}&nbsp;</label>
+    <label class="label-left">{{jsonContent.beneficiaryAddress.room}}</label>
+  </div>
+  <div id="beneficiarypostCodeViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.postCode !=null && jsonContent.beneficiaryAddress.postCode != ''">
+    <label for="beneficiarypostCode" id="beneficiarypostCodeLabel">{{ 'POSTCODE' | translate }}&nbsp;</label>
+    <label class="label-left">{{jsonContent.beneficiaryAddress.postCode}}</label>
+  </div>
+  <div id="beneficiarytownNameViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.townName !=null && jsonContent.beneficiaryAddress.townName != ''">
+    <label for="beneficiarytownName" id="beneficiarytownNameLabel">{{ 'TOWNNAME' | translate }}&nbsp;</label>
+    <label class="label-left">{{jsonContent.beneficiaryAddress.townName}}</label>
+  </div>
+  <div id="beneficiarytownLocationViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.townLocationName !=null && jsonContent.beneficiaryAddress.townLocationName != ''">
+    <label for="beneficiarytownLocation" id="beneficiarytownLocationLabel">{{ 'TOWNLOCATIONNAME' | translate }}&nbsp;</label>
+    <label class="label-left">{{jsonContent.beneficiaryAddress.townLocationName}}</label>
+  </div>
+  <div id="beneficiarydistrictNameViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.districtName !=null && jsonContent.beneficiaryAddress.districtName != ''">
+    <label for="beneficiarydistrictName" id="beneficiarydistrictNameLabel">{{ 'DISTRICTNAME' | translate }}&nbsp;</label>
+    <label class="label-left">{{jsonContent.beneficiaryAddress.districtName}}</label>
+  </div>
+  <div id="beneficiarycountrySubDivisionViewRow" *ngIf= "jsonContent.beneficiaryAddress && jsonContent.beneficiaryAddress.countrySubDivision !=null && jsonContent.beneficiaryAddress.countrySubDivision != ''">
+    <label for="beneficiarycountrySubDivision" id="beneficiarycountrySubDivisionLabel">{{ 'COUNTRYSUBDIVISION' | translate }}&nbsp;</label>
+    <label class="label-left">{{jsonContent.beneficiaryAddress.countrySubDivision}}</label>
+  </div>
+      </span>
+      <div id="beneficiarycountryViewRow" *ngIf= "jsonContent['beneficiaryCountry'] && jsonContent['beneficiaryCountry'] !=null && jsonContent['beneficiaryCountry'] != ''">
+        <label for="beneficiarycountry" id="beneficiarycountryLabel">{{ 'COUNTRY' | translate }}&nbsp;</label>
+        <label class="label-left">{{jsonContent['beneficiaryCountry']}}</label>
+      </div>
+    <div id="beneficiaryLEIViewRow" *ngIf= "LEIEnabled && jsonContent['beneficiaryLEI'] !=null && jsonContent['beneficiaryLEI'] != ''">
+      <label for="beneficiaryLEI" id="beneficiaryLEILabel">{{ 'LEICODE' | translate }}&nbsp;</label>
+      <label class="label-left">{{jsonContent['beneficiaryLEI']}}</label>
+    </div>
+      <div id="beneficiaryReferenceViewRow" *ngIf= "jsonContent['beneficiaryReference'] !=null && jsonContent['beneficiaryReference'] != ''">
+          <label for="beneficiaryReference" id="beneficiaryReferenceLabel">{{ 'PARTIESDETAILS_REFERENCE' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent['beneficiaryReference']}}</label>
+      </div>
+    </div>
+    <!-- Contact -->
+    <div *ngIf="(commonDataService.getProductCode() === 'BG' && type ==='contact') && this.commonDataService.getOption()!== 'SUMMARY'" id="contactDetails">
+      <div id="contactNameViewRow" *ngIf="jsonContent['contactName'] && jsonContent['contactName'] != null && jsonContent['contactName'] != ''">
+        <label for="contactName" id="contactNameLabel">{{ 'BENEFICIARY_CONTACT_DETAILS_NAME' | translate }}&nbsp;</label>
+        <label class = "label-left">{{jsonContent['contactName']}}</label>
+      </div>
+      <div id="contactAddressLine1ViewRow" *ngIf="jsonContent['contactAddressLine1'] && jsonContent['contactAddressLine1'] != null && jsonContent['contactAddressLine1'] != ''">
+        <label for="contactAddressLine1" id="contactAddressLine1Label">{{ 'BENEFICIARY_CONTACT_DETAILS_ADDRESS' | translate }}&nbsp;</label>
+        <label class = "label-left">{{jsonContent['contactAddressLine1']}}</label>
+      </div>
+      <div id="contactAddressLine2ViewRow" *ngIf="jsonContent['contactAddressLine2'] && jsonContent['contactAddressLine2'] != null && jsonContent['contactAddressLine2'] != ''">
+        <label for="contactAddressLine2" id="contactAddressLine2Label">&nbsp;</label>
+        <label class = "label-left">{{jsonContent['contactAddressLine2']}}</label>
+      </div>
+      <div id="contactCountryViewRow" *ngIf="jsonContent['contactDom'] && jsonContent['contactDom'] != null && jsonContent['contactDom'] != ''">
+        <label for="contactDom" id="contactCountryLabel">&nbsp;</label>
+        <label class = "label-left">{{jsonContent['contactDom']}}</label>
+      </div>
+      <div id="contactAddressLine4ViewRow" *ngIf="jsonContent['contactAddressLine4'] && jsonContent['contactAddressLine4'] != null && jsonContent['contactAddressLine4'] != ''">
+        <label for="contactAddressLine4" id="contactAddressLine4Label">&nbsp;</label>
+        <label class = "label-left">{{jsonContent['contactAddressLine4']}}</label>
+      </div>
+      <div id="contactCountryViewRow" *ngIf="jsonContent['contactCountry'] && jsonContent['contactCountry'] != null && jsonContent['contactCountry'] != ''">
+        <label for="contactCountry" id="contactCountryLabel">{{ 'PARTIESDETAILS_CONTRY' | translate }}&nbsp;</label>
+        <label class = "label-left">{{jsonContent['contactCountry']}}</label>
+      </div>
+    </div>
+    <div *ngIf="type === 'applicant' && this.commonDataService.getOption()!== 'SUMMARY'" id="applicantDetails">
+      <div id="entityViewRow" *ngIf="commonDataService.getProductCode() === 'BG' && jsonContent['entity'] != null && jsonContent['entity'] != ''">
+        <label for="entity" id="entityLabel">{{ 'PARTIESDETAILS_ENTITY' | translate }}&nbsp;</label>
+        <label class="label-left">{{jsonContent['entity']}}</label>
+      </div>
+      <div id="applicantNameViewRow" *ngIf= "jsonContent['applicantName'] !=null && jsonContent['applicantName'] != ''">
+          <label for="applicantName" id="applicantNameLabel">{{ 'NAME' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent['applicantName']}}</label>
+      </div>
+      <span *ngIf="!SNAEnabled || (SNAEnabled && !checkIfDataPresent(jsonContent, 'applicantAddress'))">
+        <div id="applicantAddressLine1ViewRow" *ngIf= "jsonContent['applicantAddressLine1'] !=null && jsonContent['applicantAddressLine1'] != ''">
+          <label for="applicantAddressLine1" id="applicantAddressLine1Label">{{ 'ADDRESS' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent['applicantAddressLine1']}}</label>
+      </div>
+      <div id="applicantAddressLine2ViewRow" *ngIf= "jsonContent['applicantAddressLine2'] !=null && jsonContent['applicantAddressLine2'] != ''">
+          <label for="applicantAddressLine2" id="applicantAddressLine2Label">&nbsp;</label>
+          <label class="label-left">{{jsonContent['applicantAddressLine2']}}</label>
+      </div>
+      <div id="applicantDomViewRow" *ngIf= "jsonContent['applicantDom'] !=null && jsonContent['applicantDom'] != ''">
+          <label for="applicantDom" id="applicantDomLabel">&nbsp;</label>
+          <label class="label-left">{{jsonContent['applicantDom']}}</label>
+      </div>
+      <div id="applicantAddressLine4ViewRow"*ngIf= "jsonContent['applicantAddressLine4'] !=null && jsonContent['applicantAddressLine4'] != ''">
+          <label for="applicantAddressLine4" id="applicantAddressLine4Label">&nbsp;</label>
+          <label class="label-left">{{jsonContent['applicantAddressLine4']}}</label>
+      </div>
+      </span>
+
+      <span *ngIf="SNAEnabled && isDataPresent">
+        <div id="applicantdepartmentViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.department !=null && jsonContent.applicantAddress.department != ''">
+          <label for="applicantdepartment" id="applicantdepartmentLabel">{{ 'DEPARTMENT' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent.applicantAddress.department}}</label>
+      </div>
+      <div id="applicantsubDepartmentViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.subDepartment !=null && jsonContent.applicantAddress.subDepartment != ''">
+        <label for="applicantsubDepartment" id="applicantsubDepartmentLabel">{{ 'SUBDEPARTMENT' | translate }}&nbsp;</label>
+        <label class="label-left">{{jsonContent.applicantAddress.subDepartment}}</label>
+      </div>
+        <div id="applicantstreetNameViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.streetName !=null && jsonContent.applicantAddress.streetName != ''">
+            <label for="applicantstreetName" id="applicantstreetNameLabel">{{ 'STREETNAME' | translate }}&nbsp;</label>
+            <label class="label-left">{{jsonContent.applicantAddress.streetName}}</label>
+        </div>
+        <div id="applicantbuildingNumberViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.buildingNumber !=null && jsonContent.applicantAddress.buildingNumber != ''">
+          <label for="applicantbuildingNumber" id="applicantbuildingNumberLabel">{{ 'BUILDINGNUMBER' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent.applicantAddress.buildingNumber}}</label>
+        </div>
+        <div id="applicantbuildingNameViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.buildingName !=null && jsonContent.applicantAddress.buildingName != ''">
+          <label for="applicantbuildingName" id="applicantbuildingNameLabel">{{ 'BUILDINGNAME' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent.applicantAddress.buildingName}}</label>
+        </div>
+        <div id="applicantfloorViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.floor !=null && jsonContent.applicantAddress.floor != ''">
+          <label for="applicantfloor" id="applicantfloorLabel">{{ 'FLOOR' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent.applicantAddress.floor}}</label>
+        </div>
+        <div id="applicantpostBoxViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.postBox !=null && jsonContent.applicantAddress.postBox != ''">
+          <label for="applicantpostBox" id="applicantpostBoxLabel">{{ 'POSTBOX' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent.applicantAddress.postBox}}</label>
+        </div>
+        <div id="applicantroomViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.room !=null && jsonContent.applicantAddress.room != ''">
+          <label for="applicantroom" id="applicantroomLabel">{{ 'ROOM' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent.applicantAddress.room}}</label>
+        </div>
+        <div id="applicantpostCodeViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.postCode !=null && jsonContent.applicantAddress.postCode != ''">
+          <label for="applicantpostCode" id="applicantpostCodeLabel">{{ 'POSTCODE' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent.applicantAddress.postCode}}</label>
+        </div>
+        <div id="applicanttownNameViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.townName !=null && jsonContent.applicantAddress.townName != ''">
+          <label for="applicanttownName" id="applicanttownNameLabel">{{ 'TOWNNAME' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent.applicantAddress.townName}}</label>
+        </div>
+        <div id="applicanttownLocationViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.townLocationName !=null && jsonContent.applicantAddress.townLocationName != ''">
+          <label for="applicanttownLocation" id="applicanttownLocationLabel">{{ 'TOWNLOCATIONNAME' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent.applicantAddress.townLocationName}}</label>
+        </div>
+        <div id="applicantdistrictNameViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.districtName !=null && jsonContent.applicantAddress.districtName != ''">
+          <label for="applicantdistrictName" id="applicantdistrictNameLabel">{{ 'DISTRICTNAME' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent.applicantAddress.districtName}}</label>
+        </div>
+        <div id="applicantcountrySubDivisionViewRow" *ngIf= "jsonContent.applicantAddress && jsonContent.applicantAddress.countrySubDivision !=null && jsonContent.applicantAddress.countrySubDivision != ''">
+          <label for="applicantcountrySubDivision" id="applicantcountrySubDivisionLabel">{{ 'COUNTRYSUBDIVISION' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent.applicantAddress.countrySubDivision}}</label>
+        </div>
+      </span>
+      <div id="applicantcountryViewRow" *ngIf= "jsonContent['applicantCountry'] && jsonContent['applicantCountry'] !=null && jsonContent['applicantCountry'] != ''">
+        <label for="applicantcountry" id="applicantcountryLabel">{{ 'COUNTRY' | translate }}&nbsp;</label>
+        <label class="label-left">{{jsonContent['applicantCountry']}}</label>
+      </div>
+      <div id="applicantLEIViewRow" *ngIf= "LEIEnabled && jsonContent['applicantLEI'] !=null && jsonContent['applicantLEI'] != ''">
+        <label for="applicantLEI" id="applicantLEILabel">{{ 'LEICODE' | translate }}&nbsp;</label>
+        <label class="label-left">{{jsonContent['applicantLEI']}}</label>
+    </div>
+      <div id="applicantReferenceViewRow" *ngIf= "jsonContent['applicantReference'] !=null && jsonContent['applicantReference'] != ''">
+          <label for="applicantReference" id="applicantReferenceLabel">{{ 'PARTIESDETAILS_REFERENCE' | translate }}&nbsp;</label>
+          <label class="label-left">{{jsonContent['applicantReference']}}</label>
+      </div>
+    </div>
+      <fcc-iu-common-alt-applicant-details *ngIf="jsonContent && (commonDataService.getProductCode() === 'BG')" [bgRecord]="jsonContent">
+    </fcc-iu-common-alt-applicant-details>
+    </ng-template>
+</p-panel>

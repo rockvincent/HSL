@@ -1,0 +1,933 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <?xxe-sn 5gc54tyz365 796n4wbk0j1b?>
+
+  <title><?xxe-sn 5gc54tyz365 796n4wbk0j1c?><xi:include
+  href="../entities_fr.xml" xpointer="ent_News_M"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> Module</title>
+
+  <section>
+    <?xxe-sn 5gc54tyz365 796n4wbk0j1d?>
+
+    <title><?xxe-sn 5gc54tyz365 796n4wbk0j1e?>Vue d'ensemble</title>
+
+    <para><?xxe-sn 5gc54tyz365 796n4wbk0j1f?>Quand un utilisateur se connecte
+    au <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>, la page d'accueil inclut une
+    section affichant des nouvelles produites par la banque.</para>
+
+    <para><?xxe-sn 5gc54tyz365 796n4wbk0j1g?>En tant qu'administrateur du
+    groupe de banques, vous utilisez le module <xi:include
+    href="../entities_fr.xml" xpointer="ent_News_M"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> pour maintenir ce service
+    d'information. Il diffuse aux clients de vos banques des nouvelles à jour
+    et des analyses compilées par les équipes d'analyse de la banque.</para>
+
+    <para><?xxe-sn 5gc54tyz365 796n4wbk0j1h?>Vous pouvez aussi voir des lignes
+    de nouvelles - connues sous le nom de nouvelles syndiquées - diffusées
+    régulièrement depuis un agrégateur de nouvelles externes. En tant
+    qu'administrateur du groupe de banques, vous pouvez voir les éléments
+    provenant de tous les agrégateurs connus du système. Tout autre
+    utilisateur ne voit que des éléments issus d'un seul agrégateur
+    préalablement choisi.</para>
+
+    <note>
+      <?xxe-sn 5gc54tyz365 796n4wbk0j1i?>
+
+      <para><?xxe-sn 5gc54tyz365 796n4wbk0j1j?>Ce module n'est disponible qu'à
+      l'administrateur du groupe de banques.</para>
+    </note>
+  </section>
+
+  <section condition="TITLE=Channels;PERM=news_access;ACCESS=NC_01" id="NCH"
+           role="TOPIC">
+    <?xxe-sn 5gc54tyz365 796n4wbk0j1k?>
+
+    <title><?xxe-sn 5gc54tyz365 796n4wbk0j1l?>Canaux</title>
+
+    <para role="TEXT"><?xxe-sn 5gc54tyz365 796n4wbk0j1m?>Un fournisseur de
+    contenus ou canal est un ensemble d'éléments. Il existe des cananux
+    internes où, en tant qu'administrateur du groupe de banques, vous créez
+    les nouveaux éléments vous-même et des canaux externes, fournissant des
+    éléments de nouvelles provenant d'agrégateurs externes.</para>
+
+    <para role="TEXT"><?xxe-sn 5gc54tyz365 796n4wbk0j1n?><xi:include
+    href="../entities_fr.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> permet de maintenir autant de
+    canaux que souhaités par les banques du groupe, afin de distinguer
+    différentes sources d'information pour différentes audiences.</para>
+
+    <para role="TEXT"><?xxe-sn 5gc54tyz365 796n4wbk0j1o?>Par exemple, vous
+    pouvez prévoir différents canaux internes pour différents langages ; ou
+    vous pouvez avoir un canal interne apparaissant sur la page d'accueil de
+    chaque utilisateur avant connexion et d'autres apparaissant sur la page
+    d'accueil après connexion.</para>
+
+    <para role="TEXT"><?xxe-sn 5gc54tyz365 796n4wbk0j1p?>Quand une entreprise
+    est créée dans le <xi:include href="../entities_fr.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>, un
+    canal interne et un canal externe sont choisis pour être diffusés à ses
+    utilisateurs quelque soit le moment où ils se connectent.</para>
+
+    <para role="TEXT"><?xxe-sn 5gc54tyz365 796n4wbk0j1q?>La liste des
+    fournisseurs de contenus est créée par l'administrateur technique lors de
+    l'installation du <xi:include href="../entities_fr.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>, en
+    saisissant les données appropriées dans les fichiers de propriétés
+    concernés.</para>
+  </section>
+
+  <section>
+    <?xxe-sn 5gc54tyz365 796n4wbk0j1r?>
+
+    <title><?xxe-sn 5gc54tyz365 796n4wbk0j1s?>Terminologie</title>
+
+    <para><?xxe-sn 5gc54tyz365 796n4wbk0j1t?>Chaque nouvele comporte trois
+    parties:</para>
+
+    <itemizedlist>
+      <?xxe-sn 5gc54tyz365 796n4wbk0j1u?>
+
+      <listitem>
+        <?xxe-sn 5gc54tyz365 796n4wbk0j1v?>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j1w?>Sujet</para>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j1x?>Une image (typiquement un
+        logo) montrant la catégorie à laquelle l'élément de nouvelles
+        appartient. Les catégories disponibles sont configurées par
+        l'administrateur technique lors de l'installation du <xi:include
+        href="../entities_fr.xml" xpointer="ent_appli"
+        xmlns:xi="http://www.w3.org/2001/XInclude"/>. Le sujet est un lien qui
+        pointe typiquement vers un site web externe qui constitue une vue
+        d'ensemble pertinente de la catégorie.</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gc54tyz365 796n4wbk0j1y?>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j1z?>Titre</para>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j20?>Un intitulé court qui résume
+        l'élement de nouvelles. Ce peut être optionnellement un lien qui
+        pointe typiquement vers un site web externe donnant de l'information
+        sur le contexte de l'élément de nouvelles.</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5gc54tyz365 796n4wbk0j21?>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j22?>Texte</para>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j23?>Le texte de l'élément de
+        nouvelles.</para>
+      </listitem>
+    </itemizedlist>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5gc54tyz365 796n4wbk0j24?>
+
+    <title><?xxe-sn 5gc54tyz365 796n4wbk0j25?>Fonctions</title>
+
+    <para><?xxe-sn 5gc54tyz365 796n4wbk0j26?>Les fonctions de maintenance de
+    nouvelles sont accessibles depuis leur propre menu, accessible en cliquant
+    sur Maintenance Nouvelles dans le menu principal de l'administrateur de
+    banque. Elles sont les suivantes :</para>
+
+    <variablelist role="TEXT">
+      <?xxe-sn 5gc54tyz365 796n4wbk0j27?>
+
+      <varlistentry>
+        <?xxe-sn 5gc54tyz365 796n4wbk0j28?>
+
+        <term><?xxe-sn 5gc54tyz365 796n4wbk0j29?><guisubmenu><?xxe-sn 5gc54tyz365 796n4wbk0j2a?>Nouvelles
+        Internes</guisubmenu></term>
+
+        <listitem>
+          <?xxe-sn 5gc54tyz365 796n4wbk0j2b?>
+
+          <para><?xxe-sn 5gc54tyz365 796n4wbk0j2c?>Maintient les nouvelles
+          fournies par la banque elle-même</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5gc54tyz365 796n4wbk0j2d?>
+
+        <term><?xxe-sn 5gc54tyz365 796n4wbk0j2e?><guisubmenu><?xxe-sn 5gc54tyz365 796n4wbk0j2f?>Nouvelles
+        Syndiquées</guisubmenu></term>
+
+        <listitem>
+          <?xxe-sn 5gc54tyz365 796n4wbk0j2g?>
+
+          <para><?xxe-sn 5gc54tyz365 796n4wbk0j2h?>Visualise les nouvelles
+          syndiquées fournies par des flux RSS de canaux d'informations
+          disponibles publiquement.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+
+  <section condition="TITLE=Internal News;PERM=news_access;ACCESS=NE_01"
+           id="NEWS" role="TOPIC">
+    <?xxe-sn 5gc54tyz365 796n4wbk0j2i?>
+
+    <title><?xxe-sn 5gc54tyz365 796n4wbk0j2j?>Nouvelles Internes</title>
+
+    <para><?xxe-sn 5gc54tyz365 796n4wbk0j2k?>Cette section décrit la fonction
+    Nouvelles Internes et les formulaires qu'elle met en oeuvre.</para>
+
+    <section>
+      <?xxe-sn 5gc54tyz365 796n4wbk0j2l?>
+
+      <title><?xxe-sn 5gc54tyz365 796n4wbk0j2m?>Options des Nouvelles
+      Internes</title>
+
+      <para><?xxe-sn 5gc54tyz365 796n4wbk0j2n?>Cette action possède deux
+      sous-menus destinés à maintenir les élément de nouvelles
+      internes.</para>
+
+      <section>
+        <?xxe-sn 5gc54tyz365 796n4wbk0j2o?>
+
+        <title><?xxe-sn 5gc54tyz365 796n4wbk0j2p?>Voir Eléments de
+        Nouvelles</title>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j2q?>Vous pouvez visualiser des
+        éléments de nouvelles existants. Quand vous sélectionnez cette option,
+        vous obtenez une liste de tous les canaux de nouvelles (c'est à dire
+        des fournisseurs de contenus internes) actullement définis dans le
+        <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+        xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j2r?>Cette liste possède les
+        colonnes suivantes :</para>
+
+        <informaltable>
+          <?xxe-sn 5gc54tyz365 796n4wbk0j2s?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5gc54tyz365 796n4wbk0j2t?>
+
+            <colspec colname="c1" colwidth="2.4*"><?xxe-sn 5gc54tyz365 796n4wbk0j2u?></colspec>
+
+            <colspec colname="c2" colwidth="7.5*"><?xxe-sn 5gc54tyz365 796n4wbk0j2v?></colspec>
+
+            <thead>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j2w?>
+
+              <row>
+                <?xxe-sn 5gc54tyz365 796n4wbk0j2x?>
+
+                <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j2y?><para><?xxe-sn 5gc54tyz365 796n4wbk0j2z?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j30?><para><?xxe-sn 5gc54tyz365 796n4wbk0j31?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j32?>
+
+              <row>
+                <?xxe-sn 5gc54tyz365 796n4wbk0j33?>
+
+                <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j34?><para><?xxe-sn 5gc54tyz365 796n4wbk0j35?>
+                <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j36?>Nom
+                du Canal</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j37?><para><?xxe-sn 5gc54tyz365 796n4wbk0j38?>Nom
+                abrégé identifiant le canal de façon unique.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gc54tyz365 796n4wbk0j39?>
+
+                <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j3a?><para><?xxe-sn 5gc54tyz365 796n4wbk0j3b?>
+                <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j3c?>Titre</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j3d?><para><?xxe-sn 5gc54tyz365 796n4wbk0j3e?>Nom
+                du canal.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j3f?>Cliquer sur la colonne
+        <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j3g?>Nom du Canal</guilabel>
+        pour obtenir une liste de tous les éléments de nouvelles visible sur
+        ce canal.</para>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j3h?>La liste des éléments de
+        nouvelles possède les éléments suivants. Elle est similaire en
+        apparence à l'aspect des listes sur les pages d'accueil des
+        utlisateurs, sauf qu'elle dispose d'une colonne supplémentaire
+        contenant des icônes d'actions. Elle ne possède pas d'en-têtes de
+        colonnes - les noms de champs donnés ici se réfèrent à la terminologie
+        définie ci-dessus.</para>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j3i?><informaltable>
+            <?xxe-sn 5gc54tyz365 796n4wbk0j3j?>
+
+            <tgroup cols="2">
+              <?xxe-sn 5gc54tyz365 796n4wbk0j3k?>
+
+              <colspec colname="c1" colwidth="2.4*"><?xxe-sn 5gc54tyz365 796n4wbk0j3l?></colspec>
+
+              <colspec colname="c2" colwidth="7.5*"><?xxe-sn 5gc54tyz365 796n4wbk0j3m?></colspec>
+
+              <thead>
+                <?xxe-sn 5gc54tyz365 796n4wbk0j3n?>
+
+                <row>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j3o?>
+
+                  <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j3p?><para><?xxe-sn 5gc54tyz365 796n4wbk0j3q?>Champ</para></entry>
+
+                  <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j3r?><para><?xxe-sn 5gc54tyz365 796n4wbk0j3s?>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <?xxe-sn 5gc54tyz365 796n4wbk0j3t?>
+
+                <row>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j3u?>
+
+                  <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j3v?><para><?xxe-sn 5gc54tyz365 796n4wbk0j3w?>
+                  <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j3x?>Sujet</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j3y?><para><?xxe-sn 5gc54tyz365 796n4wbk0j3z?>Image
+                  ou logo montrant la catégorie à laquelle l'élément de
+                  nouvelles appartient. C'est un lien, typiquement vers un
+                  site web externe qui constitue une vue d'ensemble pertinente
+                  de cette catégorie.</para></entry>
+                </row>
+
+                <row>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j40?>
+
+                  <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j41?><para><?xxe-sn 5gc54tyz365 796n4wbk0j42?>
+                  <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j43?>TItre</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j44?><para><?xxe-sn 5gc54tyz365 796n4wbk0j45?>Initutlé
+                  résumant l'élément de nouvelles. Ce peut être un lien vers
+                  un site web externe donnant de l'information sur le contexte
+                  de l'élément de nouvelles.</para></entry>
+                </row>
+
+                <row>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j46?>
+
+                  <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j47?><para><?xxe-sn 5gc54tyz365 796n4wbk0j48?>
+                  <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j49?>Texte</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j4a?><para><?xxe-sn 5gc54tyz365 796n4wbk0j4b?>(sous
+                  le titre) Texte de l'élément de nouvelles.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para role="TEXT"><?xxe-sn 5gc54tyz365 796n4wbk0j4c?>Vous pouvez
+        modifier un élément de nouvelles en cliquant sur l'icône <guiicon
+        moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j4d?>Editer</guiicon>
+        <inlinemediaobject>
+            <?xxe-sn 5gc54tyz365 796n4wbk0j4e?>
+
+            <imageobject>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j4f?>
+
+              <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                         width="4mm"><?xxe-sn 5gc54tyz365 796n4wbk0j4g?></imagedata>
+            </imageobject>
+          </inlinemediaobject> dans la colonne de droiteou le supprimer en
+        cliquant sur l'icône <guibutton moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j4h?>Supprimer</guibutton>
+        <inlinemediaobject>
+            <?xxe-sn 5gc54tyz365 796n4wbk0j4i?>
+
+            <imageobject>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j4j?>
+
+              <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                         width="4mm"><?xxe-sn 5gc54tyz365 796n4wbk0j4k?></imagedata>
+            </imageobject>
+          </inlinemediaobject> . Vous pouvez dérouler la liste vers le haut ou
+        le bas en cliquant sur les flèches de la colonne de droite.</para>
+      </section>
+
+      <section>
+        <?xxe-sn 5gc54tyz365 796n4wbk0j4l?>
+
+        <title><?xxe-sn 5gc54tyz365 796n4wbk0j4m?>Ajouter des Eléments de
+        Nouvelles</title>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j4n?>Quand vous sélectionnez cette
+        option, vous obtenez une liste de tous les canaux de nouvelles (c'est
+        à dire des fournisseurs de contenus) actuellement définis dans le
+        <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+        xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j4o?>Cette liste présente les
+        colonnes suivantes :</para>
+
+        <informaltable>
+          <?xxe-sn 5gc54tyz365 796n4wbk0j4p?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5gc54tyz365 796n4wbk0j4q?>
+
+            <colspec colname="c1" colwidth="2.4*"><?xxe-sn 5gc54tyz365 796n4wbk0j4r?></colspec>
+
+            <colspec colname="c2" colwidth="7.5*"><?xxe-sn 5gc54tyz365 796n4wbk0j4s?></colspec>
+
+            <thead>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j4t?>
+
+              <row>
+                <?xxe-sn 5gc54tyz365 796n4wbk0j4u?>
+
+                <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j4v?><para><?xxe-sn 5gc54tyz365 796n4wbk0j4w?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j4x?><para><?xxe-sn 5gc54tyz365 796n4wbk0j4y?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j4z?>
+
+              <row>
+                <?xxe-sn 5gc54tyz365 796n4wbk0j50?>
+
+                <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j51?><para><?xxe-sn 5gc54tyz365 796n4wbk0j52?><guilabel
+                moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j53?>Nom du
+                Canal</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j54?><para><?xxe-sn 5gc54tyz365 796n4wbk0j55?>Nom
+                abrégé identifiant le canal de façon unique.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gc54tyz365 796n4wbk0j56?>
+
+                <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j57?><para><?xxe-sn 5gc54tyz365 796n4wbk0j58?>
+                <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j59?>Titre</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j5a?><para><?xxe-sn 5gc54tyz365 796n4wbk0j5b?>Nom
+                du canal.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para><?xxe-sn 5gc54tyz365 796n4wbk0j5c?>Cliquer sur la colonne
+        <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j5d?>Nom du Canal</guilabel>
+        pour obtenir une liste de tous les éléments de nouvelles visible sur
+        ce canal.</para>
+      </section>
+    </section>
+
+    <section>
+      <?xxe-sn 5gc54tyz365 796n4wbk0j5e?>
+
+      <title><?xxe-sn 5gc54tyz365 796n4wbk0j5f?>Formulaire des Eléments de
+      Nouvelles Internes</title>
+
+      <para role="TEXT"><?xxe-sn 5gc54tyz365 796n4wbk0j5g?>La fonction
+      <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j5h?>Ajouter Nouvel
+      Elément</guilabel> et la fonction <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j5i?>Editer</guilabel>
+      accessibles depuis la fonction <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j5j?>Voir
+      Eléments de Nouvelles</guilabel>, affichent toutes deux le même
+      formulaire, mais dans le cas de <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j5k?>Ajouter</guilabel>
+      le formulaire est vide tandis que dans le cas de <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j5l?>Editer</guilabel>
+      il est pré-renseigné avec les détails de l'élément de nouvelles. Après
+      saisie des détails, cliquez sur le bouton <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j5m?>Sauvegarder</guilabel>
+      au bas du formulaire.</para>
+
+      <informaltable>
+        <?xxe-sn 5gc54tyz365 796n4wbk0j5n?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5gc54tyz365 796n4wbk0j5o?>
+
+          <colspec colname="c1" colwidth="1.9*"><?xxe-sn 5gc54tyz365 796n4wbk0j5p?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5gc54tyz365 796n4wbk0j5q?></colspec>
+
+          <colspec colname="c3" colwidth="6.8*"><?xxe-sn 5gc54tyz365 796n4wbk0j5r?></colspec>
+
+          <thead>
+            <?xxe-sn 5gc54tyz365 796n4wbk0j5s?>
+
+            <row>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j5t?>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j5u?><para><?xxe-sn 5gc54tyz365 796n4wbk0j5v?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j5w?><para><?xxe-sn 5gc54tyz365 796n4wbk0j5x?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j5y?><para><?xxe-sn 5gc54tyz365 796n4wbk0j5z?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5gc54tyz365 796n4wbk0j60?>
+
+            <row>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j61?>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j62?><para><?xxe-sn 5gc54tyz365 796n4wbk0j63?>
+              <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j64?>Sujet</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j65?><para><?xxe-sn 5gc54tyz365 796n4wbk0j66?>
+              <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j67?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0j68?>
+
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0j69?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j6a?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0j6b?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0j6c?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j6d?><para><?xxe-sn 5gc54tyz365 796n4wbk0j6e?>Nom
+              du sujet (c'est-à-dire sa catégorie) auquel l'élément de
+              nouvelles se rapporte. A sélectionner dans une liste déroulante.
+              Le contenu de la liste spécifiant le nom et l'image de chaque
+              sujet doit avoir été configuré préalablement par
+              l'administrateur technique. Vous ne voyez pas les images
+              proprement dites dans ce formulaire.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j6f?>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j6g?><para><?xxe-sn 5gc54tyz365 796n4wbk0j6h?>
+              <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j6i?>Titre</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j6j?><para><?xxe-sn 5gc54tyz365 796n4wbk0j6k?>
+              <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j6l?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0j6m?>
+
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0j6n?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j6o?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0j6p?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0j6q?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j6r?><para><?xxe-sn 5gc54tyz365 796n4wbk0j6s?>Intitulé
+              résumant l'élément de nouvelle. </para><para><?xxe-sn 5gc54tyz365 796n4wbk0j6t?>Si
+              les deux champs suivants sont renseignés, c'est un lien
+              typiquement vers de l'information sur le contexte de l'élément
+              de nouvelles. Si les deux champs suyivants sont vides, ce n'est
+              pas un lien.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j6u?>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j6v?><para><?xxe-sn 5gc54tyz365 796n4wbk0j6w?>
+              <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j6x?>Lien</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j6y?><para><?xxe-sn 5gc54tyz365 796n4wbk0j6z?>
+              <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j70?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0j71?>
+
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0j72?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j73?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0j74?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0j75?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j76?><para><?xxe-sn 5gc54tyz365 796n4wbk0j77?>Adresse
+              web (Uniform Resource Locator, URL) du site à ouvrir lorsqu'un
+              utilisateur clique sur le titre (voir au-dessus) de l'élément de
+              nouvelles.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j78?>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j79?><para><?xxe-sn 5gc54tyz365 796n4wbk0j7a?>
+              <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j7b?>Fichier
+              Joint</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j7c?><para><?xxe-sn 5gc54tyz365 796n4wbk0j7d?>
+              <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j7e?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0j7f?>
+
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0j7g?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j7h?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0j7i?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0j7j?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j7k?><para><?xxe-sn 5gc54tyz365 796n4wbk0j7l?>Champ
+              texte et bouton d'exploration pour attacher un fichier depuis
+              votre gestionnaire de fichiers local qu'un utilisateur pourra
+              télécharger en cliquant sur le titre (voir au-dessus) de
+              l'élément de nouvelles.</para><para><?xxe-sn 5gc54tyz365 796n4wbk0j7m?>Cette
+              possibiité est disponible uniquement pour les utilisateurs
+              authentifiés et connectés. Si une pièce jointe est ajouté à un
+              élément de nouvelles, les utilisateurs non authentifiés ne
+              pourront pas télécharger le fichier.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j7n?>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j7o?><para><?xxe-sn 5gc54tyz365 796n4wbk0j7p?>
+              <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j7q?></guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j7r?><para><?xxe-sn 5gc54tyz365 796n4wbk0j7s?></para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j7t?><para><?xxe-sn 5gc54tyz365 796n4wbk0j7u?>Zone
+              de texte pour saisir le texte proprement dit de l'élément de
+              nouvelles. Il y a des fonctions de formatage tels que le choix
+              de la police, la couleur et l'insertion de liens et d'images. Il
+              n'y a pas de limite à la quantité de données que vous pouvez
+              saisir mais rappelez-vous qu'un texte long (au delà de 10-15
+              lignes) encombrera de façon gênante la page d'accueil et doit
+              pour cette raison être évité autant que possible.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section>
+    <?xxe-sn 5gc54tyz365 796n4wbk0j7v?>
+
+    <title><?xxe-sn 5gc54tyz365 796n4wbk0j7w?>Nouvelles Syndiquées</title>
+
+    <para><?xxe-sn 5gc54tyz365 796n4wbk0j7x?>Visulaisation de nouvelles issues
+    de sources RSS (Really Simple Syndication) disponibles publiquement</para>
+
+    <para><?xxe-sn 5gc54tyz365 796n4wbk0j7y?>Quand vous choisissez cette
+    fonction, vous obtenez une liste de tous les canaux RSS (c'est à dire les
+    fournisseurs externes de contenus) connus du <xi:include
+    href="../entities_fr.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+
+    <para><?xxe-sn 5gc54tyz365 796n4wbk0j7z?>Cette liste présente les colonne
+    suivantes:</para>
+
+    <informaltable>
+      <?xxe-sn 5gc54tyz365 796n4wbk0j80?>
+
+      <tgroup cols="2">
+        <?xxe-sn 5gc54tyz365 796n4wbk0j81?>
+
+        <thead>
+          <?xxe-sn 5gc54tyz365 796n4wbk0j82?>
+
+          <row>
+            <?xxe-sn 5gc54tyz365 796n4wbk0j83?>
+
+            <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j84?><para><?xxe-sn 5gc54tyz365 796n4wbk0j85?>Champ</para></entry>
+
+            <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j86?><para><?xxe-sn 5gc54tyz365 796n4wbk0j87?>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5gc54tyz365 796n4wbk0j88?>
+
+          <row>
+            <?xxe-sn 5gc54tyz365 796n4wbk0j89?>
+
+            <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j8a?><para><?xxe-sn 5gc54tyz365 796n4wbk0j8b?>
+            <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j8c?>Nom
+            du Canal</guilabel> </para></entry>
+
+            <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j8d?><para><?xxe-sn 5gc54tyz365 796n4wbk0j8e?>Nom
+            abrégé identifiant le canal de façon unique</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5gc54tyz365 796n4wbk0j8f?>
+
+            <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j8g?><para><?xxe-sn 5gc54tyz365 796n4wbk0j8h?>
+            <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j8i?>TItre</guilabel>
+            </para></entry>
+
+            <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j8j?><para><?xxe-sn 5gc54tyz365 796n4wbk0j8k?>Nom
+            du Canal.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para><?xxe-sn 5gc54tyz365 796n4wbk0j8l?>Cliquez sur la colonne <guilabel
+    moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j8m?>Nom du Canal</guilabel>
+    pour obtenir une liste de tous les éléments actuellement visibles sur ce
+    canal.</para>
+
+    <para><?xxe-sn 5gc54tyz365 796n4wbk0j8n?>Cliquez sur un élément pour
+    l'ouvrir dans votre navigateur web.</para>
+
+    <para><?xxe-sn 5gc54tyz365 796n4wbk0j8o?>Vous ne disposez d'aucun moyen
+    d'action de maintenance ou d'administration sur les canaux RSS. Cette
+    fonction existe uniquement pour visualiser les éléments de nouvelles. En
+    tant qu'administrateur du groupe de banques, vous pouvez voir tous les
+    canaux RSS connus du système. Tout autre utilisateur ne verra que des
+    éléments provenant d'un canal RSS préalablement choisi.</para>
+
+    <section>
+      <?xxe-sn 5gc54tyz365 796n4wbk0j8p?>
+
+      <title><?xxe-sn 5gc54tyz365 796n4wbk0j8q?>Formulaire d'Elément de
+      Nouvelles Syndiquées</title>
+
+      <para role="TEXT"><?xxe-sn 5gc54tyz365 796n4wbk0j8r?>La fonction
+      <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j8s?>Elément de Nouvelles
+      Syndiquées</guilabel> et la fonction <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j8t?>Editer</guilabel>
+      accessibles depuis la fonction <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j8u?>Voir
+      Eléments de Nouvelles</guilabel>, affichent toutes deux le même
+      formulaire, mais dans le cas de <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j8v?>Ajouter</guilabel>
+      le formulaire est vide tandis que dans le cas de <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j8w?>Editer</guilabel>
+      il est pré-renseigné avec les détails de l'élément de nouvelles. Après
+      saisie des détails, cliquez sur le bouton <guilabel><?xxe-sn 5gc54tyz365 796n4wbk0j8x?>Sauvegarder</guilabel>
+      au bas du formulaire.</para>
+
+      <informaltable>
+        <?xxe-sn 5gc54tyz365 796n4wbk0j8y?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5gc54tyz365 796n4wbk0j8z?>
+
+          <colspec colname="c1" colwidth="1.9*"><?xxe-sn 5gc54tyz365 796n4wbk0j90?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5gc54tyz365 796n4wbk0j91?></colspec>
+
+          <colspec colname="c3" colwidth="6.8*"><?xxe-sn 5gc54tyz365 796n4wbk0j92?></colspec>
+
+          <thead>
+            <?xxe-sn 5gc54tyz365 796n4wbk0j93?>
+
+            <row>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j94?>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j95?><para><?xxe-sn 5gc54tyz365 796n4wbk0j96?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j97?><para><?xxe-sn 5gc54tyz365 796n4wbk0j98?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j99?><para><?xxe-sn 5gc54tyz365 796n4wbk0j9a?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5gc54tyz365 796n4wbk0j9b?>
+
+            <row>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j9c?>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j9d?><para><?xxe-sn 5gc54tyz365 796n4wbk0j9e?>
+              <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j9f?>Sujet</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j9g?><para><?xxe-sn 5gc54tyz365 796n4wbk0j9h?>
+              <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j9i?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0j9j?>
+
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0j9k?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j9l?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0j9m?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0j9n?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j9o?><para><?xxe-sn 5gc54tyz365 796n4wbk0j9p?>Nom
+              du sujet (c'est-à-dire sa catégorie) auquel l'élément de
+              nouvelles se rapporte. A sélectionner dans une liste déroulante.
+              Le contenu de la liste spécifiant le nom et l'image de chaque
+              sujet doit avoir été configuré préalablement par
+              l'administrateur technique. Vous ne voyez pas les images
+              proprement dites dans ce formulaire.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gc54tyz365 796n4wbk0j9q?>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j9r?><para><?xxe-sn 5gc54tyz365 796n4wbk0j9s?>
+              <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0j9t?>Titre</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0j9u?><para><?xxe-sn 5gc54tyz365 796n4wbk0j9v?>
+              <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j9w?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0j9x?>
+
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0j9y?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0j9z?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0ja0?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0ja1?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0ja2?><para><?xxe-sn 5gc54tyz365 796n4wbk0ja3?>Intitulé
+              résumant l'élément de nouvelle.</para><para><?xxe-sn 5gc54tyz365 796n4wbk0ja4?>Si
+              les deux champs suivants sont renseignés, c'est un lien
+              typiquement vers de l'information sur le contexte de l'élément
+              de nouvelles. Si les deux champs suivants sont vides, ce n'est
+              pas un lien.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gc54tyz365 796n4wbk0ja5?>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0ja6?><para><?xxe-sn 5gc54tyz365 796n4wbk0ja7?>
+              <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0ja8?>Lien</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0ja9?><para><?xxe-sn 5gc54tyz365 796n4wbk0jaa?>
+              <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0jab?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0jac?>
+
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0jad?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0jae?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0jaf?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0jag?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0jah?><para><?xxe-sn 5gc54tyz365 796n4wbk0jai?>Adresse
+              web (Uniform Resource Locator, URL) du site à ouvrir lorsqu'un
+              utilisateur clique sur le titre (voir au-dessus) de l'élément de
+              nouvelles.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gc54tyz365 796n4wbk0jaj?>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0jak?><para><?xxe-sn 5gc54tyz365 796n4wbk0jal?>
+              <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0jam?>Fichier
+              Joint</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0jan?><para><?xxe-sn 5gc54tyz365 796n4wbk0jao?>
+              <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0jap?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0jaq?>
+
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0jar?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5gc54tyz365 796n4wbk0jas?>
+
+                  <imageobject>
+                    <?xxe-sn 5gc54tyz365 796n4wbk0jat?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5gc54tyz365 796n4wbk0jau?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0jav?><para><?xxe-sn 5gc54tyz365 796n4wbk0jaw?>Champ
+              texte et bouton d'exploration pour attacher un fichier depuis
+              votre gestionnaire de fichiers local qu'un utilisateur pourra
+              télécharger en cliquant sur le titre (voir au-dessus) de
+              l'élément de nouvelles.</para><para><?xxe-sn 5gc54tyz365 796n4wbk0jax?>Cette
+              possibiité est disponible uniquement pour les utilisateurs
+              authentifiés et connectés. Si une pièce jointe est ajouté à un
+              élément de nouvelles, les utilisateurs non authentifiés ne
+              pourront pas télécharger le fichier.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5gc54tyz365 796n4wbk0jay?>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0jaz?><para><?xxe-sn 5gc54tyz365 796n4wbk0jb0?>
+              <guilabel moreinfo="none"><?xxe-sn 5gc54tyz365 796n4wbk0jb1?></guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0jb2?><para><?xxe-sn 5gc54tyz365 796n4wbk0jb3?></para></entry>
+
+              <entry valign="top"><?xxe-sn 5gc54tyz365 796n4wbk0jb4?><para><?xxe-sn 5gc54tyz365 796n4wbk0jb5?>Zone
+              de texte pour saisir le texte proprement dit de l'élément de
+              nouvelles. Il y a de fonctions de formatage tels que le choix de
+              la police, la couleur et l'insertion de liens et d'images. Il
+              n'y a pas de limite à la quantité de données que vous pouvez
+              saisir mais rappelez-vous qu'un texte long (au delà de 10-15
+              lignes) encombrera de façon gênante la page d'accueil et doit
+              pour cette raison être évité autant que possible.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+</chapter>
+<?xxe-revisions
+#1 2024-09-22T12:49:44Z anpande2
+?>

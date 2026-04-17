@@ -1,0 +1,1692 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <?xxe-sn 5d38b57bg0d 796n4wbk0j64?>
+
+  <title><?xxe-sn 5d38b57bg0d 796n4wbk0j65?>Maintenance des Droits</title>
+
+  <section condition="TITLE=Fonctionnalités Système: Maintenance Juridiction;PERM=access_authorisation_mc;ACCESS=SY_JURIS_C"
+           id="BJM" role="TOPIC">
+    <?xxe-sn 5d38b57bg0d 796n4wbk0j66?>
+
+    <title><?xxe-sn 5d38b57bg0d 796n4wbk0j67?>Maintenance des Droits</title>
+
+    <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j68?>En tant
+    qu'administrateur de la banque, vous utilisez le module de Maintenance des
+    Droits pour définir les rôles utilisés dans le <xi:include
+    href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> et les matrices
+    d'autorisation utilisées pour émettre les messages de compte-rendus
+    transactionnels aux clients.</para>
+
+    <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j69?>Les droits
+    définissent le montant maximum de transaction que chaque utilisateur est
+    autorisé à soumettre. Chaque utilisateur se voit attribuer une propriété
+    appelée un rôle et chaque rôle possède un montant maximum de transaction
+    associé à chaque produit. Si le montant d'une transaction excède le
+    montant maximum prévu par le rôle de l'utilisateur, la transaction sera
+    enregistrée mais non envoyée vers la banque. Un autre utilisateur doté de
+    l'autorisation nécessaire devra alors émettre la transaction.</para>
+
+    <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j6a?>Pour les montants de
+    transactions élevés ou pour les entreprises organisées de façon plus
+    hiérarchique, le montant maximum peut également défini pour une
+    combinaison de 2 rôles. Dans ce cas, la transaction doit être d'abord
+    vérifiée par un utilisateur avec un profil contrôleur (rôle 1) puis signée
+    par un utilisateur avec un profil signataire (rôle 2). Ce système de
+    droits et d'autorisation peut donc imposer une validation par 2
+    utilisateurs en sus de l'utilisateur de saisie (connue sous les nom de
+    validation à "6 yeux").</para>
+
+    <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j6b?>Les montants
+    d'autorisation sont exprimés dans le devise de base de l'entreprise. Dès
+    qu'une transaction est soumise, un taux de conversion intermédiaire est
+    utilisé pour comparer le montant de a transaction avec les montatns
+    maximum d'autorisations. Ces taux sont obtenus dans la table des taux du
+    <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/><database
+    moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0j6c?>.</database></para>
+
+    <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j6d?>Pour rappel, 2
+    grandes catégories de rôles doivent être soulignées:</para>
+
+    <itemizedlist role="TEXT">
+      <?xxe-sn 5d38b57bg0d 796n4wbk0j6e?>
+
+      <listitem>
+        <?xxe-sn 5d38b57bg0d 796n4wbk0j6f?>
+
+        <para><?xxe-sn 5d38b57bg0d 796n4wbk0j6g?>Certains rôles seront
+        utilisés l'intérieur de la banque, étant uniquement octroyés à des
+        utilisateurs middle-office de la banque</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5d38b57bg0d 796n4wbk0j6h?>
+
+        <para><?xxe-sn 5d38b57bg0d 796n4wbk0j6i?>Les autres rôles seront
+        disponibles pour chaque client entreprise ; l'entreprise les octroiera
+        à son tour à ses utilisateurs, selon les droits qu'elle souhaite
+        mettre en place.</para>
+      </listitem>
+    </itemizedlist>
+
+    <note role="TEXT">
+      <?xxe-sn 5d38b57bg0d 796n4wbk0j6j?>
+
+      <para><?xxe-sn 5d38b57bg0d 796n4wbk0j6k?>Un groupe de banques peut
+      décider de configurer tous les rôles utilisés ensuite par ses banques et
+      leurs entreprises clientes. Même si cette approche peut apparaitre
+      contraignante, la standardisation des rôles est fortement recommandée
+      puisqu'elle accélère la création des comptes utilisateurs et des clients
+      entreprises dans le <xi:include href="../entities_en.xml"
+      xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>, et
+      simplifie les tâches et la compréhension des Fonctionnalités Système au
+      niveau de la banque.</para>
+    </note>
+
+    <section role="ITEM">
+      <?xxe-sn 5d38b57bg0d 796n4wbk0j6l?>
+
+      <title><?xxe-sn 5d38b57bg0d 796n4wbk0j6m?>Maintenance des Droits -
+      Accès</title>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j6n?>Pour accéder à la
+      fonction de Maintenance des Droits, depuis la barre d'outils dans la
+      page d'accueil, sélectionner <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0j6o?>Fonctionnalités
+      Système</guilabel>, choisir ensuite <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0j6p?>Maintenance
+      des Droits</guilabel> dans le menu de navigation de gauche.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d38b57bg0d 796n4wbk0j6q?>
+
+      <title><?xxe-sn 5d38b57bg0d 796n4wbk0j6r?>Maintenance des Droits -
+      Options</title>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j6s?>Les options de
+      maintenance des droits font partie du menu des Fonctionnalités Système.
+      Elle sont les suivantes :</para>
+
+      <variablelist role="TEXT">
+        <?xxe-sn 5d38b57bg0d 796n4wbk0j6t?>
+
+        <varlistentry>
+          <?xxe-sn 5d38b57bg0d 796n4wbk0j6u?>
+
+          <term><?xxe-sn 5d38b57bg0d 796n4wbk0j6v?><guimenuitem
+          moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0j6w?>Rôles</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 5d38b57bg0d 796n4wbk0j6x?>
+
+            <para><?xxe-sn 5d38b57bg0d 796n4wbk0j6y?>Assigne des nom locaux
+            aux rôles créés par la banque, afin de correspondre aux
+            conventions de nommage de l'entreprise et faciliter les tâches
+            d'administration utltérieures. Permet de visualiser et éditer les
+            rôles, un rôle étant un ensemble de permissions élémentaires qui
+            peuvent être régroupées selon différents besoins.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5d38b57bg0d 796n4wbk0j6z?>
+
+          <term><?xxe-sn 5d38b57bg0d 796n4wbk0j70?><guimenuitem
+          moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0j71?>Autorisation</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 5d38b57bg0d 796n4wbk0j72?>
+
+            <para><?xxe-sn 5d38b57bg0d 796n4wbk0j73?>Définit les propriétés de
+            chaque rôle, en se substituant aux propriétés définies pour ce
+            rôle par la banque. Vous pouvez fixer des limites au montant que
+            les utilisateurs dotés de certains rôles peuvent traiter.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist>
+    </section>
+
+    <section condition="TITLE=Manintenece Juridiction: Roles; PERM=access_role_mc; ACCESS=JM_01"
+             id="BJM_Roles" role="ITEM">
+      <?xxe-sn 5d38b57bg0d 796n4wbk0j74?>
+
+      <title><?xxe-sn 5d38b57bg0d 796n4wbk0j75?>Maintenance des Droits -
+      Rôles</title>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j76?>Cette option permet
+      à un administrateur de banque d'attribuer des noms locaux aux rôles
+      créés par la banque.</para>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j77?>Quand vous
+      choisissez cette option, vous obtenez une liste de tous les rôles
+      utilisables par l'entreprise et leurs descriptions. Cliquez sur le lien
+      <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0j78?>Options de
+      Recherche</guilabel> pour afficher les champs qui peuvent être utilisés
+      pour filtrer la liste. Vous pouvez utiliser les champs
+      <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0j79?>Reference, Statut et
+      Acteur</guilabel> en haut de la page.</para>
+
+      <note>
+        <?xxe-sn 5d38b57bg0d 796n4wbk0j7a?>
+
+        <para><?xxe-sn 5d38b57bg0d 796n4wbk0j7b?>Seule la colonne
+        <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0j7c?>Reference</guilabel> est
+        disponible si la fonction <emphasis><?xxe-sn 5d38b57bg0d 796n4wbk0j7d?>Créateur-Vérificateur</emphasis>
+        n'est pas activée.</para>
+      </note>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j7e?>Cette liste
+      présente les colonnes suivantes:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d38b57bg0d 796n4wbk0j7f?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5d38b57bg0d 796n4wbk0j7g?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0j7h?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0j7i?></colspec>
+
+          <thead>
+            <?xxe-sn 5d38b57bg0d 796n4wbk0j7j?>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0j7k?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j7l?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j7m?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j7n?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j7o?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d38b57bg0d 796n4wbk0j7p?>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0j7q?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j7r?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j7s?><guilabel
+              moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0j7t?>Référence</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j7u?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j7v?>Nom
+              du Rôle. Identifiant unique.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0j7w?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j7x?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j7y?><guilabel
+              moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0j7z?>Description</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j80?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j81?>Description
+              du rôle, si déjà configuré. CE sera affiché dans les écrans
+              <emphasis><?xxe-sn 5d38b57bg0d 796n4wbk0j82?>Définition des
+              Rôles Utilisateurs</emphasis> et peut être utilisé pour mieux
+              décrire/specifier la vocation/nature d'un
+              rôle</para><para><?xxe-sn 5d38b57bg0d 796n4wbk0j83?>Si aucune
+              description n'a été saisie, le nom du rôle (celui du champ
+              <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0j84?>Référence</guilabel>)
+              est utilisé à sa place.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0j85?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j86?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j87?><guilabel
+              moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0j88?>Destination</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j89?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j8a?>Indiue
+              si le rôle peut être assigné à une utilisateur du groupe de
+              banques, un utilisateur de banque ou un utilisateur de
+              client.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0j8b?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j8c?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j8d?><guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0j8e?>Statut</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j8f?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j8g?>Indique
+              le statut de l'enregistrement en cours vis-à_vis du
+              vérificateur. </para><note>
+                  <?xxe-sn 5d38b57bg0d 796n4wbk0j8h?>
+
+                  <para><?xxe-sn 5d38b57bg0d 796n4wbk0j8i?>Cette colonne n'est
+                  disponible que si l'option <emphasis><?xxe-sn 5d38b57bg0d 796n4wbk0j8j?>Créateur-Vérificateur</emphasis>
+                  est activée.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0j8k?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j8l?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j8m?><guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0j8n?>Utilisateur
+              Créateur </guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j8o?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j8p?>Affiche
+              l'ID de l'utilisateur créateur de l'enregistrement.</para><note>
+                  <?xxe-sn 5d38b57bg0d 796n4wbk0j8q?>
+
+                  <para><?xxe-sn 5d38b57bg0d 796n4wbk0j8r?>Cette colonne n'est
+                  disponible que si l'option <emphasis><?xxe-sn 5d38b57bg0d 796n4wbk0j8s?>Créateur-Vérificateur</emphasis>
+                  est activée.</para>
+                </note></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j8t?>Vous pouvez
+      visualiser un rôle en cliquant sur l'icône <guiicon
+      moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0j8u?>Visualiser</guiicon>
+      <inlinemediaobject>
+          <?xxe-sn 5d38b57bg0d 796n4wbk0j8v?>
+
+          <imageobject>
+            <?xxe-sn 5d38b57bg0d 796n4wbk0j8w?>
+
+            <imagedata fileref="../images/icon_popup.gif" role="ICON_POPUP"
+                       width="4.5mm"><?xxe-sn 5d38b57bg0d 796n4wbk0j8x?></imagedata>
+          </imageobject>
+        </inlinemediaobject> dans la colonne de droite. Si vous être
+      administratur du groupe de banques, vous pouvez mettre à jour en
+      cliquant sur l'icôn <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0j8y?>Editer</guiicon>
+      <inlinemediaobject>
+          <?xxe-sn 5d38b57bg0d 796n4wbk0j8z?>
+
+          <imageobject>
+            <?xxe-sn 5d38b57bg0d 796n4wbk0j90?>
+
+            <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                       width="4mm"><?xxe-sn 5d38b57bg0d 796n4wbk0j91?></imagedata>
+          </imageobject>
+        </inlinemediaobject> dans la colonne de droite ou le supprimer en
+      cliquant sur l'icône <guibutton moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0j92?>Supprimer</guibutton>
+      <inlinemediaobject>
+          <?xxe-sn 5d38b57bg0d 796n4wbk0j93?>
+
+          <imageobject>
+            <?xxe-sn 5d38b57bg0d 796n4wbk0j94?>
+
+            <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                       width="4mm"><?xxe-sn 5d38b57bg0d 796n4wbk0j95?></imagedata>
+          </imageobject>
+        </inlinemediaobject> (<emphasis><?xxe-sn 5d38b57bg0d 796n4wbk0j96?>Des
+      privilèges spéciaux sont requis pour voir cette option
+      Supprimer)</emphasis>. Une dernière colonne montre les diverses actions
+      qui peuvent être engagées afin d'afficher, modifier ou supprimer chaque
+      enregistrement de rôle.</para>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j97?><guiicon
+      moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0j98?>Editer</guiicon> et
+      <guibutton moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0j99?>Ajouter</guibutton>
+      affichent le même formulaire mais dans le cas de <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0j9a?>Editer</guilabel>
+      celui-ci est pré-renseigné des détails existants. Après saisie des
+      détails, cliquez sur <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0j9b?>Soumettre</guilabel>
+      au pied du formulaire.</para>
+
+      <note>
+        <?xxe-sn 5d38b57bg0d 796n4wbk0j9c?>
+
+        <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j9d?>Le nom du rôle
+        identifie de façon unique un rôle, de sorte que deux rôles ne peuvent
+        avoir le même nom. Soyez également informé que si un rôle est attribué
+        à plusieurs banques, elles le partageront, et ainsi, chaque
+        modification devra être traitée avec une attention particulière par
+        les banques puisqu'il affecte potentiellement les agences
+        associées.</para>
+      </note>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j9e?>Quand un rôle est
+      modifié, tous les utilisateurs dotés de ce rôle gagneront ou perdront
+      les permissions asssociées à la prochaine connexion. Ceci constitue un
+      aspect intéressant de l'usage des rôles et des profils: il n'est pas
+      nécessaire de mettre à jour chaque utilisateur individuellement quand un
+      profil doit être amendé.</para>
+
+      <section role="ITEM">
+        <?xxe-sn 5d38b57bg0d 796n4wbk0j9f?>
+
+        <title><?xxe-sn 5d38b57bg0d 796n4wbk0j9g?>Formulaire Rôles - Détails
+        du Rôle</title>
+
+        <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0j9h?>Les champs de
+        saisie suivants sont disponibles:</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5d38b57bg0d 796n4wbk0j9i?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5d38b57bg0d 796n4wbk0j9j?>
+
+            <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5d38b57bg0d 796n4wbk0j9k?></colspec>
+
+            <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5d38b57bg0d 796n4wbk0j9l?></colspec>
+
+            <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5d38b57bg0d 796n4wbk0j9m?></colspec>
+
+            <thead>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0j9n?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0j9o?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j9p?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j9q?>Champ
+                Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j9r?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j9s?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j9t?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j9u?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0j9v?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0j9w?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0j9x?><para><?xxe-sn 5d38b57bg0d 796n4wbk0j9y?><guilabel
+                moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0j9z?>Code du
+                Rôle</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0ja0?><para><?xxe-sn 5d38b57bg0d 796n4wbk0ja1?><inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0ja2?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0ja3?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0ja4?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0ja5?><para><?xxe-sn 5d38b57bg0d 796n4wbk0ja6?>Rappel
+                du nom du rôle. Non modifiable.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0ja7?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0ja8?><para><?xxe-sn 5d38b57bg0d 796n4wbk0ja9?><guilabel
+                moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jaa?>Desciption
+                du Rôle</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jab?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jac?><inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jad?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jae?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jaf?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jag?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jah?>La
+                description du rôle. Maxi 30 caractères. </para><note>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jai?>
+
+                    <para><?xxe-sn 5d38b57bg0d 796n4wbk0jaj?>Au niveau de la
+                    banque, les descriptions de rôles ne sont jamais
+                    configurées, et par conséquent dérivent par défaut du nom
+                    du rôle. Les descriptions des rôles sont en effet
+                    principalement utiles chez les clients entreprises, afin
+                    de correspondre aux noms de profils potentiellement
+                    pré-existants.</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5d38b57bg0d 796n4wbk0jak?>
+
+        <title><?xxe-sn 5d38b57bg0d 796n4wbk0jal?>Formulaire Rôles - Boutons
+        d'Actions</title>
+
+        <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jam?>Les actions qui
+        peuvent être lancées depuis ce formulaire sont listées ci-dessous.
+        Elles apparaissent au bas de la page. Pour chacune d'elles, une
+        fenêtre popup apparaitra pour confirmer le choix.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5d38b57bg0d 796n4wbk0jan?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5d38b57bg0d 796n4wbk0jao?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0jap?></colspec>
+
+            <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0jaq?></colspec>
+
+            <thead>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jar?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jas?>
+
+                <entry namest="c1" valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jat?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jau?>Action</para></entry>
+
+                <entry nameend="c2" valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jav?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jaw?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jax?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jay?>
+
+                <entry valign="middle"><?xxe-sn 5d38b57bg0d 796n4wbk0jaz?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jb0?>
+                <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jb1?>Sauvegarder</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jb2?><para><?xxe-sn 5fnwy1xxihv nz18ij6eklj5?>Enregistre
+                le rôle en statut brouillon à éditer utltérieurement. <note>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jb3?>
+
+                    <para><?xxe-sn 5fnwy1xxihv nz18ij6eklj7?>Pour que le rôle
+                    prenne effet, il faut procéder à sa soumission.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jb5?>
+
+                <entry valign="middle"><?xxe-sn 5d38b57bg0d 796n4wbk0jb6?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jb7?>
+                <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jb8?>Soumettre</guiicon></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jb9?><para><?xxe-sn 5fnwy1xxihv nz18ij6eklj8?>Enregistre
+                la nouvelle descritpion du rôle.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jba?>
+
+                <entry valign="middle"><?xxe-sn 5d38b57bg0d 796n4wbk0jbb?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jbc?>
+                <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jbd?>Annuler</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jbe?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jbf?>Quitte
+                la page courante et retourne au menu Fonctionnalités
+                Système.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jbg?>
+
+                <entry valign="middle"><?xxe-sn 5d38b57bg0d 796n4wbk0jbh?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jbi?>
+                <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jbj?>Aide</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jbk?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jbl?>Ouvre
+                une fenêtre popup affichant les pages d'aide en
+                ligne.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d38b57bg0d 796n4wbk0jbm?>
+
+      <title><?xxe-sn 5d38b57bg0d 796n4wbk0jbn?>Maintenance des Droits - Rôles
+      (Utilisateurs Privilégiés)</title>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jbo?>Les utlisateurs
+      privilégiés disposent d'un niveau d'autorité supérieur aux
+      administrateurs de banque standards, pour leur permettre d'assurer plus
+      de fonctions. Pour ces utilisateurs privilégiés les dispositifs suivants
+      sont disponibles.</para>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jbp?>Cliquez sur le
+      bouton <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jbq?>Ajouter Nouveau
+      Rôle</guilabel> au pied de la liste pour ajouter une autorisation. Le
+      bouton n'est pas disponible si vous ne disposez pas du niveau d'autorité
+      approprié.</para>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jbr?><guiicon
+      moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jbs?>Editer</guiicon> et
+      <guibutton moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jbt?>Ajouter</guibutton>
+      affichent le même formulaire mais dans le cas de <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jbu?>Editer</guilabel>
+      celui-ci est pré-renseigné des détails existants. Après saisie des
+      détails, cliquez sur <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jbv?>Soumettre</guilabel>
+      au pied du formulaire.</para>
+
+      <note>
+        <?xxe-sn 5d38b57bg0d 796n4wbk0jbw?>
+
+        <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jbx?>Le nom du rôle
+        identifie de façon unique un rôle, de sorte que deux rôles ne peuvent
+        avoir le même nom. Soyez également informé que si un rôle est attribué
+        à plusieurs banques, elles le partageront, et ainsi, chaque
+        modification devra être traitée avec une attention particulière par
+        les banques puisqu'il affecte potentiellement les agences
+        associées.</para>
+      </note>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jby?>Quand un rôle est
+      modifié, tous les utilisateurs dotés de ce rôle gagneront ou perdront
+      les permissions ajoutées ou retirées à la prochaine connexion. Ceci est
+      un aspect intéressant de l'usage des rôles et des profils : il n'est pas
+      nécessaire de mettre à jour chaque utilisateur individuellement quand un
+      profil doit être amendé.</para>
+
+      <section role="ITEM">
+        <?xxe-sn 5d38b57bg0d 796n4wbk0jbz?>
+
+        <title><?xxe-sn 5d38b57bg0d 796n4wbk0jc0?>Formulaire Rôle - Détails du
+        Rôle</title>
+
+        <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jc1?>Les champs de
+        saisie suivants sont disponibles :</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5d38b57bg0d 796n4wbk0jc2?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5d38b57bg0d 796n4wbk0jc3?>
+
+            <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5d38b57bg0d 796n4wbk0jc4?></colspec>
+
+            <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5d38b57bg0d 796n4wbk0jc5?></colspec>
+
+            <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5d38b57bg0d 796n4wbk0jc6?></colspec>
+
+            <thead>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jc7?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jc8?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jc9?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jca?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jcb?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jcc?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jcd?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jce?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jcf?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jcg?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jch?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jci?><guilabel
+                moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jcj?>Code du
+                Rôle</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jck?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jcl?><inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jcm?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jcn?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jco?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jcp?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jcq?>Rappel
+                du nom du rôle. Non modifiable.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jcr?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jcs?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jct?><guilabel
+                moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jcu?>Description
+                du Rôle</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jcv?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jcw?><inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jcx?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jcy?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jcz?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jd0?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jd1?>Description
+                du rôle. Maxi 30 caractères. </para><note>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jd2?>
+
+                    <para><?xxe-sn 5d38b57bg0d 796n4wbk0jd3?>Au niveau de la
+                    banque, les descriptions de rôles ne sont jamais
+                    configurées, et sont par conséquent dérivent par défaut du
+                    nom du rôle. Les descriptions des rôles sont en effet
+                    principalement utiles chez les clients entreprises, afin
+                    de correspondre aux noms de profils potentiellement
+                    pré-existants.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jd4?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jd5?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jd6?><guilabel
+                moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jd7?>Les champs
+                suivants sont exclusivement réservés aux utilisateurs
+                privilégiés.</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jd8?></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jd9?></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jda?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jdb?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jdc?><guilabel
+                moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jdd?>Destination
+                du Rôle</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jde?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jdf?><inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jdg?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jdh?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jdi?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jdj?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jdk?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jdl?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jdm?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jdn?>Détermine
+                si le rôle peut être octroyé à un utilisateur du groupe de
+                banques, d'une banque ou d'un client
+                entreprise.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jdo?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jdp?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jdq?><guilabel
+                moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jdr?>Type de
+                Rôle</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jds?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jdt?><inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jdu?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jdv?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jdw?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jdx?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jdy?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jdz?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0je0?><para><?xxe-sn 5d38b57bg0d 796n4wbk0je1?>Type
+                de rôle: le rôle peut-être un rôle standard auquel cas il
+                inclut un ensemble de permissions ou un rôle dédié à une
+                matrice de droits</para><para><?xxe-sn 5d38b57bg0d 796n4wbk0je2?>Appelé
+                aussi <emphasis><?xxe-sn 5d38b57bg0d 796n4wbk0je3?>Niveau
+                d'Autorisation</emphasis></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0je4?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0je5?><para><?xxe-sn 5g3m4m1mcbn nz18ij6eklm9?><guilabel><?xxe-sn 5g3m4m1mcbn nz18ij6eklma?>Les
+                champs suivants sont exclusivement réservés aux utilisateurs
+                privilégiés et lorsque l'option 'Créateur-Vérificateur' est
+                activée</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0je7?></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0je8?></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0je9?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jea?><para><?xxe-sn 5g3m4m1mcbn nz18ij6eklmb?><guilabel><?xxe-sn 5g3m4m1mcbn nz18ij6eklmc?>Statut</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jec?><para><?xxe-sn 5gq69561yvh 796n4wbk0j52?><inlinemediaobject>
+                    <?xxe-sn 5gq69561yvh 796n4wbk0j53?>
+
+                    <imageobject>
+                      <?xxe-sn 5gq69561yvh 796n4wbk0j54?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gq69561yvh 796n4wbk0j55?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para> <para><?xxe-sn 5gq69561yvh 796n4wbk0j56?><inlinemediaobject>
+                    <?xxe-sn 5gq69561yvh 796n4wbk0j57?>
+
+                    <imageobject>
+                      <?xxe-sn 5gq69561yvh 796n4wbk0j58?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gq69561yvh 796n4wbk0j59?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jej?><para><?xxe-sn 5fnwy1xxihv nz18ij6eklj9?>Sélectionner
+                dans la liste déroulante le statut de l'utilisateur
+                créateur</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jek?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jel?><para><?xxe-sn 5g3m4m1mcbn nz18ij6eklmd?><guilabel><?xxe-sn 5g3m4m1mcbn nz18ij6eklme?>Utilisateur
+                Créateur</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jen?><para><?xxe-sn 5gq69561yvh 796n4wbk0j5a?><inlinemediaobject>
+                    <?xxe-sn 5gq69561yvh 796n4wbk0j5b?>
+
+                    <imageobject>
+                      <?xxe-sn 5gq69561yvh 796n4wbk0j5c?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gq69561yvh 796n4wbk0j5d?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para> <para><?xxe-sn 5gq69561yvh 796n4wbk0j5e?><inlinemediaobject>
+                    <?xxe-sn 5gq69561yvh 796n4wbk0j5f?>
+
+                    <imageobject>
+                      <?xxe-sn 5gq69561yvh 796n4wbk0j5g?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gq69561yvh 796n4wbk0j5h?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jeu?><para><?xxe-sn 5fnwy1xxihv nz18ij6eklja?>Sélectionner
+                dans la liste déroulante le type d'Utilisateur
+                Créateur</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5d38b57bg0d 796n4wbk0jev?>
+
+        <title><?xxe-sn 5d38b57bg0d 796n4wbk0jew?>Formulaire Rôle -
+        Permissions Attachées au Rôle</title>
+
+        <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jex?>Cette section
+        apparait seulement pour les rôles de type standard. Il définit les
+        permissions élémentaires pilotant l'accès aux fonctionnalités et
+        actions dans le <xi:include href="../entities_en.xml"
+        xpointer="ent_appli"
+        xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5d38b57bg0d 796n4wbk0jey?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5d38b57bg0d 796n4wbk0jez?>
+
+            <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5d38b57bg0d 796n4wbk0jf0?></colspec>
+
+            <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5d38b57bg0d 796n4wbk0jf1?></colspec>
+
+            <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5d38b57bg0d 796n4wbk0jf2?></colspec>
+
+            <thead>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jf3?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jf4?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jf5?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jf6?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jf7?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jf8?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jf9?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jfa?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jfb?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jfc?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jfd?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jfe?><guilabel
+                moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jff?>Section
+                Supérieure</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jfg?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jfh?></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jfi?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jfj?>Liste
+                des permissions restant disponibles pour ajoût au
+                rôle.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jfk?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jfl?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jfm?><guilabel
+                moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jfn?>Section
+                Inférieure</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jfo?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jfp?></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jfq?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jfr?>Liste
+                des permissions incluses dans le rôle. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jfs?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jft?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jfu?><guilabel
+                moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jfv?>Ajouter</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jfw?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jfx?><inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jfy?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jfz?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jg0?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jg1?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jg2?>Octroie
+                les permissions sélectionnées dans une liste des permissions
+                disponibles (<guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jg3?>Section
+                Supérieure</guilabel>) au rôle. Pour sélectionner plusieurs
+                éléments sur un PC sous Windows, maintenir la touche
+                <emphasis><?xxe-sn 5d38b57bg0d 796n4wbk0jg4?>Ctrl</emphasis>
+                enfoncée tout en les sléectionnant.</para><para><?xxe-sn 5d38b57bg0d 796n4wbk0jg5?>Les
+                permissions sélectionnées sont déplacées vers la liste des
+                permissions octroyées au rôle (<guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jg6?>Section
+                Inférieure</guilabel>) </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jg7?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jg8?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jg9?><guilabel
+                moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jga?>Retirer</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jgb?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jgc?><inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jgd?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jge?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jgf?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jgg?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jgh?>Retire
+                les permissions sélectionnées dans la liste des permissiosn
+                octroyées au rôle <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jgi?>(Section
+                Inférieure)</guilabel></para><para><?xxe-sn 5d38b57bg0d 796n4wbk0jgj?>Les
+                permissions sélectionnées sont déplacées vers la lsite des
+                permissions disponibles <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jgk?>(Section
+                Supérieure)</guilabel></para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5d38b57bg0d 796n4wbk0jgl?>
+
+        <title><?xxe-sn 5d38b57bg0d 796n4wbk0jgm?>Formulaire Rôle - Boutons
+        d'Actions</title>
+
+        <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jgo?>Les actions qui
+        peuvent être lancées depuis ce formulaire sont listées ci-dessous.
+        Elles apparaissent au bas de la page. Pour chacune d'elles, une
+        fenêtre popup apparaitra pour confirmer le choix.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5d38b57bg0d 796n4wbk0jgp?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5d38b57bg0d 796n4wbk0jgq?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0jgr?></colspec>
+
+            <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0jgs?></colspec>
+
+            <thead>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jgt?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jgu?>
+
+                <entry namest="c1" valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jgv?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jgw?>Action</para></entry>
+
+                <entry nameend="c2" valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jgx?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jgy?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jgz?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jh0?>
+
+                <entry valign="middle"><?xxe-sn 5d38b57bg0d 796n4wbk0jh1?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jh2?>
+                <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jh3?>Sauvegarder</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jh4?><para><?xxe-sn 5fnwy1xxihv nz18ij6ekljb?>Enregistre
+                le rôle en statut brouillon à éditer ultérieurement. <note>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jh5?>
+
+                    <para><?xxe-sn 5fnwy1xxihv nz18ij6ekljd?>Pour que le rôle
+                    prenne effet, il faut procéder à sa soumission.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jh7?>
+
+                <entry valign="middle"><?xxe-sn 5d38b57bg0d 796n4wbk0jh8?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jh9?>
+                <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jha?>Soumettre</guiicon></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jhb?><para><?xxe-sn 5fnwy1xxihv nz18ij6eklje?>Enregistre
+                la nouvelle description du rôle.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jhc?>
+
+                <entry valign="middle"><?xxe-sn 5d38b57bg0d 796n4wbk0jhd?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jhe?>
+                <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jhf?>Annuler</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jhg?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jhh?>Quitte
+                la page courante et retourne au menu Fonctionnalités
+                Système.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jhi?>
+
+                <entry valign="middle"><?xxe-sn 5d38b57bg0d 796n4wbk0jhj?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jhk?>
+                <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jhl?>Aide</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jhm?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jhn?>Ouvre
+                une fenêtre popup affichant les pages d'aide en
+                ligne.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d38b57bg0d 796n4wbk0jho?>
+
+      <title><?xxe-sn 5d38b57bg0d 796n4wbk0jhp?>Maintenance des Droits -
+      Autorisation</title>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jhq?>Vous pouvez définir
+      les propriétés de chaque rôle à partir de cette page. Quand vous
+      choisissez cette option, vous obtenez une liste de toutes les
+      autorisation définies dans le système. La section suivante décrit la
+      matrice d'autorisation.</para>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jhr?>Quand une
+      transsaction est reçue, un utilisateur de la banque doit la vérifier,
+      l'approuver ou la rejeter, la traiter, et après sélection des options
+      appropriées, cliquer sur le bouton Soumettre. La matrice d'autorisation
+      est alors vérifiée pour contrôler les règles qui s'appliquent à la
+      transaction. Le système vérifiera si les codes produits, les types, les
+      niveaux d'autorisation et les montants définies dans chaque règle sont
+      conformes à la transaction.</para>
+
+      <note>
+        <?xxe-sn 5d38b57bg0d 796n4wbk0jhs?>
+
+        <para><?xxe-sn 5d38b57bg0d 796n4wbk0jht?>Toutes les règles seront
+        vérifiées et si l'une d'entre elles est conforme à la transaction
+        (ainsi que les privilèges utilisateur et les niveaux d'autorité), la
+        transaction sera soumise et envoyée à la banque pour traitement. Si
+        aucune règle n'est satisfaite, la transaction est placée en état "En
+        Attente d'Autorisation" jusqu'à ce qu'un utilisateur dûment habilité
+        la soumette.</para>
+      </note>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jhu?>Vous pouvez
+      chercher dans la liste en saisissant des critères de recherche dans les
+      champs <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jhv?>Produit,
+      Sous-Produit, Statut et Acteur</guilabel> en haut de la page.</para>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jhw?><note>
+          <?xxe-sn 5d38b57bg0d 796n4wbk0jhx?>
+
+          <para><?xxe-sn 5d38b57bg0d 796n4wbk0jhy?>Seules les colonnes
+          <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jhz?>Produit et
+          Sous-Produit</guilabel> sont disponibles si la fonctionnalité
+          <emphasis><?xxe-sn 5d38b57bg0d 796n4wbk0ji0?>Créateur-Vérificateur</emphasis>
+          n'est pas activée.</para>
+        </note></para>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0ji1?>La liste des
+      autorisations présente les colonnes suivantes:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d38b57bg0d 796n4wbk0ji2?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5d38b57bg0d 796n4wbk0ji3?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0ji4?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0ji5?></colspec>
+
+          <thead>
+            <?xxe-sn 5d38b57bg0d 796n4wbk0ji6?>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0ji7?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0ji8?><para><?xxe-sn 5d38b57bg0d 796n4wbk0ji9?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jia?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jib?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d38b57bg0d 796n4wbk0jic?>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jid?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jie?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jif?>
+              <guilabel moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jig?>Type</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jih?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jii?>Type
+              de transaction (<type><?xxe-sn 5d38b57bg0d 796n4wbk0jij?>Nouvelle</type>,
+              <type><?xxe-sn 5d38b57bg0d 796n4wbk0jik?>Amender</type>,
+              <type><?xxe-sn 5d38b57bg0d 796n4wbk0jil?>Message</type>) auquel
+              cette autorisation s'applique. Utiliser le caractère joker "*"
+              pour l'appliquer à tous les types.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jim?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jin?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jio?>
+              <guilabel moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jip?>Produit</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jiq?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jir?>Code
+              Produit auquel s'applique l'autorisation. Utiliser le caractère
+              joker "*" pour l'appliquer à tous les codes.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jis?>
+
+              <entry><?xxe-sn 5d38b57bg0d 796n4wbk0jit?><para><?xxe-sn 5gq69561yvh 796n4wbk0j4w?><guilabel
+              moreinfo="none"><?xxe-sn 5gq69561yvh 796n4wbk0j4x?>Type de
+              Produit</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jiv?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jiw?>
+              Le type de produit, si applicable</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jix?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jiy?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jiz?>
+              <guilabel moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jj0?>Niveau(x)
+              d'Autorisation</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jj1?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jj2?>Les
+              niveaux d'autorisation(s) (A, B, C, or D) auxquel s'applique
+              cette règle.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jj3?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jj4?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jj5?>
+              <guilabel moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jj6?>Devise</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jj7?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jj8?>Code
+              devise du montant maximuù. Cette devise est la devise de base de
+              l'entreprise.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jj9?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jja?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jjb?>
+              <guilabel moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jjc?>Montant</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jjd?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jje?>Plafond
+              du montant de la transaction que l'utilisateur doté de ce rôle
+              est autorisé à soumettre. Si un rôle 2 est octroyé, alors après
+              qu'un utilisateur avec un rôle 1 a préparé la transaction,
+              celle-ci doit-être approuvée par un utilisateur de rôle 2 pour
+              pouvoir être envoyée.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jjf?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jjg?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jjh?><guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jji?>Statut</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jjj?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jjk?>Indique
+              le statut de l'enregistrement en cours vis-à-vis du
+              vérificateur</para><note>
+                  <?xxe-sn 5d38b57bg0d 796n4wbk0jjl?>
+
+                  <para><?xxe-sn 5d38b57bg0d 796n4wbk0jjm?>Cette colonne n'est
+                  disponible que si la fonction Créateur-Vérificateur est
+                  activée.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jjn?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jjo?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jjp?><guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jjq?>Utilisateur
+              Créateur </guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jjr?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jjs?>Affiche
+              l'ID utilisateur du créateur de la transaction.</para><note>
+                  <?xxe-sn 5d38b57bg0d 796n4wbk0jjt?>
+
+                  <para><?xxe-sn 5d38b57bg0d 796n4wbk0jju?>Cette colonne n'est
+                  disponible que si la fonction Créateur-Vérificateur est
+                  activée.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jjv?>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jjw?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jjx?>
+              <guilabel moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jjy?>Ajouter
+              une nouvelle autorisation</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jjz?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jk0?>Ajoût
+              d'une nouvelle autorisation.<note role="TEXT">
+                  <?xxe-sn 5d38b57bg0d 796n4wbk0jk1?>
+
+                  <para><?xxe-sn 5d38b57bg0d 796n4wbk0jk2?>Le
+                  <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jk3?>Type de
+                  Transaction</guilabel> et Produit peuvent être en caractère
+                  joker. Dans certaines configurations, le système peut donc
+                  disposer de plusieurs lignes correspondant au contexte de la
+                  transaction courante. Pour déterminer la ligne à appliquer,
+                  un concept de<literal><?xxe-sn 5d38b57bg0d 796n4wbk0jk4?>
+                  Meilleure Adéquation</literal> est introduit par lequel le
+                  <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jk5?>Type de
+                  Transacion</guilabel> a toujours la préséance sur le
+                  <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jk6?>Produit</guilabel>.</para>
+                </note>.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jk7?>Vous pouvez
+      modifier une autorisation en cliquant sur l'icône <guiicon
+      moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jk8?>Edit</guiicon>er
+      <inlinemediaobject>
+          <?xxe-sn 5d38b57bg0d 796n4wbk0jk9?>
+
+          <imageobject>
+            <?xxe-sn 5d38b57bg0d 796n4wbk0jka?>
+
+            <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                       width="4mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jkb?></imagedata>
+          </imageobject>
+        </inlinemediaobject> dans la colonne de droite, ou la supprimer en
+      cliquant sur l'icône <guibutton moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jkc?>Supprimer</guibutton>
+      <inlinemediaobject>
+          <?xxe-sn 5d38b57bg0d 796n4wbk0jkd?>
+
+          <imageobject>
+            <?xxe-sn 5d38b57bg0d 796n4wbk0jke?>
+
+            <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                       width="4mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jkf?></imagedata>
+          </imageobject>
+        </inlinemediaobject> .</para>
+
+      <section role="ITEM">
+        <?xxe-sn 5d38b57bg0d 796n4wbk0jkg?>
+
+        <title><?xxe-sn 5d38b57bg0d 796n4wbk0jkh?>Formulaire
+        Autorisation</title>
+
+        <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jki?><guiicon
+        moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jkj?>Editer</guiicon> et
+        <guibutton moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jkk?>Ajouter</guibutton>
+        affichent le même formulaire mais dans le cas de <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jkl?>Ajouter</guilabel>
+        celui_ci est vide (excepté la <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jkm?>Devise</guilabel>
+        prérenseignée avec la devise de votre entreprise et les champs
+        <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jkn?>Type et
+        Produit</guilabel> prérenseignés avec le caractère joker tandis que
+        dans le cas de <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jko?>Editer</guilabel>
+        celui-ci est pré-renseigné des détails existants. Après saisie des
+        détails, cliquez sur <guilabel><?xxe-sn 5d38b57bg0d 796n4wbk0jkp?>Soumettre</guilabel>
+        au pied du formulaire.</para>
+
+        <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jkq?>Le formulaire est
+        comme suit :</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5d38b57bg0d 796n4wbk0jkr?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5d38b57bg0d 796n4wbk0jks?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0jkt?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0jku?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0jkv?></colspec>
+
+            <thead>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jkw?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jkx?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jky?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jkz?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jl0?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jl1?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jl2?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jl3?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jl4?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jl5?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jl6?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jl7?>
+                <guilabel moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jl8?>Type</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jl9?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jla?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jlb?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jlc?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jld?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jle?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jlf?>Type
+                de transaction (<type><?xxe-sn 5d38b57bg0d 796n4wbk0jlg?>Nouvelle</type>,
+                <type><?xxe-sn 5d38b57bg0d 796n4wbk0jlh?>Amender</type>,
+                <type><?xxe-sn 5d38b57bg0d 796n4wbk0jli?>Message</type>)
+                auquel cette autorisation s'applique. A sélectionner dans
+                liste déroulante. Utiliser le caractère joker "*" pour
+                l'appliquer à tous les types.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jlj?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jlk?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jll?>
+                <guilabel moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jlm?>Produit</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jln?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jlo?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jlp?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jlq?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jlr?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jls?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jlt?>Code
+                Produit auquel s'applique l'autorisation. Utiliser le
+                caractère joker "*" pour l'appliquer à tous les codes. Les
+                optiosn valides sont:</para><para><?xxe-sn 5d38b57bg0d 796n4wbk0jlu?><programlisting
+                format="linespecific"><?xxe-sn 5d38b57bg0d 796n4wbk0jlv?>*      - Tous types
+Garanties Bancaires
+Ordre en Masse
+Remise Export
+Lettre de Crédit Export
+Affacturage 
+Demande de Financement
+Virement
+Remise Import
+Lettre de Crédit Import
+Facture
+Facture à Payer
+Remise Interne
+Email Sécurisé
+Garantie pour Absence de eConnaissement
+Dépôt à Terme
+</programlisting></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jlw?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jlx?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jly?>
+                <guilabel moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jlz?>Type
+                de Produit Type</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jm0?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jm1?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jm2?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jm3?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jm4?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jm5?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jm6?>Le
+                type de produit si applicable</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jm7?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jm8?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jm9?>
+                <guilabel moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jma?>Montant
+                Limite</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jmb?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jmc?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jmd?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jme?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jmf?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jmg?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jmh?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jmi?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jmj?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jmk?>Le
+                code de la devise et le montant maximum autorisé pour la
+                combinaison spécifiée de <literal><?xxe-sn 5d38b57bg0d 796n4wbk0jml?>type,
+                produit.</literal> Cliquez sur la loupe pour afficher et
+                sélectionner la liste des codes devises
+                valides.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jmm?>
+
+                <entry><?xxe-sn 5d38b57bg0d 796n4wbk0jmn?><para><?xxe-sn 5g3m4m1mcbn nz18ij6eklmf?><guilabel
+                moreinfo="none"><?xxe-sn 5g3m4m1mcbn nz18ij6eklmg?>
+                Séquentiel</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jmp?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jmq?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jmr?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jms?>
+
+                      <imagedata fileref="../images/char_check.gif"
+                                 role="CHAR_CHECK" width="3mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jmt?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jmu?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jmv?>Si
+                plusieurs étapes d'autorisation sont réquises pour une
+                transaction, elles doivent être effectuées dans la séquence
+                définie par les étapes d'autorisation configurés ci-dessous.
+                Si 'Séquentiel' est sélectionné, chaque étape doit être
+                autorisée dans l'ordre prévu. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jmw?>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jmx?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jmy?>
+                <guilabel moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jmz?>Niveau(x)
+                d'Autorisation(s)</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jn0?></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jn1?><para><?xxe-sn 5fnwy1xxihv nz18ij6ekljf?>Cette
+                section définit les étapes d'autorisation qui doivent
+                s'appliquer à une transaction avant qu'elle puisse être
+                soumise. Un utilisateur assigné à chaque étape individuelle
+                doit passer en revue et autoriser (soumettre la transaction)
+                avant envoi à la banque.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jn2?>
+
+                <entry><?xxe-sn 5d38b57bg0d 796n4wbk0jn3?><para><?xxe-sn 5gq69561yvh 796n4wbk0j4y?><guilabel
+                moreinfo="none"><?xxe-sn 5gq69561yvh 796n4wbk0j4z?>Niveau
+                d'Autorisation</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jn6?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jn7?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jn8?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jn9?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jna?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jnb?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jnc?>Sélectionne
+                le niveau d'autorisation qui doit s'appliquer à la transaction
+                avant son envoi.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jnd?>
+
+                <entry><?xxe-sn 5d38b57bg0d 796n4wbk0jne?><para><?xxe-sn 5gq69561yvh 796n4wbk0j50?><guilabel
+                moreinfo="none"><?xxe-sn 5gq69561yvh 796n4wbk0j51?>Ajouter
+                Niveau d'Autorisation</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jng?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jnh?>
+                <inlinemediaobject>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jni?>
+
+                    <imageobject>
+                      <?xxe-sn 5d38b57bg0d 796n4wbk0jnj?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5d38b57bg0d 796n4wbk0jnk?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jnl?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jnm?>Cliquer
+                sur ce bouton pour sélectionner des niveaux supplémentaires
+                requis pour autoriser une transaction.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5d38b57bg0d 796n4wbk0jnn?>
+
+        <title><?xxe-sn 5d38b57bg0d 796n4wbk0jno?>Formulaire Autorisation -
+        Boutons d'Action</title>
+
+        <para role="TEXT"><?xxe-sn 5d38b57bg0d 796n4wbk0jnp?>Les actions qui
+        peuvent être lancées depuis ce formulaire sont listées ci-dessous.
+        Elles apparaissent au bas de la page. Pour chacune d'elles, une
+        fenêtre popup apparaitra pour confirmer le choix.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5d38b57bg0d 796n4wbk0jnq?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5d38b57bg0d 796n4wbk0jnr?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0jns?></colspec>
+
+            <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5d38b57bg0d 796n4wbk0jnt?></colspec>
+
+            <thead>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jnu?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jnv?>
+
+                <entry namest="c1" valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jnw?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jnx?>Action</para></entry>
+
+                <entry nameend="c2" valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jny?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jnz?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d38b57bg0d 796n4wbk0jo0?>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jo1?>
+
+                <entry valign="middle"><?xxe-sn 5d38b57bg0d 796n4wbk0jo2?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jo3?>
+                <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0jo4?>Sauvegarder</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jo5?><para><?xxe-sn 5fnwy1xxihv nz18ij6ekljg?>Enregistre
+                la règle d'autorisation en statut brouillon pour édition
+                ultérieure. <note>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jo6?>
+
+                    <para><?xxe-sn 5d38b57bg0d 796n4wbk0jo7?>Pour que
+                    l'autorisation prenne effet dans le système, elle doit
+                    avoir été somise.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jo8?>
+
+                <entry valign="middle"><?xxe-sn 5d38b57bg0d 796n4wbk0jo9?><para><?xxe-sn 5d38b57bg0d 796n4wbk0joa?>
+                <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0job?>Soumettre</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0joc?><para><?xxe-sn 5fnwy1xxihv nz18ij6ekljj?>Enregistre
+                la règle d'autorisation. <note>
+                    <?xxe-sn 5d38b57bg0d 796n4wbk0jod?>
+
+                    <para><?xxe-sn 5d38b57bg0d 796n4wbk0joe?>Les transactions
+                    affectées par cette règle déjà autorisées devront être
+                    ré-autorisées selon la nouvelle règle.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jof?>
+
+                <entry valign="middle"><?xxe-sn 5d38b57bg0d 796n4wbk0jog?><para><?xxe-sn 5d38b57bg0d 796n4wbk0joh?>
+                <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0joi?>Annuler</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0joj?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jok?>Quitte
+                la page courante et retourne au menu Fonctionnalités
+                Système.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d38b57bg0d 796n4wbk0jol?>
+
+                <entry valign="middle"><?xxe-sn 5d38b57bg0d 796n4wbk0jom?><para><?xxe-sn 5d38b57bg0d 796n4wbk0jon?>
+                <guiicon moreinfo="none"><?xxe-sn 5d38b57bg0d 796n4wbk0joo?>Aide</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d38b57bg0d 796n4wbk0jop?><para><?xxe-sn 5d38b57bg0d 796n4wbk0joq?>Ouvre
+                unpopup d'affichage des pages d'aide en ligne.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+  </section>
+</chapter>
+<?xxe-revisions
+#9 2024-09-29T13:00:06Z anpande2
+#8 2024-09-29T12:57:08Z anpande2
+1sPEAAABg+MjAIEng+FcAAZURiBlZWVlZXOB3RkBAROIKhMyo1MsAQFDbwEBEwQzZNNzLAEBUwRj
+VyMWUwVDL1M+ExRjgyEjMzMEUy0TBGNWMxYTBCNlMwQjLVMEk1djFhMEI25jFEMWU4HvFwCB3RnZ
+ec5yN4HKb5Zd9nilHDCBcpdpggukSZ48gYcJmwaIL4V8uhk3wCiBkTaBCKRMiAacPYIKKpGBB6cO
+iAabQ9Ea4CE=
+
+#7 2024-09-19T05:44:31Z anpande2
+1sPEAAABg+FcAGCD4REABTMhdW5uNW5zgtI/EzoBAUMfEztT5wIzOQEBMwRDDZM5AQITGUMMgzsz
+hHaTOQEBUwRjBjMkgzsznjwAgsoEiSC+a2K3E50CtzaZgd8Ks11rsTyZmUCne4Vka2c=
+#6 2024-09-18T07:36:03Z msiripur
+1sPEAAABg+ERABGD4Q8AAAcDc4JoE4PeJwCCag==
+#5 2024-09-10T14:10:23Z anpande2
+1sPEAAABg+EPAGGD30cABTAlZWVlbW1zgeAlEymwQ4EXY4FycykBARMEEwUzSUOGSXMpAQJTF3NJ
+Q4G/UUM5x1MZEzszsjcA1AiCn0qBjHaBHwi4MLcogd9tgZE1CCsKiAaBnSLhUaMXvmlc
+#4 2024-07-26T12:13:42Z anpande2
+1sPEAAABg99HABeD30gAAAoGc+8bE4EyE4LuewCBsDjwTA==
+#3 2024-07-26T09:14:35Z anpande2
+1sPEAAABg9wEAC+D3AQAABYSc4PIBhMNQ4EUQwkTBEM1U0wzLVORIgD0SILTS5sqvAaaJYFJgXmB
+Bg==
+#2 2024-07-26T09:12:45Z anpande2
+1sPEAAABg9wEAC6D3AQAABUSc4KcLRMNQ4EUU0JTTEMuEykzgbxRAPRIgadygaxtgUmBlDCodIEw
+#1 2024-07-26T06:51:05Z anpande2
+1sPEAAABg9wEACOD3AQAABELc4GNTBMNQ4EUU0JTTDOCzAkA9EiZEYGPdYFJWQ==
+?>

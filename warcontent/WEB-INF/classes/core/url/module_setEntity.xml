@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<module domain="customer" scope="system_features">
+	<name>module_setEntity</name>
+	<bindingParam>operation</bindingParam>
+	<bindingParam>option</bindingParam>
+	<bindingParam>mode</bindingParam>
+	<methodParam>featureid</methodParam>
+	<methodParam>entity</methodParam>
+	<methodParam>tnxid</methodParam>
+	<methodParam>programid</methodParam>
+	<methodParam>company</methodParam>
+	<methodParam>accountid</methodParam>
+	<staticParam>menuaction</staticParam>
+	<action>
+		<actionCode>SetEntityMigrationTnxList</actionCode>
+		<class>CSFEntityMigrationTnxListPortlet</class>
+		<method>displayEntityMigrationList</method>
+		<permission>set_entity_access</permission>
+		<operation>SET_LIST_ENTITY</operation>
+		<option>-</option>
+		<menuaction>SetEntityMigrationTnxList</menuaction>
+		<bookmarkable>true</bookmarkable>
+		<favourite>true</favourite>
+	</action>
+</module>

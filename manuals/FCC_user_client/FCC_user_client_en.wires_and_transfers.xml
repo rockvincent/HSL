@@ -1,0 +1,4042 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Treasury Services: Wires and Transfers;PERM=treasury_ft_access"
+         id="WT" role="TOPIC">
+  <?xxe-sn 5gi343b28y5 796n4wbk0lfz?>
+
+  <title><?xxe-sn 5gi343b28y5 796n4wbk0lg0?>Wires and Transfers</title>
+
+  <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lg1?>Wires and Transfers
+  module enables you to process single or cross-currency fund transfer
+  transactions. In an international trade transaction, you can use the Wires
+  and Transfers module to request a fund transfer for which the ordering bank
+  can subsequently send an acknowledgement upon successful completion. You can
+  inquire about the fund transfer records from the <guisubmenu><?xxe-sn 5gi343b28y5 796n4wbk0lg2?>Account
+  Activity</guisubmenu> menu in the <guimenu><?xxe-sn 5gi343b28y5 796n4wbk0lg3?>Account
+  Summary</guimenu> module.</para>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi343b28y5 796n4wbk0lg4?>
+
+    <title><?xxe-sn 5gi343b28y5 796n4wbk0lg5?>Terminology</title>
+
+    <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lg6?>Within this section
+    of the help guide, the terms "<emphasis><?xxe-sn 5gi343b28y5 796n4wbk0lg7?>record</emphasis>"
+    and "<emphasis><?xxe-sn 5gi343b28y5 796n4wbk0lg8?>transaction</emphasis>"
+    both refer to entries in the system relating to the function being
+    discussed.</para>
+  </section>
+
+  <section role="TEXT">
+    <?xxe-sn 5gi343b28y5 796n4wbk0lg9?>
+
+    <title><?xxe-sn 5gi343b28y5 796n4wbk0lga?>Wires and Transfers
+    Functions</title>
+
+    <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lgb?>The menu for this
+    module has the following groups of functions. However, the Fund Transfers
+    module is associated with a single event, that is, the submission of the
+    transfer request and the bank's reply. Therefore, there are no functions
+    to send amendments or free-format messages to the bank.</para>
+
+    <variablelist role="TEXT">
+      <?xxe-sn 5gi343b28y5 796n4wbk0lgc?>
+
+      <varlistentry>
+        <?xxe-sn 5gi343b28y5 796n4wbk0lgd?>
+
+        <term><?xxe-sn 5gi343b28y5 796n4wbk0lge?><guimenuitem
+        moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lgf?>FT
+        Initiation</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5gi343b28y5 796n4wbk0lgg?>
+
+          <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lgh?>Create and
+          submit a Fund Transfer (FT) request</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5gi343b28y5 796n4wbk0lgi?>
+
+        <term><?xxe-sn 5gi343b28y5 796n4wbk0lgj?><guimenuitem
+        moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lgk?>Pending
+        FTs</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5gi343b28y5 796n4wbk0lgl?>
+
+          <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lgm?>Displays all
+          the existing Fund Transfer requests that are not yet complete or
+          have not been submitted.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5gi343b28y5 796n4wbk0lgn?>
+
+        <term><?xxe-sn 5gi343b28y5 796n4wbk0lgo?><guimenuitem
+        moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lgp?>FT
+        Inquiry</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5gi343b28y5 796n4wbk0lgq?>
+
+          <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lgr?>Displays the
+          existing FTs based on the specific search criteria.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5gi343b28y5 796n4wbk0lgs?>
+
+        <term><?xxe-sn 5gi343b28y5 796n4wbk0lgt?><guimenuitem
+        moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lgu?>FT
+        Maintenance</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5gi343b28y5 796n4wbk0lgv?>
+
+          <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lgw?>Maintain
+          unsigned, purged, and rejected FT transactions; update FT entities;
+          and set references</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+
+  <section role="TOPIC">
+    <?xxe-sn 5gi343b28y5 796n4wbk0lgx?>
+
+    <title><?xxe-sn 5gi343b28y5 796n4wbk0lgy?>FT Initiation</title>
+
+    <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lgz?>This section
+    describes the Fund Transfer Initiation part of the menu and the forms it
+    uses.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi343b28y5 796n4wbk0lh0?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0lh1?>FT Initiation
+      Functions</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lh2?>This part of the
+      menu contains several functions to create, maintain, and submit internal
+      and external fund transfer requests.<variablelist>
+          <?xxe-sn 5gi343b28y5 796n4wbk0lh3?>
+
+          <varlistentry>
+            <?xxe-sn 5gi343b28y5 796n4wbk0lh4?>
+
+            <term><?xxe-sn 5gi343b28y5 796n4wbk0lh5?><guimenuitem
+            moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lh6?>FT
+            Wires</guimenuitem></term>
+
+            <listitem>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lh7?>
+
+              <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lh8?>Create,
+              save, and submit a fund transfer request.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <?xxe-sn 5gi343b28y5 796n4wbk0lh9?>
+
+            <term><?xxe-sn 5gi343b28y5 796n4wbk0lha?><guimenuitem
+            moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lhb?>FT
+            Transfers</guimenuitem></term>
+
+            <listitem>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lhc?>
+
+              <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lhd?>Transfer
+              funds between accounts with different currencies.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <?xxe-sn 5gi343b28y5 796n4wbk0lhe?>
+
+            <term><?xxe-sn 5gi343b28y5 796n4wbk0lhf?><guimenuitem
+            moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lhg?>Edit
+            Transactions</guimenuitem></term>
+
+            <listitem>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lhh?>
+
+              <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lhi?>Review,
+              modify, and submit the fund transfer records that are created
+              and saved, but not submitted to the bank.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <?xxe-sn 5gi343b28y5 796n4wbk0lhj?>
+
+            <term><?xxe-sn 5gi343b28y5 796n4wbk0lhk?><guimenuitem
+            moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lhl?>Retrieve
+            Unsigned</guimenuitem></term>
+
+            <listitem>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lhm?>
+
+              <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lhn?>Review and
+              submit the fund transfer requests that have been created and
+              submitted by the user, but have not been released to the bank
+              because of insufficient privileges.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section condition="TITLE=FT Initiation - FT Wires;PERM=treasury_ft_access;ACCESS=TRTPT_01"
+             role="TOPIC">
+      <?xxe-sn 5gi343b28y5 796n4wbk0lho?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0lhp?>FT Initiation - FT
+      Wires</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lhq?>The form displayed
+      by the FT Wires function for initiating a fund transfer request is as
+      follows. The FT Wires menu displays a fund transfer request form that
+      can be used to create, save, and submit a fund transfer request. For
+      more information about the form, refer to the FT Initiation - General
+      Details section.</para>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0lhr?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0lhs?>FT Wires -
+        Navigation</title>
+
+        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lht?>To navigate to
+        the FT Spot function, from the tool bar, select <emphasis><?xxe-sn 5gi343b28y5 796n4wbk0lhu?>Treasury
+        Services &gt; Wires and Transfers &gt; FT Initiation</emphasis>, then
+        select <guimenuitem><?xxe-sn 5gi343b28y5 796n4wbk0lhv?>FT
+        Wire</guimenuitem> from the side left navigation menu. The
+        <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0lhw?>Create a Treasury
+        External Fund Transfer</guilabel> page appears.</para>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0lhx?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0lhy?>FT Wires - General
+        Details</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0lhz?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0li0?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0li1?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0li2?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0li3?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0li4?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0li5?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0li6?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0li7?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0li8?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0li9?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lia?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lib?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lic?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lid?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lie?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lif?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lig?>System
+                Id</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lih?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lii?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lij?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lik?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lil?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lim?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lin?>Non-editable)
+                Unique reference number generated by <xi:include
+                href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> for the Fund
+                Transfer trade when it is initiated. It is a non-editable,
+                auto-generated, and sequential unique ID.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lio?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lip?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0liq?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lir?>Customer
+                Reference</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lis?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lit?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0liu?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0liv?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0liw?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lix?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0liy?>(Optional)
+                Enter reference given by the customer for the trade. The data
+                is saved in the <xi:include href="../entities_en.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> database and not
+                sent to the treasury back office. Maximum of 20
+                characters.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0liz?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lj0?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lj1?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lj2?>Product
+                Code</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lj3?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lj4?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lj5?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lj6?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lj7?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lj8?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lj9?>(Non-editable)
+                Product code. By default, Fund Transfer is
+                displayed.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lja?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ljb?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ljc?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0ljd?>Application
+                Date</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lje?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ljf?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0ljg?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0ljh?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lji?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0ljj?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0ljk?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0ljl?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ljm?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ljn?>(Non-editable)
+                Date when the Fund Transfer Initiation request was originally
+                created. By Default, <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0ljo?>Application
+                Date</guilabel> displays the current business
+                date.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0ljp?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ljq?><guilabel><?xxe-sn 5gi343b28y5 796n4wbk0ljr?>Applicant
+                Details</guilabel></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ljs?></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ljt?>Name
+                and address of the applicant., and optionally the entity
+                (within the applicant company) making the FT Spot application.
+                The individual fields are described below.</entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lju?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ljv?><guilabel
+                role="bold"><?xxe-sn 5gi343b28y5 796n4wbk0ljw?>Entity</guilabel></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ljx?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ljy?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0ljz?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lk0?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0lk1?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lk2?>(Editable)
+                Entity mapped to the customer. This field is available only if
+                your company has entities defined and you are attached to one
+                or more entities. If you are attached to more than one entity,
+                click the magnifying glass icon to select one. If you are
+                attached to only one entity, the field is preset to that
+                entity and cannot be changed. This field is hidden if there
+                are no entities mapped to the customer. The magnifying glass
+                icon displays all the entities mapped to the customer</entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lk3?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lk4?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lk5?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lk6?>Name</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lk7?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lk8?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lk9?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lka?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lkb?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lkc?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lkd?>(Editable) Name
+                of the entity. This field is available only if an Entity is
+                selected. If Entity is not setup for a customer, then the
+                customer name entered in the customer profile is displayed, by
+                default.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lke?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lkf?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lkg?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lkh?>Address</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lki?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lkj?><inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lkk?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lkl?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lkm?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> (line 1)</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lkn?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lko?>(Editable)
+                Address entered in the Charge Account Address tab for the
+                Entity in Customer Maintenance by the administrator. If the
+                Entity is not setup for a customer, then the address entered
+                in the SWIFT tab of the Customer Profile is displayed. Maximum
+                of 35 characters for each address field.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0lkp?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0lkq?>FT Wires - Bank Details -
+        Issuing Bank</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0lkr?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0lks?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lkt?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lku?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lkv?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lkw?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lkx?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lky?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lkz?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ll0?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ll1?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ll2?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ll3?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0ll4?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0ll5?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ll6?><guilabel><?xxe-sn 5gi343b28y5 796n4wbk0ll7?>Issuing
+                Bank</guilabel></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ll8?></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ll9?>Bank to
+                which you want to send your FT Spot request. The individual
+                fields are described below and are mandatory.</entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lla?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0llb?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0llc?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lld?>Bank
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lle?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0llf?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0llg?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0llh?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lli?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0llj?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0llk?>Name of the
+                bank. The dropdown list shows a list of banks associated with
+                the customer profile. Customer can select any one value from
+                the dropdown list.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lll?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0llm?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lln?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0llo?>Issuer's
+                Reference</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0llp?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0llq?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0llr?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lls?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0llt?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0llu?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0llv?>(Mandatory)The
+                reference under which the transaction should be recorded.
+                Issuer's Reference indicates the description of the Customer
+                Reference to which the Treasury Customer ID is mapped. The
+                dropdown list shows the references that are defined for the
+                above selected Bank.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0llw?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0llx?>Issuing Bank - Transfer
+        Details</title>
+
+        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lly?>All the fields
+        are mandatory.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0llz?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0lm0?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lm1?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lm2?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lm3?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lm4?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lm5?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lm6?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lm7?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lm8?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lm9?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lma?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lmb?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lmc?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lmd?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lme?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lmf?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lmg?>Contract
+                Type</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lmh?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lmi?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lmj?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lmk?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lml?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lmm?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lmn?>(Non-editable)
+                Indicates the type of trade. This field displays Wire
+                Transfer.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lmo?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lmp?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lmq?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lmr?>Debit
+                Account</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lms?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lmt?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lmu?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lmv?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lmw?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lmx?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lmy?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0lmz?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ln0?>Enter
+                an account from which the fund can be debited for the fund
+                transfer trade. The magnifying glass icon displays all the
+                Call and Notice and settlement accounts setup in the treasury
+                back office for the customer.</entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0ln1?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ln2?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ln3?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0ln4?>Debit
+                Account Currency</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ln5?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ln6?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0ln7?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0ln8?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0ln9?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lna?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lnb?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0lnc?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lnd?>(Non-editable)
+                Currency of the account specified in the Debit Account
+                field</entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lne?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lnf?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lng?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lnh?>Payment
+                Currency Amount</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lni?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lnj?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lnk?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lnl?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lnm?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lnn?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lno?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0lnp?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lnq?>Enter
+                the currency and the amount that needs to be transferred. You
+                can either enter a currency code or select the payment
+                currency from the magnifying glass icon. If an incorrect
+                currency code is entered by the customer, then the following
+                error message is displayed: Currency xxx is not defined as a
+                valid currency. You can enter an amount in the Amount field.
+                Numeric. An error message is displayed if the value entered is
+                not numeric. Supports two places after decimal. If a value
+                entered has more than two places after decimal, then the
+                following error message is displayed: Value entered is not
+                valid. If a value is entered in the Payment Currency Amount
+                field, the Debit Account Currency field is disabled, otherwise
+                it is enabled. <note>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lnr?>
+
+                    <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lns?>A
+                    decimal value is not a valid value for the JPY currency.
+                    You can click the magnifying glass icon to select the
+                    Payment currency from the existing list.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lnt?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lnu?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lnv?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lnw?>Request
+                Date</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lnx?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lny?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lnz?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lo0?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lo1?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lo2?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lo3?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0lo4?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lo5?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lo6?>Settlement date
+                of the fund transfer request. Enter a specific date. The
+                dropdown list displays the following values from the Value
+                Date field: Days, Date, Months, Weeks, Years, CASH, SPOT, and
+                TOM. </para><para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lo7?>When
+                you select any of the values, a blank field is displayed
+                adjacent to the Request Date field. If you select Date, the
+                adjacent field has a dropdown calendar to enable you to select
+                the date. You can select the date from the calendar in the
+                adjacent field. If you select Days, then you must specify a
+                valid business day for the entered currency or currency pair.
+                If you select SPOT, then value date is two business days from
+                the current date. If you select CASH, then the value date is
+                the current date. If you select TOM, the value date is one
+                business day from the current date. If a date less than today
+                is selected, then the following error message is displayed:
+                Request Date must be greater than or equal to today. The value
+                can be entered in date format or as a pre-defined period (For
+                example, 6 Months or 2 Years).</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0lo8?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0lo9?>Issuing Bank - Select
+        Instructions</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0loa?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0lob?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0loc?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lod?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0loe?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lof?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0log?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0loh?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0loi?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0loj?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lok?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lol?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lom?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lon?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0loo?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lop?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0loq?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lor?>Instruction
+                Type</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0los?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lot?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lou?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lov?>
+
+                      <imagedata fileref="../images/char_radio.gif"
+                                 role="CHAR_RADIO" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0low?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lox?>(Optional)
+                Select one of the following types of instruction: Bank
+                Instructions or Free Format Instructions.</entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0loy?>When the customer
+        selects <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0loz?>Bank
+        Instructions</guilabel>, then the columns displayed in the Bank
+        Instructions section are as follows. The values set in the treasury
+        back office are displayed in this section.</para>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0lp0?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0lp1?>Select Instructions - Bank
+        Instructions</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0lp2?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0lp3?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lp4?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lp5?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lp6?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lp7?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lp8?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lp9?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lpa?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lpb?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lpc?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lpd?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lpe?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lpf?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lpg?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lph?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lpi?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lpj?>Select</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lpk?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lpl?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lpm?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lpn?>
+
+                      <imagedata fileref="../images/char_radio.gif"
+                                 role="CHAR_RADIO" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0lpo?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lpp?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lpq?>Selects the
+                transaction record.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lpr?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lps?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lpt?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lpu?>Ccy</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lpv?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lpw?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lpx?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lpy?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lpz?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lq0?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lq1?>Currency of the
+                Fund Transfer trade..</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lq2?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lq3?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lq4?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lq5?>Account</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lq6?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lq7?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lq8?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lq9?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lqa?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lqb?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lqc?>Account number
+                if the settlement account is non-nostro otherwise the field is
+                set to blank.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lqd?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lqe?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lqf?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lqg?>Instruction
+                ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lqh?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lqi?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lqj?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lqk?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lql?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lqm?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lqn?>Type of
+                instruction. Instruction ID can be: Standing or
+                Usual.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lqo?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lqp?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lqq?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lqr?>Beneficiary</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lqs?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lqt?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lqu?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lqv?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lqw?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lqx?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lqy?>Beneficiary of
+                the payment transaction. This field displays the short name of
+                the beneficiary if the Bank Identification Code (BIC).
+                Beneficiary is the name of the beneficiary's bank or the
+                financial institution where the payment is made.
+                </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lqz?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lr0?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lr1?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lr2?>Beneficiary
+                Swift ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lr3?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lr4?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lr5?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lr6?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lr7?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lr8?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lr9?>SWIFT ID of the
+                beneficiary</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lra?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lrb?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lrc?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lrd?>Beneficiary
+                Account</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lre?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lrf?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lrg?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lrh?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lri?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lrj?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lrk?>Settlement
+                account number of the beneficiary. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lrl?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lrm?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lrn?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lro?>Beneficiary
+                Bank</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lrp?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lrq?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lrr?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lrs?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lrt?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lru?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lrv?>Institution
+                with which the beneficiary maintains the account. If the
+                beneficiary bank BIC is defined, the bank short name
+                associated with the BIC is displayed in this
+                field.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lrw?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lrx?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lry?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lrz?>Beneficiary
+                Bank SWIFT ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ls0?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ls1?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0ls2?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0ls3?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0ls4?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ls5?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ls6?>SWIFT code that
+                identifies the beneficiary bank. </para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ls7?>Click the
+        <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0ls8?>Lookup</guibutton>
+        button in the last column to view the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0ls9?>Optional
+        Bank Details</guilabel> page, which provides additional details about
+        the selected settlement instruction. The following additional details
+        are displayed.</para>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0lsa?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0lsb?>Bank Instructions - Optional
+        Bank Details - Payment Beneficiary Details</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0lsc?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0lsd?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lse?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lsf?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lsg?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lsh?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lsi?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lsj?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lsk?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lsl?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lsm?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lsn?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lso?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lsp?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lsq?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lsr?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lss?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lst?>Swift
+                Charges Paid By</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lsu?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lsv?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lsw?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lsx?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lsy?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lsz?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lt0?>SWIFT charges
+                payee. Indicates whether the beneficiary (Beneficiary) or the
+                applicant (Applicant) pays the charges, or whether the charges
+                are shared (Shared) between them. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lt1?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lt2?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lt3?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lt4?>Ordering
+                Customer Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lt5?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lt6?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lt7?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lt8?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lt9?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lta?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ltb?>Name of the
+                ordering customer.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0ltc?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ltd?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lte?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0ltf?>Ordering
+                Customer Address, Ordering Customer Address 2, Ordering
+                Customer Address 3</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ltg?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lth?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lti?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0ltj?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0ltk?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ltl?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ltm?>Address of the
+                ordering customer. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0ltn?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lto?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ltp?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0ltq?>Ordering
+                Customer Account Number</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ltr?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lts?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0ltt?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0ltu?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0ltv?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ltw?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ltx?>Account number
+                of the ordering customer.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0lty?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0ltz?>Optional Bank Details -
+        Additional Details</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0lu0?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0lu1?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lu2?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lu3?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lu4?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lu5?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lu6?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lu7?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lu8?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lu9?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lua?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lub?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0luc?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lud?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lue?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0luf?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lug?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0luh?>Intermediary
+                Bank BIC code/SWIFT ID:</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lui?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0luj?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0luk?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lul?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lum?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lun?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0luo?>Optional) BIC
+                code or SWIFT ID of the intermediary bank. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lup?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0luq?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lur?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lus?>Intermediary
+                Bank Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lut?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0luu?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0luv?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0luw?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lux?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0luy?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0luz?>(Optional) Name
+                of the intermediary bank through whose account the funds are
+                paid. </para><note>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lv0?>
+
+                    <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lv1?>If a
+                    value is entered in the Intermediary Bank Name field, then
+                    the city, state, and country code values must be
+                    entered.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lv2?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lv3?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lv4?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lv5?>Intermediary
+                Bank Address, Intermediary Bank Address 2, Intermediary Bank
+                3</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lv6?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lv7?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lv8?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lv9?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lva?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lvb?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lvc?>(Optional)
+                Address of the intermediary bank.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lvd?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lve?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lvf?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lvg?>Intermediary
+                Bank Routing Number/ABA/TELEX:</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lvh?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lvi?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lvj?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lvk?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lvl?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lvm?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lvn?>(Optional)
+                Routing number, ABA, or Telex of the intermediary bank.
+                </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lvo?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lvp?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lvq?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lvr?>Special
+                Routing Instruction 1-6</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lvs?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lvt?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lvu?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lvv?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lvw?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lvx?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lvy?>(Optional)
+                Additional information from the sender to the
+                receiver</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0lvz?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0lw0?>Optional Bank Details -
+        Payment Details</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0lw1?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0lw2?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lw3?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lw4?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lw5?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lw6?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lw7?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lw8?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lw9?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lwa?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lwb?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lwc?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lwd?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lwe?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lwf?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lwg?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lwh?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lwi?>Payment
+                Details 1- 4</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lwj?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lwk?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lwl?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lwm?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0lwn?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lwo?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lwp?>(Optional)
+                Transaction details such as reason of the payment to be sent
+                to the beneficiary. If the payment details are not entered in
+                the treasury back office, then the fields remain blank.
+                </para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lwq?>When the customer
+        selects <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0lwr?>Free Format
+        Instructions</guilabel> in the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0lws?>Bank
+        Payment Instructions</guilabel> section, a confirmation message
+        appears. Click <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0lwt?>Ok</guibutton>
+        to confirm the selection. The <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0lwu?>Beneficiary
+        Details</guilabel> section is displayed with the following
+        information.</para>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0lwv?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0lww?>Free Format Instructions -
+        Beneficiary Details</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0lwx?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0lwy?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lwz?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lx0?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0lx1?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lx2?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lx3?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lx4?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lx5?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lx6?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lx7?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lx8?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lx9?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0lxa?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lxb?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lxc?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lxd?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lxe?>Beneficiary
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lxf?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lxg?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lxh?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lxi?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lxj?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lxk?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lxl?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0lxm?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lxn?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lxo?>Customer's
+                financial institution where payment is made. Maximum of 35
+                characters. Click the magnifying glass icon to select a
+                beneficiary from the existing list of beneficiaries previously
+                entered in the Beneficiary Master page in the Administration
+                tab. This field is mandatory. </para><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lxp?>To select a
+                Beneficiary Name using the magnifying glass
+                icon:</para><orderedlist>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lxq?>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lxr?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lxs?>Click
+                      the magnifying glass icon. A popup window with the list
+                      of beneficiary names appears.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lxt?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lxu?>To
+                      refine the beneficiary list, enter values in the
+                      <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0lxv?>Beneficiary
+                      Name</guilabel>, <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0lxw?>Entity</guilabel>,
+                      and <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0lxx?>Account
+                      </guilabel>fields. Click <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0lxy?>Search</guibutton>.
+                      The list of beneficiary appears</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lxz?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ly0?>Select
+                      the required <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0ly1?>Beneficiary
+                      Name</guilabel>. The beneficiary details of the selected
+                      record are populated in the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0ly2?>Beneficiary
+                      Details</guilabel> section.</para>
+                    </listitem>
+                  </orderedlist></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0ly3?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ly4?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ly5?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0ly6?>Beneficiary
+                Address 1</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ly7?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ly8?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0ly9?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lya?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lyb?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lyc?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lyd?>Address of the
+                beneficiary. Maximum of 35 characters. This field is
+                mandatory.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lye?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lyf?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lyg?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lyh?>Beneficiary
+                Address 2</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lyi?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lyj?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lyk?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lyl?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lym?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lyn?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lyo?>Address of the
+                beneficiary. Maximum of 35 characters. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lyp?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lyq?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lyr?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lys?>Beneficiary
+                City/State</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lyt?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lyu?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lyv?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lyw?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lyx?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lyy?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lyz?>City and state
+                of the beneficiary. Maximum of 32 characters. This field is
+                mandatory.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lz0?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lz1?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lz2?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lz3?>Beneficiary
+                Country</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lz4?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lz5?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lz6?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lz7?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lz8?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lz9?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lza?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0lzb?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lzc?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lzd?>Country of the
+                beneficiary. Select the country from the magnifying glass
+                icon. Maximum of 2 characters. This field is
+                mandatory.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lze?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lzf?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lzg?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lzh?>Beneficiary
+                Account Number</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lzi?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lzj?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lzk?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lzl?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lzm?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lzn?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lzo?>Settlement
+                account number of the beneficiary. Maximum of 33 characters.
+                This field is mandatory.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0lzp?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lzq?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lzr?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0lzs?>Beneficiary
+                Bank BIC Code/SWIFT ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lzt?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lzu?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0lzv?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0lzw?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0lzx?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0lzy?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0lzz?>(Optional)
+                SWIFT code or BIC code that identifies the beneficiary bank.
+                Maximum of 11 characters. Note: You need to either specify a
+                value in Beneficiary Bank BIC Code/SWIFT ID field or in the
+                following fields: Beneficiary Bank, Beneficiary Bank Branch
+                Name, Beneficiary Bank Address 1, Beneficiary Bank City/State,
+                and Beneficiary Bank Country. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m00?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m01?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m02?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m03?>Beneficiary
+                Bank</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m04?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m05?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m06?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m07?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m08?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m09?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m0a?>Name of the
+                beneficiary bank receiving the transfer. Maximum of 35
+                characters. This field is mandatory.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m0b?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m0c?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m0d?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m0e?>Beneficiary
+                Bank Branch Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m0f?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m0g?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m0h?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m0i?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m0j?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m0k?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m0l?>(Optional)
+                Branch name of the beneficiary bank. Maximum of 35
+                characters.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m0m?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m0n?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m0o?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m0p?>Beneficiary
+                Bank Address 1</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m0q?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m0r?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m0s?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m0t?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m0u?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m0v?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m0w?>(Optional)
+                Address of the beneficiary bank receiving the transfer.
+                Maximum of the 35 characters. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m0x?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m0y?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m0z?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m10?>Beneficiary
+                Bank City/State</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m11?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m12?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m13?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m14?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m15?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m16?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m17?>Name of the
+                city or state of the beneficiary bank. Maximum of 32
+                characters. This field is mandatory.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m18?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m19?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m1a?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m1b?>Beneficiary
+                Bank Country</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m1c?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m1d?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m1e?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m1f?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m1g?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m1h?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m1i?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0m1j?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m1k?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m1l?>Country of the
+                beneficiary bank. Select the country from the magnifying glass
+                icon. Maximum of 2 characters. This field is mandatory.
+                </para><para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m1m?>To
+                select a <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m1n?>Beneficiary
+                Bank Country</guilabel> using the magnifying glass icon:
+                </para><orderedlist>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m1o?>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m1p?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m1q?>Click
+                      the magnifying glass icon. The <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m1r?>List
+                      of Countries</guilabel> popup window appears.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m1s?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m1t?>To
+                      refine the list of countries, enter values in the
+                      <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m1u?>Name</guilabel><guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m1v?>
+                      </guilabel>field. Click <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0m1w?>Search</guibutton>.
+                      The updated list appears.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m1x?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m1y?>Click
+                      the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m1z?>ISO
+                      Code</guilabel> of the required country. The selected
+                      country code is displayed in the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m20?>Beneficiary
+                      Bank Country</guilabel> field.</para>
+                    </listitem>
+                  </orderedlist></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m21?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m22?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m23?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m24?>Beneficiary
+                Bank Routing Number/ABA/TELEX</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m25?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m26?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m27?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m28?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m29?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m2a?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m2b?>(Optional)
+                Routing number, ABA, Telex of the beneficiary bank. Maximum of
+                33 characters. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m2c?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m2d?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m2e?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m2f?>Ordering
+                Customer Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m2g?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m2h?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m2i?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m2j?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m2k?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m2l?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m2m?>(Optional) Name
+                of the ordering customer. Maximum of 35 characters.
+                </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m2n?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m2o?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m2p?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m2q?>Ordering
+                Customer Account Number</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m2r?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m2s?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m2t?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m2u?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m2v?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m2w?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m2x?>(Optional)
+                Account number of the ordering customer. Maximum of 33
+                characters.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m2y?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m2z?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m30?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m31?>Ordering
+                Customer Address 1</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m32?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m33?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m34?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m35?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m36?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m37?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m38?>(Optional)
+                Address of the ordering customer. Maximum of 33 characters.
+                </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m39?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m3a?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m3b?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m3c?>Ordering
+                Customer City/State</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m3d?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m3e?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m3f?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m3g?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m3h?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m3i?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m3j?>(Optional) City
+                and state of the ordering customer. Maximum of 32 characters.
+                </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m3k?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m3l?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m3m?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m3n?>Ordering
+                Customer Country</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m3o?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m3p?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m3q?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m3r?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m3s?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m3t?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m3u?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0m3v?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m3w?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m3x?>(Optional)
+                Country of the ordering customer. Select the country from the
+                magnifying glass icon. Maximum of 2 characters. </para><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m3y?>To select a
+                <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m3z?>Ordering Customer
+                Country</guilabel> using the magnifying glass icon:
+                </para><orderedlist>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m40?>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m41?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m42?>Click
+                      the magnifying glass icon. The <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m43?>List
+                      of Countries</guilabel> popup window appears.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m44?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m45?>To
+                      refine the list of countries, enter values in the
+                      <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m46?>Name</guilabel><guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m47?>
+                      </guilabel>field. Click <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0m48?>Search</guibutton>.
+                      The updated list appears.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m49?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m4a?>Click
+                      the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m4b?>ISO
+                      Code</guilabel> of the required country. The selected
+                      country code is displayed in the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m4c?>Ordering
+                      Customer Country</guilabel> field.</para>
+
+                      <note>
+                        <?xxe-sn 5gi343b28y5 796n4wbk0m4d?>
+
+                        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m4e?>The
+                        fields related to the ordering customer are configured
+                        only if the customer has permissions</para>
+                      </note>
+                    </listitem>
+                  </orderedlist></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m4f?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m4g?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m4h?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m4i?>Swift
+                Charges paid by</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m4j?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m4k?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m4l?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m4m?>
+
+                      <imagedata fileref="../images/char_radio.gif"
+                                 role="CHAR_RADIO" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0m4n?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m4o?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m4p?>SWIFT charges
+                payee. Indicates whether the beneficiary (Beneficiary) or the
+                applicant (Applicant) pays the charges, or whether the charges
+                are shared (Shared) between them. Valid options are:
+                Applicant, Beneficiary, or Shared.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0m4q?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0m4r?>Bank Payment Instructions -
+        Additional Instructions</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0m4s?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0m4t?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0m4u?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0m4v?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0m4w?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0m4x?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m4y?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m4z?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m50?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m51?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m52?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m53?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m54?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0m55?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m56?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m57?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m58?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m59?>Intermediary
+                Bank BIC code/SWIFT ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m5a?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m5b?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m5c?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m5d?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m5e?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m5f?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m5g?>(Optional) BIC
+                code of the beneficiary bank. Maximum of 11 characters. Note:
+                You need to either specify a value in Intermediary Bank BIC
+                Code/SWIFT ID field or in the following fields: Intermediary
+                Bank Name, Intermediary Bank Address 1, Intermediary
+                City/State, and Intermediary Country .</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m5h?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m5i?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m5j?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m5k?>Intermediary
+                Bank Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m5l?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m5m?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m5n?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m5o?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m5p?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m5q?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m5r?>(Optional) Name
+                of the intermediary bank. Maximum of 35 characters. Note: If a
+                value is entered in the Intermediary Bank Name field, then the
+                city, state, and country code is mandatory to be entered.
+                </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m5s?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m5t?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m5u?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m5v?>Intermediary
+                Bank Address 1</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m5w?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m5x?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m5y?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m5z?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m60?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m61?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m62?>(Optional)
+                Address of the intermediary bank. Maximum of 35 characters.
+                </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m63?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m64?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m65?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m66?>Intermediary
+                Country</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m67?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m68?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m69?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m6a?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m6b?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m6c?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m6d?>(Optional)
+                Country of the intermediary bank. Select the country from the
+                magnifying glass icon.</para><para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m6e?>To
+                select an <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m6f?>Intermediary
+                Country</guilabel> using the magnifying glass
+                icon:</para><orderedlist>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m6g?>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m6h?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m6i?>Click
+                      the magnifying glass icon. The <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m6j?>List
+                      of Countries</guilabel> popup window appears.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m6k?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m6l?>To
+                      refine the list of countries, enter values in the
+                      <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m6m?>Name</guilabel><guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m6n?>
+                      </guilabel>field. Click <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0m6o?>Search</guibutton>.
+                      The updated list appears.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m6p?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m6q?>Click
+                      the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m6r?>ISO
+                      Code</guilabel> of the required country. The selected
+                      country code is displayed in the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0m6s?>Intermediate
+                      Bank Country</guilabel> field.</para>
+                    </listitem>
+                  </orderedlist></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m6t?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m6u?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m6v?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m6w?>Intermediary
+                Bank Routing Number/ABA/TELEX</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m6x?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m6y?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m6z?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m70?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m71?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m72?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m73?>(Optional)
+                Routing number, ABA, Telex of the intermediary bank Maximum of
+                34 characters. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m74?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m75?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m76?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m77?>Special
+                Routing Instruction 1-6</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m78?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m79?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m7a?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m7b?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m7c?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m7d?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m7e?>(Optional)
+                Additional information from the sender to the receiver.
+                Maximum of 33 characters.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0m7f?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0m7g?>Bank Payment Instructions -
+        Payment Details</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0m7h?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0m7i?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0m7j?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0m7k?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0m7l?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0m7m?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m7n?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m7o?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m7p?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m7q?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m7r?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m7s?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m7t?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0m7u?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m7v?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m7w?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m7x?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m7y?>Payment
+                Details 1-4</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m7z?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m80?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m81?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m82?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0m83?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m84?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m85?>(Optional)
+                Transaction details such as reason of the payment to be sent
+                to the beneficiary. Maximum of 35 characters. </para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0m86?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0m87?>Action Buttons</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0m88?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0m89?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0m8a?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0m8b?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0m8c?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0m8d?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m8e?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m8f?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m8g?>Name</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m8h?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m8i?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m8j?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m8k?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0m8l?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m8m?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m8n?><guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m8o?>
+                Save</guilabel></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m8p?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m8q?><inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m8r?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m8s?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0m8t?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m8u?>Saves
+                the current fund transfer request. The record will be saved
+                with a status of Incomplete and can be updated and finalized
+                at a later time. The following message is displayed in
+                <xi:include href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/>: Your fund
+                transfer FTxxxxxxxxxxxxxx has been successfully saved as a
+                draft. Click the Review and print the transaction details link
+                to view and print the confirmation. The Event Details, General
+                Details, Bank Details, Applicant Details, and Transfer Details
+                sections are displayed. You can retrieve the saved
+                instructions from the Edit Transactions menu and edit the
+                details entered and submit it at a later date. Note: The
+                Settlement Details section is displayed only for the
+                free-format instructions.</entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m8v?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m8w?><guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m8x?>
+                Submit</guilabel></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m8y?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m8z?><inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m90?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m91?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0m92?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m93?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m94?>Submits the
+                fund transfer request to the bank. When you click Submit, the
+                Deal Summary popup window is displayed with Accept and Reject
+                buttons. </para><para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m95?>If
+                you click: </para><itemizedlist>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m96?>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m97?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m98?>Accept,
+                      a confirmation message indicating the submission of the
+                      specified data is displayed with Ok and Cancel buttons.
+                      Click Ok to submit the fund transfer request. If you
+                      have sufficient privileges, the fund transfer request is
+                      released to the bank. The Review and print the
+                      transaction details link is displayed. If you do not
+                      have sufficient privileges, the Submit Fund Transfer
+                      Initiation page appears, indicating that due to
+                      insufficient privileges, the request has been saved but
+                      not released to the bank and an authorized person can
+                      release the transaction. Click the Review and print the
+                      transaction details link to view and print the
+                      confirmation. For more information about the Review and
+                      print the transaction details link, refer the
+                      description provided for the Save button.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m99?>
+
+                      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m9a?>Reject,
+                      a confirmation message indicating that the request has
+                      been rejected is displayed. Click Ok to reject.</para>
+                    </listitem>
+                  </itemizedlist><para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m9b?>When
+                you submit a cross-currency wire transaction, <xi:include
+                href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> displays a rate
+                with the time period within which you must accept or reject
+                the rate. Otherwise, the following error message is displayed:
+                Deal has not been completed. Return to the entry screen to
+                request a new rate. If you accept the rate within a specified
+                time period and you have authorization to submit the
+                cross-currency wire transaction, then a confirmation message
+                is displayed indicating that the transaction has been
+                successfully submitted to the bank with the Review and print
+                the transaction details link. If you do not have sufficient
+                privileges, the Submit Fund Transfer Initiation page appears,
+                indicating that due to insufficient privileges, the request
+                has been saved but not released to the bank and an authorized
+                person can release the transaction. Click Review and print the
+                transaction details to view and print the confirmation.
+                </para><note>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m9c?>
+
+                    <itemizedlist>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m9d?>
+
+                      <listitem>
+                        <?xxe-sn 5gi343b28y5 796n4wbk0m9e?>
+
+                        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m9f?>The
+                        balance amount is verified in the treasury back office
+                        if a Call and Notice account is specified in the Debit
+                        Account field. If sufficient amount is not available
+                        in the account to complete the requested transaction,
+                        then the following error message is displayed:
+                        Overdraft account not found.</para>
+                      </listitem>
+
+                      <listitem>
+                        <?xxe-sn 5gi343b28y5 796n4wbk0m9g?>
+
+                        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m9h?>If
+                        you submit a wire transaction without selecting the
+                        instructions, then an error message must be displayed
+                        indicating that the instructions must be
+                        selected.</para>
+                      </listitem>
+
+                      <listitem>
+                        <?xxe-sn 5gi343b28y5 796n4wbk0m9i?>
+
+                        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m9j?>The
+                        submission is not accepted after the specified payment
+                        hours.</para>
+                      </listitem>
+                    </itemizedlist>
+                  </note></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m9k?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m9l?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m9m?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m9n?>Cancel</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m9o?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m9p?><inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0m9q?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0m9r?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0m9s?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m9t?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m9u?>Cancels the
+                creation of the fund transfer request. If Cancel is selected,
+                the Treasury Fund Transfer Module Presentation page is
+                displayed.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0m9v?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m9w?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0m9x?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0m9y?>Help</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0m9z?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ma0?><inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0ma1?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0ma2?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0ma3?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ma4?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ma5?>Displays an
+                online help facility that describes the fields associated with
+                the fund transfer record.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0ma6?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ma7?><guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0ma8?>
+                Clear</guilabel></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0ma9?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0maa?><inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0mab?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0mac?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0mad?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mae?>Clears
+                the details specified in the Bank Payment
+                Instructions.</entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0maf?>In the
+        <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0mag?>Review and print the
+        transaction details</guilabel> popup window, use the following buttons
+        to export, print, or close the confirmation.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0mah?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0mai?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0maj?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0mak?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0mal?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0mam?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0man?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mao?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0map?>Name</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0maq?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mar?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mas?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mat?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0mau?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mav?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0maw?><guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0max?>Export</guilabel></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0may?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0maz?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0mb0?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0mb1?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0mb2?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mb3?>Saves a
+                confirmation in PDF format.</entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mb4?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mb5?><guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mb6?>Print</guilabel></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mb7?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mb8?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0mb9?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0mba?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0mbb?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mbc?>Prints
+                a confirmation.</entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mbd?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mbe?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mbf?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mbg?>Close</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mbh?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mbi?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0mbj?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0mbk?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0mbl?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mbm?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mbn?>Closes the
+                confirmation window. </para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section condition="TITLE=FT Initiation - FT Transfers;PERM=treasury_ft_access;ACCESS=TRINT_01"
+             role="TOPIC">
+      <?xxe-sn 5gi343b28y5 796n4wbk0mbo?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0mbp?>FT Initiation - FT
+      Transfers</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mbq?>The FT Transfers
+      menu displays a fund transfer request form that can be used to request a
+      cross-currency fund transfer. For information about General Details,
+      Bank Details, and actions buttons in the form, refer to the FT
+      Initiation - FT Wires section. The Transfer Details are described in the
+      FT Transfers - Transfer Details section below.</para>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0mbr?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0mbs?>FT Transfers -
+        Navigation</title>
+
+        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mbt?>To navigate to
+        the FT Transfers menu, select <emphasis><?xxe-sn 5gi343b28y5 796n4wbk0mbu?>Treasury
+        services &gt; Wires and Transfer &gt; FT Initiation &gt; FT
+        Transfers</emphasis> from the side left navigation menu. The
+        <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0mbv?>Create a Treasury
+        Internal Fund Transfer</guilabel> page with a form to imitate both
+        single and cross-currency fund transfer is displayed.</para>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5gi343b28y5 796n4wbk0mbw?>
+
+        <title><?xxe-sn 5gi343b28y5 796n4wbk0mbx?>FT Transfers - Transfer
+        Details</title>
+
+        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mby?>All the fields
+        are mandatory.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0mbz?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5gi343b28y5 796n4wbk0mc0?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0mc1?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5gi343b28y5 796n4wbk0mc2?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5gi343b28y5 796n4wbk0mc3?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0mc4?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mc5?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mc6?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mc7?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mc8?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mc9?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mca?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mcb?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0mcc?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mcd?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mce?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mcf?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mcg?>Contract
+                Type</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mch?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mci?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0mcj?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0mck?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0mcl?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mcm?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mcn?>(Non-editable)
+                Indicates the type of trade. This field displays Wire
+                Transfer.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mco?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mcp?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mcq?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mcr?>Debit
+                Account Currency</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mcs?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mct?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0mcu?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0mcv?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5gi343b28y5 796n4wbk0mcw?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mcx?>(Non-editable)
+                Currency of the account specified in the Debit Account
+                field</entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mcy?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mcz?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0md0?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0md1?>Credit
+                Account</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0md2?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0md3?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0md4?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0md5?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0md6?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0md7?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0md8?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0md9?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mda?>Enter
+                an account to which funds would be credited for the fund
+                transfer trade. The magnifying glass icon displays the Call
+                and notice and settlement accounts setup in the treasury back
+                office for the customer. Note: If you select the Credit
+                Account without selecting the entity, then an error message is
+                displayed indicating that the user must first select the
+                entity.</entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mdb?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mdc?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mdd?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mde?>Funds
+                Transfer Currency/ Amount</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mdf?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mdg?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0mdh?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0mdi?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0mdj?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0mdk?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0mdl?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0mdm?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mdn?>Enter
+                the currency and the amount that needs to be transferred. You
+                can either enter a currency code or select the payment
+                currency from the magnifying glass icon. If an incorrect
+                currency code is entered by the customer, then the following
+                error message is displayed: Currency xxx is not defined as a
+                valid currency. You can enter an amount in the Amount field.
+                Numeric. An error message is displayed if the value entered is
+                not numeric. Supports two places after decimal. If a value
+                entered has more than two places after decimal, then the
+                following error message is displayed: Value entered is not
+                valid. You can either enter <note>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0mdo?>
+
+                    <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mdp?>A
+                    decimal value is not a valid value for the JPY currency.
+                    You can click the magnifying glass icon to select the
+                    Payment currency from the existing list.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mdq?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mdr?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mds?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mdt?>Request
+                Date</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mdu?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mdv?>
+                <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0mdw?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0mdx?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5gi343b28y5 796n4wbk0mdy?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5gi343b28y5 796n4wbk0mdz?>
+
+                    <imageobject>
+                      <?xxe-sn 5gi343b28y5 796n4wbk0me0?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5gi343b28y5 796n4wbk0me1?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0me2?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0me3?>Settlement date
+                of the fund transfer request. Enter a specific date. The
+                dropdown list displays the following values from the Value
+                Date field: Days, Date, Months, Weeks, Years, CASH, SPOT, and
+                TOM. </para><para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0me4?>When
+                you select any of the values, a blank field is displayed
+                adjacent to the Request Date field. If you select Date, the
+                adjacent field has a dropdown calendar to enable you to select
+                the date. You can select the date from the calendar in the
+                adjacent field. If you select Days, then you must specify a
+                valid business day for the entered currency or currency pair.
+                If you select SPOT, then value date is two business days from
+                the current date. If you select CASH, then the value date is
+                the current date. If you select TOM, the value date is one
+                business day from the current date. If a date less than today
+                is selected, then the following error message is displayed:
+                Request Date must be greater than or equal to today. The value
+                can be entered in date format or as a pre-defined period (For
+                example, 6 Months or 2 Years).</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi343b28y5 796n4wbk0me5?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0me6?>Edit Transactions</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0me7?>The
+      <guisubmenu><?xxe-sn 5gi343b28y5 796n4wbk0me8?>Edit
+      Transactions</guisubmenu> menu displays a list of fund transfer records
+      that are created and saved, but not submitted to the bank. The records
+      that are not submitted due to insufficient privileges are also saved and
+      displayed in the Edit Transactions menu. You can review, modify, and
+      submit these records. When this option is selected from the side
+      navigation menu of the <emphasis><?xxe-sn 5gi343b28y5 796n4wbk0me9?>Treasury
+      services &gt; Wires and Transfer &gt; FT Initiation &gt; Edit
+      Transactions</emphasis>, the List of Draft Treasury Fund Transfers page
+      is displayed, it allows a fund transfer request that a user has already
+      created and saved, to be completed. Click the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0mea?>Search
+      Options</guilabel> link to display the fields that can be used to filter
+      the list. Only complete the fields that are required for the filter.
+      Click the System ID column of the required entry to open it for further
+      editing. For more information about the action buttons, refer to the
+      Initiation - FT Wires section.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi343b28y5 796n4wbk0meb?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0mec?>Retrieve Unsigned</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0med?>The
+      <guisubmenu><?xxe-sn 5gi343b28y5 796n4wbk0mee?>Retrieve
+      Unsigned</guisubmenu> menu displays a list of fund transfer requests
+      that have been created and saved by the users in the bank, but have not
+      been successfully submitted to the treasury back office because the user
+      had insufficient privileges. Records that were simply saved with no
+      attempt to submit them are not included. You can review and submit these
+      records.</para>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mef?>When this option is
+      selected from the side navigation menu of the <emphasis><?xxe-sn 5gi343b28y5 796n4wbk0meg?>Treasury
+      services &gt; Wires and Transfer &gt; FT Initiation &gt; Retrieve
+      Unsigned</emphasis>, the List of Unsigned Treasury Fund Transfers page
+      is displayed. Click the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0meh?>Search
+      Options</guilabel> link to display the fields that can be used to filter
+      the list. Only complete the fields that are required for the filter.
+      Click the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0mei?>System
+      Id</guilabel> column of the required entry to open it in a non-editable
+      mode to review the data and perform the submission. When clicked, the
+      Users icon will display the user that created the transaction, and any
+      users that have edited, authorized, or verified it. If there is
+      sufficient authorization in the users' profile, multiple records can be
+      submitted in a single operation directly from the list. You can use the
+      check box to select the records that needs to be submitted. Click
+      <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0mej?>Submit</guibutton> to
+      submit all the selected records.</para>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mek?>The result of the
+      action is then returned with a list of records that have now been
+      successfully sent to the treasury back office along with a list of
+      records that have again failed validation. The updated list of unsigned
+      records is displayed. The <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0mel?>Preview</guibutton>
+      button enables you to see the deal summary and the Return button enables
+      you to reject the trade and remove the transaction from the Retrieve
+      Unsigned queue. For more information about the Submit, Return, Cancel,
+      and Help action buttons, refer to the Initiation - FT Wires
+      section.</para>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi343b28y5 796n4wbk0mem?>
+
+    <title><?xxe-sn 5gi343b28y5 796n4wbk0men?>Pending FTs</title>
+
+    <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0meo?>This function will
+    display a list of all the FT trade records that have not been approved by
+    the bank. These can be edited or submitted as required by any user with
+    the appropriate authorities.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi343b28y5 796n4wbk0mep?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0meq?>Pending FTs -
+      Navigation</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mer?>To navigate to the
+      <guimenuitem><?xxe-sn 5gi343b28y5 796n4wbk0mes?>Pending
+      FTs</guimenuitem> function from the toolbar, select <emphasis><?xxe-sn 5gi343b28y5 796n4wbk0met?>Treasury
+      Services &gt; Wires and Transfers</emphasis> then select
+      <guimenuitem><?xxe-sn 5gi343b28y5 796n4wbk0meu?>Pending
+      FTs</guimenuitem> from the side left navigation menu. The
+      <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0mev?>List of Pending Treasury
+      Fund Transfer Transactions</guilabel> page appears.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi343b28y5 796n4wbk0mew?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0mex?>Pending FTs Selection</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mey?>When this function
+      is selected, the list of all the existing pending FT transactions is
+      displayed. These transactions can be edited or submitted as required by
+      any user with the appropriate authorities. Click the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0mez?>Search
+      Options</guilabel> link to display a list of search criteria fields that
+      can be used to filter the list. Only complete the fields that are
+      required for the filter. The list can be searched by entering search
+      criteria in the System ID, Entity, Product Type, Ccy, and Beneficiary
+      Name fields. To display all the records, enter an asterisk in any of the
+      criteria fields.</para>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mf0?>The following
+      columns are returned for the list of Pending FTs:</para>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mf1?><informaltable
+          role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0mf2?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5gi343b28y5 796n4wbk0mf3?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0mf4?></colspec>
+
+            <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5gi343b28y5 796n4wbk0mf5?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0mf6?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mf7?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mf8?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mf9?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mfa?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mfb?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0mfc?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mfd?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mfe?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mff?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mfg?>System
+                Id</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mfh?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mfi?>Unique
+                reference number generated by <xi:include
+                href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> for the FT trade
+                request, when it was initiated.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mfj?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mfk?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mfl?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mfm?>Entity</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mfn?>Entity
+                mapped to the customer. This field is available only if your
+                company has entities. This field is hidden if there are no
+                entities mapped to the customer.</entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mfo?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mfp?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mfq?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mfr?>Type</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mfs?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mft?>Type of record.
+                (New, Message Amend Instructions etc.)</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mfu?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mfv?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mfw?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mfx?>Status</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mfy?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mfz?>Status of the
+                record.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mg0?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mg1?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mg2?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mg3?>Beneficiary
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mg4?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mg5?>Customer's
+                financial institution where the payment is
+                made.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mg6?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mg7?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mg8?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mg9?>Ccy</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mga?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mgb?>Currency of the
+                transaction.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mgc?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mgd?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mge?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mgf?>Amount</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mgg?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mgh?>Amount of the
+                fund transfer.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mgi?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mgj?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mgk?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mgl?>Product
+                Type</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mgm?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mgn?>Type of the
+                product.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mgo?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mgp?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mgq?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mgr?>Input</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mgs?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mgt?>Last modified
+                date of the transaction.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mgu?>Each record is
+      shown with one or more action icons to the left of the entry, depending
+      on its status. The <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0mgv?>Lookup</guibutton>
+      button displays the Event Details, General Details, Applicant Details,
+      Bank Details, Contract Details, and Settlement Details. The
+      <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0mgw?>History</guibutton> button
+      displays the history of the file. The history of the file includes the
+      Consolidated Summary View and the Foreign Exchange Inquiry - History
+      section. The <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0mgx?>View in
+      Control Mode</guibutton> button displays an editable record in Control
+      mode. (View only) . Only Draft and Incomplete (unauthorized) entries can
+      be edited by clicking the <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0mgy?>Edit</guibutton>
+      icon in the left hand column of the entry. The Open Draft Treasury Fund
+      Transfer page is displayed. You can edit and submit the pending fund
+      transfer record. For more information about the action buttons, refer to
+      the Initiation - FT Wires section. You can only view the submitted
+      entries.</para>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mgz?>There is also a
+      download button that allows the results to be saved as a file on the
+      executing PC. Click this button and select the required option from the
+      list shown. The options are:</para>
+
+      <itemizedlist role="TEXT">
+        <?xxe-sn 5gi343b28y5 796n4wbk0mh0?>
+
+        <listitem>
+          <?xxe-sn 5gi343b28y5 796n4wbk0mh1?>
+
+          <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mh2?><type><?xxe-sn 5gi343b28y5 796n4wbk0mh3?>Spreadsheet</type>
+          downloads the list to the PC as MS-Excel file.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5gi343b28y5 796n4wbk0mh4?>
+
+          <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mh5?><type><?xxe-sn 5gi343b28y5 796n4wbk0mh6?>CSV</type>
+          downloads the list to the PC as Comma-Separated Values file.</para>
+        </listitem>
+      </itemizedlist>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mh7?>Use the
+      <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0mh8?>CSV</guilabel> option to
+      export the list as a report allowing it to be customized further for
+      various office productivity tools. When the browser displays the
+      <literal moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mh9?>File
+      Download</literal> prompt, save the file (default name is <filename
+      moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mha?>pendingIP.xxx</filename>)
+      or directly open it to launch <productname><?xxe-sn 5gi343b28y5 796n4wbk0mhb?>Excel</productname>
+      if it is available on the workstation.</para>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5gi343b28y5 796n4wbk0mhc?>
+
+    <title><?xxe-sn 5gi343b28y5 796n4wbk0mhd?>FT Inquiry</title>
+
+    <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mhe?>This function will
+    display a list of all the FT trade records that have been submitted to the
+    bank and accepted. These can only be viewed.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi343b28y5 796n4wbk0mhf?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0mhg?>FT Inquiry -
+      Navigation</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mhh?>To navigate to the
+      <guimenuitem><?xxe-sn 5gi343b28y5 796n4wbk0mhi?>FT Inquiry</guimenuitem>
+      function from the toolbar, select <emphasis><?xxe-sn 5gi343b28y5 796n4wbk0mhj?>Treasury
+      Services &gt; Wires and Transfers</emphasis>, then select
+      <guimenuitem><?xxe-sn 5gi343b28y5 796n4wbk0mhk?>FT Inquiry</guimenuitem>
+      - ALL from the side left navigation menu. The <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0mhl?>Inquiry
+      - List of Treasury Fund Transfer Transactions </guilabel> page
+      appears.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi343b28y5 796n4wbk0mhm?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0mhn?>FT Inquiry Selection</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mho?>When this function
+      is selected, the list of all the Fund Transfer records that have been
+      submitted to the bank and have been accepted by the bank is displayed.
+      Click the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0mhp?>Search
+      Options</guilabel> link to display a list of search criteria fields that
+      can be used to filter the list. Only complete the fields that are
+      required for the filter. The list can be searched by entering search
+      criteria in the System Id, Entity, Product Type, Bank Ref, Our Ref, Ccy,
+      and Beneficiary Name fields. To display all the records, enter an
+      asterisk in any of the criteria fields.</para>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mhq?>The following
+      columns are displayed.</para>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mhr?><informaltable
+          role="TEXT">
+          <?xxe-sn 5gi343b28y5 796n4wbk0mhs?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5gi343b28y5 796n4wbk0mht?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5gi343b28y5 796n4wbk0mhu?></colspec>
+
+            <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5gi343b28y5 796n4wbk0mhv?></colspec>
+
+            <thead>
+              <?xxe-sn 5gi343b28y5 796n4wbk0mhw?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mhx?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mhy?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mhz?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mi0?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mi1?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5gi343b28y5 796n4wbk0mi2?>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mi3?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mi4?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mi5?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mi6?>System
+                Id</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mi7?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mi8?>Unique
+                reference number generated by <xi:include
+                href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> for the FT trade
+                request, when it was initiated.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mi9?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mia?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mib?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mic?>Entity</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mid?>Entity
+                mapped to the customer.</entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mie?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mif?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mig?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mih?>Bank
+                Ref.</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mii?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mij?>Treasury Back
+                Office reference number that the bank uses to identify the FT
+                trade.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mik?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mil?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mim?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0min?>Our
+                Ref.</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mio?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mip?>Customer
+                reference associated with the FT trade request.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0miq?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mir?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mis?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mit?>Beneficiary
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0miu?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0miv?>Customer's
+                financial institution where the payment is
+                made.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0miw?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mix?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0miy?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0miz?>Ccy</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mj0?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mj1?>Currency of the
+                transaction</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mj2?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mj3?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mj4?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mj5?>Amount</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mj6?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mj7?>Amount of the
+                fund transfer.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mj8?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mj9?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mja?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mjb?>Product
+                Type</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mjc?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mjd?>Type of the
+                product.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mje?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mjf?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mjg?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mjh?>Request
+                Date</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mji?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mjj?>Value date of
+                the transaction.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5gi343b28y5 796n4wbk0mjk?>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mjl?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mjm?> <guilabel
+                moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mjn?>Status</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5gi343b28y5 796n4wbk0mjo?><para
+                role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mjp?>Status of the
+                transaction. By default, the value displayed is
+                New.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mjq?>Each record is
+      shown with one or more action icons to the left of the entry, depending
+      on its status. The <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0mjr?>Lookup</guibutton>
+      button displays the Event Details, General Details, Applicant Details,
+      Bank Details, Contract Details, and Settlement Details. The
+      <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0mjs?>History</guibutton> button
+      displays the history of the file. The history of the file includes the
+      Consolidated Summary View and the Foreign Exchange Inquiry - History
+      section.</para>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mjt?>There is also a
+      download button that allows the results to be saved as a file on the
+      executing PC. Click this button and select the required option from the
+      list shown. The options are:</para>
+
+      <itemizedlist role="TEXT">
+        <?xxe-sn 5gi343b28y5 796n4wbk0mju?>
+
+        <listitem>
+          <?xxe-sn 5gi343b28y5 796n4wbk0mjv?>
+
+          <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mjw?><type><?xxe-sn 5gi343b28y5 796n4wbk0mjx?>Spreadsheet</type>
+          downloads the list to the PC as MS-Excel file.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5gi343b28y5 796n4wbk0mjy?>
+
+          <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mjz?><type><?xxe-sn 5gi343b28y5 796n4wbk0mk0?>CSV</type>
+          downloads the list to the PC as Comma-Separated Values file.</para>
+        </listitem>
+      </itemizedlist>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mk1?>Use the
+      <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0mk2?>CSV</guilabel> option to
+      export the list as a report allowing it to be customized further for
+      various office productivity tools. When the browser displays the
+      <literal moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mk3?>File
+      Download</literal> prompt, save the file (default name is <filename
+      moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0mk4?>pendingIP.xxx</filename>)
+      or directly open it to launch <productname><?xxe-sn 5gi343b28y5 796n4wbk0mk5?>Excel</productname>
+      if it is available on the workstation.</para>
+    </section>
+  </section>
+
+  <section condition="TITLE=FT Maintenance;PERM=treasury_ft_access;ACCESS=FT_17"
+           role="TOPIC">
+    <?xxe-sn 5gi343b28y5 796n4wbk0mk6?>
+
+    <title><?xxe-sn 5gi343b28y5 796n4wbk0mk7?>FT Maintenance</title>
+
+    <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mk8?>This function is used
+    to maintain Fund Transfer trade records that were created but are no
+    longer required in the system.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi343b28y5 796n4wbk0mk9?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0mka?>FT Maintenance - Set
+      Entity</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mkb?>The Set Entity
+      function lists all the Fund Transfer transactions and enables to
+      associate an entity with the record. When you select the Set Entity
+      function, the Update Treasury Fund Transfer Entities page appears. Click
+      the <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0mkc?>Search
+      Options</guilabel> link to display the fields that can be used to filter
+      the list. The list can be searched by entering search criteria in the
+      System Id, Ccy, and Beneficiary Name fields. Only complete the fields
+      that are required for the filter. A list of records is displayed. Click
+      a record, the Change Treasury Fund Transfer Entity page appears. You can
+      now associate an entity for the Fund Transfer trade. Select the entity
+      using the magnifying class icon from the Entity field. Click the Submit
+      button to complete the changes.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi343b28y5 796n4wbk0mkd?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0mke?>FT Maintenance - Set
+      Reference</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mkf?>The Set Reference
+      function allows you to assign a customer reference to a Fund Transfer
+      record that currently has none. When you select the Set Reference
+      function, the List of Treasury Fund Transfers without Customer Reference
+      page appears. The list can be searched by entering search criteria in
+      the System Id, Ccy, and Beneficiary Name fields. You are presented with
+      a list of records that have no reference assigned. Click in the
+      <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0mkg?>System Id</guilabel> column
+      to open a form. The Change Treasury Fund Transfer Reference page
+      appears. You can assign a reference to a record by entering a reference
+      in the Reference field. Click the Submit button to complete the
+      changes.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi343b28y5 796n4wbk0mkh?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0mki?>FT Maintenance - Unsigned
+      FTs</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mkj?>The Unsigned FTs
+      function lists and optionally deletes unsigned (unauthorized) Fund
+      Transfer transactions. When you select the Unsigned FT function, the
+      Maintenance of Treasury Fund Transfer Unsigned Transactions page
+      appears. The list can be searched by entering search criteria in the
+      System Id, Entity, Product Type, Bank Ref, Our Ref, Beneficiary Name,
+      and Ccy fields. When you select this option, you are presented with a
+      list of records that are unsigned (that is, unauthorized). You cannot
+      initiate further amendments or messages on such a transaction and can
+      only use its data for inquiry purposes. You can delete one or more
+      records in a single operation by selecting the check box in the left
+      side and clicking the <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0mkk?>Delete
+      selected transactions</guibutton> button at the bottom of the
+      page.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi343b28y5 796n4wbk0mkl?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0mkm?>FT Maintenance - Purged
+      FTs</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mkn?>The Purged FTs
+      function lists and optionally deletes Fund Transfer transactions that
+      have been marked as purged by the treasury back office. When you select
+      the Purged FTs function, the Maintenance of Treasury Fund Transfer
+      Purged Transactions page appears. You cannot initiate further amendments
+      or messages on such a transaction and can only use its data for inquiry
+      purposes. The list can be searched by entering search criteria in the
+      System Id, Entity, Product Type, Bank Ref, Our Ref, Beneficiary Name,
+      and Ccy fields. You are presented with a list of records. You can delete
+      one or more records in a single operation by selecting the check box in
+      the left side and clicking the <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0mko?>Delete
+      selected transactions</guibutton> button at the bottom of the
+      page.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5gi343b28y5 796n4wbk0mkp?>
+
+      <title><?xxe-sn 5gi343b28y5 796n4wbk0mkq?>FT Maintenance - Rejected
+      FTs</title>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mkr?>The Rejected FTs
+      lists and optionally deletes rejected transactions. When you select this
+      option, the Maintenance of Treasury Fund Transfer Not-Issued
+      Transactions page appears. The list can be searched by entering search
+      criteria in the System Id, Entity, Product Type, Bank Ref, Our Ref,
+      Beneficiary Name, and Ccy fields. You are presented with a list of Fund
+      Transfer records that were submitted but rejected by the bank. You
+      cannot initiate further amendments or messages on such a transaction and
+      can only use its data for inquiry purposes. You can delete one or more
+      records in a single operation by selecting the check box in the left
+      side and clicking the <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0mks?>Delete
+      selected transactions</guibutton> button at the bottom of the
+      page.</para>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mkt?>There is also a
+      download button that allows the results to be saved as a file on the
+      executing PC. Click this button and select the required option from the
+      list shown. The options are:</para>
+
+      <itemizedlist role="TEXT">
+        <?xxe-sn 5gi343b28y5 796n4wbk0mku?>
+
+        <listitem>
+          <?xxe-sn 5gi343b28y5 796n4wbk0mkv?>
+
+          <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mkw?><type><?xxe-sn 5gi343b28y5 796n4wbk0mkx?>Spreadsheet</type>
+          downloads the list to the PC as MS-Excel file.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 5gi343b28y5 796n4wbk0mky?>
+
+          <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0mkz?><type><?xxe-sn 5gi343b28y5 796n4wbk0ml0?>CSV</type>
+          downloads the list to the PC as Comma-Separated Values file.</para>
+        </listitem>
+      </itemizedlist>
+
+      <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ml1?>Use the
+      <guilabel><?xxe-sn 5gi343b28y5 796n4wbk0ml2?>CSV</guilabel> option to
+      export the list as a report allowing it to be customized further for
+      various office productivity tools. When the browser displays the
+      <literal moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0ml3?>File
+      Download</literal> prompt, save the file (default name is <filename
+      moreinfo="none"><?xxe-sn 5gi343b28y5 796n4wbk0ml4?>pendingIP.xxx</filename>)
+      or directly open it to launch <productname><?xxe-sn 5gi343b28y5 796n4wbk0ml5?>Excel</productname>
+      if it is available on the workstation.</para>
+
+      <note>
+        <?xxe-sn 5gi343b28y5 796n4wbk0ml6?>
+
+        <para role="TEXT"><?xxe-sn 5gi343b28y5 796n4wbk0ml7?>The
+        <guibutton><?xxe-sn 5gi343b28y5 796n4wbk0ml8?>Download
+        File</guibutton> button appears only in the Update Treasury Fund
+        Transfer Entities and List of Treasury Fund Transfers without Customer
+        Reference page.</para>
+      </note>
+    </section>
+  </section>
+</section>
+<?xxe-revisions
+#1 2024-09-25T12:20:00Z anpande2
+?>

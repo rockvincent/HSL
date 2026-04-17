@@ -1,0 +1,36 @@
+<div class="dynamic-dialog min-width max-width">
+    <div class="p-col-12 dynamic-dialog-title" mat-dialog-title dir={{dir}}>
+        <div class="p-col-10 p-md-8 p-sm-6" >
+            <p class="align-title">{{dialogData.dialogPopupName | translate}}</p>
+        </div>
+        <div class="p-col-2 p-md-4 p-sm-6 dynamic-dialog-status">
+            <div class="close-icon">
+                <mat-icon tabindex="0" dir={{dir}} mat-button mat-dialog-close (keyup.enter)="close($event)" (click)="close($event)">close</mat-icon>
+            </div>
+        </div>
+    </div>
+    <div>
+        <mat-dialog-content dir={{dir}} class="dialog-content-parent">
+            <div class="description" dir={{dir}}>
+                <span>{{dialogData.buttonDescription | translate}}</span>
+            </div>
+            <div class="option-content" dir={{dir}}>
+                <mat-card *ngFor="let option of transferOptList" tabindex="0" class="option-card" (click)="transferAction(option)" (keyup.enter)="transferAction(option)">
+                    <div class="card-content" [ngSwitch]= dataSource>
+                        <span *ngSwitchCase = "'paramData'">
+                            <img id="{{option.title}}" class = "icon-image" title="{{option.title | translate}}" src='{{contextPath}}{{option.iconPath}}' alt="{{option.title | translate}}">
+                        </span>
+                        <span *ngSwitchCase = "'codeData'">
+                            <img id="{{option.title}}" class = "icon-image" title="{{option.title | translate}}" src='{{contextPath}}{{icons_path+(option.transferType.toLowerCase())+icons_path_suffix}}' alt="{{option.title | translate}}">
+                        </span>
+                    </div>
+                    <div class="card-content">
+                        <span >
+                            {{option.title | translate}}
+                        </span>
+                    </div>
+                </mat-card>
+            </div>
+        </mat-dialog-content>
+    </div>
+</div>

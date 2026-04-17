@@ -1,0 +1,2453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Réception d'une Lettre de Crédit Stand-by"
+         id="SR_UX" lang="en" role="TOPIC">
+  <?xxe-sn 52jwtwnq7rh 796n4wbk0rbo?>
+
+  <title><?xxe-sn 52jwtwnq7rh 796n4wbk0rbp?><xi:include
+  href="../entities_fr.xml" xpointer="ent_Received_S_L_C"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+  <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rbq?>Tout comme le <xi:include
+  href="../entities_fr.xml" xpointer="ent_Export_LC"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> est le point de vue du
+  bénéficiaire sur la lettre de crédit, ce <xi:include
+  href="../entities_fr.xml" xpointer="ent_Received_S_L_C"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> (SR) module est le point de vue
+  du bénéficiaire sur la lettre de crédit standby.</para>
+
+  <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rbr?>Alors que le <xi:include
+  href="../entities_fr.xml" xpointer="ent_Issued_S_LC"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> module est destiné à être
+  utilisé par le demandeur, ce module fournit au bénéficiaire une notification
+  des conditions émises en sa faveur, et un moyen d’envoyer des messages
+  transactionnels supplémentaires à ses banques notificatrices sur ces
+  enregistrements.</para>
+
+  <section>
+    <?xxe-sn 52jwtwnq7rh 796n4wbk0rbs?>
+
+    <title><?xxe-sn 52jwtwnq7rh 796n4wbk0rbt?>Terminologie</title>
+
+    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rbu?>Dans cette section du guide
+    d’aide, les termes “<emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rbv?>SR</emphasis>”,
+    “<emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rbw?>Lettre de crédit
+    standby reçue</emphasis>” sont utilisés de manière interchangeable.</para>
+  </section>
+
+  <section>
+    <?xxe-sn 52jwtwnq7rh 796n4wbk0rbx?>
+
+    <title><?xxe-sn 52jwtwnq7rh 796n4wbk0rby?>Aperçu</title>
+
+    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rbz?>Ce <xi:include
+    href="../entities_fr.xml" xpointer="ent_Received_S_L_C"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> module vous permet, au nom de
+    votre entreprise (le bénéficiaire), de recevoir une notification des
+    lettres de crédit standby, ainsi que des modifications ou mises à jour
+    ultérieures, de la part de la banque notificatrice. Vous pouvez également
+    envoyer des messages à la banque pour les événements qui nécessitent votre
+    approbation dans le flux de transactions en cours, ou pour initier un
+    transfert.</para>
+  </section>
+
+  <section condition="TITLE=Page d’accueil de la lettre de crédit stand-by reçue;PERM=sr_access;ACCESS=SR_LP_UX"
+           role="TOPIC">
+    <?xxe-sn 52jwtwnq7rh 796n4wbk0rc0?>
+
+    <title><?xxe-sn 52jwtwnq7rh 796n4wbk0rc1?>Page d’accueil de la lettre de
+    crédit stand-by reçue</title>
+
+    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rc2?>La page d’accueil de la lettre de
+    crédit stand-by reçue affiche une liste des transactions SR qui se
+    trouvent à différentes étapes du cycle de vie d’une SR. La vue de la page
+    de destination est personnalisable en fonction de vos besoins.</para>
+
+    <note>
+      <?xxe-sn 52jwtwnq7rh 796n4wbk0rc3?>
+
+      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rc4?>Vous pouvez personnaliser la
+      liste des colonnes affichées via SDK.</para>
+    </note>
+
+    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rc5?>L’image suivante illustre la page
+    d’accueil de la lettre de crédit de soutien reçue:</para>
+
+    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rc6?><inlinemediaobject>
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rc7?>
+
+        <imageobject>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rc8?>
+
+          <imagedata fileref="images/SRLanding1_fr.png" width="165mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rc9?></imagedata>
+        </imageobject>
+      </inlinemediaobject><note>
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rca?>
+
+        <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rcb?>Les listes de colonnes
+        affichées sont personnalisables via SDK.</para>
+      </note></para>
+
+    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rcc?>Les éléments de ruban suivants
+    vous permettent d’effectuer diverses actions sur des transactions SR
+    individuelles ou en bloc, en fonction de l’onglet sur lequel vous vous
+    trouvez. Les onglets individuels et les fonctionnalités associées sont
+    décrits ci-dessous : <inlinemediaobject>
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rcd?>
+
+        <imageobject>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rce?>
+
+          <imagedata fileref="images/ribbon_elc1_fr.png" width="165mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rcf?></imagedata>
+        </imageobject>
+      </inlinemediaobject><note>
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rcg?>
+
+        <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rch?>Veuillez vous référer à la
+        section <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rci?>Informations
+        sur l’action</emphasis> pour plus de détails sur les actions
+        disponibles sur chacun des éléments du ruban répertoriés.</para>
+      </note><variablelist role="TEXT">
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rcj?>
+
+        <varlistentry>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rck?>
+
+          <term><?xxe-sn 52jwtwnq7rh 796n4wbk0rcl?><guimenuitem
+          moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rcm?>Transactions
+          actives</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rcn?>
+
+            <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rco?>Répertorie
+            tous les enregistrements de lettre de crédit standby reçues
+            approuvés et les enregistrements de lettre de crédit de standby
+            reçues expirés par la banque.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rcp?>
+
+          <term><?xxe-sn 52jwtwnq7rh 796n4wbk0rcq?><guimenuitem
+          moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rcr?>Brouillon</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rcs?>
+
+            <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rct?>Énumère
+            toutes les transactions SR à l’état de brouillon. Vous pouvez
+            <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rcu?>Modifier</emphasis>,
+            <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rcv?>Afficher</emphasis>,
+            <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rcw?>Supprimer</emphasis>
+            ou consulter l’historique des événements que la lettre de crédit
+            standby reçue a traversés, grâce à l’action <emphasis
+            role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rcx?>Détails</emphasis>.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rcy?>
+
+          <term><?xxe-sn 52jwtwnq7rh 796n4wbk0rcz?><guimenuitem
+          moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rd0?>Actions</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rd1?>
+
+            <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rd2?>Répertorie
+            toutes les transactions de lettres de crédit standby reçues pour
+            lesquelles la banque a demandé à un client d’agir.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rd3?>
+
+          <term><?xxe-sn 52jwtwnq7rh 796n4wbk0rd4?><guimenuitem
+          moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rd5?>En attente
+          d’approbation</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rd6?>
+
+            <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rd7?>Répertorie
+            toutes les transactions de lettres de crédit standby reçues
+            existantes qui attendent l’approbation de la cliente.<note>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rd8?>
+
+                <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rd9?><itemizedlist>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rda?>
+
+                    <listitem>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0rdb?>
+
+                      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rdc?>L’action
+                      <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rdd?>Autoriser</emphasis>
+                      n’est disponible que pour un utilisateur
+                      vérificateur.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0rde?>
+
+                      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rdf?>Un utilisateur
+                      disposant de l’autorisation de soumission par lots peut
+                      sélectionner plusieurs transactions à <emphasis
+                      role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rdg?>Approuver</emphasis>
+                      ou à <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rdh?>Retourner</emphasis>
+                      grâce à la case à cocher fournie pour chaque transaction
+                      répertoriée dans cet onglet.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0rdi?>
+
+                      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rdj?>Il est
+                      obligatoire de fournir les commentaires pour retourner
+                      une transaction.</para>
+                    </listitem>
+                  </itemizedlist></para>
+              </note></para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rdk?>
+
+          <term><?xxe-sn 52jwtwnq7rh 796n4wbk0rdl?><guimenuitem
+          moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rdm?>En Attente à la
+          Banque</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rdn?>
+
+            <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rdo?>Répertorie
+            toutes les transactions de lettres de crédit standby reçues
+            existantes qui attendent l’approbation de la banque.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rdp?>
+
+          <term><?xxe-sn 52jwtwnq7rh 796n4wbk0rdq?><guimenuitem
+          moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rdr?>Rejeté</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rds?>
+
+            <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rdt?>Répertorie
+            tous les enregistrements de lettre de crédit standby reçues par la
+            banque. Le statut attribué à ces SR est "Non traité".</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rdu?>
+
+          <term><?xxe-sn 52jwtwnq7rh 796n4wbk0rdv?><guimenuitem
+          moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rdw?>Fermé</guimenuitem></term>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rdx?>
+
+            <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rdy?>Répertorie
+            toutes les transactions de lettres de crédit standby reçues qui
+            ont été marquées comme purgées par l’équipe des services
+            commerciaux de la banque émettrice. Vous ne pouvez pas initier
+            d’autres modifications ou messages sur une telle transaction, et
+            ne pouvez utiliser ses données qu’à des fins de recherche.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+
+    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rdz?>Le menu déroulant
+    <guiicon><?xxe-sn 52jwtwnq7rh 796n4wbk0re0?>Sélectionner la
+    préférence</guiicon> affiche la liste des préférences de filtre
+    disponibles. Par défaut, la préférence Standard est disponible et ne peut
+    pas être supprimée. Vous pouvez créer des préférences de filtre en
+    cliquant sur <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0re1?>Enregistrer
+    comme nouvelle vue</emphasis>. La préférence nouvellement créée sera
+    disponible dans ce menu déroulant. Vous pouvez définir la préférence comme
+    vue par défaut et également supprimer la préférence, sauf Standard, en
+    cliquant sur les icônes respectives disponibles en regard de la
+    préférence.</para>
+
+    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0re2?>Le <guiicon><?xxe-sn 52jwtwnq7rh 796n4wbk0re3?>Filtre
+    avancé</guiicon> vous présente diverses options de filtrage comme
+    <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0re4?>Référence du
+    canal</emphasis>, <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0re5?>Référence
+    du client</emphasis>, <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0re6?>Référence
+    de la banque</emphasis>, <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0re7?>Statut</emphasis>,
+    <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0re8?>Date
+    d’émission</emphasis>, <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0re9?>Entité</emphasis>,
+    <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rea?>Demandeur</emphasis>,
+    <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0reb?>Devise</emphasis>,
+    <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rec?>Date du dernier
+    envoi</emphasis>, <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0red?>Type
+    d’expiration</emphasis> et <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0ree?>Date
+    d’expiration</emphasis>. Saisissez le critère de recherche pertinent et
+    appliquez le filtre pour afficher toutes les SR pertinentes. Vous pouvez
+    sélectionner la période pour laquelle les données doivent être récupérées.
+    Vous pouvez effectuer les actions suivantes sur le critère de
+    filtre:<itemizedlist>
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0ref?>
+
+        <listitem>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0reg?>
+
+          <para><?xxe-sn 52jwtwnq7rh 796n4wbk0reh?><emphasis
+          role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rei?>Enregistrer comme
+          nouvelle vue</emphasis> : Enregistrez le critère de filtre comme
+          nouvelle vue, qui sera affichée dans le menu déroulant Sélectionner
+          la préférence.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rej?>
+
+          <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rek?><emphasis
+          role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rel?>Enregistrer</emphasis>
+          : Enregistrez le critère de filtre dans une vue existante. Vous ne
+          pouvez pas enregistrer le critère de filtre dans la préférence
+          Standard.</para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rem?>
+
+          <para><?xxe-sn 52jwtwnq7rh 796n4wbk0ren?><emphasis
+          role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0reo?>Appliquer</emphasis>
+          : Appliquez le filtre de recherche sans enregistrer le critère dans
+          aucune préférence.</para>
+        </listitem>
+      </itemizedlist><note>
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rep?>
+
+        <itemizedlist>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0req?>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rer?>
+
+            <para><?xxe-sn 52jwtwnq7rh 796n4wbk0res?>Ce filtre est appliqué
+            sur le nombre total d’enregistrements</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0ret?>
+
+            <para><?xxe-sn 52jwtwnq7rh 796n4wbk0reu?><emphasis
+            role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rev?>Transactions
+            antérieures à</emphasis> est l’une des options de filtre
+            disponibles uniquement pour les transactions clôturées. La valeur
+            numérique saisie dans ce champ sera appliquée pour filtrer les
+            transactions fermées. Par exemple : si vous entrez 2 comme valeur
+            et que vous postulez, les transactions datant de plus de deux
+            jours de la date actuelle seront répertoriées.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rew?>
+
+            <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rex?>Pour supprimer tous les
+            filtres de recherche appliqués, utilisez l’icône Effacer toute
+            <inlinemediaobject>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rey?>
+
+                <imageobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rez?>
+
+                  <imagedata fileref="images/clearall.png" width="10mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rf0?></imagedata>
+                </imageobject>
+              </inlinemediaobject> disponible en ligne avec la fonction Filtre
+            Avancé.</para>
+          </listitem>
+        </itemizedlist>
+      </note></para>
+
+    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rf1?>Vous pouvez effectuer les actions
+    suivantes sur les transactions SR répertoriées :<itemizedlist>
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rf2?>
+
+        <listitem>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rf3?>
+
+          <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rf4?><emphasis
+          role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rf5?>Rechercher dans le
+          tableau</emphasis> : Saisissez l’un des critères de recherche du
+          <guiicon><?xxe-sn 52jwtwnq7rh 796n4wbk0rf6?>Filtre avancé</guiicon>
+          dans la zone de recherche pour afficher la liste requise des
+          transactions SR.<note>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rf7?>
+
+              <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rf8?>La portée de cette
+              recherche est limitée au nombre d’enregistrements répertoriés
+              dans l’écran de la liste actuelle. Par exemple, s’il y a 50
+              enregistrements affichés sur le nombre total d’enregistrements,
+              la recherche ne se fera que sur 50 enregistrements répertoriés
+              et non sur le nombre total d’enregistrements. Vous pouvez
+              utiliser l’option Filtre avancé pour effectuer une recherche
+              complète sur le nombre total d’enregistrements.</para>
+            </note></para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rf9?>
+
+          <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rfa?><emphasis
+          role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rfb?>Télécharger</emphasis>
+          : Téléchargez la liste des SR affichée sur le tableau de bord.
+          Cliquez sur l’icône Télécharger pour répertorier les formats dans
+          lesquels les fichiers peuvent être téléchargés. Vous pouvez
+          télécharger Données actuelles ou Données complètes.<itemizedlist>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rfc?>
+
+              <listitem>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rfd?>
+
+                <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rfe?>Données actuelles :
+                télécharge les transactions affichées à l’écran.</para>
+              </listitem>
+
+              <listitem>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rff?>
+
+                <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rfg?>Données complètes:
+                Télécharge toutes les transactions disponibles sous un onglet
+                d’état particulier comme Brouillon, Rejeté et plus
+                encore.</para>
+              </listitem>
+            </itemizedlist></para>
+        </listitem>
+
+        <listitem>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rfh?>
+
+          <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rfi?><emphasis
+          role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rfj?>Personnaliser la
+          colonne</emphasis> : vous pouvez personnaliser les colonnes en
+          fonction de vos besoins. Les personnalisations suivantes sont
+          possibles dans cette fonctionnalité :<itemizedlist>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rfk?>
+
+              <listitem>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rfl?>
+
+                <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rfm?><emphasis
+                role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rfn?>Réorganiser les
+                colonnes:</emphasis> Vous pouvez réorganiser les colonnes,
+                cela implique que les champs de haute importance peuvent être
+                affichés en premier et ainsi de suite.</para>
+              </listitem>
+
+              <listitem>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rfo?>
+
+                <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rfp?><emphasis
+                role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rfq?>Verrouiller les
+                colonnes</emphasis> : vous pouvez verrouiller une position de
+                colonne dans la page de liste via l’icône de verrouillage
+                affichée devant chaque colonne et déplacer la position d’une
+                autre colonne via la fonction de glissement et de placement
+                également devant chaque colonne.</para>
+              </listitem>
+            </itemizedlist></para>
+
+          <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rfr?><inlinemediaobject>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rfs?>
+
+              <imageobject>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rft?>
+
+                <imagedata fileref="images/columncust.png" width="90mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rfu?></imagedata>
+              </imageobject>
+            </inlinemediaobject></para>
+        </listitem>
+      </itemizedlist></para>
+
+    <section role="TEXT">
+      <?xxe-sn 52jwtwnq7rh 796n4wbk0rfv?>
+
+      <title><?xxe-sn 52jwtwnq7rh 796n4wbk0rfw?>Informations sur les
+      Actions</title>
+
+      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rfx?>Cette section décrit toutes les
+      actions que vous pouvez effectuer sur les transactions des LC standby
+      reçues. Les actions sont disponibles dans les onglets appropriés en
+      fonction du ruban sur lequel vous vous trouvez.</para>
+
+      <note>
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rfy?>
+
+        <itemizedlist>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rfz?>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rg0?>
+
+            <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rg1?>Les actions sont basées
+            sur le profil de l’utilisateur, comme un utilisateur créateur qui
+            aura l’action <guilabel moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rg2?>Modifier</guilabel>
+            (mettre à jour une transaction existante), <guilabel
+            role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rg3?>Afficher</guilabel>
+            (voir les détails des transactions individuelles), <guilabel
+            role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rg4?>Détails</guilabel>
+            (voir les détails complets des transactions), <guilabel
+            role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rg5?>Supprimer</guilabel>
+            (supprimer une transaction brouillon existante)</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rg6?>
+
+            <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rg7?>S’il y a plusieurs
+            actions disponibles pour une transaction, quelques actions peuvent
+            être consultées en cliquant sur cette icône <inlinemediaobject>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rg8?>
+
+                <imageobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rg9?>
+
+                  <imagedata fileref="images/dots_icon.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rga?></imagedata>
+                </imageobject>
+              </inlinemediaobject>.</para>
+          </listitem>
+        </itemizedlist>
+      </note>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rgb?>
+
+        <tgroup cols="2">
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rgc?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rgd?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rge?></colspec>
+
+          <thead>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rgf?>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rgg?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rgh?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rgi?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rgj?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rgk?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rgl?>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rgm?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rgn?><para><?xxe-sn 5g3gsi0bdgj nz18ij6eklt8?><guilabel
+              moreinfo="none"><?xxe-sn 5g3gsi0bdgj nz18ij6eklt9?>Éditer</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rgp?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rgq?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rgr?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rgs?>
+
+                    <imagedata fileref="images/edit_action.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rgt?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour modifier la
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rgu?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rgv?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rgw?><guilabel
+              role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rgx?>Voir</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rgy?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rgz?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rh0?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rh1?>
+
+                    <imagedata fileref="images/view_action.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rh2?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour afficher le détail de la transaction
+              individuelle.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rh3?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rh4?><para><?xxe-sn 5g3gsi0bdgj nz18ij6eklta?><guilabel
+              role="bold"><?xxe-sn 5g3gsi0bdgj nz18ij6ekltb?>Details</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rh6?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rh7?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rh8?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rh9?>
+
+                    <imagedata fileref="images/details_action.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rha?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour afficher les détails de la
+              transaction sélectionnée. Pour plus d’informations,
+              reportez-vous à la section Détails de la
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rhb?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rhc?><para><?xxe-sn 5ge7k9ivefh 796n4wbk0jef?><guilabel
+              moreinfo="none"><?xxe-sn 5ge7k9ivefh 796n4wbk0jeg?>Jeter</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rhe?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rhf?>Cliquez
+              sur l’icône verticale à trois points <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rhg?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rhh?>
+
+                    <imagedata fileref="images/discard_action.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rhi?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> suivi de <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rhj?>Supprimer</emphasis>
+              pour supprimer la transaction sélectionnée.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rhk?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rhl?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rhm?> <guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rhn?>Effacer</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rho?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rhp?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rhq?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rhr?>
+
+                    <imagedata fileref="images/clear.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rhs?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour effacer la transaction de la liste.
+              Seul l’événement de modification/ message rejeté peut être
+              effacé de la liste, mais cet événement sera toujours disponible
+              dans le cadre d’une demande.</para><note>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rht?>
+
+                  <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rhu?>Vous pouvez
+                  sélectionner et effacer ou supprimer plusieurs transactions
+                  en un seul clic, à l’aide de l’icône <inlinemediaobject>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0rhv?>
+
+                      <imageobject>
+                        <?xxe-sn 52jwtwnq7rh 796n4wbk0rhw?>
+
+                        <imagedata fileref="images/clear_delete_action.png"
+                                   width="15mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rhx?></imagedata>
+                      </imageobject>
+                    </inlinemediaobject>. La transaction est effacée ou
+                  supprimée en fonction du type de transaction.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rhy?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rhz?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ri0?><guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0ri1?>Supprimer</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0ri2?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0ri3?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0ri4?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0ri5?>
+
+                    <imagedata fileref="images/discard_action.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0ri6?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour supprimer les événements rejetés de
+              la demande d’émission de la liste et celle-ci n’est plus
+              disponible dans Fusion Corporate Channels.</para><note>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0ri7?>
+
+                  <para><?xxe-sn 52jwtwnq7rh 796n4wbk0ri8?>Vous pouvez
+                  sélectionner et effacer ou supprimer plusieurs transactions
+                  en un seul clic, à l’aide de l’icône <inlinemediaobject>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0ri9?>
+
+                      <imageobject>
+                        <?xxe-sn 52jwtwnq7rh 796n4wbk0ria?>
+
+                        <imagedata fileref="images/clear_delete_action.png"
+                                   width="15mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rib?></imagedata>
+                      </imageobject>
+                    </inlinemediaobject>. La transaction est effacée ou
+                  supprimée en fonction du type de transaction.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0ric?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rid?><para><?xxe-sn 5g3gsi0bdgj nz18ij6ekltc?><guilabel
+              moreinfo="none"><?xxe-sn 5g3gsi0bdgj nz18ij6ekltd?>Instructions
+              pour le Client</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rif?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rig?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rih?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rii?>
+
+                    <imagedata fileref="images/cust_action.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rij?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> saisir la « Réponse au consentement »,
+              les « Instructions du client » et joindre les pièces
+              justificatives, le cas échéant, soumettre les Instructions du
+              client à la banque.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rik?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0ril?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rim?><guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rin?>Réponse
+              Propre</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rio?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rip?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0riq?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rir?>
+
+                    <imagedata fileref="images/cleansettle_action.png"
+                               width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0ris?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour faire une demande de règlement pour
+              la transaction sélectionnée.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rit?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0riu?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0riv?><guilabel><?xxe-sn 52jwtwnq7rh 796n4wbk0riw?>Réponse
+              à l’amendement</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rix?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0riy?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0riz?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rj0?>
+
+                    <imagedata fileref="images/amendresp_action.png"
+                               width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rj1?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> d’entrer les « Instructions du client »
+              et de joindre les pièces justificatives, le cas échéant, de
+              soumettre la réponse à la modification à la
+              banque</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rj2?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rj3?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rj4?><guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rj5?>Retour sur
+              irrégularités</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rj6?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rj7?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rj8?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rj9?>
+
+                    <imagedata fileref="images/disposal_action.png"
+                               width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rja?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> fournir les instructions sur une LC de
+              réserve reçue a une irrégularité. Les options disponibles sont
+              les suivantes :<itemizedlist>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rjb?>
+
+                  <listitem>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rjc?>
+
+                    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rjd?>Accepter de payer
+                    sur le document</para>
+                  </listitem>
+
+                  <listitem>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rje?>
+
+                    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rjf?>Conserver le
+                    document</para>
+                  </listitem>
+                </itemizedlist></para><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rjg?>Remplissez
+              tous les champs obligatoires de la section Détails généraux et
+              joignez les pièces justificatives, le cas échéant, pour
+              soumettre les instructions d’élimination à la
+              banque.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rjh?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rji?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rjj?><guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rjk?>Annuler la
+              réponse</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rjl?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rjm?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rjn?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rjo?>
+
+                    <imagedata fileref="images/cancel_action.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rjp?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> saisir les « Instructions du client » et
+              joindre les pièces justificatives, le cas échéant, soumettre la
+              réponse d’annulation à la banque</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rjq?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rjr?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rjs?><guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rjt?>Autoriser</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rju?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rjv?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rjw?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rjx?>
+
+                    <imagedata fileref="images/authorise.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rjy?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour autoriser la transaction
+              sélectionnée. Vous pouvez approuver ou renvoyer la
+              transaction.<note>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rjz?>
+
+                  <itemizedlist>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rk0?>
+
+                    <listitem>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0rk1?>
+
+                      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rk2?>L’option
+                      <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rk3?>Approuver</emphasis>
+                      ou <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rk4?>Retourner</emphasis>
+                      une transaction n’est disponible que pour un utilisateur
+                      vérificateur.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0rk5?>
+
+                      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rk6?>Il est
+                      obligatoire de fournir les commentaires pour retourner
+                      la transaction.</para>
+                    </listitem>
+                  </itemizedlist>
+                </note> </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rk7?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rk8?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rk9?><guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rka?>Amender</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rkb?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rkc?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rkd?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rke?>
+
+                    <imagedata fileref="images/amend_action.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rkf?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour modifier la transaction
+              sélectionnée.<note>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rkg?>
+
+                  <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rkh?>L’option <emphasis
+                  role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rki?>Modifier</emphasis>
+                  une transaction n’est disponible que pour un utilisateur
+                  créateur.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rkj?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rkk?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rkl?><guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rkm?>Demande de
+              règlement</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rkn?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rko?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rkp?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rkq?>
+
+                    <imagedata fileref="images/cleansettle_action.png"
+                               width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rkr?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour faire une demande de règlement pour
+              la transaction sélectionnée.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rks?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rkt?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rku?> <guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rkv?>Correspondance</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rkw?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rkx?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rky?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rkz?>
+
+                    <imagedata fileref="images/correspondence_action.png"
+                               width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rl0?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour initier une correspondance avec la
+              banque pour la transaction sélectionnée.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rl1?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rl2?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rl3?><guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rl4?>Définir la
+              référence</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rl5?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rl6?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rl7?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rl8?>
+
+                    <imagedata fileref="images/set_entity.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rl9?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> Pour affecter la référence à la
+              transaction pour laquelle aucune référence client n’est
+              affectée, cette option n’est disponible que lorsque vous
+              disposez de l’autorisation requise.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rla?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rlb?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rlc?><guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rld?>Définir
+              l’entité</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rle?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rlf?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rlg?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rlh?>
+
+                    <imagedata fileref="images/set_entity.png" width="5mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rli?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour mettre à jour/attribuer l’entité de
+              transaction. Cette disposition est disponible sous l’onglet
+              Live. Cette option n’est disponible que lorsque vous disposez de
+              l’autorisation requise.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rlj?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rlk?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rll?><guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rlm?>Transfert</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rln?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rlo?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rlp?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rlq?>
+
+                    <imagedata fileref="images/transfer_action.png"
+                               width="4mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rlr?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour transférer la SR sélectionné. Seules
+              les transactions SR marquées comme « transférables » seront
+              disponibles pour le transfert. <note>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rls?>
+
+                  <itemizedlist>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rlt?>
+
+                    <listitem>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0rlu?>
+
+                      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rlv?>Les champs
+                      individuels de la cession sont décrits dans la section
+                      "Détails du transfert et de la cession".</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0rlw?>
+
+                      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rlx?>Le montant du
+                      transfert et de la cession s’excluent
+                      mutuellement.</para>
+                    </listitem>
+                  </itemizedlist>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rly?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rlz?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rm0?><guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rm1?>Affectation</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rm2?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rm3?>Cliquez
+              sur cette icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rm4?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rm5?>
+
+                    <imagedata fileref="images/assignment_action.png"
+                               width="4mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rm6?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> pour modifier la SR sélectionné.<note>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rm7?>
+
+                  <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rm8?>Les champs
+                  individuels de la cession sont décrits dans la section
+                  "Détails du transfert et de la cession".</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rm9?>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rma?><para
+              role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rmb?><guilabel
+              moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rmc?>Suivi des
+              lettres de transport aérien</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rmd?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rme?>Cette
+              icône <inlinemediaobject>
+                  <?xxe-sn 52jwtwnq7rh 796n4wbk0rmf?>
+
+                  <imageobject>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rmg?>
+
+                    <imagedata fileref="images/waybill.png" width="8mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rmh?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> n’est disponible que pour les
+              transactions pour lesquelles le numéro de lettre de transport
+              est reçu de Middle Office. En cliquant sur le numéro de la
+              lettre de transport, un appel API au partenaire de messagerie
+              est lancé pour récupérer le statut actuel du
+              courrier.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Détails de la Transaction;PERM=sr_access;ACCESS=SR_DETAIL_UX"
+             role="Topic">
+      <?xxe-sn 52jwtwnq7rh 796n4wbk0rmi?>
+
+      <title><?xxe-sn 52jwtwnq7rh 796n4wbk0rmj?>Détails de la
+      Transaction</title>
+
+      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rmk?>Cette section décrit les
+      informations présentées lorsque vous cliquez sur l’une des actions
+      suivantes pour une transaction donnée :<itemizedlist>
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rml?>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rmm?>
+
+            <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rmn?>Détails</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rmo?>
+
+            <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rmp?>Retour</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rmq?>
+
+            <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rmr?>Approbation</para>
+          </listitem>
+        </itemizedlist><informaltable role="TEXT">
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rms?>
+
+          <tgroup cols="2">
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rmt?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rmu?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rmv?></colspec>
+
+            <thead>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rmw?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rmx?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rmy?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rmz?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rn0?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rn1?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rn2?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rn3?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rn4?><para><?xxe-sn 5g3gsi0bdgj nz18ij6eklte?><guilabel
+                role="bold"><?xxe-sn 5g3gsi0bdgj nz18ij6ekltf?>Détails/Retour/Approbation</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rn6?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rn7?>Affiche
+                les détails de la transaction, tous les événements de
+                transaction, les pièces jointes et les frais associés à la
+                transaction. Les informations sont réparties sur trois onglets
+                "Détails de la transaction", "Événements" et "Informations
+                supplémentaires". Les onglets individuels sont décrits
+                ci-dessous:<note>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rn8?>
+
+                    <itemizedlist>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0rn9?>
+
+                      <listitem id="ilc_land">
+                        <?xxe-sn 52jwtwnq7rh 796n4wbk0rna?>
+
+                        <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rnb?>Cliquez sur
+                        le bouton <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rnc?>Lettre
+                        de crédit standby reçue</emphasis> en haut de la page
+                        <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rnd?>Détails</emphasis>
+                        pour revenir à la page d’accueil.</para>
+                      </listitem>
+
+                      <listitem>
+                        <?xxe-sn 52jwtwnq7rh 796n4wbk0rne?>
+
+                        <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rnf?>Cliquez sur
+                        le bouton <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rng?>Historique</emphasis>
+                        en haut de la page <emphasis role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rnh?>Détails</emphasis>
+                        pour voir l’historique des événements que la
+                        transaction a traversés.</para>
+                      </listitem>
+                    </itemizedlist>
+                  </note><itemizedlist>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rni?>
+
+                    <listitem>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0rnj?>
+
+                      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rnk?><emphasis
+                      role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rnl?>Détails</emphasis>
+                      de la transaction : affiche les détails de la
+                      transaction ouverte à partir de la page de la liste.
+                      L’onglet répertorie les champs en fonction de l’action
+                      sur laquelle vous cliquez sur la transaction.</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0rnm?>
+
+                      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rnn?><emphasis
+                      role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rno?>Evénements</emphasis>
+                      : affiche l’historique des événements que la transaction
+                      a traversés. Les transactions sont soit reconnues par la
+                      banque, soit un événement de rapport est initié par la
+                      banque qui nécessite une action à effectuer par un
+                      utilisateur d’entreprise. Vous pouvez rechercher un
+                      événement exécuté lors d’une transaction, appliquer un
+                      filtre et trier les événements en fonction de vos
+                      besoins.</para>
+
+                      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rnp?><inlinemediaobject>
+                          <?xxe-sn 52jwtwnq7rh 796n4wbk0rnq?>
+
+                          <imageobject>
+                            <?xxe-sn 52jwtwnq7rh 796n4wbk0rnr?>
+
+                            <imagedata fileref="images/Events.png" width="100mm"><?xxe-sn 52jwtwnq7rh 796n4wbk0rns?></imagedata>
+                          </imageobject>
+                        </inlinemediaobject></para>
+
+                      <note>
+                        <?xxe-sn 52jwtwnq7rh 796n4wbk0rnt?>
+
+                        <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rnu?>Dans le cas
+                        où une action est en attente sur l’utilisateur de
+                        l’entreprise, un bouton <emphasis
+                        role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rnv?>Répondre</emphasis>
+                        est présent en regard de l’événement indiqué, qui
+                        dirige l’utilisateur vers l’écran pour effectuer
+                        l’action respective.</para>
+                      </note>
+
+                      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rnw?>Si vous
+                      consultez les détails d’une transaction modifiée, vous
+                      pouvez utiliser le bouton <emphasis
+                      role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0rnx?>Comparaison</emphasis>
+                      pour voir une vue comparative de la transaction modifiée
+                      (N) et de la transaction sur laquelle la modification a
+                      été effectuée (N-1).</para>
+                    </listitem>
+
+                    <listitem>
+                      <?xxe-sn 52jwtwnq7rh 796n4wbk0rny?>
+
+                      <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rnz?><emphasis
+                      role="bold"><?xxe-sn 52jwtwnq7rh 796n4wbk0ro0?>Informations
+                      complémentaires</emphasis> : Énumère les ‘Pièces
+                      jointes’ ajoutées dans le cadre de cette transaction et
+                      affiche également les détails des ‘Documents’ et des
+                      ‘Frais et charges’.</para>
+                    </listitem>
+                  </itemizedlist></para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section condition="TITLE=Transfert;PERM=SR_access;ACCESS=SR_TR_UX"
+             role="Topic">
+      <?xxe-sn 52jwtwnq7rh 796n4wbk0ro1?>
+
+      <title><?xxe-sn 52jwtwnq7rh 796n4wbk0ro2?>Transfert</title>
+
+      <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ro3?>Cette section
+      décrit l’action <guimenuitem><?xxe-sn 52jwtwnq7rh 796n4wbk0ro4?>Transférer</guimenuitem>
+      et les formulaires qu’elle utilise.</para>
+
+      <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ro5?>Cela ne peut être
+      fait que pour une lettre de crédit dont votre entreprise (le principal
+      bénéficiaire) a reçu une notification de la banque notificatrice. Par
+      conséquent, cette fonction affiche une liste des lettres de crédit
+      reçues existantes qui n’ont pas été purgées et qui sont transférables.
+      Le deuxième bénéficiaire est assuré de recevoir un paiement à condition
+      qu’il remplisse les conditions fixées dans le crédit de transfert,
+      indépendamment des actions de votre propre entreprise, le bénéficiaire
+      principal. Cette action envoie un message à la banque notificatrice,
+      l’informant du transfert.</para>
+
+      <section condition="TITLE=Détails Généraux;PERM=SR_transfer;ACCESS=SR_GD_UX"
+               role="Topic">
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0ro6?>
+
+        <title><?xxe-sn 52jwtwnq7rh 796n4wbk0ro7?>Détails Généraux</title>
+
+        <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ro8?>Le formulaire de
+        saisie pour le transfert d’une lettre de crédit Standy reçue est le
+        suivant :</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0ro9?>
+
+          <tgroup cols="2">
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0roa?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rob?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0roc?></colspec>
+
+            <thead>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rod?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0roe?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rof?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rog?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0roh?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0roi?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0roj?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rok?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rol?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rom?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0ron?>Voir</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0roo?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rop?>(Bouton sur le
+                côté droit de la ligne de titre.) Ouvre une fenêtre
+                contextuelle pour afficher tous les détails de la lettre de
+                crédit actuelle.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0roq?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0ror?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ros?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rot?>Référence
+                Système</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rou?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rov?>Numéro de
+                référence unique généré par le système pour cette lettre de
+                crédit, lorsqu’il est notifié par la banque
+                notificatrice.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0row?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rox?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0roy?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0roz?>Référence
+                Bancaire</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rp0?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rp1?>Notifier le
+                numéro de référence interne de la Banque généré par le
+                back-office pour cette lettre de crédit stand-by
+                reçue.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rp2?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rp3?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rp4?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rp5?>Date
+                d’émission</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rp6?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rp7?>Date d’émission
+                de la lettre de crédit standby transférable
+                reçue.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rp8?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rp9?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpa?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpb?>Échéance</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpc?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpd?>Date
+                d’expiration de la lettre de crédit standby transférable
+                reçue.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rpe?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpf?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpg?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rph?>Type
+                d’expiration</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpi?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rpj?>Sélectionnez
+                le type d’expiration de l’instrument : Spécifique,
+                Conditionnel ou Illimité.</para><note>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rpk?>
+
+                    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rpl?>Ce champ est
+                    disponible lorsque la fonctionnalité SWIFT 2021 est
+                    activée.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rpm?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpn?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpo?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpp?>Message au
+                format libre</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpq?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpr?>Envoyez un
+                message en format libre via les instructions de la
+                cliente.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rps?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpt?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpu?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpv?>Instructions
+                Client</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpw?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rpx?>Texte de votre
+                message à la banque. Cliquez sur le bouton à droite de ce
+                champ pour sélectionner des phrases prédéfinies à insérer dans
+                ce message. La taille dépend du back-office, selon la norme
+                rapide, si la transaction a une irrégularité, elle prendra
+                jusqu’à 6 lignes de 35 caractères, sinon 35 lignes de 50
+                caractères chacune et pour les autres back-office, elle peut
+                prendre 149 lignes de 65 caractères.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Conditions de Transfert;PERM=SRSR_access;ACCESS=SR_TC_UX"
+               role="Topic">
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rpy?>
+
+        <title><?xxe-sn 52jwtwnq7rh 796n4wbk0rpz?>Conditions de
+        Transfert</title>
+
+        <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rq0?>Ce formulaire
+        énumère les conditions de transfert qui peuvent être placées pour la
+        lettre de crédit stand-by reçue.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rq1?>
+
+          <tgroup cols="2">
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rq2?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rq3?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rq4?></colspec>
+
+            <thead>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rq5?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rq6?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rq7?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rq8?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rq9?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqa?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rqb?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rqc?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqd?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqe?><guilabel
+                moreinfo="none"><?xxe-sn 5ge7k9ivefh 796n4wbk0jeh?>Détails du
+                Deuxième Bénéficiaire</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqg?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqh?>Nom et adresse
+                du bénéficiaire. Cliquez sur le menu déroulant du champ ‘Nom’
+                pour sélectionner le bénéficiaire associé. Vous pouvez
+                également ajouter un nouveau bénéficiaire, saisir le nouveau
+                nom et les détails de l’adresse du bénéficiaire et faire
+                glisser le bouton “<guimenu><?xxe-sn 52jwtwnq7rh 796n4wbk0rqi?>Enregistrer
+                le bénéficiaire</guimenu>” et également saisir le nom abrégé
+                du nouveau bénéficiaire.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rqj?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqk?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rql?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqm?>Destinataire</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqn?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqo?>Nom du deuxième
+                bénéficiaire. Cliquez sur le menu déroulant pour la liste des
+                bénéficiaires ou entrez un nouveau nom de bénéficiaire. Ce
+                champ permet un maximum de 35 caractères.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rqp?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqq?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqr?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqs?>Adresse</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqt?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqu?>Adresse du
+                deuxième bénéficiaire. Si le nom du bénéficiaire est
+                sélectionné dans la liste déroulante, ce champ est rempli
+                automatiquement, sinon vous devez entrer l’adresse du nouveau
+                bénéficiaire. Ce champ permet un maximum de 3 lignes de 35
+                caractères chacune.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rqv?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqw?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqx?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqy?>Conditions
+                de Transfert</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rqz?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rr0?>Sélectionnez
+                les conditions de transfert applicables de SR. Les valeurs
+                disponibles sont les suivantes:<programlisting><?xxe-sn 52jwtwnq7rh 796n4wbk0rr1?>Facture de Substitution
+Notifier les Modifications</programlisting> </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rr2?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rr3?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rr4?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rr5?>Mode de
+                Notification</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rr6?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rr7?>Sélectionnez le
+                Mode de Notification de SR dans la liste déroulante. Les
+                valeurs disponibles sont les suivantes:<programlisting><?xxe-sn 52jwtwnq7rh 796n4wbk0rr8?>Directe
+Par l’intermédiaire de la Banque</programlisting><note>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rr9?>
+
+                    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rra?>Lors de la
+                    sélection du Mode de Notification comme "Via la banque",
+                    "Code BIC" et "Nom de la banque" sont des champs
+                    obligatoires que vous devez remplir.</para>
+                  </note> </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rrb?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rrc?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rrd?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rre?>BIC
+                Code</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rrf?><para><?xxe-sn 52jwtwnq7rh 796n4wbk0rrg?>Entrez
+                le code BIC de l’avis par l’intermédiaire de la banque.
+                Utilisez la loupe pour faire votre choix dans une liste de
+                banques.</para><note>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rrh?>
+
+                    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rri?>Ce champ n’est
+                    disponible que lorsque "Mode de Notification" est
+                    sélectionné comme "Via la banque".</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rrj?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rrk?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rrl?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rrm?>Nom de la
+                Banque</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rrn?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rro?>Entrez le nom
+                de la banque notificatrice.<note>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rrp?>
+
+                    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rrq?>Ce champ n’est
+                    disponible que lorsque "Mode de Notification" est
+                    sélectionné comme "par l’intermédiaire d’une
+                    Banque".</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rrr?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rrs?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rrt?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rru?>Adresse</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rrv?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rrw?>Adresse du
+                deuxième bénéficiaire. Maximum de 3 lignes de 35 caractères
+                chacune.<note>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rrx?>
+
+                    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rry?>Ce champ n’est
+                    disponible que lorsque "Mode de Notification" est
+                    sélectionné comme "par l’intermédiaire d’une
+                    Banque".</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rrz?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rs0?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rs1?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rs2?>Montant LC
+                Initial</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rs3?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rs4?>Affiche le
+                montant LC d’origine, il s’agit d’un champ en lecture
+                seule.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rs5?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rs6?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rs7?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rs8?>Montant
+                Disponible</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rs9?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsa?>Affiche le
+                champ Montant disponible, il s’agit d’une vue
+                seule.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rsb?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsc?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsd?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rse?>Transfert
+                Complet</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsf?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsg?>Faites glisser
+                le bouton "Transfert complet" pour indiquer un transfert
+                complet, ou laissez-le non marqué pour indiquer un transfert
+                partiel. Dans ce dernier cas, vous devez entrer le montant à
+                transférer dans le champ suivant. Il doit être inférieur au
+                montant initial.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rsh?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsi?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsj?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsk?>Montant du
+                Transfert</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsl?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsm?>Entrez le
+                montant à transférer. La saisie manuelle dans ce champ n’est
+                autorisée que si vous n’avez pas activé "Transfert complet"
+                dans le champ ci-dessus. Le code de devise ne peut pas être
+                mis à jour. Si vous avez coché "Transfert complet", ce champ
+                est automatiquement défini sur le montant
+                d’origine.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Instructions de Livraison;PERM=SR_access;ACCESS=SR_DI_UX"
+               role="Topic">
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rsn?>
+
+        <title><?xxe-sn 52jwtwnq7rh 796n4wbk0rso?>Instructions de
+        Livraison</title>
+
+        <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsp?>Ce formulaire
+        indique les détails de l’expédition pour le transfert de la lettre de
+        crédit.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rsq?>
+
+          <tgroup cols="2">
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rsr?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rss?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rst?></colspec>
+
+            <thead>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rsu?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rsv?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsw?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsx?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsy?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rsz?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rt0?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rt1?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rt2?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rt3?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rt4?>Mode de
+                Livraison</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rt5?><para><?xxe-sn 5fnqp4grnqb nz18ij6eklj5?>Sélectionnez
+                le mode de livraison dans le menu déroulant de LC standby
+                reçue. Les options valides sont les suivantes
+                :<programlisting><?xxe-sn 5fnqp4grnqb nz18ij6eklj6?>Par Collection
+Par Courrier
+Par la Poste
+Par Messenger - remise en main propre
+Par Courrier Recommandé ou Par Avion
+Other</programlisting><note>
+                    <?xxe-sn 5fnqp4grnqb nz18ij6eklj7?>
+
+                    <itemizedlist>
+                      <?xxe-sn 5fnqp4grnqb nz18ij6eklj8?>
+
+                      <listitem>
+                        <?xxe-sn 5fnqp4grnqb nz18ij6eklj9?>
+
+                        <para><?xxe-sn 5fnqp4grnqb nz18ij6eklja?>Une zone de
+                        texte sous 'Mode de livraison' est activée lors de la
+                        sélection de la valeur 'Autre'.</para>
+                      </listitem>
+
+                      <listitem>
+                        <?xxe-sn 5fnqp4grnqb nz18ij6ekljb?>
+
+                        <para><?xxe-sn 5fnqp4grnqb nz18ij6ekljc?>Ce champ est
+                        disponible lorsque la fonctionnalité SWIFT 2021 est
+                        activée.</para>
+                      </listitem>
+                    </itemizedlist>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rtd?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rte?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rtf?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rtg?>Livraison
+                à/Collecte par</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rth?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rti?>Instruction de
+                livrer le document à sélectionner dans la liste
+                disponible:<programlisting><?xxe-sn 52jwtwnq7rh 796n4wbk0rtj?>Nous-mêmes
+Agente
+Représentante
+Bénéficiaire</programlisting>Cliquez sur le bouton Liste des phrases à droite
+                de ce champ pour sélectionner les phrases prédéfinies à
+                insérer dans la description.</para><note>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0rtk?>
+
+                    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0rtl?>Ce champ est
+                    disponible lorsque la fonctionnalité SWIFT 2021 est
+                    activée.</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Pièces jointes;PERM=SR_access;ACCESS=SR_AT_UX"
+               role="Topic">
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rtm?>
+
+        <title><?xxe-sn 52jwtwnq7rh 796n4wbk0rtn?>Pièces jointes</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rto?>
+
+          <tgroup cols="2">
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rtp?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rtq?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rtr?></colspec>
+
+            <thead>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rts?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rtt?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rtu?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rtv?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rtw?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rtx?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rty?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rtz?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0ru0?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ru1?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0ru2?>Téléchargement
+                de Fichiers</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0ru3?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ru4?>Vous pouvez
+                joindre jusqu’à 5 pièces justificatives de taille 1 Mega Byte
+                chacune. Les types de fichiers pris en charge sont
+                <emphasis><?xxe-sn 52jwtwnq7rh 796n4wbk0ru5?>PNG, JPEG, JPG,
+                RTF, CSV, XLS, XLSX, DOCX, TXT, DOC, PDF, GIF,
+                ZIP.</emphasis>.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0ru6?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0ru7?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ru8?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0ru9?>Parcourir</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rua?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rub?>Bouton
+                Parcourir et champ Glisser-déposer, que vous pouvez
+                éventuellement utiliser pour joindre un fichier à partir de
+                votre disque dur local afin de donner des détails
+                supplémentaires concernant cette lettre de
+                crédit.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section condition="TITLE=Affectation;PERM=SR_access;ACCESS=SR_AS_UX"
+             role="TOPIC">
+      <?xxe-sn 52jwtwnq7rh 796n4wbk0ruc?>
+
+      <title><?xxe-sn 52jwtwnq7rh 796n4wbk0rud?>Affectation</title>
+
+      <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rue?>Cette section
+      décrit l’action <guimenuitem><?xxe-sn 52jwtwnq7rh 796n4wbk0ruf?>Affectation</guimenuitem>
+      et les formulaires qu’elle utilise.</para>
+
+      <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rug?>Cela ne peut être
+      fait que pour une lettre de crédit stand-by reçue dont votre entreprise
+      (le principal bénéficiaire) a reçu une notification de la banque
+      notificatrice. Par conséquent, cette fonction affiche une liste de ces
+      lettres de crédit reçues qui n’ont pas été purgées et qui sont
+      transférables. Le deuxième bénéficiaire est assuré de recevoir un
+      paiement à condition qu’il remplisse les conditions fixées dans le
+      crédit de transfert, indépendamment des actions de votre propre
+      entreprise, le bénéficiaire principal. Cette action envoie un message à
+      la banque notificatrice, l’informant du transfert.</para>
+
+      <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ruh?>Une fois
+      l’opération terminée, vous pouvez céder une partie du produit que vous
+      prévoyez recevoir en vertu d’une lettre de crédit existante à un
+      deuxième bénéficiaire. Cela ne peut être fait que pour une lettre de
+      crédit dont votre entreprise (le principal bénéficiaire) a reçu une
+      notification de la banque notificatrice. Par conséquent, cette fonction
+      affiche une liste de ces lettres de crédit reçues qui n’ont pas été
+      purgées et qui sont transférables. Le deuxième bénéficiaire n’est payé
+      que lorsque votre entreprise, le bénéficiaire principal, reçoit des
+      fonds en vertu de la lettre de crédit. Cette action envoie un message à
+      la banque notificatrice, l’informant de la mission.</para>
+
+      <section condition="TITLE=Détails Généraux;PERM=SR_access;ACCESS=SR_GD_UX"
+               role="TOPIC">
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rui?>
+
+        <title><?xxe-sn 52jwtwnq7rh 796n4wbk0ruj?>Détails Généraux</title>
+
+        <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ruk?>Le formulaire de
+        saisie pour attribuer une lettre de crédit standby reçue est le
+        suivant :</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rul?>
+
+          <tgroup cols="2">
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rum?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0run?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0ruo?></colspec>
+
+            <thead>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rup?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0ruq?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rur?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rus?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rut?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ruu?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0ruv?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0ruw?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rux?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ruy?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0ruz?>Voir</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rv0?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rv1?>Ouvre une
+                fenêtre contextuelle pour afficher tous les détails de la
+                lettre de crédit actuelle.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rv2?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rv3?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rv4?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rv5?>Référence
+                des Canaux</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rv6?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rv7?>Numéro de
+                référence unique généré par le système pour cette lettre de
+                crédit, lorsqu’il est notifié par la banque
+                notificatrice.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rv8?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rv9?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rva?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvb?>Référence
+                Bancaire</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvc?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvd?>Notifier le
+                numéro de référence interne de la Banque généré par le
+                back-office pour cette lettre de crédit Standy
+                reçue.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rve?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvf?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvg?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvh?>Date
+                d’émission</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvi?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvj?>Date d’émission
+                de la lettre de crédit transférable.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rvk?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvl?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvm?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvn?>Échéance</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvo?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvp?>Date
+                d’expiration de la lettre de crédit
+                transférable.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rvq?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvr?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvs?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvt?>Message au
+                Format Libre</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvu?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvv?>Envoyez un
+                message en format libre via les instructions de la
+                cliente.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rvw?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvx?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvy?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rvz?>Instructions
+                Client</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rw0?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rw1?>Texte de votre
+                message à la banque. Cliquez sur le bouton à droite de ce
+                champ pour sélectionner des phrases prédéfinies à insérer dans
+                ce message. La taille dépend du back-office, selon la norme
+                rapide, si la transaction a une irrégularité, elle prendra
+                jusqu’à 6 lignes de 35 caractères, sinon 35 lignes de 50
+                caractères chacune et pour les autres back-office, elle peut
+                prendre 149 lignes de 65 caractères.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Conditions d’affectation;PERM=SR_access;ACCESS=SR_AC_UX"
+               role="TOPIC">
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rw2?>
+
+        <title><?xxe-sn 52jwtwnq7rh 796n4wbk0rw3?>Conditions
+        d’affectation</title>
+
+        <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rw4?>Pour une
+        affectation, vous entrez les détails du cessionnaire au lieu du
+        deuxième bénéficiaire.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rw5?>
+
+          <tgroup cols="2">
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rw6?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rw7?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rw8?></colspec>
+
+            <thead>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rw9?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rwa?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwb?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwc?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwd?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwe?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rwf?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rwg?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwh?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwi?><guilabel
+                moreinfo="none"><?xxe-sn 5ge7k9ivefh 796n4wbk0jei?>Cessionnaire</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwk?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwl?>Nom et adresse
+                du cessionnaire. Vous pouvez sélectionner le responsable dans
+                la liste déroulante du champ Nom qui répertorie toutes les
+                listes de clients gérées par votre société. Les champs
+                individuels sont décrits ci-dessous. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rwm?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwn?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwo?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwp?>Nom</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwq?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwr?>Nom du
+                cessionnaire. Maximum de 35 caractères.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rws?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwt?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwu?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwv?>Adresse</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rww?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwx?>Adresse du
+                cessionnaire. Maximum de 4 lignes de 35 caractères
+                chacune.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rwy?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rwz?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rx0?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rx1?>Instructions
+                Client</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rx2?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rx3?>Vous devez
+                saisir un message à la banque notificatrice.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rx4?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rx5?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rx6?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rx7?>Montant LC
+                Initial</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rx8?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rx9?>Affiche le
+                montant LC d’origine, il s’agit d’un champ en lecture
+                seule.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rxa?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxb?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxc?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxd?>Montant
+                Disponible</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxe?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxf?>Affiche le
+                champ Montant disponible, il s’agit d’une vue
+                seule.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rxg?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxh?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxi?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxj?>Affectation
+                Complète</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxk?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxl?>Faites glisser
+                le bouton « Affectation complète » pour indiquer une
+                affectation complète, ou laissez-le non marqué pour indiquer
+                une affectation partielle. Dans ce dernier cas, vous devez
+                entrer le montant à attribuer dans le champ suivant. Il doit
+                être inférieur au montant initial.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rxm?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxn?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxo?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxp?>Montant de
+                la Cession</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxq?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxr?>Entrez le
+                montant de l’affectation. La saisie manuelle dans ce champ
+                n’est autorisée que si vous n’avez pas activé "Affectation
+                complète" dans le champ ci-dessus. Le code de devise ne peut
+                pas être mis à jour. Si vous avez coché "Affectation
+                complète", ce champ est automatiquement défini sur le montant
+                d’origine.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rxs?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxt?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxu?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxv?>Règles
+                Applicables</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxw?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rxx?>Sélectionnez
+                les règles applicables dans cette liste déroulante. Les
+                options disponibles sont les suivantes:<programlisting><?xxe-sn 52jwtwnq7rh 796n4wbk0rxy?>EUCP DERNIÈRE VERSION
+EUCPURR DERNIÈRE VERSION
+ISP DERNIÈRE VERSION
+UCP DERNIÈRE VERSION
+UCPURR DERNIÈRE VERSION
+AUCUNE
+AUTRE</programlisting></para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Instructions de Livraison;PERM=SR_access;ACCESS=SR_DI_UX"
+               role="Topic">
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rxz?>
+
+        <title><?xxe-sn 52jwtwnq7rh 796n4wbk0ry0?>Instructions de
+        Livraison</title>
+
+        <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ry1?>Ce formulaire
+        indique les détails de l’expédition pour le transfert de la lettre de
+        crédit.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0ry2?>
+
+          <tgroup cols="2">
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0ry3?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0ry4?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0ry5?></colspec>
+
+            <thead>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0ry6?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0ry7?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0ry8?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ry9?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rya?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ryb?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0ryc?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0ryd?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rye?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ryf?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0ryg?>Mode de
+                Livraison</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0ryh?><para><?xxe-sn 5fnqp4grnqb nz18ij6ekljd?>Sélectionnez
+                le mode de livraison dans le menu déroulant de LC de veille
+                reçue. Les options valides sont les suivantes:<programlisting><?xxe-sn 5fnqp4grnqb nz18ij6eklje?>Par Collection
+Par courrier
+Par la poste
+Par Messenger - remise en main propre
+Par courrier recommandé ou par avion
+Autre</programlisting><note>
+                    <?xxe-sn 5fnqp4grnqb nz18ij6ekljf?>
+
+                    <itemizedlist>
+                      <?xxe-sn 5fnqp4grnqb nz18ij6ekljg?>
+
+                      <listitem>
+                        <?xxe-sn 5fnqp4grnqb nz18ij6ekljh?>
+
+                        <para><?xxe-sn 5fnqp4grnqb nz18ij6eklji?>Une zone de
+                        texte sous 'Mode de livraison' est activée lors de la
+                        sélection de la valeur 'Autre'.</para>
+                      </listitem>
+
+                      <listitem>
+                        <?xxe-sn 5fnqp4grnqb nz18ij6ekljj?>
+
+                        <para><?xxe-sn 5fnqp4grnqb nz18ij6ekljk?>Ce champ est
+                        disponible lorsque la fonctionnalité SWIFT 2021 est
+                        activée.</para>
+                      </listitem>
+                    </itemizedlist>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0ryp?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0ryq?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ryr?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rys?>Livraison
+                à/Collecte par</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0ryt?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0ryu?>Instruction de
+                livrer le document à sélectionner dans la liste
+                disponible<programlisting><?xxe-sn 52jwtwnq7rh 796n4wbk0ryv?>Nous-mêmes
+Agent
+Représentant
+Bénéficiaire</programlisting>Cliquez sur le bouton Liste des phrases à droite
+                de ce champ pour sélectionner les phrases prédéfinies à
+                insérer dans la description.</para><note>
+                    <?xxe-sn 52jwtwnq7rh 796n4wbk0ryw?>
+
+                    <para><?xxe-sn 52jwtwnq7rh 796n4wbk0ryx?>Ce champ est
+                    disponible lorsque la fonctionnalité SWIFT 2021 est
+                    activée.</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Pièces jointes;PERM=SR_access;ACCESS=SR_AT_UX"
+               role="TOPIC">
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0ryy?>
+
+        <title><?xxe-sn 52jwtwnq7rh 796n4wbk0ryz?>Pièces jointes</title>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 52jwtwnq7rh 796n4wbk0rz0?>
+
+          <tgroup cols="2">
+            <?xxe-sn 52jwtwnq7rh 796n4wbk0rz1?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rz2?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 52jwtwnq7rh 796n4wbk0rz3?></colspec>
+
+            <thead>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rz4?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rz5?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rz6?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rz7?>Champ</para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rz8?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rz9?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 52jwtwnq7rh 796n4wbk0rza?>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rzb?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rzc?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rzd?><guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rze?>Téléchargement
+                de Fichiers</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rzf?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rzg?>Téléchargez les
+                fichiers de support soit par la méthode ‘Glisser-déposer’,
+                soit en ‘Parcourant’ jusqu’à l’emplacement du fichier. Vous
+                pouvez joindre jusqu’à 5 documents de support de taille 1
+                Méga-octet chacun. Les types de fichiers pris en charge sont
+                <emphasis><?xxe-sn 52jwtwnq7rh 796n4wbk0rzh?>PNG, JPEG, JPG,
+                RTF, CSV, XLS, XLSX, DOCX, TXT, DOC, PDF, GIF,
+                ZIP.</emphasis>.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 52jwtwnq7rh 796n4wbk0rzi?>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rzj?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rzk?> <guilabel
+                moreinfo="none"><?xxe-sn 52jwtwnq7rh 796n4wbk0rzl?>Parcourir</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 52jwtwnq7rh 796n4wbk0rzm?><para
+                role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rzn?>Bouton
+                Parcourir et champ Glisser-déposer, que vous pouvez
+                éventuellement utiliser pour joindre un fichier à partir de
+                votre disque dur local afin de donner des détails
+                supplémentaires concernant cette lettre de
+                crédit.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section condition="TITLE=Aperçu;PERM=SR_access;ACCESS=SR_PV_UX"
+               role="TOPIC">
+        <?xxe-sn 52jwtwnq7rh 796n4wbk0rzo?>
+
+        <title><?xxe-sn 52jwtwnq7rh 796n4wbk0rzp?>Aperçu</title>
+
+        <para role="TEXT"><?xxe-sn 52jwtwnq7rh 796n4wbk0rzq?>Cette section
+        s’ouvre en mode lecture seule et affiche tous les détails que vous
+        avez remplis dans la demande et vous permet également d’enregistrer ou
+        de soumettre la demande.</para>
+      </section>
+    </section>
+  </section>
+</section>
+<?xxe-revisions
+#5 2024-09-23T16:20:21Z anpande2
+#4 2024-09-18T05:15:49Z msiripur
+1sPEAAABhZcnAIFThZZ+AAV2UWhkcXdqc4GwKSM5AQITFRMIU5AuYzszkEdzO1OLSnM7M4occztT
+kFtzOzOGeXM7U4sNczszhhhzO1OGHHM7M4lWQztTymxzOzOrJRMEEzEBAUMLUwRDHYMEY0gTCRMH
+M+Isczszm1JzO1OlNIMEgzEBAjMTgwQzR2PUIgCCp3GBsQ6lVSXrWJBorZEBrYwErYpWrZEVrYcz
+rYtHrYZSrYZWAIoQrcsm0DmmNYGuOIKbP9xpOYsaomeBVILND63iZq2cDDk1pWw5gu1uXw==
+
+#3 2024-07-24T06:51:18Z anpande2
+1sPEAAABhZZ+AGKFlTYABTMjb2hpZW5zgZ9dEzqjQxMTCGOJO1M1x0MUcwgzoBBjOQECUytzCDPy
+AYM1AQGDBFMHUyFzCFOC1wUAgZEvq2ePF6VVI+ZHgdwKih/VJIGiRaB11Tsuc/lM8mzVMQ==
+#2 2024-02-13T06:54:08Z anpande2
+1sPEAAABhZRSACGFlDYACQsGdHJhZGVfU1Jfc4ESAQkTBhOFkxUAgc53gT0=
+#1 2024-01-19T07:30:17Z anpande2
+1sPEAAABhZQ2ABmFlDAAAAwGc5tYE4VdgzVDhPJGAJtb24YV
+?>

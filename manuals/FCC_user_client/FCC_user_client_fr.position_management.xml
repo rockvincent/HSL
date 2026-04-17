@@ -1,0 +1,632 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter id="Position_Management">
+  <title>Gestion des Transactions</title>
+
+  <section condition="TITLE=Account Services: Position Management;PERM=bg_access"
+           id="PM" role="TOPIC">
+    <title>Gestion des Transactions</title>
+
+    <para role="TEXT">La fonction <emphasis role="bold">Gestion des
+    Transactions</emphasis> permet à l'utilisateur de voir une synthèse des
+    soldes des comptes pour lesquels il dispose d'une autorisation.</para>
+
+    <section role="ITEM">
+      <title>Gestion des Transactions - Navigation</title>
+
+      <para role="TEXT">Pour accéder à la fonction <emphasis
+      role="bold">Gestion des Transactions</emphasis> à partir de la barre
+      d’outils, sélectionner <emphasis>Services des Comptes</emphasis> &gt;
+      <emphasis>Gestion des Transactions</emphasis>.</para>
+
+      <para role="TEXT">Lorsque la fonction <guisubmenu>Gestion des
+      Transactions</guisubmenu> est sélectionnée, un menu s'affichera sur la
+      gauche de l'écran permettant à l'utilisateur d'avoir accès aux fonctions
+      connexes disponibles Ce menu contient les fonctions suivantes:</para>
+
+      <para role="TEXT"><variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Activité</guimenuitem></term>
+
+            <listitem>
+              <para role="TEXT">Permet de voir les comptes et les soldes
+              courants pour les transactions de changes de trésorerie.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Positions de
+            Change</guimenuitem></term>
+
+            <listitem>
+              <para role="TEXT">Permet de faire des demandes sur les positions
+              de changes.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Gestion des Transactions - Activité</title>
+
+      <para role="TEXT">Cette section décrit le menu<guimenu> Activité de
+      change</guimenu>. L'utilisateur peut utiliser cette fonction pour faire
+      des demandes sur des transactions de trésorerie existantes comme des
+      accords FX, des virements internes/externes, et des certificats de
+      dépôts. Ces détails proviennent du back-office.</para>
+
+      <para role="TEXT">Pour voir les détails de l'activité du compte
+      FX:</para>
+
+      <orderedlist>
+        <listitem>
+          <para role="TEXT">Sélectionner <emphasis>Services des Comptes &gt;
+          Gestion des Transactions &gt; Activité</emphasis> à partir du menu
+          principal. La page relative à l'Activité de Change
+          apparaitra.</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Dans l'<guilabel>Options de Recherche</guilabel>,
+          l'utilisateur peut se servir des champs disponibles pour filtrer la
+          liste puis cliquer sur <guibutton>Rechercher</guibutton>.</para>
+        </listitem>
+      </orderedlist>
+
+      <section role="ITEM">
+        <title>Activité - Sélection</title>
+
+        <para role="TEXT">Les critères de recherche sont les suivants. Pour
+        afficher tous les enregistrements, saisir un astérisque dans n’importe
+        quel champ.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para role="TEXT">Type</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Référence client</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Obligatoire. Référence
+                  communiqué par le client pour l'échange.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">A partir du</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Obligatoire. La date
+                  de l'échange. Les détails de l'activité du compte sont
+                  extraits de la <guilabel>Date d'origine (A partir
+                  du)</guilabel>.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para role="TEXT">Lorsque les critères ont été entrés, cliquer sur le
+        bouton <guibutton>Rechercher</guibutton> pour afficher la liste des
+        transactions correspondantes. Les colonnes affichées sont les
+        suivantes:</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="8.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Réf. banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Numéro de référence
+                  back-office généré par le back-office pour la demande de
+                  Change.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Description</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Détails en lien avec
+                  les nouvement du compte.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Date d'initiation</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Date d'initiation de
+                  la transaction.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Date d'effet</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Date de valeur ou date
+                  du règlement de la transaction.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Devise</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Devise de la
+                  transaction.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Montant</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Montant de la
+                  transaction</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Instruction</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Statut des
+                  instructions attachées à l'échange. Les statuts sont:
+                  </para> <itemizedlist>
+                      <listitem>
+                        <para role="TEXT"><emphasis>Incomplet</emphasis>, si
+                        les instructions n'ont pas été ajoutées concernant le
+                        paiement et la réception de l'échange.</para>
+                      </listitem>
+                    </itemizedlist> <itemizedlist>
+                      <listitem>
+                        <para role="TEXT"><emphasis>Complet</emphasis>, si les
+                        instructions ont été ajoutées concernant le paiement
+                        et la réception de l'échange</para>
+                      </listitem>
+                    </itemizedlist> <itemizedlist>
+                      <listitem>
+                        <para role="TEXT"><emphasis>En attente du
+                        paiement</emphasis>, si les instructions ont été
+                        ajoutées concernant le paiement seulement</para>
+                      </listitem>
+                    </itemizedlist> <itemizedlist>
+                      <listitem>
+                        <para role="TEXT"><emphasis>En attente de
+                        réception</emphasis>, si les instructions ont été
+                        ajoutées concernant la réception seulement</para>
+                      </listitem>
+                    </itemizedlist></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Echéance</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Date d'échéance du
+                  dépôt. Ce champ apparait si l'échange concerne un
+                  dépôt.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Compte</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Indique les mouvements
+                  des comptes intermédiaire et de règlement. Ce champ apparait
+                  quand il s'agit d'un virement interne/
+                  externe.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para role="TEXT">Le bouton <guibutton>Télécharger fichier</guibutton>
+        permet de sauvegarder les résultats dans le PC. Cliquer sur le bouton
+        <guibutton>Télécharger Fichier</guibutton> et sélectionner l'une des
+        options suivantes:</para>
+
+        <itemizedlist role="TEXT">
+          <listitem>
+            <para role="TEXT"><type>PDF</type> pour obtenir le fichier sous
+            une forme PDF</para>
+          </listitem>
+
+          <listitem>
+            <para role="TEXT"><type>CSV</type> pour obtenir le fichier sous
+            une forme Comma-Separated Values.</para>
+          </listitem>
+        </itemizedlist>
+
+        <para role="TEXT">Utiliser le <guilabel>PDF</guilabel> ou
+        <guilabel>CSV</guilabel> pour exporter la liste des rapports. Lorsque
+        le navigateur apparait, le <literal moreinfo="non">fichier</literal>
+        se télécharge instantannément, sauvegarder le fichier (le nom par
+        défaut est <filename moreinfo="none">pendingIP.xxx</filename>)ou
+        ouvrer directement le fichier via <productname>Excel</productname> si
+        cela est disponible sur votre poste de travail.</para>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Gestion des Transactions - Position de Change</title>
+
+      <para role="TEXT">Pour voir les détails des Positions de changes:</para>
+
+      <orderedlist>
+        <listitem>
+          <para role="TEXT">Sélectionner <emphasis>Services des Comptes &gt;
+          Gestion des Transactions &gt; Positions de Change</emphasis> à
+          partir du menu principal.</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Dans l'<guilabel>Option de Recherche</guilabel>,
+          completer les critères requis pour filtrer la liste puis cliquer sur
+          <guibutton>Rechercher</guibutton>.</para>
+        </listitem>
+      </orderedlist>
+
+      <section role="ITEM">
+        <title>Position de Changes - Sélection</title>
+
+        <para role="TEXT">Les critères de recherche sont les suivants. Pour
+        afficher our afficher tous les enregistrements, saisir un astérisque
+        dans n’importe quel champ.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para role="TEXT">Type</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Référence client</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Obligatoire. Référence
+                  associée à la transaction.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">A partir du</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT"> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Obligatoire. La date
+                  de l'échange. Les détails de l'activité du compte sont
+                  extraits de la <guilabel>Date d'origine (A partir
+                  du)</guilabel>.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para role="TEXT">Lorsque les critères ont été entrés, cliquer sur le
+        bouton <guibutton>Rechercher</guibutton> pour afficher la liste des
+        transactions correspondantes. Les colonnes affichées sont les
+        suivantes:</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="8.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Nom de l'agence</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Nom de l'agence
+                  associée au client.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Client</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Nom du
+                  client.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Devise</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Devise dans laquelle
+                  le client détient une position de change.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"> <guilabel
+                  moreinfo="none">Position</guilabel> </para></entry>
+
+                  <entry valign="top"><para role="TEXT">Position net dans la
+                  devise.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para role="TEXT">Si l'utilisateur sélectionne ou double clique sur la
+        position, les détails de l'enregistrement s'afficheront dans la
+        section <emphasis>Position au jour le jour</emphasis>.</para>
+      </section>
+
+      <section role="ITEM">
+        <title>Position au jour le jour</title>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="8.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Date de valeur</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Date de valeur ou
+                  règlement de l'accord.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Achat</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Montant des achats de
+                  changes à une date précise et dans une devise
+                  établie.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Vente</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Montant des ventes de
+                  changes à une date précise et dans une devise
+                  établie.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Net</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Montant net des achats
+                  et des ventes de changes à une date précise et dans une
+                  devise établie.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para role="TEXT">Si l'utilisateur sélectionne la <guilabel>Date de
+        valeur</guilabel> sous <guilabel>Position au jour le jour</guilabel>,
+        les détails s'afficheront dans la section
+        <emphasis>Activité</emphasis>.</para>
+      </section>
+
+      <section role="ITEM">
+        <title>Activité</title>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="8.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+                  <entry valign="top"><para
+                  role="TEXT">Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Transaction No</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT"> Numéro de la
+                  transaction donné par le back-office.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Seq</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Numéro Sequentiel qui
+                  identifie l'accord de change après un paiement partagé ou
+                  rabattu.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Description</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Description de
+                  l'accord de change.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Devise</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Devise dans laquelle
+                  le client détient son accord de change.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Montant</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Montant de l'achat ou
+                  de la vente.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Ctr</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Contre-devise dans
+                  laquelle le client détient son accord de
+                  change.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none"> Date de la
+                  transaction</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Date de l'entrée de la
+                  transaction.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para role="TEXT"><guilabel
+                  moreinfo="none">Instruction</guilabel></para></entry>
+
+                  <entry valign="top"><para role="TEXT">Statut des
+                  instructions attachées à l'échange. Les statuts sont:
+                  </para> <itemizedlist>
+                      <listitem>
+                        <para role="TEXT"><emphasis>Incomplet</emphasis>, si
+                        les instructions n'ont pas été ajoutées concernant le
+                        paiement et la réception de l'échange.</para>
+                      </listitem>
+                    </itemizedlist> <itemizedlist>
+                      <listitem>
+                        <para role="TEXT"><emphasis>Complet</emphasis>, si les
+                        instructions ont été ajoutées concernant le paiement
+                        et la réception de l'échange</para>
+                      </listitem>
+                    </itemizedlist> <itemizedlist>
+                      <listitem>
+                        <para role="TEXT"><emphasis>En attente du
+                        paiement</emphasis>, si les instructions ont été
+                        ajoutées concernant le paiement seulement</para>
+                      </listitem>
+                    </itemizedlist> <itemizedlist>
+                      <listitem>
+                        <para role="TEXT"><emphasis>En attente de
+                        réception</emphasis>, si les instructions ont été
+                        ajoutées concernant la réception seulement</para>
+                      </listitem>
+                    </itemizedlist></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+    </section>
+  </section>
+</chapter>

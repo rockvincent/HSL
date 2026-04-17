@@ -1,0 +1,54 @@
+<ng-container [formGroup]="form">
+  <div class="p-col-12 editorPadding">
+    <angular-editor
+      id="{{ control.key }}"
+      tabindex="0"
+      [config]="editorConfig"
+      [(ngModel)]="hostComponentData.htmlContent"
+      placeholder="{{ control.key | translate }}"
+      formControlName="{{ control.key }}"
+      (keypress)="onEventRaised($event, control.key)"
+      (keypress)="onKeyPress($event)"
+      (focus)="onEditorFocusEventRaised()"
+      (blur)="onEditorBlurEventRaised($event, control.key)"
+      (keyup)="saveTextAreaSelectionRange()"
+      (click) = "saveTextAreaSelectionRange()"
+      (input) = "onEventRaised($event, control.key)"
+    >
+    <ng-template #customButtons let-executeCommandFn="executeCommandFn" *ngIf="control.params.addFieldAvailable">
+      <ae-toolbar-set class="toolbar-set autocomplete-filter">
+        <input type="text" matInput 
+        class="angular-editor-button"
+        panelClass="editorSelectPanelClass"
+        placeholder="{{ 'addFieldKey' | translate }}"
+        formControlName="{{ control.params.addFieldKey }}"
+        id="{{ control.params.addFieldKey }}"
+        (keyup)="applyFilter($event.target.value)"
+        [matAutocomplete]="auto">
+        <mat-autocomplete #auto="matAutocomplete" 
+        (optionSelected)="onChange($event, control.params.addFieldKey, control.key, control);"
+        (closed)="onClosedEventRaised($event, control.params.addFieldKey)"
+        [displayWith]="displayFn">
+        <mat-option *ngFor="let item of filteredOptions" [value]="item.value">
+          {{item.label}}
+        </mat-option>
+        </mat-autocomplete>
+      </ae-toolbar-set>
+    </ng-template>
+  </angular-editor>
+  
+  <mat-icon
+          *ngIf="control.params.phraseEnabled"
+          id="{{ control.key }}"
+          class="material-icons phraseIcon {{ control.params.phraseIconStyle }} editorPhraseIcon"
+          (click)="onClickMatPhraseIcon($event, control.key)"
+          (keyup)="checkMatPhraseIconClick($event, control.key)"
+          #tooltip="matTooltip"
+          matTooltip="{{ 'phraseTooltip' | translate }}"
+          matTooltipPosition="below"
+          matTooltipClass="mat-tooltip"
+          tabindex="0"
+          >format_quote</mat-icon
+        >
+  </div>
+</ng-container>

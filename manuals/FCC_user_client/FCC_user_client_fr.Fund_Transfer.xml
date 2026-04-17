@@ -1,0 +1,1595 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter id="Fund_Transfer">
+  <title>Transferts de fonds</title>
+
+  <section condition="TITLE=Services Liés au Cash Management: FT en Attente;PERM=ft_access"
+           id="PFT" role="TOPIC">
+    <title>Transferts de fonds</title>
+
+    <para>Dans une transaction de commerce international, vous pouvez utiliser
+    ce module de transfert de fonds (FT) afin de demander un transfert de
+    fonds, pour lequel la banque (appelée la banque donneur d’ordre) pourra
+    envoyer un accusé de réception en fonction de la réussite de
+    l’opération.</para>
+
+    <section>
+      <title>Tour d’horizon</title>
+
+      <para>Ce module est une simple fonctionnalité de gestion de trésorerie.
+      Il vous permet, au nom de votre entreprise (le demandeur), de réaliser
+      deux types de transfert: <type>Transfert interne</type>, auquel vous
+      recourez afin de transférer des fonds entre deux comptes dont votre
+      entreprise est titulaire, dans la même banque, <type>Transfert en faveur
+      de tiers</type>, qui vous permet de transférer des fonds à un
+      bénéficiaire externe dans la même banque, et <type>National</type>qui
+      vous permet de transférer des fonds entre les comptes de votre société
+      de différentes banques, toutefois dans le même pays.</para>
+    </section>
+
+    <section>
+      <title>Fonctions</title>
+
+      <para>Le menu de ce module présente les groupes de fonctions
+      suivants.</para>
+
+      <para>Toutefois, le module de transfert de fonds est associé à un
+      événement unique (la soumission de la demande de transfert et la réponse
+      de la banque), de ce fait, aucune fonction n’est prévue pour envoyer des
+      amendements ou des messages au format libre à la banque.</para>
+
+      <variablelist>
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Initiation</guimenuitem></term>
+
+          <listitem>
+            <para>Créer et soumettre une demande de transfert de fonds.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Transfert de fonds (FT) en
+          attente</guimenuitem></term>
+
+          <listitem>
+            <para>Consulter toutes les initiations de FT existantes qui ne
+            sont pas encore effectuées ou qui n'ont pas été soumises.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Demande de transfert de
+          fonds</guimenuitem></term>
+
+          <listitem>
+            <para>Recherche de FT existants sur la base de critères de
+            recherche spécifiques.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist>
+    </section>
+
+    <section condition="TITLE=Initiation FT;PERM=ft_access;ACCESS=FT_01"
+             role="TOPIC">
+      <title>Initiation de transfert de fonds</title>
+
+      <para>Cette section décrit la fonction d'initiation de transfert de
+      fonds et les formulaires y afférents.</para>
+
+      <section>
+        <title>Fonctions d'initiation de transfert de fonds</title>
+
+        <para>Cette partie du menu comporte plusieurs fonctions, offrant
+        différentes manières de demander un transfert de fonds.</para>
+
+        <section>
+          <title>Transfert interne</title>
+
+          <para>Créer une demande de transfert de fonds pour un transfert
+          entre deux comptes de la même banque appartenant à votre
+          société.</para>
+
+          <para>Cette fonction affiche un formulaire vierge. Le formulaire
+          électronique vous demande quelques informations, telles que les
+          comptes donneurs d’ordre et bénéficiaires, ainsi que la devise et le
+          montant du transfert.</para>
+        </section>
+
+        <section>
+          <title>Transfert en faveur de tiers</title>
+
+          <para>Créer une demande de transfert de fonds pour un transfert à
+          partir de votre compte de société vers un compte bénéficiaire
+          externe de la même banque.</para>
+
+          <para>Cette fonction affiche un formulaire vierge. Il est semblable
+          au formulaire d'un virement interne.</para>
+        </section>
+
+        <section>
+          <title>Virement national</title>
+
+          <para>Créer une demande de transfert de fonds pour un transfert
+          depuis votre compte de société vers un compte d'une autre banque
+          dans le même pays, où votre société est titulaire d'un
+          compte.</para>
+
+          <para>Cette fonction affiche un formulaire vierge. Il est semblable
+          au formulaire d'un virement interne.</para>
+        </section>
+
+        <section id="FT_from_template">
+          <title>À partir d’un Modèle</title>
+
+          <para>Créer une demande ou un modèle de transfert de fonds à partir
+          d’un modèle que vous avez préalablement créé.</para>
+
+          <para>La plupart des informations relatives à la transaction sont
+          communiquées par défaut, à l’exception des données cruciales, telles
+          que la date d’échéance ou la devise ainsi que le montant du nouveau
+          transfert de fonds.</para>
+
+          <para>Cette fonction affiche une liste de vos modèles de transfert
+          de fonds existants. Il est possible d’effectuer une recherche dans
+          la liste en saisissant des critères de recherche dans les <guilabel
+          moreinfo="none">Référence</guilabel> et/ou <guilabel
+          moreinfo="none">Description</guilabel> champs en haut de
+          page.</para>
+
+          <para>Les colonnes montrent le <guilabel
+          moreinfo="none">Référence</guilabel> et <guilabel
+          moreinfo="none">Description</guilabel> de chaque modèle. Vous pouvez
+          modifier la description d’un modèle en cliquant sur l’icône <guiicon
+          moreinfo="none">Modifier</guiicon> <inlinemediaobject>
+              <imageobject>
+                <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                           width="4mm"/>
+              </imageobject>
+            </inlinemediaobject> , ou supprimer un modèle en cliquant sur la
+          <guibutton moreinfo="none">Supprimer</guibutton> <inlinemediaobject>
+              <imageobject>
+                <imagedata fileref="../images/icon_trash.gif"
+                           role="ICON_TRASH" width="4mm"/>
+              </imageobject>
+            </inlinemediaobject> .</para>
+
+          <para>Cliquer dans la <guilabel moreinfo="none">Référence</guilabel>
+          pour ouvrir un nouveau formulaire de transfert de fonds, renseigné
+          avec les détails du modèle sélectionné. Après avoir renseigné le
+          formulaire, vous pourrez le sauvegarder sous la forme d’un nouveau
+          transfert de fonds ou d’un nouveau modèle.</para>
+        </section>
+
+        <section>
+          <title>Modifier des transactions</title>
+
+          <para>Passer en revue, compléter et soumettre les enregistrements
+          déjà créés et sauvegardés par un utilisateur, qui n'ont pas été
+          soumis.</para>
+
+          <para role="TEXT">Lorsque cette option est sélectionnée dans le menu
+          de navigation latéral de la <emphasis>Services de
+          trésorerie</emphasis> &gt; <emphasis>Transferts de fonds</emphasis>
+          page, elle permet de compléter une demande de transfert de fonds
+          déjà entamée et sauvegardée par un utilisateur. Cliquer sur le
+          <emphasis role="bold">Options de recherche</emphasis> lien pour
+          afficher les champs utilisables pour filtrer la liste. Ne remplir
+          que les champs requis pour le filtre.</para>
+
+          <para role="TEXT">Cliquer sur le lien <emphasis
+          role="bold">Identifiant Système</emphasis> colonne de l'entrée
+          nécessaire pour l'ouvrir aux fins d'autres modifications.</para>
+        </section>
+
+        <section>
+          <title>Récupérer des éléments non signés</title>
+
+          <para>Passer en revue et soumettre les enregistrements d'un
+          utilisateur n'ayant pas été soumis faute d’habilitation
+          suffisante.</para>
+
+          <para role="TEXT">Lorsqu’elle est sélectionnée, cette option
+          présente une liste de demandes de transfert de fonds établies et
+          sauvegardées par des utilisateurs de votre banque, mais qui n’ont
+          pas été soumises aux clients , parce que l’utilisateur ne disposait
+          pas de privilèges suffisants. Les enregistrements simplement
+          sauvegardés sans tentative de soumission ne sont pas inclus. Cliquer
+          sur le <emphasis role="bold">Options de recherche</emphasis> lien
+          pour afficher les champs utilisables pour filtrer la liste. Ne
+          remplir que les champs requis pour le filtre.</para>
+
+          <para role="TEXT">Cliquer sur le lien <emphasis
+          role="bold">Identifiant Système</emphasis> colonne de l’entrée
+          nécessaire pour l’ouvrir dans un mode non modifiable, afin de
+          consulter les données et d’effectuer la soumission. Lorsque vous
+          cliquez dessus, l’icône <emphasis
+          role="bold">Utilisateurs</emphasis> l’icône affichera l'utilisateur
+          ayant créé la transaction et tous les utilisateurs l’ayant modifiée,
+          autorisée ou vérifiée.</para>
+
+          <para role="TEXT">Si l’autorisation est suffisante dans le profil
+          des utilisateurs , plusieurs dossiers peuvent être soumis en une
+          seule opération directement à partir de la liste. Chaque
+          enregistrement de la liste présente une case qui est cochée en cas
+          de sélection. Un bouton à la fin de la page soumet tous les
+          enregistrements sélectionnés.</para>
+
+          <para role="TEXT">Le résultat de l’action est alors renvoyé, avec
+          une liste d’enregistrements qui ont été correctement transmis aux
+          clients, ainsi qu’une liste d’enregistrements dont la validation a
+          de nouveau échoué. La liste actualisée des enregistrements non
+          signés est également affichée à ce moment.</para>
+        </section>
+      </section>
+
+      <section condition="TITLE=Transfert de Fonds - Initiation;PERM=ft_access;ACCESS=FT_01"
+               role="TOPIC">
+        <title>Formulaire d'initiation</title>
+
+        <para>Le formulaire de saisie servant à créer une demande de transfert
+        de fonds comporte plusieurs sections. Le formulaire comprend des
+        différences mineures, selon que l’action consiste en un transfert
+        interne, un transfert de tiers ou en un transfert national. Elles sont
+        décrites aux emplacements correspondants dans cette section.</para>
+
+        <para>L'écran présente des détails et des champs d'entrée pour:
+        Détails généraux, Détails sur le transfert, Détails sur la
+        transaction, Notification du bénéficiaire et Remarques sur la
+        transaction. Saisir les détails pour diverses rubriques et cliquer sur
+        les boutons d'action appropriés sur l' écran.</para>
+
+        <para>Les détails nécessaires sont les suivants:</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel
+                  moreinfo="none">Entité</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Nom de l'entité associée à la
+                  demande de transfert de fonds.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">Transférer
+                  de</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de compte à
+                  partir duquel le paiement doit être effectué. Cliquer sur
+                  l’icône Loupe pour afficher et faire un choix dans une liste
+                  de comptes valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Paiement récurrent</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_check.gif"
+                                   role="CHAR_CHECK" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cocher cette case si le paiement
+                  doit être un transfert à effectuer à intervalle
+                  régulier.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>Lorsque tous les champs ont été renseignés, cliquer
+        sur le bouton <emphasis role="bold">Ok</emphasis> bouton pour préciser
+        les autres détails FT.</para>
+
+        <para role="TEXT">Les sections suivantes décrivent les détails
+        nécessaires.</para>
+
+        <section role="ITEM">
+          <title>Formulaire d'initiation - Détails généraux</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Type
+                  Produit</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le type d'enregistrement de
+                  transfert de fonds.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Entité</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner l'entité à partir de
+                  laquelle le paiement de la demande de transfert de fonds
+                  sera effectué. </para><tip>
+                      <para>Cliquer sur l'icône Recherche entité
+                      <inlinemediaobject>
+                          <imageobject>
+                            <imagedata fileref="../images/icon_glass.gif"/>
+                          </imageobject>
+                        </inlinemediaobject> et une fenêtre contextuelle
+                      comportant la liste des sociétés s’affichera. Si
+                      nécessaire, indiquer les valeurs du nom abrégé ou du
+                      nom, ou d'une combinaison des deux, puis cliquer sur le
+                      bouton Rechercher pour affiner la liste. Cliquer sur la
+                      société appropriée de la liste afin de la sélectionner
+                      et elle apparaîtra dans le champ Entité.</para>
+                    </tip><note>
+                      <para>Ce champ n'est disponible que si une entité est
+                      définie pour votre entreprise et que vous êtes lié à une
+                      ou plusieurs entités. Si vous êtes lié à plusieurs
+                      entités, l' icône Recherche entité est disponible. Si
+                      vous n'êtes lié qu'à une seule entité, le champ se met
+                      par défaut sur cette entité et n'est pas
+                      modifiable.</para>
+                    </note></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Transférer de</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionnez le compte lié de dont
+                  les fonds doivent être transférés à la demande de transfert
+                  de fonds. Ce compte est lié à l'entité
+                  sélectionnée.</para><tip>
+                      <para>Cliquez sur l'icône Recherche compte
+                      <inlinemediaobject>
+                          <imageobject>
+                            <imagedata fileref="../images/icon_glass.gif"/>
+                          </imageobject>
+                        </inlinemediaobject> et une fenêtre contextuelle
+                      comportant la liste des comptes disponibles s’affichera.
+                      Si nécessaire, indiquer des valeurs de numéro de compte,
+                      ou devise, voire une description, ou une combinaison de
+                      ces éléments, puis cliquer sur le bouton Recherche pour
+                      affiner la liste. Cliquer sur le numéro de compte requis
+                      de la liste pour le sélectionner, puis il apparaîtra
+                      dans le champ Transfert de.</para>
+                    </tip></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Paiement récurrent</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_check.gif"
+                                   role="CHAR_CHECK" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cocher cette case si le paiement
+                  doit être un transfert à effectuer à intervalle
+                  régulier.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>La banque détenant le compte
+                  demandé.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant Système</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro de référence unique
+                  généré par <xi:include href="../entities_fr.xml"
+                  xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette
+                  demande de paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant du modèle</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le nom du modèle, si vous
+                  souhaitez créer un modèle basé sur les détails de transfert
+                  de la demande de transfert de fonds à l'écran.</para><note>
+                      <para>Une fois que vous avez fini d'entrer les détails,
+                      vous pouvez cliquer sur le bouton du modèle pour
+                      produire un modèle. Pour plus d'informations, veuillez
+                      consulter le formulaire d'initiation - Boutons d'action
+                      en des sections ultérieures de ce sujet.</para>
+                    </note></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel role="bold">Date de la
+                  demande</guilabel></entry>
+
+                  <entry valign="top"><inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject></entry>
+
+                  <entry valign="top"><para>La date de création de la
+                  transaction de la demande de transfert de fonds. Par défaut,
+                  il s'agit de la date des affaires courantes et correspond à
+                  un champ en lecture seule.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section role="ITEM">
+          <title>Formulaire d'initiation - Détails sur les paiements
+          récurrents</title>
+
+          <para role="TEXT">Indiquer les détails sur les paiements récurrents
+          comme suit. Cette section ne s’affiche que si <emphasis>Paiement
+          récurrent</emphasis> est sélectionné sur le premier
+          <emphasis>Formulaire d'initiation</emphasis> écran de la
+          demande</para>
+
+          <para role="TEXT"><informaltable role="TEXT">
+              <tgroup cols="3">
+                <colspec colname="c1" colwidth="2.0*"/>
+
+                <colspec colname="c2" colwidth="1.0*"/>
+
+                <colspec colname="c3" colwidth="6.0*"/>
+
+                <thead>
+                  <row>
+                    <entry valign="top"><para>Champ</para></entry>
+
+                    <entry valign="top"><para>Type</para></entry>
+
+                    <entry valign="top"><para>Description</para></entry>
+                  </row>
+                </thead>
+
+                <tbody>
+                  <row>
+                    <entry valign="top"><guilabel moreinfo="none">Date de
+                    début</guilabel></entry>
+
+                    <entry valign="top"><para> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_arrow.gif"
+                                     role="CHAR_ARROW" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para>Indiquer la date prévue pour le
+                    premier paiement.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><guilabel moreinfo="none"> Mode de
+                    fréquence</guilabel></entry>
+
+                    <entry valign="top"><para> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_arrow.gif"
+                                     role="CHAR_ARROW" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para>Sélectionner la fréquence du
+                    paiement depuis le menu déroulant. Options disponibles:
+                    <programlisting format="linespecific">Quotidien
+Hebdomadaire
+Mensuel
+Trimestriel</programlisting></para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para> <guilabel moreinfo="none">Aucun
+                    transfert</guilabel> </para></entry>
+
+                    <entry valign="top"><para> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para>Indiquer le nombre de
+                    paiements/transferts à effectuer.</para></entry>
+                  </row>
+
+                  <row>
+                    <entry valign="top"><para> <guilabel moreinfo="none">Date
+                    de fin:</guilabel> </para></entry>
+
+                    <entry valign="top"><para> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_excla.gif"
+                                     role="CHAR_EXCLA" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> <inlinemediaobject>
+                        <imageobject>
+                          <imagedata fileref="../images/char_arrow.gif"
+                                     role="CHAR_ARROW" width="2mm"/>
+                        </imageobject>
+                      </inlinemediaobject> </para></entry>
+
+                    <entry valign="top"><para>Indiquer la date prévue pour le
+                    dernier paiement.</para></entry>
+                  </row>
+                </tbody>
+              </tgroup>
+            </informaltable></para>
+
+          <note>
+            <para>Soit <guilabel>Aucun transfert</guilabel> , ou
+            <guilabel>Date de fin:</guilabel> sera affiché sur la base de la
+            configuration sélectionnée par votre administrateur.</para>
+          </note>
+        </section>
+
+        <section role="ITEM">
+          <title>Formulaire d'initiation - Détails sur Transfert à</title>
+
+          <para>Les détails de Transfert à diffèrent pour les trois options de
+          transfert de fonds.</para>
+
+          <informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Nom</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner le nom du
+                  bénéficiaire du transfert de la demande de transfert de
+                  fonds.</para><tip>
+                      <para>Cliquer sur l'icône Recherche bénéficiaire
+                      <inlinemediaobject>
+                          <imageobject>
+                            <imagedata fileref="../images/icon_glass.gif"/>
+                          </imageobject>
+                        </inlinemediaobject> et une fenêtre contextuelle
+                      comportant la liste des bénéficiaires s’affichera. Si
+                      nécessaire, indiquer les valeurs du nom, du compte ou de
+                      devise de compte, voire d'une combinaison des champs
+                      souhaités, puis cliquer sur le bouton Rechercher pour
+                      affiner la liste. Cliquer sur le nom de bénéficiaire
+                      requis depuis la liste pour le sélectionner et il
+                      apparaîtra dans le champ nom.</para>
+                    </tip><note>
+                      <para>La devise et l'identifiant de compte du
+                      bénéficiaire apparaissent dans le champ de compte
+                      transfert de tiers. Outre ces champs, pour le transfert
+                      national, le code banque/succursale, le nom de banque et
+                      les champs de nom de succursale apparaissent avec des
+                      renseignements.</para>
+                    </note></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Compte</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la devise et les
+                  coordonnées de compte du bénéficiaire.</para><note>
+                      <para>Ce champ est renseigné automatiquement si vous
+                      avez utilisé l'icône Rechercher bénéficiaire pour
+                      sélectionner un nom de bénéficiaire.</para>
+                    </note></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Objet du
+                  transfert </guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner l'objet du transfert.
+                  Ce champ est disponible uniquement pour un transfert
+                  national.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code
+                  banque\ code succursale</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Les codes banque et
+                  succursale</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nom de
+                  la Banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le nom de la banque du
+                  bénéficiaire.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nom
+                  Succursale</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le nom de la succursale de banque
+                  du bénéficiaire. </para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section role="ITEM">
+          <title>Formulaire d'initiation - Détails sur la transaction</title>
+
+          <para>Indiquer les détails de la transaction dans cette section. Le
+          tableau suivant donne des détails pour cette section:</para>
+
+          <informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Montant</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le montant du transfert
+                  de la demande de transfert de fonds. La devise par défaut du
+                  bénéficiaire s' affiche.</para><tip>
+                      <para>Si vous souhaitez modifier la devise du
+                      bénéficiaire, cliquez sur l'icône Recherche code de
+                      devise <inlinemediaobject>
+                          <imageobject>
+                            <imagedata fileref="../images/icon_glass.gif"/>
+                          </imageobject>
+                        </inlinemediaobject> et une fenêtre contextuelle
+                      comportant la liste des devises s'affichera. Si
+                      nécessaire, saisir des valeurs pour le nom de devise,
+                      puis cliquer sur le bouton Recherche pour affiner la
+                      liste. Cliquer sur le code de devise nécessaire à partir
+                      de la liste pour le sélectionner, puis il apparaîtra
+                      dans le champ Compte.</para>
+                    </tip></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Référence Client</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les informations de
+                  référence pour le client, si nécessaire.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  transfert</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date pour la demande
+                  de transfert de fonds à affecter au format jj/mm/aaaa. Vous
+                  pouvez également cliquer sur la flèche pour sélectionner à
+                  partir du sélecteur contextuel de date.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Référence du bénéficiaire</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les informations de
+                  référence pour le bénéficiaire, si
+                  nécessaire.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section role="ITEM">
+          <title>Formulaire d'initiation - Notification du
+          bénéficiaire</title>
+
+          <para>Sélectionner cette option pour envoyer une notification au
+          bénéficiaire dans cette section. Le tableau suivant donne des
+          détails pour cette section:</para>
+
+          <informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">Envoyer
+                  une notification par courrier électronique au
+                  bénéficiaire</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_radio.gif"
+                                   width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cocher cette case pour envoyer une
+                  notification par courrier électronique au bénéficiaire sur
+                  le transfert de fonds.</para><para>Vous disposez des options
+                  suivantes:</para><para>- Utiliser l'adresse électronique du
+                  bénéficiaire par défaut</para><para>- Utiliser une adresse
+                  électronique alternative</para><note>
+                      <para>Si vous sélectionnez l'adresse électronique de
+                      bénéficiaire par défaut et si elle n'existe pas dans le
+                      système, un message d'information apparaîtra alors. Si
+                      vous sélectionnez une adresse électronique alternative,
+                      vous devrez l'indiquer dans le champ vierge.</para>
+                    </note></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section role="ITEM">
+          <title>Formulaire d'initiation - Remarques sur la transaction
+          (référence utilisée seulement dans les opérations bancaires
+          commerciales par Internet)</title>
+
+          <para>Saisir des remarques ou des observations pour la transaction
+          dans cette section. Le tableau suivant donne des détails pour cette
+          section:</para>
+
+          <informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Zone de
+                  texte vierge</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer toutes remarques pour la
+                  transaction dans cette zone de texte.</para><tip>
+                      <para>Vous pouvez également choisir parmi une liste de
+                      phrases dans le système. Cliquer sur l'icône Liste de
+                      phrases <inlinemediaobject>
+                          <imageobject>
+                            <imagedata fileref="../images/icon_phrases.gif"/>
+                          </imageobject>
+                        </inlinemediaobject> et une fenêtre contextuelle
+                      comportant la liste des phrases s'affichera. Si
+                      nécessaire, indiquer les valeurs du nom abrégé, de la
+                      description ou du texte, voire d'une combinaison des
+                      deux, puis cliquer sur le bouton Rechercher pour affiner
+                      la liste. Cliquer sur la phrase requise depuis la liste
+                      pour la sélectionner et elle apparaîtra dans la zone de
+                      texte.</para>
+                    </tip></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+
+        <section role="ITEM">
+          <title>Formulaire d'authentification - Boutons d'action</title>
+
+          <informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Nom</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel
+                  moreinfo="none">Sauvegarder</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur ce bouton pour
+                  sauvegarder les détails de transactions de la demande de
+                  transfert de fonds. La transaction est sauvegardée sous le
+                  statut d'ébauche et pourra être finalisée
+                  ultérieurement.</para><tip>
+                      <para>Vous pourrez accéder à la transaction depuis
+                      Modifier des transactions à partir du menu
+                      Initiations.</para>
+                    </tip></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel
+                  moreinfo="none">Soumettre</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur ce bouton pour
+                  soumettre la transaction de transfert de demande de
+                  transfert de fonds à la banque. Cette option soumettra la
+                  soumission d'enregistrement de placement de dépôt à terme à
+                  la banque.</para><note>
+                      <para>Si la transaction exige de nouvelles
+                      autorisations, elle sera poursuivie sous le statut «Non
+                      signée» jusqu'à soumission par un utilisateur autorisé à
+                      la signer et à la soumettre. Pour plus d'informations,
+                      voir la rubrique Récupérer des éléments non
+                      signés.</para>
+                    </note></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel
+                  moreinfo="none">Modèle</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur ce bouton pour
+                  sauvegarder les détails de la transaction en tant que
+                  modèle.</para><note>
+                      <para>Vous devez avoir saisi un nom pour le modèle dans
+                      le champ identifiant de modèle de la section Détails
+                      généraux, ou un message d'information apparaîtra.</para>
+                    </note></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Annuler</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur ce bouton pour annuler
+                  la création de la transaction de demande de transfert de
+                  fonds et pour effacer les détails.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Aide</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur ce bouton pour accéder
+                  à l' aide pour le transfert de demande de transfert de
+                  fonds. L'aide s'affiche sur une fenêtre
+                  contextuelle.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable>
+        </section>
+      </section>
+    </section>
+
+    <section condition="TITLE=Services Liés au Cash Management: FT en Attente"
+             id="PFT" role="TOPIC">
+      <title>Transfert de fonds (FT) en attente</title>
+
+      <para role="TEXT">Cette fonction affiche une liste de tous les
+      enregistrements de fonds de transfert (FT) qui n'ont pas été approuvés
+      par la banque et ceux qui sont à l'état d'Ébauche.</para>
+
+      <section role="ITEM">
+        <title>FT en attente - Navigation</title>
+
+        <para role="TEXT">Pour accéder à la <emphasis role="bold">Transfert de
+        fonds (FT) en attente</emphasis> fonction, dans la barre d’outils,
+        sélectionner <emphasis>Services de trésorerie</emphasis> &gt;
+        <emphasis>Transferts de fonds</emphasis>. Puis, sélectionner
+        <emphasis>Transfert de fonds (FT) en attente</emphasis> dans le menu
+        de navigation de gauche.</para>
+
+        <para role="TEXT">Alternativement, selon la fonction de services de
+        trésorerie déjà sélectionnée, le lien vers la fonction FT en attente
+        peut déjà être disponible dans le menu de navigation de gauche.</para>
+      </section>
+
+      <section role="ITEM">
+        <title>Transactions de transfert de fonds en attente</title>
+
+        <para role="TEXT">Pour utiliser la fonction <emphasis
+        role="bold">Transfert de fonds en attente</emphasis> , après avoir
+        sélectionné <emphasis>Services de trésorerie</emphasis> &gt;
+        <emphasis>Transferts de fonds</emphasis> depuis la barre d'outils,
+        cliquer sur <emphasis>Transfert de fonds (FT) en attente</emphasis>
+        dans le menu de navigation de gauche. Ces transactions de transfert de
+        fonds peuvent être modifiées ou soumises conformément aux exigences de
+        tout utilisateur dûment habilité.</para>
+
+        <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+        recherche</emphasis> lien pour afficher les champs utilisables pour
+        filtrer la liste. Il s’agit de <emphasis role="bold">Entité,
+        identifiant du système, statut, numéro de compte, type de produit,
+        référence client, devise, montants minimaux et maximaux, contrepartie
+        </emphasis>, ou <guilabel moreinfo="none">Dates de dernière
+        modification</guilabel> . Pour afficher tous les enregistrements,
+        saisissez un astérisque dans n’importe quel champ de critère.</para>
+
+        <para role="TEXT">Les colonnes retournées dans la liste
+        d’enregistrements de transfert de fonds sont les suivantes:</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="8.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant Système</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para>Le numéro de référence unique
+                  généré par <xi:include href="..//entities_fr.xml"
+                  xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce
+                  fichier, quand il a été initié.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Type
+                  Produit</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Le type d'enregistrement de
+                  transfert de fonds.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">DEV.</guilabel> </para></entry>
+
+                  <entry valign="top"><para>La devise du transfert de
+                  fonds.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Montant</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Le montant du transfert de
+                  fonds.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Réf.
+                  client</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Numéro de référence
+                  client.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  valeur</guilabel> </para></entry>
+
+                  <entry valign="top"><para>La date du transfert de fonds doit
+                  être renseignée.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Contrepartie</guilabel> </para></entry>
+
+                  <entry valign="top"><para>La contrepartie associée à ce
+                  transfert de fonds.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Numéro
+                  de compte</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Le compte sur lequel le paiement
+                  doit être effectué.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Bénéficiaire Préapprouvé</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para>Le bénéficiaire est-il un
+                  bénéficiaire pré-approuvé et autorisé.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Statut</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Le statut du transfert de fonds.
+                  (Incomplet, Ébauche, etc.)</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Piste
+                  d’audit</guilabel> </para></entry>
+
+                  <entry valign="top"><para>Utilisateurs associés
+                  (approbateurs, auteurs, etc.)</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para role="TEXT">Chaque enregistrement est représenté avec une ou
+        plusieurs des icônes d’action suivantes à gauche de l’entrée, selon
+        son statut:</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Symbole</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_popup.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquez ici pour ouvrir une fenêtre
+                contextuelle affichant les détails des données principales
+                actuels du dossier. Les entrées soumises ne peuvent qu’être
+                visualisées.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_file.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Afficher un enregistrement
+                modifiable, en mode contrôle (affichage
+                uniquement).</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_edit.gif"
+                                 role="ICON_EDIT" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquer pour modifier les détails
+                principaux actuels de l'enregistrement. (seules les entrées
+                incomplètes ou de type ébauche (non autorisées) peuvent être
+                modifiées).</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section condition="TITLE=Services Liés au Cah Management: Requête  sur FT"
+             id="FTI" role="TOPIC">
+      <title>Demande de transfert de fonds</title>
+
+      <para role="TEXT">Cette fonction affiche une liste de tous les
+      enregistrements de transfert de fonds (FT) qui ont été approuvés par la
+      banque. Le cas échéant, ils peuvent être lus ou imprimés.</para>
+
+      <section role="ITEM">
+        <title>Demande FT - Navigation</title>
+
+        <para role="TEXT">Pour accéder à la fonction de demande FT, depuis la
+        barre d’outils, sélectionner <emphasis>Services de
+        trésorerie</emphasis> &gt; <emphasis>Transferts de fonds</emphasis>.
+        Puis, sélectionner Demande FT depuis le menu de navigation de
+        gauche.</para>
+
+        <para role="TEXT">Alternativement, selon la fonction de services de
+        trésorerie déjà sélectionnée, le lien vers la fonction Demande FT peut
+        déjà être disponible dans le menu de navigation de gauche.</para>
+      </section>
+
+      <section role="ITEM">
+        <title>Demande de transfert de fonds</title>
+
+        <para role="TEXT">Pour utiliser cette fonction, après avoir
+        sélectionné <emphasis>Transfert de fonds</emphasis> depuis la barre
+        d'outils, cliquer sur <emphasis>Transfert de fonds (FT) en
+        attente</emphasis> dans le menu de navigation de gauche. Ces
+        transactions de transfert de fonds peuvent être consultées selon les
+        besoins de tout utilisateur dûment habilité.</para>
+
+        <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+        recherche</emphasis> lien pour afficher les champs utilisables pour
+        filtrer la liste. Il s’agit de <emphasis role="bold">Entité,
+        identifiant du système, statut, numéro de compte, type de produit,
+        référence client, devise, montants minimaux et maximaux, contrepartie
+        </emphasis>, ou <guilabel moreinfo="none">Dates de dernière
+        modification</guilabel> . La liste n'est affichée que lorsque vous
+        avez saisi les critères de recherche et cliqué sur le <emphasis
+        role="bold">Recherche</emphasis> bouton. Pour afficher tous les
+        enregistrements, saisissez un astérisque dans n’importe quel champ de
+        critère.</para>
+
+        <para role="TEXT">Les colonnes retournées dans la liste
+        d’enregistrements de transfert de fonds sont les suivantes:</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="2">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="8.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><para><guilabel
+                  moreinfo="none">Identifiant
+                  Système</guilabel></para></entry>
+
+                  <entry valign="top"><para>Le numéro de référence unique
+                  généré par <xi:include href="..//entities_fr.xml"
+                  xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce
+                  fichier, quand il a été initié.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">Type
+                  Produit</guilabel></para></entry>
+
+                  <entry valign="top"><para>Le type d'enregistrement de
+                  transfert de fonds.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel
+                  moreinfo="none">DEV.</guilabel></para></entry>
+
+                  <entry valign="top"><para>La devise de l’ordre en
+                  vrac.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel
+                  moreinfo="none">Montant</guilabel></para></entry>
+
+                  <entry valign="top"><para>Le montant de l’ordre en
+                  vrac.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">Réf.
+                  client </guilabel></para></entry>
+
+                  <entry valign="top"><para>Numéro de référence
+                  client.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">Date de
+                  valeur</guilabel></para></entry>
+
+                  <entry valign="top"><para>La date de la transaction doit
+                  être renseignée.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel
+                  moreinfo="none">Contrepartie</guilabel></para></entry>
+
+                  <entry valign="top"><para>La contrepartie associée à cette
+                  LC.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none">Numéro
+                  de compte</guilabel></para></entry>
+
+                  <entry valign="top"><para>Le compte sur lequel le paiement
+                  doit être effectué.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel
+                  moreinfo="none">Bénéficiaire
+                  Préapprouvé</guilabel></para></entry>
+
+                  <entry valign="top"><para>Le bénéficiaire est-il un
+                  bénéficiaire pré-approuvé et autorisé.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel
+                  moreinfo="none">Statut</guilabel></para></entry>
+
+                  <entry valign="top"><para>Le statut de la lettre de crédit.
+                  (Incomplet, Ébauche, etc.)</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <para role="TEXT">Chaque enregistrement est représenté avec une ou
+        plusieurs des icônes d’action suivantes à gauche de l’entrée, selon
+        son statut:</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Symbole</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_popup.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquez ici pour ouvrir une fenêtre
+                contextuelle affichant les détails des données principales
+                actuels du dossier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_file.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer ici pour afficher une liste
+                de tous les événements associés à l'enregistrement, détaillant
+                l’historique complet du fichier. Pour chaque événement du
+                fichier, la liste indique le <guilabel moreinfo="none">Date de
+                publication</guilabel>, le <guilabel
+                moreinfo="none">Type</guilabel> de l’événement, le <guilabel
+                moreinfo="none">Statut</guilabel>, le <guilabel
+                moreinfo="none">Devise</guilabel> et la transaction <guilabel
+                moreinfo="none">Montant</guilabel> (par exemple, le montant du
+                bon de commande ) et les entités de l’entrée et les
+                utilisateurs superviseurs.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+  </section>
+</chapter>

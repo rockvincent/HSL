@@ -1,0 +1,1431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE section PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Middle-Office Trade: Remise Documenatire Import"
+         id="BIC" role="TOPIC">
+  <title>Encaissement documentaire à l’importation</title>
+
+  <para role="TEXT">Cette action et ses articles de sous-menu concernent la
+  création d’un nouvel enregistrement et est dédiée au produit de
+  l’encaissement documentaire à l’importation (IC) . L’objectif de cette
+  fonction consiste à permettre à la banque présentatrice/d’encaissement
+  d’indiquer à ses clients les instructions relatives à l’encaissement pour
+  lequel ils représentent le tiré désigné.<indexterm>
+      <primary>Encaissement documentaire à l’importation</primary>
+    </indexterm></para>
+
+  <para role="TEXT">Le principe de cette fonction est identique aux
+  fonctionnalités Exporter la notification et <glossterm>Lettre de
+  crédit</glossterm> stand-by reçue décrites précédemment dans ce
+  guide.</para>
+
+  <section role="ITEM">
+    <title>Encaissement documentaire à l’importation – Navigation</title>
+
+    <para role="TEXT">Après avoir sélectionné l’option <emphasis
+    role="bold">Middle Office commercial</emphasis> dans la liste de
+    l’Administrateur sur la page d’accueil, la fonction <emphasis
+    role="bold">Encaissement documentaire à l’importation</emphasis> peut être
+    sélectionnée dans le menu de navigation du côté gauche.<indexterm>
+        <primary>Encaissement documentaire à l’importation</primary>
+
+        <secondary>Navigation</secondary>
+      </indexterm><indexterm>
+        <primary>Navigation</primary>
+
+        <secondary>Encaissement documentaire à l’importation</secondary>
+      </indexterm><graphic fileref="./images/BUG_MidOff_import_nav.jpg"
+    width="160mm"/></para>
+  </section>
+
+  <section role="ITEM">
+    <title>Options d’encaissement documentaire à l’importation</title>
+
+    <para role="TEXT">Lorsque la fonction <emphasis role="bold">Encaissement
+    documentaire à l’importation</emphasis> est sélectionnée dans le menu de
+    navigation latéral du module Administration Commerciale, certaines options
+    sont indiquées.</para>
+
+    <para role="TEXT"><inlinegraphic align="center" contentwidth="50mm"
+    fileref="./images/BUG_MidOff_import_options.jpg" width="100mm"/></para>
+
+    <para role="TEXT">Les options suivantes sont disponibles:<indexterm>
+        <primary>Encaissement documentaire à l’importation</primary>
+
+        <secondary>Options</secondary>
+      </indexterm><indexterm>
+        <primary>Options</primary>
+
+        <secondary>Encaissement documentaire à l’importation</secondary>
+      </indexterm><variablelist role="TEXT">
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">À partir de
+          zéro</guimenuitem></term>
+
+          <listitem>
+            <para>Créez une nouvelle notification d’encaissement documentaire
+            à l’importation à partir d’un formulaire vierge.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Modifier des
+          transactions</guimenuitem></term>
+
+          <listitem>
+            <para>Passez en revue, complétez et soumettez les notifications
+            d’encaissements à l’importation qu’un utilisateur a déjà créées et
+            enregistrées, à compléter.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Récupérer des éléments non
+          signés</guimenuitem></term>
+
+          <listitem>
+            <para>Passez en revue et soumettez les notifications
+            d’encaissements documentaires à l’importation que vous ou un autre
+            utilisateur avez déjà créées, mais pas encore soumises faute
+            d’autorisation adéquate.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+  </section>
+
+  <section condition="TITLE=Création de Remise Documentaire Import;PERM:tradeadmin_ic_create_reporting;ACCESS=IC_01"
+           id="BIC_Scratch" role="ITEM">
+    <title>Encaissement documentaire à l’importation – À partir de
+    zéro</title>
+
+    <para role="TEXT">Cliquez sur le sous-menu Encaissement documentaire à
+    l’importation <guisubmenu>À partir de zéro</guisubmenu> permet d’ouvrir un
+    formulaire de saisie.</para>
+
+    <graphic fileref="./images/BUG_MidOff_import_new.jpg" width="160mm"/>
+
+    <para role="TEXT">Le formulaire de saisie contient les sections
+    suivantes.<indexterm>
+        <primary>Encaissement documentaire à l’importation</primary>
+
+        <secondary>À partir de nouveau</secondary>
+      </indexterm></para>
+
+    <section role="ITEM">
+      <title>À partir de zéro – Détails de transactions</title>
+
+      <para role="TEXT">La première section récapitule certaines informations
+      clés liées à la tâche actuelle:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Code
+              produit</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Code Produit. Toujours configurer sur
+              <type>Encaissement documentaire à
+              l’importation</type>.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <xi:include href="../entities_en.xml"
+              xpointer="System_ID"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier que
+              vous créez.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+              de la transaction</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cet événement
+              que vous associez à cette transaction. Ce champ ne s’affiche que
+              si la transaction a précédemment été exécutée par la
+              banque</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Type de
+              transaction</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Rappelons qu’il s’agit d’une phase de
+              création (<type>Nouveau</type>) de cette
+              notification.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>À partir de zéro - Détails du message des rapports</title>
+
+      <para role="TEXT">Ce groupe de sections permet d’ajouter des détails
+      supplémentaires au message de rapports, spécifiques à l’événement de
+      notification actuel, mais pas joints aux détails de base du
+      fichier:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Référence
+              bancaire</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Référence attribuée par le back office
+              de votre banque à cette notification d’Encaissement documentaire
+              à l’importation. Généralement dénommée référence
+              back-office.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Commentaire</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Texte pour donner des détails
+              supplémentaires. Cliquez sur l’icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases communes. Maximum de 30
+              lignes de 65 caractères. </para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>À partir de zéro - Ajoutez les informations relatives aux
+      charges</title>
+
+      <para role="TEXT">Cliquer sur le bouton <emphasis role="bold">Ajouter un
+      frais</emphasis> dans cette section du formulaire permet au client
+      d’être débité pour le traitement de la transaction. Il contient les
+      champs suivants:<informaltable>
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Frais</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Type de frais. Sélectionnez dans la
+                liste déroulante : <type>Frais d’émission</type>,
+                Commission<type>,</type> ou <type>Autre</type>.
+                </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Description</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Description du frais. Cliquez sur
+                l’icône <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_list.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> de la liste à droite du champ pour
+                sélectionner parmi une liste de phrases
+                communes.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Montant du frais. Cliquez sur
+                l’icône Loupe <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_fieldopts.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> sur la droite du champ, pour
+                sélectionner la devise.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Statut</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Statut du frais Sélectionnez dans la
+                liste déroulante : <type>Réglé</type>, <type>Annulé</type>, ou
+                <type>Différé</type>.</para></entry>
+              </row>
+
+              <row>
+                <entry><guilabel> Date de règlement</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry><para>Date à laquelle le frais doit être
+                payé.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>À partir de zéro - Informations relatives au téléversement de
+      fichier</title>
+
+      <para role="TEXT">Cliquez sur le bouton <emphasis role="bold">Ajouter un
+      fichier</emphasis> dans cette section du formulaire. Permet de
+      téléverser des fichiers et de les joindre à cette transaction (Max 5
+      fichiers de 1 Mo chacun). Il contient les champs suivants:<informaltable
+          role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Ajouter un
+                fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Optionnellement, la liste de
+                fichiers dans votre disque dur local fournit des détails
+                supplémentaires relatifs à cette notification. Cliquez sur
+                <guibutton>Ajouter un fichier</guibutton> pour afficher un
+                formulaire déroulant pour ajouter un fichier.</para><note>
+                    <para>Par défaut, la taille maximale autorisée pour un
+                    fichier joint est de 5 Mo. Cela peut être modifié par la
+                    banque.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Titre</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Titre du fichier téléversé. Jusqu’à
+                255 caractères. Cela s’affichera sur le serveur de
+                l’utilisateur client comme lien pour télécharger le
+                fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Champ de texte et bouton
+                <guibutton>Parcourir</guibutton> que vous utilisez pour
+                joindre le fichier depuis votre disque dur
+                local.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>À partir de zéro - Détails généraux</title>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Conditions
+              de paiement</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Sélectionnez les conditions de
+              paiement appropriées dans le menu déroulant. Les options
+              disponibles sont les suivantes:<programlisting
+              format="linespecific">Sight/Documents Against Payment
+Documents Against Acceptance
+Other
+</programlisting></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Ténor
+              Facture</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Le champ ténor indique si
+              l’encaissement est Documents contre paiement ou Documents contre
+              acceptation. Dans le deuxième cas, la description du ténor doit
+              être fournie dans un champ de saisie dédié (avec un maximum de
+              255 caractères).</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Date
+              d’échéance</guilabel></para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>La date réelle du paiement/ règlement.
+              (Seulement applicable lorsque le type de paiement est
+              <literal>Documents contre Acceptation</literal>)</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Détails du
+              Tiré</guilabel> </para></entry>
+
+              <entry valign="top"><para> </para></entry>
+
+              <entry valign="top"><para>C’est l’endroit où l’utilisateur de la
+              banque présentatrice doit saisir les détails du tiré de
+              l’Encaissement documentaire. Cliquez sur l’icône Loupe
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_options.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> à droite du titre de section, pour
+              chercher le destinataire dans la liste des sociétés inscrites
+              actuellement par l’administrateur bancaire.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><xi:include href="../entities_en.xml"
+              xpointer="System_ID"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><xi:include href="../entities_en.xml"
+              xpointer="System_ID"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> du bénéficiaire. Ce
+              champ s’affiche uniquement si la société cliente a des
+              <xi:include href="../entities_en.xml" xpointer="System_ID"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> définis.</entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Nom</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry><para>Le nom et l’adresse (35 caractères par ligne au
+              maximum) restent désactivés tant que le destinataire n’a pas été
+              renseigné. Une fois le destinataire sélectionné, ces détails du
+              bénéficiaire sont ajoutés par défaut avec le nom et l’adresse du
+              destinataire.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Adresse</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> (ligne 1)</para></entry>
+
+              <entry><para>Le nom et l’adresse (35 caractères par ligne au
+              maximum) restent désactivés tant que le destinataire n’a pas été
+              renseigné. Une fois le destinataire sélectionné, ces détails du
+              bénéficiaire sont ajoutés par défaut avec le nom et l’adresse du
+              destinataire.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Tireur
+              Détails</guilabel> </para></entry>
+
+              <entry valign="top"><para/></entry>
+
+              <entry valign="top"><para>Le tireur de l’encaissement est
+              précisé dans ces champs. Cliquez sur l’icône Loupe
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_options.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> à droite du titre de section, pour
+              chercher le destinataire dans la liste des sociétés inscrites
+              actuellement par l’administrateur bancaire.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Nom</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Un maximum de 35 caractères est
+              autorisé pour le nom.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Adresse</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> (ligne 1)</para></entry>
+
+              <entry valign="top"><para>Un maximum de 3 lignes de 35
+              caractères chacune est autorisé.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Référence</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Un maximum de 34 caractères est
+              autorisé pour joindre une chaîne multi-usage pour les données
+              ci-dessus.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>À partir de zéro - Informations relatives au montant</title>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Montant de
+              l’encaissement</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Le code de devise (trois caractères
+              alphabétiques) et le montant (dont la longueur ne peut pas
+              dépasser 15 caractères, délimiteurs compris) de l’encaissement
+              documentaire à l’importation. Cliquez sur l’icône Loupe
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_fieldopts.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> à la droite du champ, pour sélectionner
+              le code de devise.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Montant de
+              l’encours</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Il s’agit du montant de l’encours de
+              l’encaissement. Ce montant peut évoluer tout au long de la durée
+              de vie de l’enregistrement de la transaction , par exemple, il
+              peut être réduit chaque fois qu’un règlement partiel est
+              effectué.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>À partir de zéro - Informations relatives à la banque</title>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Banque
+              remettante</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Ce champ définit la banque qui
+              représente le tireur et qui a initialement envoyé les
+              documents.</para> <para>Vous pouvez effectuer une recherche dans
+              la liste des contreparties bancaires, maintenue par la banque
+              présentatrice dans la fenêtre contextuelle prévue à cet
+              effet.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><guilabel moreinfo="none">Code
+              SWIFT</guilabel></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top">Le code <glossterm>SWIFT</glossterm> pour la
+              Banque remettante. Cliquez sur l’icône Loupe <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_fieldopts.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> à la droite du champ, pour une liste des
+              codes bancaires <glossterm>SWIFT</glossterm>.</entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Nom de la
+              banque</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Un maximum de 35 caractères est
+              autorisé pour le nom de la banque</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Adresse</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Jusqu’à 3 lignes de 35 caractères au
+              maximum.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Banque
+              d’encaissement</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Ces champs facultatifs sont utilisés
+              pour indiquer la banque supplémentaire impliquée dans
+              l’obtention du paiement ou de l’acceptation par
+              l’importateur.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><guilabel moreinfo="none">Code
+              SWIFT</guilabel></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Le code <glossterm>SWIFT</glossterm>
+              pour la banque d’encaissement. Cliquez sur l’icône Loupe
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_fieldopts.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> à la droite du champ, pour une</para>
+              liste des codes bancaires <glossterm>SWIFT</glossterm>.</entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Nom de la
+              banque</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Un maximum de 35 caractères est
+              autorisé pour le nom de la banque</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Adresse</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Jusqu’à 3 lignes de 35 caractères au
+              maximum.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>À partir de zéro - Informations relatives à l’expédition</title>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Numéro de
+              Connaissement/LTA</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Ce champ de saisie, pouvant contenir
+              jusqu’à 20 caractères, est utilisé pour préciser le numéro de
+              référence de connaissement, la lettre de transport aérien&gt;,
+              ou tout document de transport similaire.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Détails
+              d’expédition</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Jusqu’à 65 caractères pour indiquer
+              les informations relatives à l’expédition.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Expédition
+              en provenance de</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Jusqu’à 65 caractères pour indiquer le
+              port à partir duquel vont être expédiées les
+              marchandises.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Expédition
+              à destination de</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Jusqu’à 65 caractères pour indiquer le
+              port vers lequel vont être expédiées les
+              marchandises.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>À partir de zéro - Informations relatives à
+      l’encaissement</title>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Frais
+              Banque Remettante</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_radio.gif"
+                               role="CHAR_RADIO" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Précisez si c’est le Tireur ou le Tiré
+              qui est responsable des frais de la banque remettante (par
+              défaut : le Tireur)</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Frais de
+              banque correspondants</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_radio.gif"
+                               role="CHAR_RADIO" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Précisez si c’est le Tireur ou le Tiré
+              qui est responsable des frais bancaires correspondants. (par
+              défaut : le Tiré)</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Renoncez à
+              tous les frais en cas de refus du tiré</guilabel>
+              </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_check.gif" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cochez la case pour indiquer que tous
+              les frais peuvent être annulés en cas de refus du
+              tiré.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Protêt pour
+              non-paiement</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_check.gif" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Une autre case à cocher pour indiquer
+              que la facture doit faire l’objet d’un protêt en cas de
+              non-paiement par le tiré.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Protêt pour
+              non-acceptation</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_check.gif" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Idem mais en cas de non-acceptation
+              par le tiré. La case à cocher n’étant pas pertinente , elle est
+              désactivée si les documents sont remis contre
+              paiement.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">L’acceptation peut être différée en attente de
+              l’arrivée des marchandises</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_check.gif" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>En cochant cette case, le tireur
+              indique que l’acceptation peut être différée en attente de
+              l’arrivée des marchandises. La case à cocher est désactivée si
+              les documents sont remis contre paiement.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Autres
+              instructions</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Un maximum de 100 lignes de 65
+              caractères chacune si des instructions d’encaissement
+              supplémentaires doivent être ajoutées. Cliquez sur l’icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases communes.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>À partir de zéro - Documents</title>
+
+      <para role="TEXT">Dans ce domaine, le tireur peut sélectionner les
+      documents joints à son encaissement. Lorsque vous cliquez sur le bouton
+      <emphasis role="bold">Ajouter des documents</emphasis>, un
+      sous-formulaire s’affiche avec les champs suivants.</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Document</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Le tireur doit sélectionner ici le
+              type du document actuel. Les valeurs suivantes peuvent être
+              sélectionnées dans la liste déroulante : <type>Lettre de
+              chang</type>e/ <type>Ébauche</type>, <type>Facture commerciale
+              signée</type>, <type>Police</type>/<type>Certificat
+              d’assurance</type>, <type>Liste de colisage</type>,
+              <type>Certificat d’origine</type>, <type>Certificat
+              d’inspection</type>, <type>Connaissement signé</type>,
+              <type>Connaissement non négociable</type>, <type>Lettre de
+              transport aérien</type> ou <type>Autre</type>.</para>
+              <para>Lorsque <type>Autre</type> est sélectionné, le tireur doit
+              préciser la description du document associé dans le champ de
+              saisie à format libre (255 caractères au
+              maximum).</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Nombre
+              d’originaux</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Pour chaque document, le nombre
+              d’originaux délivrés peut être indiqué. Notez que le champ n’est
+              pas limité à des éléments numériques, il peut contenir des
+              chaînes jusqu’à 20 caractères, tels que <literal
+              moreinfo="none">1/2</literal> pour indiquer <emphasis>un sur
+              deux dans ce courrier</emphasis>.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Nombre de
+              duplicatas</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Idem mais pour les
+              copies.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para>Une fois que les informations relatives au document sont
+      exécutées, cliquez sur <emphasis role="bold">Sauvegarder</emphasis> pour
+      les enregistrer. Une fois les documents ajoutés, ils s’affichent dans un
+      tableau sous le titre de la section. Le tableau propose un résumé des
+      détails du document saisis dans les sous-formulaires de saisie prévus à
+      cet effet.</para>
+
+      <para role="TEXT">Chaque enregistrement s’affiche à l’écran avec les
+      icônes d’action suivantes à la droite de l’entrée.</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Symbole</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_edit.gif"
+                               role="ICON_EDIT" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquez pour modifier les détails
+              principaux actuels de l’enregistrement.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_delete.png"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquez pour supprimer la
+              transaction.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <title>Encaissement documentaire à l’importation - Modifier les
+    transactions</title>
+
+    <para role="TEXT">Cette option est utilisée pour remplir une notification
+    d’encaissement documentaire à l’importation qu’un utilisateur a déjà
+    commencée et sauvegardée, pour la compléter.<indexterm>
+        <primary>Récupérer</primary>
+
+        <secondary>Ébauche d’encaissement documentaire à
+        l’importation</secondary>
+      </indexterm><indexterm>
+        <primary>Encaissement documentaire à l’importation</primary>
+
+        <secondary>Modifier des transactions</secondary>
+      </indexterm><indexterm>
+        <primary>Modifier des transactions</primary>
+
+        <secondary>Encaissement documentaire à l’importation</secondary>
+      </indexterm></para>
+
+    <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+    visualiser une liste de notifications d’encaissement documentaire à
+    l’importation établies et sauvegardées par des utilisateurs de la banque,
+    n’ayant pas encore été soumises aux clients, soit parce que l’utilisateur
+    à l’origine de la saisie n’a pas tenté de les soumettre, soit parce qu’il
+    ne disposait pas des privilèges suffisants.</para>
+
+    <para role="TEXT"><graphic fileref="./images/BUG_MidOff_import_edit.jpg"
+    width="160mm"/></para>
+
+    <para role="TEXT">Cliquez sur le lien <emphasis role="bold">Options de
+    recherche</emphasis> pour afficher les champs pouvant être utilisés pour
+    filtrer la liste. Ne remplissez que les champs requis pour le filtre. Les
+    colonnes de la liste qui en découle affichent la <xi:include
+    href="../entities_en.xml" xpointer="System_ID"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>, <guilabel
+    moreinfo="none">Société</guilabel>, la <guilabel
+    moreinfo="none">Devise</guilabel>, le <guilabel moreinfo="none">Montant,
+    le Nom Utilisateur</guilabel> (de la personne à l’origine de la création
+    du message), la <guilabel moreinfo="none">Date de soumission</guilabel> et
+    le <emphasis role="bold">Statut</emphasis> de chaque message.</para>
+
+    <para role="TEXT">Cliquez sur la colonne <emphasis role="bold">
+    <xi:include href="../entities_en.xml" xpointer="System_ID"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></emphasis> de l’entrée
+    nécessaire pour l’ouvrir aux fins d’autres modifications.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Encaissement documentaire à l’importation - Récupérer des éléments
+    non signés</title>
+
+    <para role="TEXT">Cette option est utilisée par un utilisateur autorisé,
+    pour soumettre une notification d’encaissement documentaire à
+    l’importation qu’un utilisateur a déjà entamée sans avoir pu la soumettre,
+    faute d’autorité suffisante .<indexterm>
+        <primary>Récupérer</primary>
+
+        <secondary>Encaissement documentaire à l’importation non
+        signé</secondary>
+      </indexterm><indexterm>
+        <primary>Encaissement documentaire à l’importation</primary>
+
+        <secondary>Récupérer des éléments non signés</secondary>
+      </indexterm><indexterm>
+        <primary>Récupérer des éléments non signés</primary>
+
+        <secondary>Encaissement documentaire à l’importation</secondary>
+      </indexterm></para>
+
+    <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+    visualiser une liste de notifications d’encaissement documentaire à
+    l’importation préparées et enregistrées par les utilisateurs dans votre
+    banque, mais pas encore soumises avec succès aux clients parce que
+    l’utilisateur ne disposait pas des privilèges suffisants. Les
+    enregistrements simplement sauvegardés sans tentative d’envoi ne sont pas
+    inclus.<graphic fileref="./images/BUG_MidOff_import_unsigned.jpg"
+    width="160mm"/></para>
+
+    <para role="TEXT">Cliquez sur le lien <emphasis role="bold">Options de
+    recherche</emphasis> pour afficher les champs pouvant être utilisés pour
+    filtrer la liste. Ne remplissez que les champs requis pour le
+    filtre.</para>
+
+    <para role="TEXT">Cliquez sur la colonne <emphasis role="bold">
+    <xi:include href="../entities_en.xml" xpointer="System_ID"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></emphasis> de l’entrée
+    nécessaire pour l’ouvrir dans un mode non modifiable, afin de consulter
+    les données et d’effectuer la soumission. Si l’habilitation suffisante est
+    attribuée dans le profil des utilisateurs, plusieurs enregistrements
+    peuvent être soumis en une seule opération directement à partir de la
+    liste. Chaque enregistrement dans la liste présente une case qui doit être
+    cochée pour le sélectionner. Un bouton <emphasis
+    role="bold">Soumettre</emphasis> à la fin de la page, soumet tous les
+    enregistrements sélectionnés.</para>
+
+    <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+    liste d’enregistrements qui a convenablement été transmise aux clients,
+    ainsi qu’une liste d’enregistrements dont la validation a à nouveau
+    échoué. La liste actualisée des enregistrements non signés s’affiche à
+    nouveau.</para>
+  </section>
+</section>

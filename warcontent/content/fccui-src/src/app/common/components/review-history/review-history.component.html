@@ -1,0 +1,41 @@
+<div class={{dir}} [dir]="dir">
+    <div class="p-col-12">
+    <div class="p-grid">
+        <div class="p-col-3 p-0">
+            <fcc-list-box [pageSizeOptions]="pageSizeOptions" 
+            [eventsListColumns] = "eventsListColumns" [eventsListFilterSectionJson] = "eventsListFilterSectionJson" 
+            (selectEvent) = "displayedSelectedEvent($event)" (eventsFilterParams) = "applyEventsFilter($event)"
+            [listBoxSortData] = "listBoxSortData" (sortEvent)="displaySelectedSortData($event)"
+            [eventDataEmit]="eventDataEmit" [productCode]="productCode"></fcc-list-box>
+        </div>
+        <div class="p-col-9 widthAccordion">
+            <div class="p-grid p-justify-end pdfMarginBottom">
+                <div *ngIf="isEventEditAllowed">
+                    <button [id]="tabName+'_edit_btn'" role="button" (click)="onClickEdit()" pButton class="event-edit-button primaryButton " type="button" label="{{'edit' | translate}}" tabindex="0"></button>
+                </div>
+                <div *ngIf="amendCompareVisible">
+                    <button [id]="tabName+'_amend_btn'" role="button"  (click)="openAmendComparison()" pButton class="compare-button compare-btn-margin" type="button" label="{{'comparison' | translate}}" tabindex="0"></button>
+                </div>
+                <div *ngIf = "!displayEmptyDetailsSection">
+                  <button [id]="tabName+'_respond_btn'" role="button" *ngIf="response" tabindex="0" pButton class="respond-button" label={{respond}} id="respond" (click)="onClickRespondButton($event,selectedEvent)"></button>
+                  <em [id]="tabName+'_pdfdownload_btn'" [dir]="dir" tabindex="0" class="fa fa-file-pdf-o pdfIcon" aria-hidden="true" title="{{'pdfDownload'| translate}}"
+                  (keyup)="OnEnterKey($event)" (click)="downloadPDF()"></em>
+                </div>
+            </div>
+            <app-review-transaction-details *ngIf = "!displayEmptyDetailsSection else emptyDetailsBlock" [eventRequiredForEnquiry]="true"
+            [htmlwidgetDetails] = "widgetDetails"></app-review-transaction-details>
+             <ng-template #emptyDetailsBlock>
+                 <div class="noDataStyle">
+                     <button role="button"  mat-icon-button id="infoIcon" [dir]="dir"tabindex="0">
+                         <em class="material-icons infoIconStyle" matTooltip="{{'info' | translate}}">info</em>
+                     </button>
+                     <span [dir]="dir" tabindex="0">{{'noDetails' | translate}}</span>
+                 </div>
+             </ng-template>
+            <div *ngIf="actionParams" class="sticky-actions">
+                <fcc-common-dynamic-button [inputParams]="actionParams"></fcc-common-dynamic-button>
+            </div> 
+        </div>
+    </div>
+    </div>
+</div>

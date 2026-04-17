@@ -1,0 +1,918 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=Services: Demandes d'Audit;PERM=audit_access;ACCESS=SY_AUDIT"
+         role="TOPIC">
+  <?xxe-sn 5fo4dztnu19 796n4wbk0j7d?>
+
+  <title><?xxe-sn 5fo4dztnu19 796n4wbk0j7e?>Questions d’audit</title>
+
+  <section condition="TITLE=Administration: Demandes d'Audit;PERM=audit_access"
+           id="AQ" role="TOPIC">
+    <?xxe-sn 5fo4dztnu19 796n4wbk0j7f?>
+
+    <title><?xxe-sn 5fo4dztnu19 796n4wbk0j7g?>Questions d’audit</title>
+
+    <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0j7h?>En tant
+    qu’administrateur d’une société cliente, vous utiliserez le module
+    <application><?xxe-sn 5fo4dztnu19 796n4wbk0j7i?>Audit</application> Module
+    de requêtes servant à suivre les actions effectuées par les utilisateurs
+    de <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> votre société. Il est
+    particulièrement utile pour tracer les actions n’ayant pas obtenu
+    d’autorisation, pour des raisons techniques, et pour le suivi de sécurité
+    des tentatives de connexion ou la manipulation de juridiction.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5fo4dztnu19 796n4wbk0j7j?>
+
+      <title><?xxe-sn 5fo4dztnu19 796n4wbk0j7k?>Questions d’audit -
+      Navigation</title>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0j7l?>Pour naviguer vers
+      Questions d’audit, à partir de la barre d’outils, sélectionnez
+      <emphasis><?xxe-sn 5fo4dztnu19 796n4wbk0j7m?>Administration</emphasis>
+      &gt; <emphasis><?xxe-sn 5fo4dztnu19 796n4wbk0j7n?>Questions
+      d’audit</emphasis>.</para>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0j7o?>Sinon, selon la
+      fonction Administration déjà sélectionnée, il peut y avoir un lien vers
+      la fonction Questions d’audit sur le côté gauche du menu de
+      navigation.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5fo4dztnu19 796n4wbk0j7p?>
+
+      <title><?xxe-sn 5fo4dztnu19 796n4wbk0j7q?>Options Questions
+      d’audit</title>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0j7r?>Après la sélection
+      <emphasis><?xxe-sn 5fo4dztnu19 796n4wbk0j7s?>Administration</emphasis>
+      &gt; <emphasis><?xxe-sn 5fo4dztnu19 796n4wbk0j7t?>Questions
+      d’audit</emphasis> à partir de la barre d’outils, un certain nombre
+      d’options sont fournies pour Questions d’audit sur le côté gauche du
+      menu de navigation. Celles-ci sont les suivantes :</para>
+
+      <variablelist role="TEXT">
+        <?xxe-sn 5fo4dztnu19 796n4wbk0j7u?>
+
+        <varlistentry>
+          <?xxe-sn 5fo4dztnu19 796n4wbk0j7v?>
+
+          <term><?xxe-sn 5fo4dztnu19 796n4wbk0j7w?><guisubmenu><?xxe-sn 5fo4dztnu19 796n4wbk0j7x?>Connexion</guisubmenu></term>
+
+          <listitem>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0j7y?>
+
+            <para><?xxe-sn 5fo4dztnu19 796n4wbk0j7z?>Lister toutes les actions
+            de connexion (réussies ou non) et de déconnexion.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5fo4dztnu19 796n4wbk0j80?>
+
+          <term><?xxe-sn 5fo4dztnu19 796n4wbk0j81?><guisubmenu><?xxe-sn 5fo4dztnu19 796n4wbk0j82?>Produits</guisubmenu></term>
+
+          <listitem>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0j83?>
+
+            <para><?xxe-sn 5fo4dztnu19 796n4wbk0j84?>Lister toutes les actions
+            concernant les transactions produits. Par exemple, vous pouvez
+            vous en servir pour auditer les soumissions qui ont échoué à cause
+            de problèmes de juridiction, afin de pouvoir envisager de modifier
+            les montants des autorisations.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5fo4dztnu19 796n4wbk0j85?>
+
+          <term><?xxe-sn 5fo4dztnu19 796n4wbk0j86?><xi:include
+          href="../entities_fr.xml" xpointer="ent_System_Feat_guisubmenu"
+          xmlns:xi="http://www.w3.org/2001/XInclude"/></term>
+
+          <listitem>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0j87?>
+
+            <para><?xxe-sn 5fo4dztnu19 796n4wbk0j88?>Lister toutes les
+            utilisations de <xi:include href="../entities_fr.xml"
+            xpointer="ent_System_F"
+            xmlns:xi="http://www.w3.org/2001/XInclude"/>, y compris les
+            modules Changer le profil utilisateur, Maintenance Juridiction,
+            Maintenance Utilisateurs et Maintenance Données.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist>
+    </section>
+
+    <section condition="TITLE=Demandes d'Audit: Connexion" id="AQ_Login"
+             role="ITEM">
+      <?xxe-sn 5fo4dztnu19 796n4wbk0j89?>
+
+      <title><?xxe-sn 5fo4dztnu19 796n4wbk0j8a?>Questions d’audit -
+      Connexion</title>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0j8b?>Cette option permet
+      aux Administrateurs de lister toutes les actions de connexion (réussies
+      ou non) et de déconnexion. Lorsque cette option est sélectionnée, une
+      liste d’actions de connexion et de déconnexion ayant eu lieu
+      apparaît.</para>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0j8c?>Vous pouvez filtrer
+      la liste en saisissant des critères de recherche et en cliquant
+      <emphasis role="bold"><?xxe-sn 5fo4dztnu19 796n4wbk0j8d?>Recherche</emphasis>.
+      Pour afficher tous les dossiers, saisissez un astérisque dans n’importe
+      quel champ de recherche.</para>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0j8e?>Les champs de
+      critères de recherche sont les suivants :</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5fo4dztnu19 796n4wbk0j8f?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5fo4dztnu19 796n4wbk0j8g?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0j8h?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0j8i?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0j8j?></colspec>
+
+          <thead>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0j8k?>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0j8l?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0j8m?><para><?xxe-sn 5fo4dztnu19 796n4wbk0j8n?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0j8o?><para><?xxe-sn 5fo4dztnu19 796n4wbk0j8p?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0j8q?><para><?xxe-sn 5fo4dztnu19 796n4wbk0j8r?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0j8s?>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0j8t?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0j8u?><para><?xxe-sn 5fo4dztnu19 796n4wbk0j8v?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0j8w?>À
+              partir de, Vers</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0j8x?><para><?xxe-sn 5fo4dztnu19 796n4wbk0j8y?>
+              <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0j8z?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0j90?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0j91?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0j92?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0j93?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0j94?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0j95?><para><?xxe-sn 5fo4dztnu19 796n4wbk0j96?>Ces
+              deux dates déterminent la période concernant la demande. Vous
+              pouvez les saisir ou bien cliquer sur l’icône calendrier et les
+              sélectionner à partir de la fenêtre contextuelle.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0j97?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0j98?><para><?xxe-sn 5fo4dztnu19 796n4wbk0j99?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0j9a?>Utilisateur</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0j9b?><para><?xxe-sn 5fo4dztnu19 796n4wbk0j9c?>
+              <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0j9d?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0j9e?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0j9f?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0j9g?><para><?xxe-sn 5fo4dztnu19 796n4wbk0j9h?>Le
+              nom de connexion de l’utilisateur ayant effectué l’action.
+              </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0j9i?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0j9j?><para><?xxe-sn 5fo4dztnu19 796n4wbk0j9k?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0j9l?>Résultat</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0j9m?><para><?xxe-sn 5fo4dztnu19 796n4wbk0j9n?>
+              <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0j9o?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0j9p?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0j9q?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0j9r?><para><?xxe-sn 5fo4dztnu19 796n4wbk0j9s?>Résultat
+              de l’action. Sélectionner dans la liste déroulante :
+              <type><?xxe-sn 5fo4dztnu19 796n4wbk0j9t?>Succès</type> lorsque
+              l’action a réussi, <type><?xxe-sn 5fo4dztnu19 796n4wbk0j9u?>Permission
+              refusée</type> lorsque l’action a échoué, ou <type><?xxe-sn 5fo4dztnu19 796n4wbk0j9v?>Erreur
+              technique</type> pour les erreurs techniques inattendues devant
+              être examinées.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0j9w?>La liste d’actions
+      renvoyées contient les colonnes suivantes :</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5fo4dztnu19 796n4wbk0j9x?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5fo4dztnu19 796n4wbk0j9y?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0j9z?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0ja0?></colspec>
+
+          <thead>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0ja1?>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0ja2?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0ja3?><para><?xxe-sn 5fo4dztnu19 796n4wbk0ja4?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0ja5?><para><?xxe-sn 5fo4dztnu19 796n4wbk0ja6?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0ja7?>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0ja8?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0ja9?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jaa?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jab?>Action</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jac?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jad?>L’action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jae?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jaf?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jag?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jah?>Date
+              et Heure</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jai?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jaj?>Date
+              et heure de l’action. L’horodatage est lié au fuseau horaire de
+              l’utilisateur.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jak?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jal?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jam?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jan?>Utilisateur</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jao?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jap?>Utilisateur
+              ayant effectué l’action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jaq?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jar?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jas?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jat?>Résultat</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jau?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jav?>Résultat
+              de l’action : <type><?xxe-sn 5fo4dztnu19 796n4wbk0jaw?>Succès</type>
+              lorsque l’action a réussi, <type><?xxe-sn 5fo4dztnu19 796n4wbk0jax?>Permission
+              refusée</type> lorsque l’action a échoué, ou <type><?xxe-sn 5fo4dztnu19 796n4wbk0jay?>Erreur
+              technique</type> pour les erreurs techniques inattendues devant
+              être examinées.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0jaz?>Cliquez dans la
+      colonne <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jb0?>Action</guilabel>
+      afin de voir toutes les informations concernant d’une action.</para>
+    </section>
+
+    <section condition="TITLE=Demandes d'Audit: Produit" id="AQ_Prod"
+             role="ITEM">
+      <?xxe-sn 5fo4dztnu19 796n4wbk0jb1?>
+
+      <title><?xxe-sn 5fo4dztnu19 796n4wbk0jb2?>Questions d’audit -
+      Produit</title>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0jb3?>Cette option permet
+      aux Administrateurs de lister toutes les actions concernant les
+      transactions produits. Cela inclut toutes les actions concernant les
+      transactions produits, de la simple ouverture d’un
+      <application><?xxe-sn 5fo4dztnu19 796n4wbk0jb4?>Produit</application>
+      module et l’accès à une liste de transactions à l’ouverture et la
+      soumission d’une nouvelle transaction, et inclut également toutes les
+      actions de maintenance de produits. Lorsque cette option est
+      sélectionnée, une liste d’actions de transactions produits ayant eu lieu
+      apparaît.</para>
+
+      <para><?xxe-sn 5fo4dztnu19 796n4wbk0jb5?>Vous pouvez filtrer la liste en
+      saisissant des critères de recherche et en cliquant <emphasis
+      role="bold"><?xxe-sn 5fo4dztnu19 796n4wbk0jb6?>Recherche</emphasis>.
+      Pour afficher tous les dossiers, saisissez un astérisque dans n’importe
+      quel champ de recherche.</para>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0jb7?>Les champs de
+      critères de recherche sont les suivants :</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5fo4dztnu19 796n4wbk0jb8?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5fo4dztnu19 796n4wbk0jb9?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0jba?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0jbb?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0jbc?></colspec>
+
+          <thead>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0jbd?>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jbe?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jbf?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jbg?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jbh?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jbi?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jbj?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jbk?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0jbl?>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jbm?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jbn?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jbo?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jbp?>Action</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jbq?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jbr?>
+              <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0jbs?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0jbt?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0jbu?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jbv?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jbw?>Produit
+              que la demande est censée couvrir. Sélectionnez dans la liste
+              déroulante, qui contient tous les produits accessibles par votre
+              société. (par exemple, Garantie Bancaire, Paiement des Factures,
+              Lettre de Crédit Export, etc.).</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jbx?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jby?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jbz?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jc0?>À
+              partir de, Vers</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jc1?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jc2?>
+              <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0jc3?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0jc4?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0jc5?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0jc6?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0jc7?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0jc8?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jc9?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jca?>Ces
+              deux dates déterminent la période concernant la demande. Vous
+              pouvez les saisir ou bien cliquer sur l’icône calendrier et les
+              sélectionner à partir de la fenêtre contextuelle.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jcb?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jcc?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jcd?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jce?>Utilisateur</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jcf?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jcg?>
+              <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0jch?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0jci?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0jcj?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jck?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jcl?>Nom
+              de connexion de l’utilisateur ayant effectué
+              l’action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jcm?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jcn?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jco?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jcp?>Identifiant
+              Système</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jcq?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jcr?>
+              <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0jcs?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0jct?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0jcu?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jcv?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jcw?>Identifiant
+              Système de la transaction. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jcx?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jcy?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jcz?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jd0?>Résultat</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jd1?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jd2?>
+              <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0jd3?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0jd4?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0jd5?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jd6?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jd7?>Résultat
+              de l’action. Sélectionner dans la liste déroulante :
+              <type><?xxe-sn 5fo4dztnu19 796n4wbk0jd8?>Succès</type> lorsque
+              l’action a réussi, <type><?xxe-sn 5fo4dztnu19 796n4wbk0jd9?>Permission
+              refusée</type> lorsque l’action a échoué, ou <type><?xxe-sn 5fo4dztnu19 796n4wbk0jda?>Erreur
+              technique</type> pour les erreurs techniques inattendues devant
+              être examinées.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0jdb?>La liste d’actions
+      renvoyées contient les colonnes suivantes:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5fo4dztnu19 796n4wbk0jdc?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5fo4dztnu19 796n4wbk0jdd?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0jde?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0jdf?></colspec>
+
+          <thead>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0jdg?>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jdh?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jdi?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jdj?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jdk?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jdl?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0jdm?>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jdn?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jdo?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jdp?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jdq?>Action</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jdr?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jds?>L’action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jdt?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jdu?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jdv?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jdw?>Date</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jdx?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jdy?>Date
+              et heure de l’action. L’horodatage est lié au fuseau horaire de
+              l’utilisateur.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jdz?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0je0?><para><?xxe-sn 5fo4dztnu19 796n4wbk0je1?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0je2?>Utilisateur</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0je3?><para><?xxe-sn 5fo4dztnu19 796n4wbk0je4?>Utilisateur
+              ayant effectué l’action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0je5?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0je6?><para><?xxe-sn 5fo4dztnu19 796n4wbk0je7?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0je8?>Identifiant
+              Système</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0je9?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jea?>Identifiant
+              Système de la transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jeb?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jec?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jed?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jee?>Résultat</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jef?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jeg?>Résultat
+              de l’action : <type><?xxe-sn 5fo4dztnu19 796n4wbk0jeh?>Succès</type>
+              lorsque l’action a réussi, <type><?xxe-sn 5fo4dztnu19 796n4wbk0jei?>Permission
+              refusée</type> lorsque l’action a échoué, ou <type><?xxe-sn 5fo4dztnu19 796n4wbk0jej?>Erreur
+              technique</type> pour les erreurs techniques inattendues devant
+              être examinées.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0jek?>Cliquez dans la
+      colonne <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jel?>Action</guilabel>
+      afin de voir toutes les informations concernant d’une action.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5fo4dztnu19 796n4wbk0jem?>
+
+      <title><?xxe-sn 5fo4dztnu19 796n4wbk0jen?>Questions d’audit -
+      Fonctionnalités Système</title>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0jeo?>Cette option permet
+      aux Administrateurs de lister toutes les utilisations de <xi:include
+      href="../entities_fr.xml" xpointer="ent_System_F"
+      xmlns:xi="http://www.w3.org/2001/XInclude"/>, y compris les modules
+      Changer le profil utilisateur, Maintenance Juridiction, Maintenance
+      Utilisateurs et Maintenance Données. Lorsque cette option est
+      sélectionnée, une liste des <xi:include href="../entities_fr.xml"
+      xpointer="ent_System_F" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+      actions ayant eu lieu apparaît.</para>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0jep?>La liste n’est pas
+      affichée jusqu’à ce que vous ayez entré les critères de recherche et
+      cliqué <emphasis role="bold"><?xxe-sn 5fo4dztnu19 796n4wbk0jeq?>Recherche</emphasis>.
+      Pour afficher tous les dossiers, saisissez un astérisque dans n’importe
+      quel champ de recherche.</para>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0jer?>Les champs de
+      critères de recherche sont les suivants :</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5fo4dztnu19 796n4wbk0jes?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5fo4dztnu19 796n4wbk0jet?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0jeu?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0jev?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0jew?></colspec>
+
+          <thead>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0jex?>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jey?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jez?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jf0?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jf1?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jf2?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jf3?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jf4?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0jf5?>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jf6?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jf7?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jf8?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jf9?>Action</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jfa?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jfb?>
+              <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0jfc?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0jfd?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0jfe?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jff?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jfg?>Type
+              d’actions à inclure. Sélectionnez dans la liste déroulante, qui
+              contient les principaux <xi:include href="../entities_fr.xml"
+              xpointer="ent_System_F"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> modules. (par
+              exemple, Mot de passe (= Changer le profil utilisateur),
+              Maintenance Juridiction, Maintenance Utilisateurs, Maintenance
+              Données).</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jfh?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jfi?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jfj?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jfk?>À
+              partir de, Vers</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jfl?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jfm?>
+              <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0jfn?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0jfo?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0jfp?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0jfq?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0jfr?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0jfs?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jft?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jfu?>Ces
+              deux dates déterminent la période concernant la demande. Vous
+              pouvez les saisir ou bien cliquer sur l’icône calendrier et les
+              sélectionner à partir de la fenêtre contextuelle.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jfv?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jfw?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jfx?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jfy?>Utilisateur</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jfz?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jg0?>
+              <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0jg1?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0jg2?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0jg3?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jg4?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jg5?>Nom
+              de connexion de l’utilisateur ayant effectué
+              l’action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jg6?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jg7?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jg8?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jg9?>Identifiant
+              Système</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jga?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jgb?>
+              <inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0jgc?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0jgd?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0jge?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jgf?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jgg?>Identifiant
+              Système de la transaction. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jgh?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jgi?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jgj?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jgk?>Résultat</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jgl?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jgm?><inlinemediaobject>
+                  <?xxe-sn 5fo4dztnu19 796n4wbk0jgn?>
+
+                  <imageobject>
+                    <?xxe-sn 5fo4dztnu19 796n4wbk0jgo?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5fo4dztnu19 796n4wbk0jgp?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jgq?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jgr?>Résultat
+              de l’action. Sélectionner dans la liste déroulante :
+              <type><?xxe-sn 5fo4dztnu19 796n4wbk0jgs?>Succès</type> lorsque
+              l’action a réussi, <type><?xxe-sn 5fo4dztnu19 796n4wbk0jgt?>Permission
+              refusée</type> lorsque l’action a échoué, ou <type><?xxe-sn 5fo4dztnu19 796n4wbk0jgu?>Erreur
+              technique</type> pour les erreurs techniques inattendues devant
+              être examinées.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0jgv?>La liste d’actions
+      renvoyées contient les colonnes suivantes:</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5fo4dztnu19 796n4wbk0jgw?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5fo4dztnu19 796n4wbk0jgx?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0jgy?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5fo4dztnu19 796n4wbk0jgz?></colspec>
+
+          <thead>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0jh0?>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jh1?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jh2?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jh3?>Champ</para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jh4?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jh5?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5fo4dztnu19 796n4wbk0jh6?>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jh7?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jh8?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jh9?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jha?>Action</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jhb?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jhc?>L’action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jhd?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jhe?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jhf?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jhg?>Date</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jhh?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jhi?>Date
+              et heure de l’action. L’horodatage est lié au fuseau horaire de
+              l’utilisateur.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jhj?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jhk?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jhl?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jhm?>Utilisateur</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jhn?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jho?>Utilisateur
+              ayant effectué l’action.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jhp?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jhq?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jhr?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jhs?>Identifiant
+              Système</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jht?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jhu?>Identifiant
+              Système de la transaction.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5fo4dztnu19 796n4wbk0jhv?>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jhw?><para><?xxe-sn 5fo4dztnu19 796n4wbk0jhx?>
+              <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0jhy?>Résultat</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5fo4dztnu19 796n4wbk0jhz?><para><?xxe-sn 5fo4dztnu19 796n4wbk0ji0?>Résultat
+              de l’action : <type><?xxe-sn 5fo4dztnu19 796n4wbk0ji1?>Succès</type>
+              lorsque l’action a réussi, <type><?xxe-sn 5fo4dztnu19 796n4wbk0ji2?>Permission
+              refusée</type> lorsque l’action a échoué, ou <type><?xxe-sn 5fo4dztnu19 796n4wbk0ji3?>Erreur
+              technique</type> pour les erreurs techniques inattendues devant
+              être examinées.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5fo4dztnu19 796n4wbk0ji4?>Cliquez dans la
+      colonne <guilabel moreinfo="none"><?xxe-sn 5fo4dztnu19 796n4wbk0ji5?>Action</guilabel>
+      afin de voir toutes les informations concernant d’une action.</para>
+    </section>
+  </section>
+</chapter>
+<?xxe-revisions
+#2 2024-09-11T07:01:11Z anpande2
+#1 2024-09-10T14:01:33Z anpande2
+1sPEAAABgoQMABaChA4AAAkGc4HqBxNGQ5lBAKcXgcM0
+
+?>

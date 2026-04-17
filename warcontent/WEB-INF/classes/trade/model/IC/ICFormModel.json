@@ -1,0 +1,1122 @@
+{
+  "screen": "ImportCollectionScreen",
+  "generalDetails": {
+    "REFERENCEID": {
+      "name": "REFERENCEID",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 29,
+      "required": true
+    },
+    "creationDate": {
+      "name": "creationDate",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 29,
+      "required": true,
+      "rendered": false
+    },
+    "presentingBak": {
+      "name": "presentingBak",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 29,
+      "required": true
+    },
+    "childRef": {
+      "name": "childRef",
+      "columns": [],
+      "label": "hideControl",
+      "defaultValue": "",
+      "type": "input-table",
+      "rendered": true,
+      "data": [],
+      "styleClass": [
+        "childRefTable"
+      ],
+      "layoutClass": "p-col-12",
+      "showLabelView": false,
+      "showLabel": false
+    },
+    "id": "generalDetailsComponent"
+  },
+  "icDraweeDrawerDetails": {
+    "drawee": {
+      "prefix": "drawee",
+      "sectionType": "applicantSNAModel",
+      "hideFields": [
+        "fullAddress"
+        ],
+      "requiredFields": [
+        "name",
+        "address1"
+      ]
+    },
+     "draweeLEI": {
+      "name": "draweeLEI",
+      "type": "input-text",
+      "maxlength": 20,
+      "layoutClass": "p-md-6 p-lg-6 p-sm-12 leftwrapper",
+      "styleClass": [
+        "margin-all-side"
+      ],
+		"dynamicCriteria": {       
+	            "dependControl": "draweeLEI",   
+	            "dependSection": "icDraweeDrawerDetails",   
+	            "hideIfEmpty": true,
+	            "presentSection": "icDraweeDrawerDetails"   
+	       }     
+    },
+     "drawer": {
+      "prefix": "drawer",
+      "sectionType": "applicantSNAModel",
+      "hideFields": [
+        "entity",
+        "fullAddress"        
+      ],
+      "requiredFields": [
+        "name",
+        "address1"
+      ]
+    },
+     "drawerLEI": {
+      "name": "drawerLEI",
+      "type": "input-text",
+      "maxlength": 20,
+      "layoutClass": "p-md-6 p-lg-6 p-sm-12 leftwrapper",
+      "styleClass": [
+        "margin-all-side"
+      ],
+      "dynamicCriteria": {       
+	            "dependControl": "drawerLEI",   
+	            "dependSection": "icDraweeDrawerDetails",   
+	            "hideIfEmpty": true,
+	            "presentSection": "icDraweeDrawerDetails"   
+	       }     
+    },
+    "references": {
+      "name": "references",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16
+    },
+    "id": "drawerDraweeComponent"
+  },
+  "icPaymentAmountDetails": {
+    "currency": {
+      "name": "currency",
+      "type": "view-mode",
+      "layoutClass": "p-col-12",
+      "styleClass": "",
+      "rendered": true,
+      "clubbed": true,
+      "isNotRequiredForComparison" : true
+    },
+   "collectionAmount": {
+      "name": "collectionAmount",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16,
+      "clubbedHeaderText": "collectionAmount",
+      "clubbedList": [
+        "currency",
+        "collectionAmount"
+      ]
+    },
+    "outstandingAmount": {
+      "name": "outstandingAmount",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16,
+      "clubbedHeaderText": "outstandingAmount",
+      "clubbedList": [
+        "currency",
+        "outstandingAmount"
+      ]
+    },
+    "icTermCodeHeader": {
+      "name": "icTermCodeHeader",
+      "type": "text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": [
+        "subheader-title"
+      ],
+      "groupChildren": [
+        "icTermCode",
+        "otherICTenorDesc"
+      ],
+      "hideGrpHeaderInView": true
+    },
+    "icTermCode": {
+      "name": "icTermCode",
+      "grouphead": "icTermCodeHeader",
+      "source": "codeData",
+      "codeID" : "C097",
+      "options": [],
+      "defautValue": "01",
+      "type": "input-radio-check",
+      "styleClass": [
+        "radiocontainer p-grid"
+      ],
+        "applicableScreens": [
+        {
+          "tnxTypeCode": "03",
+          "mode": "edit",
+          "showLabel": true,
+          "layout": "p-col-12 p-md-12 p-lg-12 p-sm-12 amendLabelStyle"
+        }
+      ],
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero"
+    },
+      "otherICTenorDesc": {
+      "name": "otherICTenorDesc",
+      "grouphead": "icTermCodeHeader",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": "",
+      "maxlength": 35,
+      "rendered": false,
+      "clubbedHeaderText": "icTermCode",
+      "multipleDynamicCriteria" : 
+	       {
+	          "criteriaConnector": "AND",
+	          "criteriaList": [
+	          	{
+	          		"dependControl": "icTermCode",
+			        "dependSection": "icPaymentAmountDetails",
+			        "requiredValue": "03",
+			        "presentSection": "icPaymentAmountDetails"
+	          	},
+	          	{
+	          		"dependControl": "otherICTenorDesc",
+			        "dependSection": "icPaymentAmountDetails",
+			        "presentSection": "icPaymentAmountDetails",
+	          		"hideByProperty": true,
+			        "propertyName": "isTenorDescriptionAreaEnabled",
+			        "propertyRequiredValue": false
+	          	}
+	          ]
+	        }
+    },	
+    "otherICTenorDescTextArea": {
+      "name": "otherICTenorDescTextArea",
+      "type": "narrative-textarea",
+      "rendered": false,
+      "fieldSize": 65,
+      "rows": 1,
+      "cols": 65,
+      "allowedCharCount": 255,
+      "maxlength": 255,
+      "swift": false,
+      "maxRowCount": 4,
+      "enteredCharCount": 0,
+      "rowCount": 0,
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": [
+        "indented-text-area-field-65"
+      ],
+      "groupHeaderForLabel": "otherICTenorDescTextArea",
+      "multipleDynamicCriteria" : 
+	       {
+	          "criteriaConnector": "AND",
+	          "criteriaList": [
+	          	{
+	          		"dependControl": "icTermCode",
+			        "dependSection": "icPaymentAmountDetails",
+			        "requiredValues": ["02","03"],
+			        "presentSection": "icPaymentAmountDetails"
+	          	},
+	          	{
+	          		"dependControl": "otherICTenorDescTextArea",
+			        "dependSection": "icPaymentAmountDetails",
+			        "presentSection": "icPaymentAmountDetails",
+	          		"hideByProperty": true,
+			        "propertyName": "isTenorDescriptionAreaEnabled",
+			        "propertyRequiredValue": true
+	          	}
+	          ]
+	       },
+      "setContentWidth": true,
+      "fullWidthView": true,
+      "directive": true,
+      "phraseEnabled": true
+    },
+   "icMultiplePayment":{
+     "name": "icMultiplePayment",
+     "type": "input-switch",
+     "defaultValue": "N",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": "",
+      "rendered": false,
+       "dynamicCriteria": {
+        "dependControl": "icMultiplePayment",
+        "dependSection": "icPaymentAmountDetails",
+        "requiredValue": "Y",
+        "presentSection": "icPaymentAmountDetails"
+      }
+    },	
+    "space2": {
+      "noofspacers": "1",
+      "prefix": "two",
+      "sectionType": "spacerModel",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero"
+    },
+	"icPaymentDetailsheader": {
+	          "name": "icPaymentDetailsheader",
+	          "type": "text",
+	          "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+	          "styleClass": [
+	            "subheader-title"
+	          ],
+	          "groupChildren": [
+	            "icTenorType",
+		        "icPaymentReference",
+		        "icDraftText",
+		        "icTenor",
+		        "icTenorOtherDetails",
+		        "inputValNum",
+		        "icBaseDate",
+		        "icMaturityDate"
+	          ],
+	          "rendered": false,
+	          "dynamicCriteria": {
+		        "dependControl": "icMultiplePayment",
+		        "dependSection": "icPaymentAmountDetails",
+		        "requiredValue": "N",
+		        "presentSection": "icPaymentAmountDetails"
+	      	 }
+	  },
+      "paymentTenors": {
+		"name": "paymentTenors",
+		"type": "form-table",
+		"subType": "mat",
+		"layoutClass": "p-col-12",
+		"showLabelView": true,
+		"data": [],
+		"columnWidth": {"ecPaymentReference" : "12%", "ecTenorType": "10%", "paymentCurCode": "9%", "paymentAmt": "11%", "ecTenorClubbed": "10%", "ecBaseDate": "10%",
+       					"ecMaturityDate": "10%", "ecDraftText": "11%", "status": "9%"},
+		"columns": ["icPaymentReference", "icTenorType", "paymentCurCode", "paymentAmt", "icTenorClubbed", "icBaseDate", "icMaturityDate", "icDraftText", "status"],
+		"actions": [
+			"EDIT", "DISCARD"
+		],
+		"columnWidth": {"icPaymentReference" : "12%", "icTenorType": "10%", "paymentCurCode": "9%", "paymentAmt": "11%", "icTenorClubbed": "10%", "icBaseDate": "10%",
+       					"icMaturityDate": "10%", "icDraftText": "11%", "status": "9%"},
+		"hasActions": true,
+		"options": [],
+		"rendered": false,
+		"clubbedFieldsList" : [
+	       {
+	          "clubbedHeaderText": "icTenorClubbed",
+	          "clubbedFieldsWithCriteria": [
+	          		{
+		          		"dynamicCriteria": {
+					        "dependControl": "icTenorType",
+					        "dependSection": "icPaymentAmountDetails",
+					        "requiredValues": ["01"],
+					        "presentSection": "icPaymentAmountDetails"					        
+		      	 		},
+		      	 		"clubbedFields": ["icTenor", "icTenorOtherDetails" ]
+	          		},
+	          		{
+	          			"dynamicCriteria": {
+					        "dependControl": "icTenorType",
+					        "dependSection": "icPaymentAmountDetails",
+					        "requiredValues": ["02", "03"],
+					        "presentSection": "icPaymentAmountDetails"
+		      	 		},
+		      	 		"clubbedFields": ["inputValNum", "inputDays", "inputFrom", "inputSelect", "inputSelectOther" ]
+	          		}
+	          ]
+	        }
+      	],
+		"dynamicCriteria": {
+	        "dependControl": "icMultiplePayment",
+	        "dependSection": "icPaymentAmountDetails",
+	        "requiredValue": "Y",
+	        "presentSection": "icPaymentAmountDetails"
+      	}
+	},
+    "icTenorType": {
+      "name": "icTenorType",
+      "source": "codeData",
+      "grouphead": "icPaymentDetailsheader",
+      "codeID" : "C095",
+      "options": [],
+      "defautValue": "01",
+      "type": "input-dropdown",
+      "styleClass": [
+        ""
+      ],
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "required": true,
+      "applicableScreens": [
+        {
+          "option": "TEMPLATE",
+          "required": false
+        },
+        {
+          "tnxTypeCode": "03",
+          "mode": "edit",
+          "showLabel": true,
+          "layout": "p-col-12 p-md-12 p-lg-12 p-sm-12 amendLabelStyle"
+        }
+      ],
+	  "dynamicCriteria": {
+	    "dependControl": "icMultiplePayment",
+	    "dependSection": "icPaymentAmountDetails",
+	    "requiredValue": "N",
+	    "presentSection": "icPaymentAmountDetails"
+	  }
+    },
+    "icPaymentReference":{
+    	"name": "icPaymentReference",
+    	"type": "input-text",
+    	"grouphead": "icPaymentDetailsheader",
+    	"defautValue": "",
+    	"maxlength": 34,
+    	"styleClass": [
+	        "ecPaymentReference"
+	      ],
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "rendered": true,
+      "required": false,
+  	  "dynamicCriteria": {
+	    "dependControl": "icMultiplePayment",
+	    "dependSection": "icPaymentAmountDetails",
+	    "requiredValue": "N",
+	    "presentSection": "icPaymentAmountDetails"
+	  }
+    },
+    "icDraftText":{
+    	"name": "icDraftText",
+    	"type": "input-text",
+    	"grouphead": "icPaymentDetailsheader",
+    	"defautValue": "",
+    	"maxlength": 35,
+    	"styleClass": [
+	        "ecDraftText"
+	      ],
+	      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+	      "rendered": true,
+	      "required": false,
+      "dynamicCriteria": {
+	    "dependControl": "icMultiplePayment",
+	    "dependSection": "icPaymentAmountDetails",
+	    "requiredValue": "N",
+	    "presentSection": "icPaymentAmountDetails"
+	  }
+    },
+    "icTenor": {
+    	"name": "icTenor",
+    	"type": "input-dropdown",
+    	"grouphead": "icPaymentDetailsheader",
+    	"defautValue": "",
+    	"source": "codeData",
+      	"codeID" : "C068",
+    	"options": [],
+      "defaultValue": "S",
+		"maxlength": 35,
+	  	"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 p-xs-12 rightwrapper padding_zero",
+	  	"styleClass": "inputSelect",
+	    "rendered": false,
+	     "multipleDynamicCriteria" : 
+	       {
+	          "criteriaConnector": "AND",
+	          "criteriaList": [
+	          		{
+				        "dependControl": "icMultiplePayment",
+					    "dependSection": "icPaymentAmountDetails",
+					    "requiredValue": "N",
+					    "presentSection": "icPaymentAmountDetails"					        
+	      	 		},
+	          		{
+				        "dependControl": "icTenorType",
+					    "dependSection": "icPaymentAmountDetails",
+					    "requiredValue": "01",
+					    "presentSection": "icPaymentAmountDetails"
+	          		}
+	          ]
+	        }
+    },
+    "icTenorOtherDetails": {
+    	"name": "icTenorOtherDetails",
+    	"type": "input-text",
+    	"grouphead": "icPaymentDetailsheader",
+    	"defautValue": "",
+    	"maxlength": 222,
+    	"styleClass": [
+	        "ecTenorOtherDetails"
+      	],
+	      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+	      "rendered": false,
+	      "required": false,
+	      "multipleDynamicCriteria" : 
+	       {
+	          "criteriaConnector": "AND",
+	          "criteriaList": [
+	          		{
+				        "dependControl": "icMultiplePayment",
+					    "dependSection": "icPaymentAmountDetails",
+					    "requiredValue": "N",
+					    "presentSection": "icPaymentAmountDetails"					        
+	          		},
+	          		{
+				        "dependControl": "icTenor",
+				        "dependSection": "icPaymentAmountDetails",
+				        "requiredValue": "O",
+				        "presentSection": "icPaymentAmountDetails"
+	          		}
+	          ]
+	        }
+    },
+    "tenorPeriod": {
+      "name": "tenorPeriod",
+      "type": "text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": [
+        "tenor-check-title"
+      ],
+      "rendered": true,
+      "previewScreen": false
+    },
+    "icPaymentDraftOptions": {
+      "name": "icPaymentDraftOptions",
+      "source": "codeData",
+      "options": {
+        "value": [
+          "01",
+          "02"
+        ],
+        "icon": "fa fa-check-circle fa-2x",
+        "matIcon": "check_circle"
+      },
+      "defaultValue": "01",
+      "type": "select-button",
+      "styleClass": "transmission-2 pb-2",
+      "layoutClass": "p-grid p-col-7",
+      "previewScreen": false,
+      "amendDefaultReset": true,
+       "multipleDynamicCriteria" : {
+	          "criteriaConnector": "AND",
+	          "criteriaList": [
+	          		{
+				        "dependControl": "icMultiplePayment",
+					    "dependSection": "icPaymentAmountDetails",
+					    "requiredValue": "N",
+					    "presentSection": "icPaymentAmountDetails"					        
+	          		},
+	          		{
+				        "dependControl": "icTenorType",
+				        "dependSection": "icPaymentAmountDetails",
+				         "requiredValues":["02","03"],
+				        "presentSection": "icPaymentAmountDetails"
+	          		}
+	          ]
+	        }
+    },
+    "inputValNum": {
+      "name": "inputValNum",
+      "type": "input-text",
+      "layoutClass": "p-col-3 p-md-3 p-lg-3 p-sm-12",
+      "styleClass": [
+        "inputValNum"
+      ],
+      "grouphead": "icPaymentDetailsheader",
+      "rendered": false,
+      "required": false,
+      "applicableScreens": [
+        {
+          "option": "TEMPLATE",
+          "required": false
+        }
+      ],
+      "maxlength": 3,
+      "clubbedHeaderText": "tenorPeriod",
+      "clubbedList": [
+        "inputValNum",
+        "inputDays",
+        "inputFrom",
+        "inputSelect",
+        "inputSelectOther"
+      ],
+	  "dynamicCriteria": {
+        "dependControl": "icMultiplePayment",
+	    "dependSection": "icPaymentAmountDetails",
+	    "requiredValue": "N",
+        "presentSection": "icPaymentAmountDetails",
+        "hideIfEmpty" : true
+      }
+    },
+    "inputDays": {
+      "name": "inputDays",
+      "source": "codeData",
+      "codeID" : "C067",
+      "grouphead": "icPaymentDetailsheader",
+      "type": "input-dropdown",
+      "options": [],
+      "defaultValue": "",
+      "layoutClass": "p-col-3 p-md-3 p-lg-3 p-sm-12",
+      "styleClass": "inputDays",
+      "required": false,
+      "applicableScreens": [
+        {
+          "option": "TEMPLATE",
+          "required": false
+        }
+      ],
+      "rendered": false,
+      "clubbed": true,
+      "dynamicCriteria": {
+        "dependControl": "inputDays",
+        "dependSection": "icPaymentAmountDetails",
+        "presentSection": "icPaymentAmountDetails",
+        "hideIfEmpty" : true
+      }
+    },
+    "inputFrom": {
+      "name": "inputFrom",
+      "type": "input-dropdown",
+      "source": "codeData",
+      "grouphead": "icPaymentDetailsheader",
+      "codeID" : "C052",
+      "options": [],
+      "defaultValue": "",
+      "layoutClass": "p-col-3 p-md-3 p-lg-3 p-sm-12",
+      "styleClass": "inputFrom",
+      "required": false,
+      "applicableScreens": [
+        {
+          "option": "TEMPLATE",
+          "required": false
+        }
+      ],
+      "dynamicCriteria": {
+        "dependControl": "inputFrom",
+        "dependSection": "icPaymentAmountDetails",
+        "presentSection": "icPaymentAmountDetails",
+        "hideIfEmpty" : true
+      },
+      "translate": true,
+      "translateValue": "tenorafter_",
+      "rendered": false,
+	    "previewScreen": true,
+      "clubbed": true
+    },
+    "inputSelect": {
+      "name": "inputSelect",
+      "type": "input-dropdown",
+      "source": "codeData",
+      "codeID" : "C053",
+      "grouphead": "icPaymentDetailsheader",
+      "options": [],
+      "defaultValue": "",
+      "layoutClass": "p-col-3 p-md-3 p-lg-3 p-sm-12",
+      "styleClass": "inputSelect",
+      "required": false,
+      "dynamicCriteria": {
+        "dependControl": "inputSelect",
+        "dependSection": "icPaymentAmountDetails",
+        "presentSection": "icPaymentAmountDetails",
+        "notRequiredValue": ["O"],
+        "hideIfEmpty" : true
+      },
+      "applicableScreens": [
+        {
+          "option": "TEMPLATE",
+          "required": false
+        }
+      ],
+      "rendered": false,
+      "clubbed": true,
+       "previewScreen": true 
+    },
+    "inputSelectOther": {
+      "name": "inputSelectOther",
+      "type": "input-text",
+      "grouphead": "icPaymentDetailsheader",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "inputSelectOther"
+      ],
+      "rendered": false,
+      "maxlength": 222,
+      "clubbed": true,
+	  "dynamicCriteria": {
+        "dependControl": "inputSelectOther",
+        "dependSection": "icPaymentAmountDetails",
+        "presentSection": "icPaymentAmountDetails",
+        "hideIfEmpty" : true
+      }
+    },
+    "icBaseDate": {
+      "name": "icBaseDate",
+      "type": "input-backdate",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "grouphead": "icPaymentDetailsheader",
+      "styleClass": [
+        "dateStyle"
+      ],
+      "rendered": false,
+      "dynamicCriteria": {
+        "dependControl": "icMultiplePayment",
+	    "dependSection": "icPaymentAmountDetails",
+	    "requiredValue": "N",
+	    "presentSection": "icPaymentAmountDetails",	
+        "hideIfEmpty" : true
+      }
+    },
+    "icMaturityDate": {
+      "name": "icMaturityDate",
+      "type": "input-date",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero ecMaturityDate",
+      "styleClass": [
+        "dateStyle"
+      ],
+      "grouphead": "icPaymentDetailsheader",
+      "rendered": false,
+      "dynamicCriteria": {
+        "dependControl": "icMultiplePayment",
+	    "dependSection": "icPaymentAmountDetails",
+	    "requiredValue": "N",
+        "presentSection": "icPaymentAmountDetails",
+        "hideIfEmpty" : true
+      }
+    },
+    "paymentTenorId": {
+      "name": "paymentTenorId",
+      "type": "input-text",
+      "required": false,
+      "rendered": false
+    },
+    "status": {
+      "name": "status",
+      "type": "input-dropdown",
+      "source": "codeData",
+      "codeID" : "C104",
+      "options": [],
+      "defaultValue": "",
+      "layoutClass": "p-col-3 p-md-3 p-lg-3 p-sm-12",
+      "styleClass": "inputFrom",
+      "required": false,
+      "dynamicCriteria": {
+        "dependControl": "status",
+        "dependSection": "icPaymentAmountDetails",
+        "presentSection": "icPaymentAmountDetails",
+        "hideIfEmpty" : true
+      },
+      "rendered": false,
+      "previewScreen": true
+    },
+    "id": "amountDetailsComponent"
+  },
+  "bankDetails": {
+    "bankDetails": {
+      "prefix": "bankDetails",
+      "sectionType": "applicantSNAModel",
+      "hideFields": [
+        "entity",
+        "fullAddress",
+        "lei"
+      ],
+      "requiredFields": [
+        "name",
+        "address1"
+      ],
+      "subSectionGroup": [
+      	"prefix",
+        "remitBicCode"
+      ]
+    },
+    "remitBicCode": {
+      "name": "remitBicCode",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16,
+      "grouphead": "bankDetailsHeader"
+    },
+    "collectingbank": {
+      "prefix": "collectingbank",
+      "sectionType": "applicantSNAModel",
+      "hideFields": [
+        "entity",
+        "fullAddress",
+        "lei"
+      ],
+      "requiredFields": [
+        "name",
+        "address1"
+      ],
+      "subSectionGroup": [
+      	"prefix",
+        "collectBicCode"
+      ]
+    },
+    "collectBicCode": {
+      "name": "collectBicCode",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16,
+      "grouphead": "collectingbankHeader"
+    },
+    "id": "bankDetailsComponent"
+  },
+  "narrativeDetails": {
+    "descGoodsTag": {
+      "name": "descGoodsTag",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "fullWidthView": true,
+      "maxlength": 16
+    },
+    "id": "descGoodsComponent"
+  },
+  "shipmentDetails": {
+    "blNumber": {
+      "name": "blNumber",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16
+    },
+    "shippingDetailsHeader": {
+      "name": "shippingDetailsHeader",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16
+    },
+    "shippingFrom": {
+      "name": "shippingFrom",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16
+    },
+    "shippingTo": {
+      "name": "shippingTo",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16
+    },
+    "incoTermsRules": {
+      "name": "incoTermsRules",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16
+    },
+    "incoTermHeader": {
+      "name": "incoTermHeader",
+      "type": "input-dropdown",
+      "options": [],
+      "defaultValue": "",
+      "translate": true,
+     "translateValue": "purchaseTermsValue_"
+    },
+    "namedPlace": {
+      "name": "namedPlace",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16
+    },
+    "id": "shipmentDetailsComponent"
+  },
+  "collectionInstructions": {
+    "advPaymtBy": {
+      "name": "advPaymtBy",
+      "type": "input-text",
+      "source": "codeData",
+      "codeID" : "C063",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 29,
+      "rendered": true,
+      "translate": true,
+      "translateValue": "advPaymtBy_"
+    },
+    "advAcptDueDate": {
+      "name": "advAcptDueDate",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 29,
+      "rendered": true,
+      "translate": true,
+      "translateValue": "advAcptDueDate_"
+    },
+    "openCharges": {
+      "name": "openCharges",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+       "source": "codeData",
+       "codeID" : "N017",
+      "maxlength": 29,
+      "rendered": true,
+      "translate": true,
+      "translateValue": "openCharges_"
+    },
+    "outStdcurCharges": {
+      "name": "outStdcurCharges",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "source": "codeData",
+      "codeID" : "N017",
+      "maxlength": 29,
+      "rendered": true,
+      "translate": true,
+      "translateValue": "outStdcurCharges_"
+    },
+     "waiveCharges": {
+      "name": "waiveCharges",
+      "defaultValue": "N",
+      "type": "checkbox",
+      "layoutClass": "p-col-6 padding_zero",
+      "parentClass": "collectionCheckboxStyle",
+      "styleClass": "margin-all-side radio-label",
+      "maxlength": 29,
+      "rendered": true,
+      "valueOnly": true,
+      "translate": true,
+      "translateValue": "waiveCharges_"
+    },
+    "noPaymtProtest": {
+      "name": "noPaymtProtest",
+      "defaultValue": "N",
+      "type": "checkbox",
+      "layoutClass": "p-col-6 padding_zero",
+      "parentClass": "collectionCheckboxStyle",
+      "styleClass": "margin-all-side radio-label",
+      "maxlength": 29,
+      "rendered": true,
+      "valueOnly": true,
+      "translate": true,
+      "translateValue": "noPaymtProtest_"
+    },
+     "nonAcptProtest": {
+      "name": "nonAcptProtest",
+      "defaultValue": "N",
+      "type": "checkbox",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "parentClass": "collectionCheckboxStyle",
+      "styleClass": "margin-all-side radio-label",
+      "maxlength": 29,
+      "rendered": true,
+      "valueOnly": true,
+      "translate": true,
+      "translateValue": "nonAcptProtest_"
+    },
+    "advRefusalBy": {
+      "name": "advRefusalBy",
+      "type": "input-text",
+      "source": "codeData",
+      "codeID" : "C063",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 29,
+      "rendered": true,
+      "translate": true,
+      "translateValue": "advRefusalBy_"
+    },
+    "acceptance": {
+      "name": "acceptance",
+      "type": "checkbox",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "parentClass": "collectionCheckboxStyle",
+      "styleClass": "margin-all-side radio-label",
+      "maxlength": 29,
+      "rendered": true,
+      "translate": true,
+      "translateValue": "acceptance_"
+    },
+    "insureGoods": {
+      "name": "insureGoods",
+      "defaultValue": "N",
+      "type": "checkbox",
+      "layoutClass": "p-col-6 padding_zero revolving_flag_style",
+      "parentClass": "collectionCheckboxStyle",
+      "styleClass": "margin-all-side radio-label",
+      "maxlength": 29,
+      "rendered": true,
+      "valueOnly": true,
+      "translate": true,
+      "translateValue": "insureGoods_"
+    },
+    "otherInst": {
+      "name": "otherInst",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "fullWidthView": true,
+      "maxlength": 29,
+      "rendered": true
+    },
+    "id": "collectionInstruction"
+  },
+  "icLicenseDetails": {
+    "space1": {
+      "noofspacers": "2",
+      "prefix": "one",
+      "sectionType": "spacerModel",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero"
+    },
+    "linkLicenseButton": {
+      "itemId": "linkLicense",
+      "name": "linkLicense",
+      "type": "rounded-button",
+      "layoutClass": "p-col-12",
+      "styleClass": [
+        "browseButton"
+      ],
+      "previewScreen": false
+    },
+    "linkedLicenses": {
+      "name": "linkedLicenses",
+      "type": "input-text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": "linkedLicenses",
+      "hidden": true
+    },
+    "license": {
+      "name": "license",
+      "type": "edit-table",
+      "layoutClass": "p-col-12",
+      "styleClass": [
+        "fileUploadTable"
+      ],
+      "subControlsDetails": [
+        {
+          "REF_ID": {
+            "name": "REF_ID",
+            "type": "text",
+            "editStatus": false,
+            "styleClass": "REF_ID",
+            "renderd": false
+          }
+        },
+        {
+          "BO_REF_ID": {
+            "name": "BO_REF_ID",
+            "type": "text",
+            "editStatus": false,
+            "styleClass": "BO_REF_ID",
+            "renderd": false
+          }
+        },
+        {
+          "LS_NUMBER": {
+            "name": "LS_NUMBER",
+            "type": "text",
+            "editStatus": false,
+            "styleClass": "LS_NUMBER",
+            "renderd": false
+          }
+        },
+        {
+          "currency": {
+            "name": "currency",
+            "type": "text",
+            "editStatus": false,
+            "styleClass": "currency",
+            "renderd": false
+          }
+        },
+        {
+          "amount": {
+            "name": "amount",
+            "type": "text",
+            "editStatus": true,
+            "styleClass": "amount",
+            "renderd": false
+          }
+        }
+      ],
+      "data": [],
+      "columns": [],
+      "options": [],
+      "previewScreen": true,
+      "OverDrawStatus": false,
+      "tnsAmountStatus": false,
+      "message1": "",
+      "message2": "",
+      "rendered": false
+    },
+    "licenseUploadError": {
+      "name": "licenseUploadError",
+      "type": "text",
+      "layoutClass": "p-col-12",
+      "styleClass": "licenseUploadError",
+      "rendered": false
+    },
+    "id": "IcLicenseDetailsComponent",
+    "helpId": "LS"
+  },
+  "documents": {
+    "documents": {
+      "name": "documents",
+      "columns": [],
+      "label": "hideControl",
+      "defaultValue": "specialPayment",
+      "isResponseArray": true,
+      "type": "fees-and-charges",
+      "rendered": true,
+      "data": [],
+      "layoutClass": "p-col-12"
+    },
+    "id": "additionalInfoTableComponent"
+  }
+}

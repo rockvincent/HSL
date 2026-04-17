@@ -1,0 +1,16 @@
+<div dir="{{langDir}}" class="p-grid">
+    <div class="p-col-3 eventsListingCalendar">
+        <!-- <h1 class="pageTitle">{{'calendar' | translate}}</h1> -->
+        <fcc-common-calendar-events [isCalendarListScreen]="true"></fcc-common-calendar-events>
+        <div class="p-col-3">
+            <mat-button-toggle-group appearance="legacy" name="listViewType" aria-label="Favorite Color">
+              <mat-button-toggle value="List">List</mat-button-toggle>
+              <mat-button-toggle value="Milestone" (click)="navigateToMilestoneView()">Milestone</mat-button-toggle>
+            </mat-button-toggle-group>
+        </div>
+    </div>
+    <div class="p-col-9">
+        <fcc-common-productlisting  [inputParams]= "inputParams">
+        </fcc-common-productlisting>
+    </div>
+  </div>

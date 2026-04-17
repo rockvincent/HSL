@@ -1,0 +1,3086 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section role="ITEM">
+  <?xxe-sn 5ghyypk0b7x 796n4wbk0phy?>
+
+  <title><?xxe-sn 5ghyypk0b7x 796n4wbk0phz?><xi:include
+  href="../entities_en.xml" xpointer="ent_Purchase_Order_Advice"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+  <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pi0?>The <xi:include
+  href="../entities_en.xml" xpointer="ent_Purchase_Order_Advice"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> module enables you, on behalf
+  of your company (the exporter), to receive Purchase Orders sent by your
+  buyer (the importer). The purchase advice list shows you a list of items
+  that still need to be ordered for items you have selected.</para>
+
+  <section>
+    <?xxe-sn 5ghyypk0b7x 796n4wbk0pi1?>
+
+    <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pi2?>Terminology</title>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pi3?>In this chapter, we
+    use the terms importer and buyer interchangeably, and terms exporter and
+    seller interchangeably.</para>
+  </section>
+
+  <section>
+    <?xxe-sn 5ghyypk0b7x 796n4wbk0pi4?>
+
+    <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pi5?>Navigation</title>
+
+    <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pi6?>To navigate to the Banker's
+    Guarantee function, from the toolbar, select <emphasis><?xxe-sn 5ghyypk0b7x 796n4wbk0pi7?>Trade
+    Services &gt; Purchase Order Advice</emphasis>.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ghyypk0b7x 796n4wbk0pi8?>
+
+    <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pi9?>POs and Open Accounts</title>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pia?>An Open Account
+    transaction is one where the goods are shipped and delivered before
+    payment is due. Thus the seller is extending credit to the buyer. This is
+    becoming increasingly common in international trade, compared to more
+    traditional methods such as Letters of Credit.</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pib?>In <xi:include
+    href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>, an Open Account is a group
+    of POs that have been stored together ready to be sent in a batch to an
+    exporter.</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pic?>Your buyer can use
+    <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> to create Open Accounts and
+    send them to your company. You use this <xi:include
+    href="../entities_en.xml" xpointer="ent_Purchase_Order_Advice"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> module to receive and
+    acknowledge the POs. You use the <xi:include href="../entities_en.xml"
+    xpointer="ent_Invoice" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+    module, described in chapter <emphasis><?xxe-sn 5ghyypk0b7x 796n4wbk0pid?>Invoice
+    Module</emphasis>, to send the invoices.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ghyypk0b7x 796n4wbk0pie?>
+
+    <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pif?>Bank Involvement</title>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pig?>The bank associated
+    with these transactions is known as the Issuing Bank, just as in other
+    modules, even though in this case it does not really issue anything. In
+    this module the bank is more of an observer, since no bank approval is
+    needed for POs and invoices to pass between buyer and seller.</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pih?>If both the buyer and
+    the seller are users of <xi:include href="../entities_en.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>, the POs
+    and invoices pass directly between them, and are sent to the Issuing Bank
+    for information only, enabling the bank to offer services such as
+    financing.</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pii?>If only one of the
+    companies is a user of <xi:include href="../entities_en.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>, then
+    communications between them are sent via the Issuing Bank. While one
+    company uses <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> to communicate with the bank,
+    the other must use some other channel such as SWIFT TSU.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ghyypk0b7x 796n4wbk0pij?>
+
+    <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pik?>Counterparty Access</title>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pil?>If your company (the
+    seller) is not an existing user of <xi:include href="../entities_en.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>, your
+    buyer can arrange for you to have limited access to <xi:include
+    href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> to use the <xi:include
+    href="../entities_en.xml" xpointer="ent_Purchase_Order_Advice"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> and <xi:include
+    href="../entities_en.xml" xpointer="ent_Invoice"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> modules.</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pim?>When your buyer
+    arranges for you to have access to <xi:include href="../entities_en.xml"
+    xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>, they
+    should let you know the credentials (user ID, password, and abbreviated
+    name for your company) you can use to log on.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ghyypk0b7x 796n4wbk0pin?>
+
+    <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pio?>Submit Functions</title>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pip?>The menu for this
+    module has the following groups of functions:</para>
+
+    <variablelist>
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0piq?>
+
+      <varlistentry>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0pir?>
+
+        <term><?xxe-sn 5ghyypk0b7x 796n4wbk0pis?><guimenuitem
+        moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pit?>Purchase Order
+        Notification</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0piu?>
+
+          <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0piv?>Receive
+          notification of a PO from a buyer, and respond with a free-format
+          message to the buyer (copied also to the bank) accepting or
+          rejecting it.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0piw?>
+
+        <term><?xxe-sn 5ghyypk0b7x 796n4wbk0pix?><guimenuitem><?xxe-sn 5ghyypk0b7x 796n4wbk0piy?>Message
+        to Bank</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0piz?>
+
+          <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pj0?>This section describes the
+          <emphasis><?xxe-sn 5ghyypk0b7x 796n4wbk0pj1?>Message to
+          Bank</emphasis> part of the menu and the forms it uses.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0pj2?>
+
+        <term><?xxe-sn 5ghyypk0b7x 796n4wbk0pj3?><guimenuitem
+        moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pj4?>Pending
+        Orders</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0pj5?>
+
+          <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pj6?>It displays a
+          list of all Purchase Orders that are still pending, which means POs
+          whose response has been initiated but not yet internally approved.
+          You can open them from this page to update their current content or
+          state.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0pj7?>
+
+        <term><?xxe-sn 5ghyypk0b7x 796n4wbk0pj8?><guimenuitem
+        moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pj9?>SO
+        Inquiry</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0pja?>
+
+          <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pjb?>Browse through
+          all your company's existing received Purchase Orders to review their
+          details or history, and optionally print a hard copy of their
+          transaction data.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0pjc?>
+
+        <term><?xxe-sn 5ghyypk0b7x 796n4wbk0pjd?><guimenuitem
+        moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pje?>Order
+        Maintenance</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0pjf?>
+
+          <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pjg?>Delete Purchase
+          Orders, to clean up your workspace of outdated, incomplete or
+          unused/unregistered transactions.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ghyypk0b7x 796n4wbk0pjh?>
+
+    <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pji?>Purchase Order
+    Notification</title>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pjj?>This function allows
+    the user to view purchase order notifications that have been received from
+    the Bank. This section describes the <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0pjk?>Purchase
+    Order Notification</emphasis> function and the forms it uses.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0pjl?>
+
+      <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pjm?>Purchase Order Notification
+      Options</title>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pjn?>This action has
+      several sub-menu items, providing different ways to acknowledge a
+      Purchase Order.</para>
+
+      <variablelist>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0pjo?>
+
+        <varlistentry>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0pjp?>
+
+          <term><?xxe-sn 5ghyypk0b7x 796n4wbk0pjq?>From Order
+          Notification</term>
+
+          <listitem>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pjr?>
+
+            <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pjs?>Create a
+            Purchase Order response from a notification of a PO
+            received.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0pjt?>
+
+          <term><?xxe-sn 5ghyypk0b7x 796n4wbk0pju?>Edit Transactions</term>
+
+          <listitem>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pjv?>
+
+            <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pjw?>Review, complete and
+            submit records that you or another user have already created and
+            saved, but not submitted.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0pjx?>
+
+          <term><?xxe-sn 5ghyypk0b7x 796n4wbk0pjy?>Retrieve Unsigned</term>
+
+          <listitem>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pjz?>
+
+            <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pk0?>Review and submit records
+            that you or another user have created, but have not been submitted
+            due to lack of authority.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist>
+
+      <section role="ITEM">
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0pk1?>
+
+        <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pk2?>Purchase Order Notification
+        - From Order Notification</title>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pk3?>When you select
+        this option, you are presented with a list of existing advised order
+        your company has received but not yet acknowledged. You can search the
+        list by entering search criteria in the <guilabel
+        moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pk4?>System
+        ID</guilabel>, <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pk5?>Entity</guilabel>,
+        <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pk6?>Entity/Seller
+        Name</guilabel>, <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pk7?>Purchase
+        Order(s)</guilabel>, <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pk8?>Buyer
+        Name</guilabel>, and/or <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pk9?>Ccy</guilabel>
+        fields at the top of the page of each PO. To display all records,
+        enter an asterisk (*) in any of the criteria fields.</para>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pka?>Click in the
+        <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkb?>System
+        ID</guilabel> column to open the notification.</para>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkc?>The columns
+        returned in the list of notifications are the following:</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0pkd?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pke?>
+
+            <colspec colname="c1" colwidth="3.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkf?></colspec>
+
+            <colspec colname="c3" colwidth="5.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkg?></colspec>
+
+            <thead>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pkh?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pki?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkj?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkk?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkl?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkm?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pkn?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pko?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkp?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkq?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkr?>System
+                ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pks?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkt?>Unique
+                reference number generated by <xi:include
+                href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> for this Purchase
+                Order when it was received.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pku?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkv?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkw?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkx?>Entity</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pky?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pkz?>Enter the
+                Entity the account belongs to. Click the magnifying glass
+                <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0pl0?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0pl1?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0pl2?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid Entities.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pl3?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pl4?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pl5?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pl6?>Entity/Seller
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pl7?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pl8?>The seller and
+                the entity associated with the seller.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pl9?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pla?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0plb?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0plc?>Purchase
+                Order(s)</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pld?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ple?>Enter the
+                desired terms of a new Purchase Order.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0plf?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0plg?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0plh?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pli?>PO
+                No</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0plj?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0plk?>Enter the
+                Purchase Order no.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pll?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0plm?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pln?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0plo?>Buyer
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0plp?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0plq?>Enter the buyer
+                name as identified on the invoice.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0plr?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pls?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0plt?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0plu?>Ccy</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0plv?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0plw?>The currency of
+                the Invoice. Click the magnifying glass <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0plx?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0ply?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0plz?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid currency.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pm0?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pm1?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pm2?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pm3?>Amount</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pm4?><para><?xxe-sn 5ghyypk0b7x 796n4wbk0pm5?>The
+                amount of the transaction.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pm6?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pm7?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pm8?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pm9?>Issue
+                Date</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pma?><para><?xxe-sn 5ghyypk0b7x 796n4wbk0pmb?>The
+                date at which the invoice was issued.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0pmc?>
+
+        <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pmd?>Purchase Order Notification
+        - Edit Transactions</title>
+
+        <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pme?>When this option is selected
+        from the side navigation menu of the <emphasis><?xxe-sn 5ghyypk0b7x 796n4wbk0pmf?>Trade
+        services &gt; Purchase Order Notification</emphasis> page, it allows a
+        purchase order request that a user has already started and saved, to
+        be completed. Click the <emphasis><?xxe-sn 5ghyypk0b7x 796n4wbk0pmg?>Search
+        Options</emphasis> link to display the fields that can be used to
+        filter the list. Only complete the fields that are required for the
+        filter.</para>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pmh?>You can search
+        the list by entering search criteria in the <guilabel
+        moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pmi?>System
+        ID</guilabel>, <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pmj?>Entity</guilabel>,
+        <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pmk?>Entity/Seller
+        Name</guilabel>, <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pml?>Buyer
+        Name</guilabel>, <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pmm?>Ccy</guilabel>
+        and/or <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pmn?>User
+        Name</guilabel> fields at the top of the page of each PO. To display
+        all records, enter an asterisk (*) in any of the criteria
+        fields.</para>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pmo?>The columns
+        returned in the list of <varname><?xxe-sn 5ghyypk0b7x 796n4wbk0pmp?>edit
+        transactions</varname> are the following:</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0pmq?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pmr?>
+
+            <colspec colname="c1" colwidth="3.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pms?></colspec>
+
+            <colspec colname="c3" colwidth="5.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pmt?></colspec>
+
+            <thead>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pmu?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pmv?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pmw?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pmx?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pmy?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pmz?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pn0?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pn1?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pn2?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pn3?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pn4?>System
+                ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pn5?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pn6?>Unique
+                reference number generated by <xi:include
+                href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> for this Purchase
+                Order when it was received.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pn7?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pn8?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pn9?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pna?>Entity</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnb?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnc?>Enter the
+                Entity the account belongs to. Click the magnifying glass
+                <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0pnd?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0pne?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnf?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid Entities.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0png?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnh?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pni?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnj?>Entity/Seller
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnk?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnl?>The seller and
+                the entity associated with the seller.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pnm?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnn?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pno?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnp?>Buyer
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnq?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnr?>The buyer name
+                as identified on the invoice.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pns?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnt?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnu?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnv?>Ccy</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnw?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pnx?>The Currency of
+                the Invoice. Click the magnifying glass <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0pny?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0pnz?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0po0?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid currency.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0po1?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0po2?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0po3?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0po4?>User
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0po5?><para><?xxe-sn 5ghyypk0b7x 796n4wbk0po6?>The
+                name of the User who created purchase order
+                advice</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0po7?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0po8?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0po9?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0poa?>PO
+                No</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pob?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0poc?>Enter the
+                Purchase Order no.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pod?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0poe?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pof?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pog?>Amount</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0poh?><para><?xxe-sn 5ghyypk0b7x 796n4wbk0poi?>The
+                amount of the transaction.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0poj?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pok?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pol?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pom?>Input
+                Date</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pon?><para><?xxe-sn 5ghyypk0b7x 796n4wbk0poo?>The
+                date the record was created in the system.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0pop?>
+
+        <title><?xxe-sn 5ghyypk0b7x 796n4wbk0poq?>Purchase Order Notification
+        - Retrieve Unsigned</title>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0por?>This option
+        allows acceptance and resubmission records that you or another user
+        have already started but been unable to submit, to be submitted by an
+        authorized user. When selected, this option will present a list of
+        acceptance and resubmission records that have been prepared and saved
+        by users in your bank, but have not been successfully submitted to the
+        clients because the user had insufficient privileges. Records that
+        were simply saved with no attempt to submit them are not included.
+        Click in the System ID column to open the record in a non-editable
+        mode, in order to review the data and perform the submission.</para>
+
+        <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pos?>If you have sufficient
+        authorization in your profile, you can submit multiple records in a
+        single operation directly from the list. Each record in the list has a
+        check box which you tick to select it. A button at the end of the page
+        submits all the selected records. The result of the action is then
+        returned, with a list of records that have now been successfully sent
+        to the clients, together with a list of records that have again failed
+        validation. The updated list of unsigned records is then also
+        displayed.</para>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pot?>You can search
+        the list by entering search criteria in the <guilabel
+        moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pou?>System
+        ID</guilabel>, <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pov?>Entity</guilabel>,
+        <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pow?>Entity/Seller
+        Name</guilabel>, <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pox?>Seller
+        Name</guilabel>, <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0poy?>Ccy</guilabel>,
+        and/or <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0poz?>User
+        Name</guilabel> fields at the top of the page of each PO. To display
+        all records, enter an asterisk (*) in any of the criteria fields. The
+        user selects the unsigned advised orders responses through the
+        dedicated check-boxes.</para>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pp0?>The columns
+        returned in the list of <varname><?xxe-sn 5ghyypk0b7x 796n4wbk0pp1?>Retrieved
+        Unsigned</varname> are the following:</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0pp2?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pp3?>
+
+            <colspec colname="c1" colwidth="3.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pp4?></colspec>
+
+            <colspec colname="c3" colwidth="5.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pp5?></colspec>
+
+            <thead>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pp6?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pp7?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pp8?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pp9?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppa?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppb?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0ppc?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0ppd?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppe?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppf?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppg?>System
+                ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pph?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppi?>Unique
+                reference number generated by <xi:include
+                href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> for this Purchase
+                Order when it was received.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0ppj?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppk?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppl?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppm?>Entity</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppn?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppo?>Enter the
+                Entity the account belongs to. Click the magnifying glass
+                <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0ppp?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0ppq?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppr?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid Entities.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pps?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppt?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppu?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppv?>Entity/Seller
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppw?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppx?>The seller and
+                the entity associated with the seller.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0ppy?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0ppz?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pq0?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pq1?>Seller
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pq2?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pq3?>The seller name
+                as identified on the purchase order advice.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pq4?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pq5?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pq6?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pq7?>Ccy</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pq8?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pq9?>The Currency of
+                the Invoice. Click the magnifying glass <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0pqa?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0pqb?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqc?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid currency.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pqd?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqe?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqf?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqg?>User
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqh?><para><?xxe-sn 5ghyypk0b7x 796n4wbk0pqi?>The
+                name of the User who created purchase order
+                advice.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pqj?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqk?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pql?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqm?>Amount</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqn?><para><?xxe-sn 5ghyypk0b7x 796n4wbk0pqo?>The
+                amount of the transaction.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pqp?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqq?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqr?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqs?>Input
+                Date</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqt?><para><?xxe-sn 5ghyypk0b7x 796n4wbk0pqu?>The
+                date at which the record was created in the
+                system.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0pqv?>
+
+      <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pqw?>PO Notification
+      Operations</title>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pqx?>The operations that
+      you can perform from the Purchase Order response initiation pages are
+      listed below. For each of them, a pop-up window asks you to confirm your
+      choice.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0pqy?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0pqz?>
+
+          <colspec colname="c1" colwidth="1.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pr0?></colspec>
+
+          <colspec colname="c2" colwidth="2.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pr1?></colspec>
+
+          <colspec colname="c3" colwidth="8.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pr2?></colspec>
+
+          <thead>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pr3?>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pr4?>
+
+              <entry nameend="c2" namest="c1" valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pr5?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pr6?>Operation</para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pr7?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pr8?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pr9?>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pra?>
+
+              <entry valign="middle"><?xxe-sn 5ghyypk0b7x 796n4wbk0prb?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0prc?>
+              <inlinemediaobject>
+                  <?xxe-sn 5ghyypk0b7x 796n4wbk0prd?>
+
+                  <imageobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0pre?>
+
+                    <imagedata fileref="../images/icon_save.gif"
+                               role="ICON_SAVE" width="10mm"><?xxe-sn 5ghyypk0b7x 796n4wbk0prf?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><?xxe-sn 5ghyypk0b7x 796n4wbk0prg?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0prh?> <guiicon
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pri?>Save</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0prj?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0prk?>Save the Purchase
+              Order response as a draft, so that you or another user can
+              continue to work on it later. It is not sent to the buyer. No
+              validation of the mandatory fields is performed.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0prl?>
+
+              <entry valign="middle"><?xxe-sn 5ghyypk0b7x 796n4wbk0prm?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0prn?>
+              <inlinemediaobject>
+                  <?xxe-sn 5ghyypk0b7x 796n4wbk0pro?>
+
+                  <imageobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0prp?>
+
+                    <imagedata fileref="../images/icon_submit.gif"
+                               role="ICON_SUBMIT" width="10mm"><?xxe-sn 5ghyypk0b7x 796n4wbk0prq?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><?xxe-sn 5ghyypk0b7x 796n4wbk0prr?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0prs?> <guiicon
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0prt?>Submit</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pru?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0prv?>Send the Purchase
+              Order response to the buyer. Do this when all the requested (and
+              mandatory) transaction details have been entered and the
+              resulting record is ready for submission.</para> <para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0prw?>Depending on your
+              jurisdiction profile (in particular, the amount you are
+              authorized to validate without an additional signature), the
+              response is either sent to the buyer or remains in the client
+              workspace as unsigned.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0prx?>
+
+              <entry valign="middle"><?xxe-sn 5ghyypk0b7x 796n4wbk0pry?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0prz?>
+              <inlinemediaobject>
+                  <?xxe-sn 5ghyypk0b7x 796n4wbk0ps0?>
+
+                  <imageobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0ps1?>
+
+                    <imagedata fileref="../images/icon_cancel.gif"
+                               role="ICON_CANCEL" width="10mm"><?xxe-sn 5ghyypk0b7x 796n4wbk0ps2?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><?xxe-sn 5ghyypk0b7x 796n4wbk0ps3?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ps4?> <guiicon
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0ps5?>Cancel</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0ps6?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ps7?>Leave the current
+              page and return to the Purchase Order Advice main
+              menu.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0ps8?>
+
+              <entry valign="middle"><?xxe-sn 5ghyypk0b7x 796n4wbk0ps9?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0psa?>
+              <inlinemediaobject>
+                  <?xxe-sn 5ghyypk0b7x 796n4wbk0psb?>
+
+                  <imageobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0psc?>
+
+                    <imagedata fileref="../images/icon_help.gif"
+                               role="ICON_HELP" width="10mm"><?xxe-sn 5ghyypk0b7x 796n4wbk0psd?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><?xxe-sn 5ghyypk0b7x 796n4wbk0pse?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0psf?> <guiicon
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0psg?>Help</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0psh?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0psi?>Open a pop-up
+              window displaying the online help pages.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section>
+    <?xxe-sn 5ghyypk0b7x 796n4wbk0psj?>
+
+    <title><?xxe-sn 5ghyypk0b7x 796n4wbk0psk?>Message to Bank</title>
+
+    <para><?xxe-sn 5ghyypk0b7x 796n4wbk0psl?>This section describes the
+    <emphasis><?xxe-sn 5ghyypk0b7x 796n4wbk0psm?>Message to Bank</emphasis>
+    part of the menu and the forms it uses.</para>
+
+    <section>
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0psn?>
+
+      <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pso?>Message to Bank
+      Options</title>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0psp?>This part of the menu contains
+      several options, providing different ways to send a free-format message
+      to the Issuing Bank.</para>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0psq?>A typical use is to reply to a
+      notification of discrepancies on documents presented to the Issuing
+      Bank, or to the acceptance of a draft.<variablelist>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0psr?>
+
+          <varlistentry>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pss?>
+
+            <term><?xxe-sn 5ghyypk0b7x 796n4wbk0pst?>From Advised Order</term>
+
+            <listitem>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0psu?>
+
+              <para><?xxe-sn 5ghyypk0b7x 796n4wbk0psv?>Displays a list of
+              existing Import advised order.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0psw?>
+
+            <term><?xxe-sn 5ghyypk0b7x 796n4wbk0psx?>Action Required</term>
+
+            <listitem>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0psy?>
+
+              <para><?xxe-sn 5ghyypk0b7x 796n4wbk0psz?>Review and act on any
+              message from the bank that requires your response.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pt0?>
+
+            <term><?xxe-sn 5ghyypk0b7x 796n4wbk0pt1?>Edit Transactions</term>
+
+            <listitem>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pt2?>
+
+              <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pt3?>Review, complete and
+              submit records that you or another user have already created and
+              saved, but not submitted.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pt4?>
+
+            <term><?xxe-sn 5ghyypk0b7x 796n4wbk0pt5?>Retrieve Unsigned</term>
+
+            <listitem>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pt6?>
+
+              <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pt7?>Review and submit
+              records that you or another user have created, but have not been
+              submitted due to lack of authority.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section>
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0pt8?>
+
+      <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pt9?>Message to Bank - From Advised
+      Order</title>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pta?>When this function is selected,
+      a list of existing advised order is displayed. The list can be searched
+      by entering search criteria in the <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptb?>System
+      ID</guilabel>, <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptc?>Entity</guilabel>,
+      <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptd?>Entity/Seller
+      Name</emphasis>, <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pte?>PO
+      No</guilabel>, <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptf?>Seller
+      Name</guilabel> or <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptg?>Ccy</guilabel>
+      field. To display all records, enter an asterisk (*) in any of the
+      criteria fields.</para>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pth?>After entering the required
+      field, click <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0pti?>Search</emphasis>.</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptj?>The columns
+      returned contains the following information:<informaltable role="TEXT">
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0ptk?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0ptl?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptm?></colspec>
+
+            <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptn?></colspec>
+
+            <thead>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pto?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0ptp?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptq?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptr?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pts?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptt?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0ptu?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0ptv?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptw?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptx?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pty?>System
+                ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0ptz?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pu0?>Unique
+                reference number generated by <productname
+                id="ent_appli"><?xxe-sn 5ghyypk0b7x 796n4wbk0pu1?>Finastra
+                Corporate Channels</productname> for this file, when it was
+                initiated.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pu2?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pu3?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pu4?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pu5?>Entity</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pu6?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pu7?>Enter your
+                account Entity. Click the magnifying glass <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0pu8?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0pu9?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0pua?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid Entities.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pub?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0puc?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pud?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pue?>Entity/Seller
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0puf?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pug?>The seller and
+                the entity associated with the seller.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0puh?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pui?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0puj?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0puk?>PO
+                No</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pul?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pum?>Enter the
+                Purchase Order no.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pun?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0puo?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pup?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0puq?>Seller
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pur?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pus?>The seller name
+                as identified on the invoice.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0put?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0puu?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0puv?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0puw?>Ccy</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pux?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0puy?>The Currency of
+                the Invoice. Click the magnifying glass <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0puz?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0pv0?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0pv1?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid Entities.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pv2?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pv3?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pv4?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pv5?>Amount</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pv6?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pv7?>Amount of the
+                Advised order.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pv8?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pv9?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pva?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pvb?>Issue
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pvc?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pvd?>Date at which
+                the advised order is issued.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section>
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0pve?>
+
+      <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pvf?>Message to Bank - Action
+      Required</title>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pvg?>This option allows you to
+      communicate with the bank for any action required by you for purchase
+      order apply.</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pvh?>When selected, this
+      option will present a list of Message to Bank records that requires an
+      action from customers. Click on the <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0pvi?>Search
+      Options</emphasis> link to display a list of search criteria fields that
+      can be used to filter. The list can be searched by entering search
+      criteria in the <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0pvj?>System
+      ID</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0pvk?>Entity</guilabel>,
+      <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0pvl?>Entity/Seller
+      Name</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0pvm?>Bank
+      Ref.</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0pvn?>Buyer
+      Name</guilabel> or <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pvo?>Ccy</guilabel>
+      fields.</para>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pvp?>After entering the required
+      field, click <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0pvq?>Search</emphasis>.
+      To display all records, enter an asterisk (*) in any of the criteria
+      fields.</para>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pvr?>The columns returned in the
+      list of Message to Bank records are the following:</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pvs?><informaltable
+          role="TEXT">
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0pvt?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pvu?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pvv?></colspec>
+
+            <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pvw?></colspec>
+
+            <thead>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pvx?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pvy?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pvz?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pw0?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pw1?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pw2?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pw3?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pw4?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pw5?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pw6?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pw7?>System
+                ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pw8?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pw9?>Unique
+                reference number generated by <productname
+                id="ent_appli"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwa?>Finastra
+                Corporate Channels</productname> for this file, when it was
+                initiated.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pwb?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwc?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwd?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwe?>Entity</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwf?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwg?>The entity
+                associated with the transaction the magnifying glass
+                <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0pwh?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0pwi?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwj?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid Entities.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pwk?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwl?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwm?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwn?>Entity/Seller
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwo?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwp?>The seller and
+                the entity associated with the seller.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pwq?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwr?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pws?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwt?>Bank
+                Ref</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwu?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwv?>The reference
+                ID used by the Bank for this transaction.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pww?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwx?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwy?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pwz?>Buyer
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0px0?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0px1?>The buyer name
+                as identified on the invoice.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0px2?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0px3?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0px4?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0px5?>Ccy</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0px6?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0px7?>The currency of
+                the transaction. Click the magnifying glass <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0px8?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0px9?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxa?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid Entities.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pxb?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxc?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxd?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxe?>Amount</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxf?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxg?>Amount of the
+                action required.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0pxh?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxi?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxj?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxk?>Type</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxl?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxm?>Type of the
+                action required.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section>
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0pxn?>
+
+      <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pxo?>Message to Bank - Edit
+      Transactions</title>
+
+      <!--<para>When this option is selected from the side navigation menu page,
+      it allows bank message request that a user has already started and
+      saved, to be completed. Click the <emphasis>Search Options</emphasis>
+      link to display the fields that can be used to filter the list. Only
+      complete the fields that are required for the filter.</para>
+
+      <para>When selected, this option will present a list of Message requests
+      that have been prepared and saved by users in the bank, but not yet
+      submitted to the clients because the input user either did not try to
+      submit or had insufficient privileges. Click the <emphasis>Search
+      Options</emphasis> link to display the fields that can be used to filter
+      the list. Only complete the fields that are required for the
+      filter.</para>
+
+      <para>Click on the <emphasis>System ID </emphasis> column of the
+      required entry to open it for further editing. When clicked, the
+      <emphasis>Audit Trail</emphasis> icon will display the user that created
+      the transaction, and any users that have edited, authorised or verified
+      it.</para>-->
+    </section>
+
+    <section>
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0pxp?>
+
+      <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pxq?>Message to Bank - Retrieve
+      Unsigned</title>
+
+      <!--<para>When this option is selected from the side navigation menu of the
+      <emphasis>Trade services &gt; Message to Bank</emphasis> page, it allows
+      bank message requests that a user has already started but been unable to
+      submit, to be submitted by an authorised user. Click the
+      <emphasis>Search Options</emphasis> link to display the fields that can
+      be used to filter the list. Only complete the fields that are required
+      for the filter.</para>
+
+      <para>When selected, this option will present a list of Message requests
+      that have been prepared and saved by users in the bank, but have not
+      been successfully submitted to the clients because the user had
+      insufficient privileges. Records that were simply saved with no attempt
+      to submit them are not included. Click the <emphasis>Search
+      Options</emphasis> link to display the fields that can be used to filter
+      the list. Only complete the fields that are required for the
+      filter.</para>
+
+      <para>Click on the <emphasis>System ID</emphasis> column of the required
+      entry to open it in a non-editable mode, in order to review the data and
+      perform the submission. When clicked, the <emphasis>Audit
+      Trail</emphasis> icon will display the user that created the
+      transaction, and any users that have edited, authorised or verified
+      it.</para>
+
+      <para>If there is sufficient authorisation in the users profile,
+      multiple records can be submitted in a single operation directly from
+      the list. Each record in the list has a check box which when selected is
+      ticked. A button at the end of the page submits all the selected
+      records.</para>
+
+      <para>The result of the action is then returned, with a list of records
+      that have now been successfully sent to the clients, together with a
+      list of records that have again failed validation. The updated list of
+      unsigned records is then also displayed.</para>-->
+    </section>
+  </section>
+
+  <section>
+    <?xxe-sn 5ghyypk0b7x 796n4wbk0pxr?>
+
+    <title><?xxe-sn 5ghyypk0b7x 796n4wbk0pxs?>Pending Orders</title>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxt?>It displays a list of
+    your company's Purchase Order responses that are pending. This is
+    typically used by a manager to monitor the consolidated list of PO
+    responses that have been prepared but not yet submitted.</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxu?>It also gives quick
+    access to the actions required to interact with a given transaction
+    record. Therefore, depending on the state of the record, you can open the
+    record either in edit mode or in review/signature mode (only if it has
+    been submitted before but is still pending for additional
+    credentials).</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxv?>The list displays
+    Purchase Order records of types:</para>
+
+    <itemizedlist role="TEXT">
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0pxw?>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0pxx?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pxy?><literal><?xxe-sn 5ghyypk0b7x 796n4wbk0pxz?>Resubmission</literal>
+        (creation of the response is in progress)</para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0py0?>and whose transaction
+    statuses are:</para>
+
+    <itemizedlist role="TEXT">
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0py1?>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0py2?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0py3?><literal><?xxe-sn 5ghyypk0b7x 796n4wbk0py4?>Incomplete</literal>
+        (the input user saved it as a draft, using <guibutton><?xxe-sn 5ghyypk0b7x 796n4wbk0py5?>Save</guibutton>;
+        it could be retrieved using the <guisubmenu><?xxe-sn 5ghyypk0b7x 796n4wbk0py6?>Retrieve
+        Draft</guisubmenu> menu item)</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0py7?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0py8?><literal><?xxe-sn 5ghyypk0b7x 796n4wbk0py9?>Uncontrolled</literal>
+        (the input user tried to submit it, using <guibutton><?xxe-sn 5ghyypk0b7x 796n4wbk0pya?>Submit</guibutton>,
+        but did not have sufficient privilege; it could be retrieved using the
+        <guisubmenu><?xxe-sn 5ghyypk0b7x 796n4wbk0pyb?>Retrieve
+        Unsigned</guisubmenu> menu item)</para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pyc?>When selected, this
+    option will present a list of Message to Bank records that requires an
+    action from customers. Click on the <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0pyd?>Search
+    Options</emphasis> link to display a list of search criteria fields that
+    can be used to filter. The list can be searched by entering search
+    criteria in the <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0pye?>System
+    ID</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0pyf?>Entity</guilabel>,
+    <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0pyg?>Entity/Seller
+    Name</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0pyh?>Buyer
+    Name</guilabel> or <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pyi?>Ccy</guilabel>
+    fields.</para>
+
+    <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pyj?>After entering the required
+    field, click <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0pyk?>Search</emphasis>.
+    To display all records, enter an asterisk (*) in any of the criteria
+    fields.</para>
+
+    <para><?xxe-sn 5ghyypk0b7x 796n4wbk0pyl?>The columns returned in the list
+    of Message to Bank records are the following:</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pym?><informaltable
+        role="TEXT">
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0pyn?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0pyo?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pyp?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0pyq?></colspec>
+
+          <thead>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pyr?>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pys?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pyt?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pyu?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pyv?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pyw?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0pyx?>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pyy?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pyz?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pz0?> <guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pz1?>System
+              ID</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pz2?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pz3?>Unique reference
+              number generated by <productname id="ent_appli"><?xxe-sn 5ghyypk0b7x 796n4wbk0pz4?>Finastra
+              Corporate Channels</productname> for this file, when it was
+              initiated.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pz5?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pz6?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pz7?> <guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pz8?>Entity</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pz9?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pza?>The entity
+              associated with the transaction the magnifying glass
+              <inlinemediaobject>
+                  <?xxe-sn 5ghyypk0b7x 796n4wbk0pzb?>
+
+                  <imageobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0pzc?>
+
+                    <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzd?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> icon to display and select from a list of
+              valid Entities.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pze?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzf?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzg?> <guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzh?>Entity/Seller
+              Name</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzi?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzj?>The seller and
+              the entity associated with the seller.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pzk?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzl?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzm?> <guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzn?>Buyer
+              Name</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzo?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzp?>The buyer name as
+              identified on the invoice.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pzq?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzr?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzs?> <guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzt?>Ccy</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzu?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzv?>The currency of
+              the transaction. Click the magnifying glass <inlinemediaobject>
+                  <?xxe-sn 5ghyypk0b7x 796n4wbk0pzw?>
+
+                  <imageobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0pzx?>
+
+                    <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0pzy?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> icon to display and select from a list of
+              valid currency.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0pzz?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q00?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q01?><guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q02?>PO
+              No.</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q03?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q04?>Enter the
+              Purchase Order no.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q05?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q06?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q07?><guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q08?>Type</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q09?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0a?>The type of
+              pending orders.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q0b?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0c?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0d?><guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0e?>Status</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0f?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0g?>The status of the
+              pending orders.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q0h?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0i?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0j?><guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0k?>Input
+              Date</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0l?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0m?>The date at which
+              the record was created in the system..</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0n?>There is also a field
+    where you can select an <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0o?>Output
+    Format</guilabel> for the results:</para>
+
+    <itemizedlist>
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0q0p?>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q0q?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0r?><type><?xxe-sn 5ghyypk0b7x 796n4wbk0q0s?>Screen</type>
+        (default) returns the list of matching records on the same page with
+        the usual sorting features.</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q0t?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0u?><type><?xxe-sn 5ghyypk0b7x 796n4wbk0q0v?>CSV</type>
+        downloads the report to your machine as Comma-Separated Values
+        file.</para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q0w?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0x?><type><?xxe-sn 5ghyypk0b7x 796n4wbk0q0y?>Spreadsheet</type>
+        downloads the report to your machine as a <productname
+        class="trade"><?xxe-sn 5ghyypk0b7x 796n4wbk0q0z?>Microsoft
+        Excel</productname> compatible file.</para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q10?>You would typically
+    use the <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q11?>CSV</guilabel> or
+    <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q12?>SpreadSheet</guilabel> option
+    if you want to export the list as a report to use it or customize it
+    further in your office productivity tools. When the browser displays the
+    <literal moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q13?>File
+    Download</literal> prompt, you can choose to save the file (whose default
+    name is <filename moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q14?>pendingSO.xxx</filename>)
+    or directly open it which will launch <productname><?xxe-sn 5ghyypk0b7x 796n4wbk0q15?>Excel</productname>
+    if it is available on your workstation.</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q16?>Each record is shown
+    with one or two action icons, depending on its status:</para>
+
+    <informaltable role="TEXT">
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0q17?>
+
+      <tgroup cols="2">
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q18?>
+
+        <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0q19?></colspec>
+
+        <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1a?></colspec>
+
+        <thead>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0q1b?>
+
+          <row>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0q1c?>
+
+            <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1d?><para
+            role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1e?>Symbol</para></entry>
+
+            <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1f?><para
+            role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1g?>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0q1h?>
+
+          <row>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0q1i?>
+
+            <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1j?><para
+            role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1k?> <inlinemediaobject>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0q1l?>
+
+                <imageobject>
+                  <?xxe-sn 5ghyypk0b7x 796n4wbk0q1m?>
+
+                  <imagedata fileref="../images/icon_edit.gif"
+                             role="ICON_EDIT" width="4mm"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1n?></imagedata>
+                </imageobject>
+              </inlinemediaobject> </para></entry>
+
+            <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1o?><para
+            role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1p?>Open the record in
+            edit mode in order to change its details (same as selecting a
+            record in <guimenuitem moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1q?>Retrieve
+            Draft</guimenuitem>).</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0q1r?>
+
+            <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1s?><para
+            role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1t?> <inlinemediaobject>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0q1u?>
+
+                <imageobject>
+                  <?xxe-sn 5ghyypk0b7x 796n4wbk0q1v?>
+
+                  <imagedata fileref="../images/icon_lock.gif"
+                             role="ICON_LOCK" width="4mm"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1w?></imagedata>
+                </imageobject>
+              </inlinemediaobject> </para></entry>
+
+            <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1x?><para
+            role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q1y?>Open the record in
+            non-editable mode (same as selecting a record in
+            <guisubmenu><?xxe-sn 5ghyypk0b7x 796n4wbk0q1z?>Retrieve
+            Unsigned</guisubmenu>).</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+
+  <section>
+    <?xxe-sn 5ghyypk0b7x 796n4wbk0q20?>
+
+    <title><?xxe-sn 5ghyypk0b7x 796n4wbk0q21?>SO Inquiry</title>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q22?>Display a list of
+    Purchase Orders that your company (the seller) has received, so that you
+    can check their status or anything related to their details or
+    history.</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q23?>Click on the
+    <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0q24?>Search
+    Options</emphasis> link to display a list of search criteria fields that
+    can be used to filter. The list can be searched by entering search
+    criteria in the <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q25?>System
+    ID</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q26?>Entity</guilabel>,
+    <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q27?>Entity/Seller
+    Name</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q28?>Our
+    Ref</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q29?>PO
+    No.</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q2a?>Buyer
+    Name</guilabel> or <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2b?>Ccy</guilabel>
+    fields. To display all records, enter an asterisk (*) in any of the
+    criteria fields.</para>
+
+    <para><?xxe-sn 5ghyypk0b7x 796n4wbk0q2c?>The columns returned in the list
+    of Message to Bank records are the following:</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2d?><informaltable
+        role="TEXT">
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q2e?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0q2f?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2g?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2h?></colspec>
+
+          <thead>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0q2i?>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q2j?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2k?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2l?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2m?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2n?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0q2o?>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q2p?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2q?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2r?> <guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2s?>System
+              ID</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2t?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2u?>Unique reference
+              number generated by <productname id="ent_appli"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2v?>Finastra
+              Corporate Channels</productname> for this file, when it was
+              initiated.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q2w?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2x?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2y?> <guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q2z?>Entity</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q30?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q31?>The entity
+              associated with the transaction the magnifying glass
+              <inlinemediaobject>
+                  <?xxe-sn 5ghyypk0b7x 796n4wbk0q32?>
+
+                  <imageobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0q33?>
+
+                    <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0q34?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> icon to display and select from a list of
+              valid Entities.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q35?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q36?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q37?> <guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q38?>Entity/Seller
+              Name</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q39?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3a?>The seller and
+              the entity associated with the seller.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q3b?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3c?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3d?> <guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3e?>Our
+              Ref</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3f?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3g?>The unique number
+              used by clients to identify the SO inquiry.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q3h?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3i?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3j?><guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3k?>PO
+              No.</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3l?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3m?>Enter the
+              Purchase Order no.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q3n?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3o?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3p?><guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3q?>Buyer
+              Name</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3r?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3s?>The buyer name as
+              identified on the invoice.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q3t?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3u?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3v?><guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3w?>Ccy</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3x?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q3y?>The currency of
+              the transaction. Click the magnifying glass <inlinemediaobject>
+                  <?xxe-sn 5ghyypk0b7x 796n4wbk0q3z?>
+
+                  <imageobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0q40?>
+
+                    <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0q41?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> icon to display and select from a list of
+              valid currency.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q42?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q43?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q44?><guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q45?>Amount</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q46?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q47?>Amount of the SO
+              inquiry.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q48?>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q49?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4a?><guilabel
+              moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4b?>Issue
+              Date</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4c?><para
+              role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4d?>Issue date of the
+              SO inquiry.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4e?>As in the section
+    <emphasis><?xxe-sn 5ghyypk0b7x 796n4wbk0q4f?>Pending Orders</emphasis>,
+    there is also a field where you can select an <guilabel
+    moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4g?>Output
+    Format</guilabel> for the results.</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4h?>The <guilabel
+    role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4i?>Status</guilabel> column
+    shows the current state of the transaction and can have the following
+    values:</para>
+
+    <itemizedlist role="TEXT">
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0q4j?>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q4k?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4l?><literal><?xxe-sn 5ghyypk0b7x 796n4wbk0q4m?>New</literal></para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q4n?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4o?><literal><?xxe-sn 5ghyypk0b7x 796n4wbk0q4p?>Registered</literal></para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q4q?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4r?><literal><?xxe-sn 5ghyypk0b7x 796n4wbk0q4s?>Invoice
+        Accepted</literal></para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q4t?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4u?><literal><?xxe-sn 5ghyypk0b7x 796n4wbk0q4v?>Presented</literal></para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q4w?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q4x?><literal><?xxe-sn 5ghyypk0b7x 796n4wbk0q4y?>Close</literal></para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q4z?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q50?><literal><?xxe-sn 5ghyypk0b7x 796n4wbk0q51?>Established</literal></para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q52?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q53?><literal><?xxe-sn 5ghyypk0b7x 796n4wbk0q54?>Accepted</literal></para>
+      </listitem>
+
+      <listitem>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q55?>
+
+        <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q56?><literal><?xxe-sn 5ghyypk0b7x 796n4wbk0q57?>Purged</literal></para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q58?>Each record is shown
+    with two action icons:</para>
+
+    <informaltable role="TEXT">
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0q59?>
+
+      <tgroup cols="2">
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q5a?>
+
+        <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5b?></colspec>
+
+        <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5c?></colspec>
+
+        <thead>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0q5d?>
+
+          <row>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0q5e?>
+
+            <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5f?><para
+            role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5g?>Visual</para></entry>
+
+            <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5h?><para
+            role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5i?>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0q5j?>
+
+          <row>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0q5k?>
+
+            <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5l?><para
+            role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5m?> <inlinemediaobject>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0q5n?>
+
+                <imageobject>
+                  <?xxe-sn 5ghyypk0b7x 796n4wbk0q5o?>
+
+                  <imagedata fileref="../images/icon_popup.gif"
+                             role="ICON_POPUP" width="4.5mm"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5p?></imagedata>
+                </imageobject>
+              </inlinemediaobject> </para></entry>
+
+            <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5q?><para
+            role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5r?>Open a pop-up
+            window displaying the current master details of the
+            record.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0q5s?>
+
+            <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5t?><para
+            role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5u?> <inlinemediaobject>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0q5v?>
+
+                <imageobject>
+                  <?xxe-sn 5ghyypk0b7x 796n4wbk0q5w?>
+
+                  <imagedata fileref="../images/icon_folder.gif"
+                             role="ICON_FOLDER" width="4mm"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5x?></imagedata>
+                </imageobject>
+              </inlinemediaobject> </para></entry>
+
+            <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5y?><para
+            role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q5z?>(History) Display a
+            list of all events for the record, detailing the complete history
+            of the file. For each event in the life of the file, the list
+            shows the <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q60?>Release
+            Date</guilabel>, the <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q61?>Type</guilabel>
+            of the event, the <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q62?>Status</guilabel>,
+            the <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q63?>Currency</guilabel>
+            and transaction <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q64?>Amount</guilabel>
+            (e.g., the Purchase Order amount), and the identities of the input
+            and supervising users.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q65?>On the History page,
+    you can click in the <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0q66?>Release
+    Date</emphasis> column to open a pop-up window showing full details of
+    each event. Within the pop-up, the <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q67?>Event
+    Details</guilabel> section shows the key details of the event. It shows
+    any additional instructions and attachment provided by the customer as
+    well as the bank's comment and attachments given as part of the
+    reporting.</para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q68?>If the <guilabel
+    moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q69?>Event
+    Details</guilabel> header in the pop-up window shows a <guilabel
+    moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q6a?>Release
+    Date/Time</guilabel>, it means the time the validated transaction event
+    was released by the buyer to the seller. <note>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q6b?>
+
+        <para><?xxe-sn 5ghyypk0b7x 796n4wbk0q6c?>The timestamp is shown in
+        user timezone by default. However, it can be changed by setting the
+        property <property><?xxe-sn 5ghyypk0b7x 796n4wbk0q6d?>display.datetime.in.user.timezone</property>
+        to 'False' which shows the bank timezone. Banks which want to retain
+        the earlier configuration need to set the listed property to 'False'
+        as well.</para>
+      </note></para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q6e?>The <guilabel
+    moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q6f?>Date/Time</guilabel>
+    field that accompanies a <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q6g?>Message</guilabel>
+    header means the time the reporting message was released by the seller to
+    the buyer. <note>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q6h?>
+
+        <para><?xxe-sn 5ghyypk0b7x 796n4wbk0q6i?>The timestamp is shown in
+        user timezone by default. However, it can be changed by setting the
+        property <property><?xxe-sn 5ghyypk0b7x 796n4wbk0q6j?>display.datetime.in.user.timezone</property>
+        to 'False' which shows the bank timezone. Banks which want to retain
+        the earlier configuration need to set the listed property to 'False'
+        as well.</para>
+      </note></para>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q6k?>You can also export
+    the history report as an external file in <type><?xxe-sn 5ghyypk0b7x 796n4wbk0q6l?>CSV</type>
+    format, by choosing <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0q6m?>
+    <literal><?xxe-sn 5ghyypk0b7x 796n4wbk0q6n?> <literal><?xxe-sn 5ghyypk0b7x 796n4wbk0q6o?>CSV</literal>
+    </literal> </emphasis> in the <guilabel moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q6p?>Output
+    Format</guilabel> list box and clicking the icon <inlinemediaobject>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q6q?>
+
+        <imageobject>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0q6r?>
+
+          <imagedata fileref="../images/icon_end.gif" role="ICON_END"
+                     width="4mm"><?xxe-sn 5ghyypk0b7x 796n4wbk0q6s?></imagedata>
+        </imageobject>
+      </inlinemediaobject> . The name of the file downloaded is the
+    <literal><?xxe-sn 5ghyypk0b7x 796n4wbk0q6t?>System ID</literal> of the
+    transaction together with a <filename><?xxe-sn 5ghyypk0b7x 796n4wbk0q6u?>.csv</filename>
+    extension - for example, if the SO has the system identifier
+    SO0110001008., the filename is <filename moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q6v?>SO0110001008.csv</filename>
+    (where the first "<filename moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q6w?>O</filename>"
+    is the letter O, not zero).</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5ghyypk0b7x 796n4wbk0q6x?>
+
+    <title><?xxe-sn 5ghyypk0b7x 796n4wbk0q6y?>Order Maintenance</title>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q6z?>Perform maintenance
+    tasks on Purchase Order records handled by your company, you can delete
+    from the system outdated transaction records or records whose status has
+    been marked as <type><?xxe-sn 5ghyypk0b7x 796n4wbk0q70?>Purged</type>.</para>
+
+    <note role="TEXT">
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0q71?>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q72?>Deleted records are
+      physically removed from the system. This task should therefore be
+      conducted with great care!</para>
+    </note>
+
+    <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q73?>The menu for this
+    module has the following groups of functions:</para>
+
+    <variablelist>
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0q74?>
+
+      <varlistentry>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q75?>
+
+        <term><?xxe-sn 5ghyypk0b7x 796n4wbk0q76?><guimenuitem
+        moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q77?>Set
+        Entity</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0q78?>
+
+          <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q79?>Set and
+          associate an entity to order maintenance.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q7a?>
+
+        <term><?xxe-sn 5ghyypk0b7x 796n4wbk0q7b?><guimenuitem><?xxe-sn 5ghyypk0b7x 796n4wbk0q7c?>Set
+        Reference</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0q7d?>
+
+          <para><?xxe-sn 5ghyypk0b7x 796n4wbk0q7e?>Associate a reference to an
+          order maintenance.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q7f?>
+
+        <term><?xxe-sn 5ghyypk0b7x 796n4wbk0q7g?><guimenuitem
+        moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q7h?>Unsigned
+        Orders</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0q7i?>
+
+          <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q7j?>List and
+          optionally delete unsigned (unauthorized) order maintenance.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q7k?>
+
+        <term><?xxe-sn 5ghyypk0b7x 796n4wbk0q7l?><guimenuitem
+        moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q7m?>Purged
+        Orders</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0q7n?>
+
+          <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q7o?>List and
+          optionally delete order maintenance that have been marked as Purged
+          by the Issuing Bank's Trade Services team.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+
+    <section>
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0q7p?>
+
+      <title><?xxe-sn 5ghyypk0b7x 796n4wbk0q7q?>Order Maintenance - Set
+      Entity</title>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0q7r?>Assign an entity to a Purchase
+      Order record that currently has none. When you select this option, you
+      are presented with a list of records that have no entity
+      assigned.</para>
+
+      <note>
+        <?xxe-sn 5ghyypk0b7x 796n4wbk0q7s?>
+
+        <para><?xxe-sn 5ghyypk0b7x 796n4wbk0q7t?>This action is not validated
+        against the Jurisdiction matrix. All transactions of the current files
+        are updated.</para>
+      </note>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q7u?>Click on the
+      <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0q7v?>Search
+      Options</emphasis> link to display a list of search criteria fields that
+      can be used to filter. The list can be searched by entering search
+      criteria in the <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q7w?>System
+      ID</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q7x?>Ccy</guilabel>,
+      <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q7y?>Counterparty</guilabel>
+      fields. To display all records, enter an asterisk (*) in any of the
+      criteria fields.</para>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0q7z?>The columns returned in the
+      list of Order records are the following:</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q80?><informaltable
+          role="TEXT">
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0q81?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0q82?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0q83?></colspec>
+
+            <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0q84?></colspec>
+
+            <thead>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q85?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0q86?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q87?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q88?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q89?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8a?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0q8b?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0q8c?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8d?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8e?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8f?>System
+                ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8g?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8h?>Unique
+                reference number generated by <productname
+                id="ent_appli"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8i?>Finastra
+                Corporate Channels</productname> for this file, when it was
+                initiated.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0q8j?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8k?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8l?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8m?>Counterparty</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8n?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8o?>The
+                counterparty associated with this set entity.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0q8p?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8q?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8r?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8s?>Bank
+                Ref</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8t?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8u?>Reference
+                assigned by the bank's back office to this
+                entity.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0q8v?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8w?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8x?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8y?>Amount</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q8z?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q90?>Amount of the
+                entity</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0q91?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q92?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q93?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q94?>Creation
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q95?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q96?>Creation date
+                of the entity.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0q97?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q98?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q99?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9a?>Ccy</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9b?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9c?>The currency of
+                the transaction. Click the magnifying glass <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0q9d?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0q9e?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9f?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid currency.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0q9g?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9h?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9i?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9j?>Status</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9k?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9l?>The status of
+                the entity.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section>
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0q9m?>
+
+      <title><?xxe-sn 5ghyypk0b7x 796n4wbk0q9n?>Order Maintenance - Set
+      Reference</title>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0q9o?>Assign a customer reference to
+      a FT record that currently has none. When you select this option, you
+      are presented with a list of records that have no reference
+      assigned.</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9p?>Click on the
+      <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9q?>Search
+      Options</emphasis> link to display a list of search criteria fields that
+      can be used to filter. The list can be searched by entering search
+      criteria in the <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q9r?>System
+      ID</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q9s?>Ccy</guilabel>,
+      <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0q9t?>Counterparty</guilabel>
+      fields. To display all records, enter an asterisk (*) in any of the
+      criteria fields.</para>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0q9u?>The columns returned in the
+      list of Order records are the following:</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9v?><informaltable
+          role="TEXT">
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0q9w?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0q9x?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9y?></colspec>
+
+            <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0q9z?></colspec>
+
+            <thead>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0qa0?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qa1?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qa2?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qa3?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qa4?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qa5?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0qa6?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qa7?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qa8?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qa9?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qaa?>System
+                ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qab?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qac?>Unique
+                reference number generated by <productname
+                id="ent_appli"><?xxe-sn 5ghyypk0b7x 796n4wbk0qad?>Finastra
+                Corporate Channels</productname> for this file, when it was
+                initiated.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qae?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qaf?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qag?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qah?>Counterparty</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qai?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qaj?>The
+                counterparty associated with this set entity.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qak?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qal?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qam?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qan?>Bank
+                Ref</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qao?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qap?>Reference
+                assigned by the bank's back office to this
+                entity.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qaq?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qar?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qas?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qat?>Amount.</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qau?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qav?>Amount of the
+                entity</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qaw?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qax?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qay?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qaz?>Creation
+                Date:</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qb0?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qb1?>Creation date
+                of the entity.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qb2?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qb3?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qb4?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qb5?>Ccy</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qb6?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qb7?>The currency of
+                the transaction. Click the magnifying glass <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0qb8?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0qb9?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0qba?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid currency.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qbb?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qbc?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qbd?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qbe?>Status</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qbf?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qbg?>The status of
+                the entity.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="TEXT">
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0qbh?>
+
+      <title><?xxe-sn 5ghyypk0b7x 796n4wbk0qbi?>Order Maintenance - Unsigned
+      Orders</title>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qbj?>Display a list of
+      Purchase Order records that have been prepared by users in your company
+      but that have not yet been submitted.</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qbk?>Some of these
+      records may be out of date and will never be submitted. A client user
+      with administrator's privilege should delete these pending
+      records.</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qbl?>You can delete
+      multiple records in a single operation directly from the list. Each
+      record in the list has a check box which you tick to select it. A button
+      at the end of the page deletes all the selected records.</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qbm?>Click on the
+      <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0qbn?>Search
+      Options</emphasis> link to display a list of search criteria fields that
+      can be used to filter. The list can be searched by entering search
+      criteria in the <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0qbo?>System
+      ID</guilabel>, <abbrev><?xxe-sn 5ghyypk0b7x 796n4wbk0qbp?>Entity</abbrev>,
+      <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0qbq?>Entity/Seller
+      Name</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0qbr?>Buyer
+      Name</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0qbs?>Ccy</guilabel>
+      fields. To display all records, enter an asterisk (*) in any of the
+      criteria fields. The user selects the required templates through the
+      dedicated check-boxes.</para>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0qbt?>The columns returned in the
+      list of Order records are the following:</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qbu?><informaltable
+          role="TEXT">
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0qbv?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0qbw?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0qbx?></colspec>
+
+            <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0qby?></colspec>
+
+            <thead>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0qbz?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qc0?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qc1?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qc2?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qc3?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qc4?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0qc5?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qc6?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qc7?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qc8?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qc9?>System
+                ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qca?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcb?>Unique
+                reference number generated by <productname
+                id="ent_appli"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcc?>Fusion
+                Corporate Channels</productname> for this file, when it was
+                initiated.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qcd?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qce?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcf?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcg?>Entity</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qch?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qci?>Entity that is
+                associated with the payer/applicant/exporter.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qcj?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qck?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcl?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcm?>Entity/Seller
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcn?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qco?>The seller and
+                the entity associated with the seller.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qcp?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcq?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcr?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcs?>Buyer
+                Name</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qct?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcu?>The buyer name
+                as identified on the invoice.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qcv?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcw?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcx?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcy?>Ccy</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qcz?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qd0?>The currency of
+                the transaction. Click the magnifying glass <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0qd1?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0qd2?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0qd3?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid currency.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qd4?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qd5?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qd6?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qd7?>Type</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qd8?><para><?xxe-sn 5ghyypk0b7x 796n4wbk0qd9?>Type
+                of unsigned order.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qda?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdb?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdc?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdd?>Status</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qde?><para><?xxe-sn 5ghyypk0b7x 796n4wbk0qdf?>The
+                status of Unsigned order</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qdg?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdh?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdi?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdj?>Amount</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdk?><para><?xxe-sn 5ghyypk0b7x 796n4wbk0qdl?>Amount
+                of Unsigned Order</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qdm?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdn?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdo?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdp?>Input
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdq?><para><?xxe-sn 5ghyypk0b7x 796n4wbk0qdr?>The
+                date at which the unsigned order was issued.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="TEXT">
+      <?xxe-sn 5ghyypk0b7x 796n4wbk0qds?>
+
+      <title><?xxe-sn 5ghyypk0b7x 796n4wbk0qdt?>Order Maintenance - Purged
+      Orders</title>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdu?>Display a list of
+      Purchase Orders that have been marked as <type><?xxe-sn 5ghyypk0b7x 796n4wbk0qdv?>Purged</type>
+      by the Issuing Bank's Trade Services team (if your company does not have
+      a direct connection to the bank's <xi:include href="../entities_en.xml"
+      xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+      system, messages to purge POs are sent by the bank to your system by
+      other means such as SWIFT TSU). . You cannot initiate further amendments
+      or messages on such a transaction, and can only use its data for inquiry
+      purposes, or as a basis for a new PO using the <guibutton><?xxe-sn 5ghyypk0b7x 796n4wbk0qdw?>Copy
+      from Order</guibutton> function.</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdx?>You can delete
+      multiple records in a single operation directly from the list. Each
+      record in the list has a check box which you tick to select it. A button
+      at the end of the page deletes all the selected records.</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdy?>Click on the
+      <emphasis role="bold"><?xxe-sn 5ghyypk0b7x 796n4wbk0qdz?>Search
+      Options</emphasis> link to display a list of search criteria fields that
+      can be used to filter. The list can be searched by entering search
+      criteria in the <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0qe0?>System
+      ID</guilabel>, <abbrev><?xxe-sn 5ghyypk0b7x 796n4wbk0qe1?>Entity</abbrev>,
+      <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0qe2?>Entity/Seller
+      Name</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0qe3?>Buyer
+      Name</guilabel>, <guilabel><?xxe-sn 5ghyypk0b7x 796n4wbk0qe4?>Ccy</guilabel>
+      fields. To display all records, enter an asterisk (*) in any of the
+      criteria fields. The user selects the required templates through the
+      dedicated check-boxes,</para>
+
+      <para><?xxe-sn 5ghyypk0b7x 796n4wbk0qe5?>The columns returned in the
+      list of Order records are the following:</para>
+
+      <para role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qe6?><informaltable
+          role="TEXT">
+          <?xxe-sn 5ghyypk0b7x 796n4wbk0qe7?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5ghyypk0b7x 796n4wbk0qe8?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0qe9?></colspec>
+
+            <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5ghyypk0b7x 796n4wbk0qea?></colspec>
+
+            <thead>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0qeb?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qec?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qed?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qee?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qef?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qeg?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5ghyypk0b7x 796n4wbk0qeh?>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qei?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qej?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qek?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qel?>System
+                ID</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qem?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qen?>Unique
+                reference number generated by <productname
+                id="ent_appli"><?xxe-sn 5ghyypk0b7x 796n4wbk0qeo?>Finastra
+                Corporate Channels</productname> for this file, when it was
+                initiated.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qep?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qeq?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qer?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qes?>Entity</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qet?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qeu?>Entity that is
+                associated with the payer/applicant/exporter.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qev?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qew?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qex?> <guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qey?>Entity/Seller
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qez?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qf0?>The seller and
+                the entity associated with the seller.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qf1?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qf2?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qf3?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qf4?>Buyer
+                Name</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qf5?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qf6?>The buyer name
+                as identified on the invoice.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qf7?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qf8?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qf9?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfa?>Ccy</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfb?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfc?>The currency of
+                the transaction. Click the magnifying glass <inlinemediaobject>
+                    <?xxe-sn 5ghyypk0b7x 796n4wbk0qfd?>
+
+                    <imageobject>
+                      <?xxe-sn 5ghyypk0b7x 796n4wbk0qfe?>
+
+                      <imagedata fileref="../images/icon_glass.gif"><?xxe-sn 5ghyypk0b7x 796n4wbk0qff?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> icon to display and select from a list
+                of valid currency.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qfg?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfh?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfi?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfj?>Amount</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfk?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfl?>The amount of
+                the purged order.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5ghyypk0b7x 796n4wbk0qfm?>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfn?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfo?><guilabel
+                moreinfo="none"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfp?>Input
+                Date</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfq?><para
+                role="TEXT"><?xxe-sn 5ghyypk0b7x 796n4wbk0qfr?>The date at
+                which the record was created in the system..</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+  </section>
+</section>
+<?xxe-revisions
+#1 2024-09-25T10:33:13Z anpande2
+?>

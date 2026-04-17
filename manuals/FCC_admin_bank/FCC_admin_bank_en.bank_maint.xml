@@ -1,0 +1,4357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=System Features: Bank Maintenance" role="TOPIC">
+  <?xxe-sn 5bf0j4pnu19 796n4wbk0iyp?>
+
+  <title><?xxe-sn 5bf0j4pnu19 796n4wbk0iyq?>Bank Maintenance</title>
+
+  <section condition="TITLE=System Features: Bank Maintenance;ACCESS=BGM_01"
+           role="ITEM">
+    <?xxe-sn 5bf0j4pnu19 796n4wbk0iyr?>
+
+    <title><?xxe-sn 5bf0j4pnu19 796n4wbk0iys?>Overview</title>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0iyt?>This <application
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0iyu?>Bank
+    Maintenance</application> module is available to Bank Group administrators
+    only. Only Bank Groups can create and manage subsidiary banks.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0iyv?><xi:include
+    href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> is initially delivered and
+    set up with a single Bank Group and its bank administrator (the <literal
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0iyw?>bankadmin</literal>
+    user). Starting from this Bank Group, it is then possible to define all
+    necessary banks. They will in turn be responsible for creating their own
+    customer companies.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0iyx?>As the bank group
+    administrator, you use this <application moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0iyy?>Bank
+    Maintenance</application> module to create, modify or delete subsidiary
+    banks in the system, to define the default roles these banks are allowed
+    to use, and if required, to reset the passwords of bank
+    administrators.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0iyz?>Subsidiary banks are
+    often called branches. Where it does not cause ambiguity, they are often
+    called simply banks. We use these three terms interchangeably throughout
+    this chapter.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5bf0j4pnu19 796n4wbk0iz0?>
+
+    <title><?xxe-sn 5bf0j4pnu19 796n4wbk0iz1?>Bank Maintenance Options</title>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0iz2?>The Bank Maintenance
+    options are part of the System Features menu. Click on System Features
+    from the home page and then click on Bank Alerts from the left menu. The
+    following options are available:</para>
+
+    <variablelist role="TEXT">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0iz3?>
+
+      <varlistentry>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0iz4?>
+
+        <term><?xxe-sn 5bf0j4pnu19 796n4wbk0iz5?><guimenuitem
+        moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0iz6?>Profiles</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0iz7?>
+
+          <para><?xxe-sn 5bf0j4pnu19 796n4wbk0iz8?>Manage your subsidiary
+          banks. You can create new branches, update existing branches, and
+          delete existing branches. When you create a new branch, a default
+          <literal moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0iz9?>bankadmin</literal>
+          user is also created, and granted all required permissions to manage
+          the bank. When you create a new branch, you are then shown a link to
+          set up the roles that the branch will by default have access
+          to.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0iza?>
+
+        <term><?xxe-sn 5bf0j4pnu19 796n4wbk0izb?><guimenuitem
+        moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0izc?>Permissions</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0izd?>
+
+          <para><?xxe-sn 5bf0j4pnu19 796n4wbk0ize?>Manage a branch's
+          permissions. This basically consists of selecting a set of roles the
+          branch will be initially allowed to use. Note that this is merely a
+          default set-up, since the branches will be most likely authorized to
+          set up roles themselves. Nevertheless, this Role preparation at the
+          Bank Group level can simplify and standardize the Role definitions
+          among the Group.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0izf?>
+
+        <term><?xxe-sn 5bf0j4pnu19 796n4wbk0izg?><guimenuitem
+        moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0izh?>Bank
+        Alerts</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0izi?>
+
+          <para><?xxe-sn 5bf0j4pnu19 796n4wbk0izj?>Manage a bank's alerts
+          configurations. You can add required alerts to the bank using this
+          function.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0izk?>
+
+        <term><?xxe-sn 5bf0j4pnu19 796n4wbk0izl?><guimenuitem
+        moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0izm?>User
+        Profile</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0izn?>
+
+          <para><?xxe-sn 5bf0j4pnu19 796n4wbk0izo?>Reset the main
+          administrator password of a subsidiary bank.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0izp?>
+
+        <term><?xxe-sn 5bf0j4pnu19 796n4wbk0izq?><guimenuitem
+        moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0izr?>User
+        Authentication</guimenuitem></term>
+
+        <listitem>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0izs?>
+
+          <para><?xxe-sn 5bf0j4pnu19 796n4wbk0izt?>Reset the main
+          administrator password of a subsidiary bank.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0izu?>If you are the Bank
+    Group administrator, you have several further functions under Bank
+    Maintenance, as follows.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0izv?>You use <emphasis
+    role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0izw?>User Profile</emphasis>,
+    <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0izx?>User
+    Permission</emphasis>, <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0izy?>User
+    Authentication</emphasis>, <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0izz?>Bank
+    Matrix</emphasis> and <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0j00?>Bank
+    Alerts</emphasis> to carry out the same tasks for users at the subsidiary
+    banks in your group as you do for users in your own bank by using the
+    <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0j01?>Profiles</emphasis>,
+    <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0j02?>Permissions</emphasis>
+    and <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0j03?>Authentication</emphasis>
+    functions under User Maintenance, the <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0j04?>Authorization</emphasis>
+    function under Jurisdiction Maintenance, and the <emphasis
+    role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0j05?>Submission</emphasis>
+    function under Alerts. See the <emphasis><?xxe-sn 5bf0j4pnu19 796n4wbk0j06?>User
+    Maintenance</emphasis>, <emphasis><?xxe-sn 5bf0j4pnu19 796n4wbk0j07?>Jurisdiction
+    Maintenance</emphasis>, and <emphasis><?xxe-sn 5bf0j4pnu19 796n4wbk0j08?>Alerts</emphasis>
+    chapters for details.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5bf0j4pnu19 796n4wbk0j09?>
+
+    <title><?xxe-sn 5bf0j4pnu19 796n4wbk0j0a?>Bank Maintenance -
+    Profiles</title>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0b?>Manage your
+    subsidiary banks.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0c?>When you select this
+    option, you are presented with a list of all the existing branches for
+    your Bank Group. You can search the list by entering search criteria in
+    the <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0d?>Abbreviated
+    Name</guilabel> and <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0e?>Name</guilabel>
+    fields at the top of the page.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0f?>The list of existing
+    branches has the following columns:</para>
+
+    <informaltable role="TEXT">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0j0g?>
+
+      <tgroup cols="2">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0j0h?>
+
+        <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0i?></colspec>
+
+        <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0j?></colspec>
+
+        <thead>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0j0k?>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0j0l?>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0m?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j0n?>Field</para></entry>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0o?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j0p?>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0j0q?>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0j0r?>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0s?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j0t?>
+            <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0u?>Abbreviated
+            Name</guilabel> </para></entry>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0v?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j0w?>Abbreviated
+            name that uniquely identifies the branch. This is part of the
+            login data that a user at the branch must give to log into
+            <xi:include href="../entities_en.xml" xpointer="ent_appli"
+            xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0j0x?>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j0y?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j0z?>
+            <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j10?>Name</guilabel>
+            </para></entry>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j11?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j12?>Name
+            of the branch.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0j13?>You can modify the
+    details of the branch by clicking the <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j14?>Edit</guiicon>
+    <inlinemediaobject>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0j15?>
+
+        <imageobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0j16?>
+
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j17?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon in the right-hand column, view it in
+    non-editable mode by clicking the <guibutton><?xxe-sn 5bf0j4pnu19 796n4wbk0j18?>View</guibutton>
+    <inlinemediaobject>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0j19?>
+
+        <imageobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0j1a?>
+
+          <imagedata fileref="../images/icon_popup.gif" role="ICON_POPUP"
+                     width="4.5mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1b?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon, or delete it by clicking the <guibutton
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1c?>Delete</guibutton>
+    <inlinemediaobject>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0j1d?>
+
+        <imageobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0j1e?>
+
+          <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                     width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1f?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1g?>A branch can be
+    deleted only once. When you delete a branch, a security check is performed
+    to make sure that all its customers have already been deleted. If thy
+    have, then the branch and all its user accounts (including the <literal
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1h?>bankadmin</literal>
+    user) are deleted from the system.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1i?>Click the <guibutton
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1j?>Add a new
+    account</guibutton> button at the bottom of the list to add an
+    branch.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1k?><guiicon
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1l?>Edit</guiicon> and
+    <guibutton moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1m?>Add</guibutton>
+    display the same form, but in the case of <guibutton
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1n?>Add</guibutton> it is
+    blank and in the case of <guibutton moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1o?>Edit</guibutton>
+    it is preset with the existing details of the branch. After entering the
+    details, click <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1p?>Save</emphasis>
+    at the bottom of the form.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1q?>The form is as
+    follows:</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0j1r?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0j1s?>Profiles Form - Main
+      details</title>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0j1t?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0j1u?>
+
+          <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1v?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1w?></colspec>
+
+          <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0j1x?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0j1y?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j1z?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j20?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j21?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j22?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j23?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j24?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j25?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0j26?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j27?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j28?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j29?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j2a?>Abbreviated
+              Name</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j2b?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j2c?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j2d?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j2e?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j2f?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j2g?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j2h?>Abbreviated
+              name that uniquely identifies the branch. This is part of the
+              login data that a user at the branch must give to log into
+              <xi:include href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>. Maximum of 35
+              characters.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j2i?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j2j?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j2k?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j2l?>Name</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j2m?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j2n?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j2o?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j2p?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j2q?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j2r?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j2s?>Name
+              of the branch. The default length of this field is 35,
+              configurable up-to 200 characters based on the property
+              "maximum.allowed.company.name".</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j2t?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j2u?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j2v?>
+              <guimenu moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j2w?>SWIFT
+              Address</guimenu> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j2x?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j2y?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j2z?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j30?>
+
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j31?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j32?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j33?>SWIFT
+              Address details of the bank user.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j34?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j35?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j36?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j37?>Address</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j38?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j39?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j3a?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j3b?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j3c?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> (line 1)</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j3d?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j3e?>Address
+              of this branch. Up to 3 lines of 35 characters
+              each.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j3f?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j3g?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j3h?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j3i?>Treasury
+              Branch Reference</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j3j?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j3k?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j3l?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j3m?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j3n?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j3o?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j3p?>(Optional)
+              Reference ID that associates a bank with a branch in the
+              treasury back office. Select the <guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0j3q?>Treasury
+              Branch Reference</guilabel> (Treasury branch and branch name)
+              from the drop-down list. You must select the Treasury Branch
+              Reference when you set up a bank profile to allow the treasury
+              transactions related to a branch to be routed to the respective
+              treasury branch. Alphanumeric, maximum of 2 characters.
+              Displayed only if the branch is available.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j3r?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j3s?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j3t?>
+              <guimenu moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j3u?>Postal
+              Address</guimenu> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j3v?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j3w?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j3x?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j3y?>
+
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j3z?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j40?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j41?>Postal
+              Address details of the bank user.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j42?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j43?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j44?><guilabel
+              moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j45?>Street
+              Name</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j46?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j47?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j48?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j49?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j4a?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j4b?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j4c?>The
+              street name (and Number) for the Customer's Postal
+              Address.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j4d?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j4e?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j4f?><guilabel
+              moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j4g?> Post
+              Code</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j4h?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j4i?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j4j?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j4k?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j4l?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j4m?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j4n?>Customer's
+              Post code. Maximum of 16 characters.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j4o?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j4p?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j4q?><guilabel
+              moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j4r?>
+              Town</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j4s?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j4t?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j4u?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j4v?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j4w?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j4x?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j4y?>Customer's
+              Town. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j4z?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j50?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j51?><guilabel
+              moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j52?> Country
+              Subdivision</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j53?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j54?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j55?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j56?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j57?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j58?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j59?>Customer's
+              Country Subdivision (State, Province, etc.). </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j5a?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j5b?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j5c?><guilabel
+              moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j5d?> Country
+              Code</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j5e?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j5f?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j5g?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j5h?>
+
+                    <imagedata fileref="../images/char_action.gif" width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j5i?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j5j?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j5k?>Customer's
+              country code. Maximum of 2 characters. Click the magnifying
+              glass icon to display and select from a list of Country Codes.
+              </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j5l?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j5m?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j5n?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j5o?>Additional
+              Reference</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j5p?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j5q?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j5r?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j5s?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j5t?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j5u?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j5v?>Additional
+              Reference for the bank. Up to 34 characters. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j5w?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j5x?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j5y?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j5z?>Treasury
+              Branch Reference</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j60?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j61?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j62?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j63?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j64?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j65?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j66?>(Optional)
+              Reference ID that associates a bank with a branch in the
+              treasury back office. Select the <guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0j67?>Treasury
+              Branch Reference</guilabel> (Treasury branch and branch name)
+              from the drop-down list. You must select the Treasury Branch
+              Reference when you set up a bank profile to allow the treasury
+              transactions related to a branch to be routed to the respective
+              treasury branch. Alphanumeric, maximum of 2 characters.
+              Displayed only if the branch is available.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j68?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j69?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j6a?><guilabel
+              moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j6b?>Liquidity
+              Financial Institution</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j6c?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j6d?><inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j6e?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j6f?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j6g?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j6h?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j6i?>Select
+              the applicable Liquidity Financial Institution from the
+              drop-down.<note>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j6j?>
+
+                  <para><?xxe-sn 5bf0j4pnu19 796n4wbk0j6k?>This field is
+                  available on portal only when <property><?xxe-sn 5bf0j4pnu19 796n4wbk0j6l?>liqidity.back.office.ktp</property>
+                  is set to 'False'.</para>
+                </note></para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0j6m?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0j6n?>Profiles Form - Type and
+      Preferences</title>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0j6o?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0j6p?>
+
+          <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0j6q?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5bf0j4pnu19 796n4wbk0j6r?></colspec>
+
+          <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0j6s?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0j6t?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j6u?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j6v?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j6w?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j6x?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j6y?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j6z?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j70?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0j71?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j72?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j73?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j74?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j75?>Time
+              Zone</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j76?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j77?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j78?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j79?>
+
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j7a?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j7b?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j7c?>Time
+              zone area for the Bank.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j7d?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j7e?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j7f?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j7g?>Correspondence
+              Language</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j7h?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j7i?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j7j?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j7k?>
+
+                    <imagedata fileref="../images/char_arrow.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j7l?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j7m?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j7n?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j7o?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j7p?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j7q?>Bank
+              language, driving the <xi:include href="../entities_en.xml"
+              xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pages language that
+              the bank middle-office users will access. This language is also
+              used to define the date and number format presented by default
+              to the bank users.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j7r?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j7s?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j7t?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j7u?>Base
+              Currency</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j7v?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j7w?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j7x?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j7y?>
+
+                    <imagedata fileref="../images/char_action.gif" width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j7z?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j80?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j81?>Base
+              currency code of the bank (three alphabetic characters). This
+              currency is defaulted to the currency of the bank group. Click
+              the magnifying glass icon to select the currency
+              code.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0j82?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0j83?>Profiles Form - Other
+      Details</title>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0j84?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0j85?>
+
+          <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0j86?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5bf0j4pnu19 796n4wbk0j87?></colspec>
+
+          <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0j88?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0j89?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j8a?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j8b?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j8c?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j8d?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j8e?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j8f?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j8g?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0j8h?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j8i?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j8j?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j8k?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j8l?>Contact
+              Name</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j8m?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j8n?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j8o?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j8p?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j8q?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j8r?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j8s?>(Optional)
+              Name of usual contact within the branch. Maximum of 35
+              characters.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j8t?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j8u?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j8v?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j8w?>Contact
+              Number</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j8x?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j8y?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j8z?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j90?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j91?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j92?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j93?>(Optional)
+              Phone number. Maximum of 24 characters.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j94?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j95?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j96?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j97?>Fax</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j98?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j99?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j9a?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j9b?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j9c?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j9d?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j9e?>(Optional)
+              Fax number. Maximum of 24 characters.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j9f?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j9g?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j9h?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j9i?>Telex</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j9j?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j9k?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j9l?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j9m?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j9n?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j9o?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j9p?>(Optional)
+              Telex number. Maximum of 24 characters.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0j9q?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j9r?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j9s?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0j9t?>BIC/SWIFT
+              Code</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j9u?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0j9v?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0j9w?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0j9x?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0j9y?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0j9z?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0ja0?>(Optional)
+              SWIFT address. Maximum of 11 characters.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0ja1?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0ja2?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0ja3?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0ja4?>E-mail</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0ja5?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0ja6?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0ja7?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0ja8?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0ja9?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jaa?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jab?>(Optional)
+              Email address. Maximum of 255 characters.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jac?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jad?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jae?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jaf?>Web
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jag?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jah?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jai?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jaj?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jak?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jal?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jam?>(Optional)
+              Web address (URL). Maximum of 40 characters.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5bf0j4pnu19 796n4wbk0jan?>
+
+    <title><?xxe-sn 5bf0j4pnu19 796n4wbk0jao?>Bank Maintenance -
+    Permissions</title>
+
+    <section condition="TITLE=Bank Maintenance - Permissions;ACCESS=BGM_06"
+             role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0jap?>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jaq?>Manage a branch's
+      permissions.</para>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jar?>When you select
+      this option, you are presented with a list of all the existing branches
+      for your Bank Group. You can search the list by entering search criteria
+      in the <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jas?>Abbreviated
+      Name</guilabel> and <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jat?>Name</guilabel>
+      fields at the top of the page.</para>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jau?>The list of
+      existing branches has the following columns:</para>
+    </section>
+
+    <informaltable role="TEXT">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0jav?>
+
+      <tgroup cols="2">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jaw?>
+
+        <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jax?></colspec>
+
+        <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jay?></colspec>
+
+        <thead>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jaz?>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jb0?>
+
+            <entry valign="top">
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jb1?>
+
+              <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jb2?>Field</para>
+            </entry>
+
+            <entry valign="top">
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jb3?>
+
+              <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jb4?>Description</para>
+            </entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jb5?>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jb6?>
+
+            <entry valign="top">
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jb7?>
+
+              <para>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jb8?>
+
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jb9?>Abbreviated
+                Name</guilabel>
+              </para>
+            </entry>
+
+            <entry valign="top">
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jba?>
+
+              <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jbb?>Abbreviated name that
+              uniquely identifies the branch. This is part of the login data
+              that a user at the branch must give to log into <xi:include
+              href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para>
+            </entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jbc?>
+
+            <entry valign="top">
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jbd?>
+
+              <para>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jbe?>
+
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jbf?>Name</guilabel>
+              </para>
+            </entry>
+
+            <entry valign="top">
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jbg?>
+
+              <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jbh?>Name of the
+              branch.</para>
+            </entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jbi?>You can modify a
+    branch's permissions by clicking the <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jbj?>Edit</guiicon>
+    <inlinemediaobject>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jbk?>
+
+        <imageobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jbl?>
+
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jbm?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon in the right-hand column, or view them in
+    non-editable mode by clicking the <guibutton><?xxe-sn 5bf0j4pnu19 796n4wbk0jbn?>View</guibutton>
+    <inlinemediaobject>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jbo?>
+
+        <imageobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jbp?>
+
+          <imagedata fileref="../images/icon_popup.gif" role="ICON_POPUP"
+                     width="4.5mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jbq?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jbr?>You cannot add or
+    delete branches via this list - you can only add or delete branches by
+    using the <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jbs?>Profiles</emphasis>
+    function.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jbt?>When you click the
+    <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jbu?>Edit</guiicon>
+    <inlinemediaobject>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jbv?>
+
+        <imageobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jbw?>
+
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jbx?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon, you get the following form.</para>
+
+    <note>
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0jby?>
+
+      <para role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jbz?>
+
+        <itemizedlist>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jc0?>
+
+          <listitem>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jc1?>
+
+            <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jc2?>This is a default set-up,
+            since the subsidiary banks will be most likely authorized to set
+            up roles themselves.</para>
+          </listitem>
+
+          <listitem>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jc3?>
+
+            <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jc4?>Among the roles granted
+            to a branch, you should include the roles that the branch is in
+            turn allowed to give to its own customers. You should remember
+            this when creating the subsidiary banks</para>
+          </listitem>
+        </itemizedlist>
+      </para>
+    </note>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jc5?>The fields in this
+    form are described in the following sections.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0jc6?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0jc7?>Permissions Form - Bank
+      Details</title>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jc8?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jc9?>
+
+          <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jca?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jcb?></colspec>
+
+          <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jcc?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jcd?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jce?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jcf?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jcg?>Field</para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jch?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jci?>Type</para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jcj?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jck?>Description</para>
+              </entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jcl?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jcm?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jcn?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jco?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jcp?>Abbreviated
+                  Name</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jcq?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jcr?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jcs?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jct?>
+
+                      <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jcu?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jcv?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jcw?>Unique string of
+                characters that identifies the bank in <xi:include
+                href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> (it also part of
+                the bank's user identification through the login screen of
+                <xi:include href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/>).</para>
+              </entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jcx?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jcy?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jcz?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jd0?>Name</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jd1?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jd2?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jd3?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jd4?>
+
+                      <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jd5?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jd6?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jd7?>Name of the
+                bank.</para>
+              </entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jd8?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jd9?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jda?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jdb?>Address</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jdc?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jdd?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jde?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jdf?>
+
+                      <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jdg?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jdh?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jdi?>Up to 3 lines of 35
+                characters each for the address of this bank.</para>
+              </entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jdj?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jdk?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jdl?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jdm?>Contact
+                  Name</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jdn?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jdo?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jdp?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jdq?>
+
+                      <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jdr?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jds?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jdt?>Name of usual contact
+                within the branch.</para>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0jdu?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0jdv?>Permissions Form - Roles for
+      Bank Users</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jdw?>This section
+      defines the roles the bank will be allowed to grant to its users.</para>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jdx?>The bank's
+      administrator will have these roles available when creating the bank
+      users' profiles.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jdy?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jdz?>
+
+          <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0je0?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5bf0j4pnu19 796n4wbk0je1?></colspec>
+
+          <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0je2?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0je3?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0je4?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0je5?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0je6?>Field</para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0je7?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0je8?>Type</para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0je9?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jea?>Description</para>
+              </entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jeb?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jec?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jed?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jee?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jef?>Lower
+                  Section</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jeg?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jeh?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jei?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jej?>
+
+                      <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jek?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jel?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jem?>Shows the list of
+                roles currently granted to the bank for its users.</para>
+              </entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jen?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jeo?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jep?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jeq?>Upper
+                  Section</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jer?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jes?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jet?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jeu?>
+
+                      <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jev?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jew?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jex?>Show the list of
+                remaining roles that could be granted to the bank.</para>
+              </entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jey?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jez?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jf0?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jf1?>Add</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jf2?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jf3?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jf4?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jf5?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jf6?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jf7?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jf8?>Grant the roles
+                selected in the list of available roles (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jf9?>Upper
+                Section</guilabel>) to the bank.</para>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jfa?>The selected roles
+                will then be moved to the list of roles granted to the bank
+                (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jfb?>lower
+                Section</guilabel>).</para>
+              </entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jfc?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jfd?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jfe?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jff?>Remove</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jfg?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jfh?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jfi?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jfj?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jfk?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jfl?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jfm?>Remove the roles
+                selected in the list of roles currently granted to the bank
+                (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jfn?>Lower
+                Section</guilabel>).</para>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jfo?>The selected roles
+                will then be moved back to the list of available roles
+                (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jfp?>Upper
+                Section</guilabel>).</para>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0jfq?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0jfr?>Permissions Form - Roles for
+      Customers Users</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jfs?>This section
+      defines the roles the bank will be allowed to grant to its customer
+      companies.</para>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jft?>The bank
+      administrator will have these roles available when assigning the roles
+      to be made available to a customer.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jfu?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jfv?>
+
+          <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jfw?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jfx?></colspec>
+
+          <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jfy?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jfz?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jg0?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jg1?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jg2?>Field</para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jg3?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jg4?>Type</para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jg5?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jg6?>Description</para>
+              </entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jg7?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jg8?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jg9?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jga?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jgb?>Lower
+                  Section</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jgc?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jgd?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jge?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jgf?>
+
+                      <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jgg?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jgh?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jgi?>Shows the list of
+                roles currently granted to the customer for its users.</para>
+              </entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jgj?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jgk?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jgl?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jgm?>Upper
+                  Section</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jgn?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jgo?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jgp?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jgq?>
+
+                      <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jgr?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jgs?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jgt?>Show the list of
+                remaining roles that could be granted to the customer.</para>
+              </entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jgu?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jgv?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jgw?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jgx?>Add</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jgy?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jgz?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jh0?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jh1?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jh2?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jh3?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jh4?>Grant the roles
+                selected in the list of available roles (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jh5?>Upper
+                Section</guilabel>) to the customer.</para>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jh6?>The selected roles
+                will then be moved to the list of roles granted to the
+                customer (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jh7?>lower
+                Section</guilabel>).</para>
+              </entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jh8?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jh9?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jha?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jhb?>Remove</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jhc?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jhd?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jhe?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jhf?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jhg?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jhh?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jhi?>Remove the roles
+                selected in the list of roles currently granted to the
+                customer (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jhj?>Lower
+                Section</guilabel>).</para>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jhk?>The selected roles
+                will then be moved back to the list of available customer
+                (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jhl?>Upper
+                Section</guilabel>).</para>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0jhm?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0jhn?>Permissions Form - Entity
+      Roles</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jho?>This section
+      defines the roles the bank will be allowed to grant to its customer's
+      entities.</para>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jhp?>The bank
+      administrator will have these roles available when assigning the roles
+      to be made available to a customer.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jhq?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jhr?>
+
+          <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jhs?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jht?></colspec>
+
+          <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jhu?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jhv?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jhw?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jhx?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jhy?>Field</para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jhz?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0ji0?>Type</para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0ji1?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0ji2?>Description</para>
+              </entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0ji3?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0ji4?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0ji5?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0ji6?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0ji7?>Lower
+                  Section</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0ji8?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0ji9?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jia?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jib?>
+
+                      <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jic?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jid?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jie?>Shows the list of
+                roles currently granted to the customer for its
+                Entities.</para>
+              </entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jif?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jig?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jih?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jii?>Upper
+                  Section</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jij?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jik?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jil?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jim?>
+
+                      <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jin?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jio?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jip?>Show the list of
+                remaining roles that could be granted to the customer.</para>
+              </entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jiq?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jir?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jis?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jit?>Add</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jiu?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jiv?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jiw?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jix?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jiy?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jiz?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jj0?>Grant the roles
+                selected in the list of available roles (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jj1?>Upper
+                Section</guilabel>) to the customer for its Entities.</para>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jj2?>The selected roles
+                will then be moved to the list of roles granted to the
+                customer for its Entities (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jj3?>lower
+                Section</guilabel>).</para>
+              </entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jj4?>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jj5?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jj6?>
+
+                  <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jj7?>Remove</guilabel>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jj8?>
+
+                <para>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jj9?>
+
+                  <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jja?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jjb?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jjc?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject>
+                </para>
+              </entry>
+
+              <entry valign="top">
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jjd?>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jje?>Remove the roles
+                selected in the list of roles currently granted to the
+                customer for its Entities (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jjf?>Lower
+                Section</guilabel>).</para>
+
+                <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jjg?>The selected roles
+                will then be moved back to the list of available customer for
+                its Entities (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jjh?>Upper
+                Section</guilabel>).</para>
+              </entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jji?>After entering the
+      details, click <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jjj?>Save</emphasis>
+      at the bottom of the form.</para>
+
+      <note role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jjk?>
+
+        <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jjl?>Whenever the bank permissions
+        are saved, the list of authorization levels (users are granted an
+        authorization level that defines the maximum transaction amount they
+        can release) made available to the bank is updated with the newest
+        authorization levels that may have been added in the system.</para>
+      </note>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5bf0j4pnu19 796n4wbk0jjm?>
+
+    <title><?xxe-sn 5bf0j4pnu19 796n4wbk0jjn?>Bank Maintenance - Bank
+    Alerts</title>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jjo?>This section allows
+    the Bank Group Administrator to view and maintain Alerts for Banks.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jjp?>When you select this
+    option, you are presented with a list of all the existing alerts for your
+    bank. You can search the list by entering search criteria in the <guilabel
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jjq?>Abbreviated
+    Name</guilabel> and <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jjr?>Name</guilabel>
+    fields at the top of the page.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jjs?>The list of existing
+    alerts has the following columns:</para>
+
+    <informaltable role="TEXT">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0jjt?>
+
+      <tgroup cols="2">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jju?>
+
+        <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jjv?></colspec>
+
+        <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jjw?></colspec>
+
+        <thead>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jjx?>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jjy?>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jjz?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jk0?>Field</para></entry>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jk1?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jk2?>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jk3?>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jk4?>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jk5?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jk6?><guilabel
+            moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jk7?> Abbreviated
+            Name</guilabel> </para></entry>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jk8?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jk9?>Abbreviated
+            name that uniquely identifies the Bank. This is part of the login
+            data that a user at the company must give to log into <xi:include
+            href="../entities_en.xml" xpointer="ent_appli"
+            xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jka?>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkb?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jkc?>
+            <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkd?>Name</guilabel>
+            </para></entry>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jke?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jkf?>Name
+            of the Bank.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkg?>Unlike most functions
+    in <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>, this function has a second
+    level of list. When you click in the <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkh?>Abbreviated
+    Name</guilabel> column, you are presented with a list of the selected
+    company's alerts. You can search the list by entering search criteria in
+    the <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jki?>Last
+    Name, First Name </guilabel> and <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkj?>Login</guilabel>
+    fields at the top of the page. Wild-card's can be used to filter out more
+    selectively the records returned.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkk?>When the bank group
+    administrator selects this option, a list of all the existing Bank Alerts
+    in the system is returned as a list of items which can be sorted or
+    searched upon.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkl?>The list of the
+    Alerts has the following columns:</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkm?><informaltable>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jkn?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jko?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkp?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkq?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jkr?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jks?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkt?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jku?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkv?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jkw?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jkx?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jky?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jkz?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jl0?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jl1?>Product</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jl2?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jl3?>Products
+              for which the alert is to be sent. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jl4?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jl5?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jl6?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jl7?>Sub
+              product</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jl8?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jl9?>Sub
+              product for the selected product.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jla?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jlb?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jlc?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jld?>Type</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jle?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jlf?>Transaction
+              types for which the alert is to be sent. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jlg?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jlh?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jli?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jlj?>Product
+              Status</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jlk?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jll?>Status
+              of the product transaction when an alert is to be
+              sent.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jlm?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jln?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jlo?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jlp?>Customer</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jlq?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jlr?>Customer
+              ID submitting the transaction</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jls?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jlt?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jlu?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jlv?>Amount
+              </guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jlw?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jlx?>Currency
+              and amount greater than or less than conditions that will
+              trigger an alert.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jly?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jlz?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jm0?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jm1?>E-Mail
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jm2?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jm3?>The
+              person that should receive the alert. </para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jm4?>You can modify a
+    login by clicking the <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jm5?>Edit</guiicon>
+    <inlinemediaobject>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jm6?>
+
+        <imageobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jm7?>
+
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jm8?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon in the right-hand column, or delete it by
+    clicking the <guibutton moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jm9?>Delete</guibutton>
+    <inlinemediaobject>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jma?>
+
+        <imageobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jmb?>
+
+          <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                     width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jmc?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jmd?>Click the <guibutton
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jme?>Add Alert</guibutton>
+    button at the bottom of the list to add a new alert.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jmf?><guiicon
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jmg?>Edit</guiicon> and
+    <guibutton moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jmh?>Add</guibutton>
+    display the same form, but in the case of <guibutton
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jmi?>Add</guibutton> it is
+    blank and in the case of <guibutton moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jmj?>Edit</guibutton>
+    it is preset with the existing details of the alerts configuration.
+    <guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jmk?>Correspondence
+    Language</guilabel> and <guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jml?>Email
+    Address</guilabel> fields appear on selecting <guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jmm?>Custom
+    Recipient</guilabel>. After entering the details, click <emphasis
+    role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jmn?>Save</emphasis> at the
+    bottom of the form.</para>
+
+    <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jmo?>The form is as follows:</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0jmp?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0jmq?>Add Alert Form</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jmr?>When you select
+      this option, you are presented with the following sub form. After
+      entering the details, click <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jms?>Save</emphasis>
+      at the bottom of the form.</para>
+
+      <note role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jmt?>
+
+        <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jmu?>Click <emphasis
+        role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jmv?>Save</emphasis> when
+        you have made your changes. If you simply navigate away from the page,
+        your changes will be lost, even though you have clicked <emphasis
+        role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jmw?>OK</emphasis> on the
+        sub-form(s) where you made the changes and they are shown on the list
+        within the form.</para>
+      </note>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jmx?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jmy?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jmz?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jn0?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jn1?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jn2?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jn3?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jn4?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jn5?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jn6?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jn7?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jn8?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jn9?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jna?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jnb?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jnc?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jnd?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jne?>Product</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jnf?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jng?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jnh?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jni?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jnj?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jnk?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jnl?>Products
+              for which the alert is to be sent. Select from the drop-down
+              list. Select wild-card to mean all products.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jnm?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jnn?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jno?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jnp?>Sub
+              Product</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jnq?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jnr?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jns?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jnt?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jnu?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jnv?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jnw?>Sub
+              Products of the selected Product, for which the alert is to be
+              sent. Select from the drop-down list. Select wild-card to mean
+              all sub products.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jnx?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jny?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jnz?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jo0?>Type</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jo1?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jo2?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jo3?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jo4?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jo5?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jo6?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jo7?>Transaction
+              types for which the alert is to be sent. Select from the
+              drop-down list.: <literal><?xxe-sn 5bf0j4pnu19 796n4wbk0jo8?>New</literal>,
+              <literal><?xxe-sn 5bf0j4pnu19 796n4wbk0jo9?>Amend</literal>,
+              <literal><?xxe-sn 5bf0j4pnu19 796n4wbk0joa?>Message</literal>,
+              <literal><?xxe-sn 5bf0j4pnu19 796n4wbk0job?>Reporting</literal>.
+              Select wild-card to mean all types.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0joc?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jod?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0joe?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jof?>Product
+              Status</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jog?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0joh?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0joi?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0joj?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jok?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jol?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jom?>The
+              current status of the product for which the alert is to be sent.
+              Select from the drop-down list (for example, Rejected, Pending,
+              New, and so on.). Select wild-card to mean all
+              statuses.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jon?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0joo?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jop?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0joq?>Customer</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jor?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jos?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jot?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jou?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jov?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jow?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jox?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0joy?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0joz?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jp0?>Customer
+              for which the alert is to be sent. Click the magnifying glass
+              icon to select from a list of valid customers. Mandatory field
+              if present. Select wild-card to mean all
+              companies.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jp1?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jp2?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jp3?>
+              <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jp4?><guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0jp5?>Amount</guilabel></emphasis>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jp6?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jp7?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jp8?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jp9?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpa?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpb?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jpc?>Select
+              : <literal><?xxe-sn 5bf0j4pnu19 796n4wbk0jpd?>Less
+              Than</literal>, or <literal><?xxe-sn 5bf0j4pnu19 796n4wbk0jpe?>Greater
+              Than</literal>, and the currency and amount to determine the
+              conditions under which an alert should be sent. Select asterisk
+              if you want to send an alert regardless of the
+              amount</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jpf?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpg?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jph?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpi?>Recipient</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpj?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jpk?><inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jpl?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jpm?>
+
+                    <imagedata fileref="../images/char_radio.gif"
+                               role="CHAR_RADIO" width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpn?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpo?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jpp?>Select
+              the recipient to receive the alert. Options are:<programlisting
+              format="linespecific"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpq?><guilabel
+                    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpr?>Input User</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jps?>Control User</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpt?>Release User</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpu?>Custom Recipient</guilabel> - (When selected, Language / Locale and Email Address fields are made available)
+</programlisting></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jpv?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpw?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jpx?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpy?>Language
+              / Locale</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jpz?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jq0?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jq1?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jq2?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jq3?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jq4?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jq5?>Select
+              the Recipient Language from the drop-down menu. Only available
+              if Recipient is selected as Custom Recipient.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jq6?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jq7?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jq8?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jq9?>Email
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jqa?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jqb?><inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jqc?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jqd?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jqe?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jqf?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jqg?>Email
+              address of the Recipient. Only available if Recipient is
+              selected as Custom Recipient.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jql?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jqm?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jqn?>
+              <guibutton moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jqo?>Ok</guibutton>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jqp?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jqq?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jqr?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jqs?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jqt?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jqu?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jqv?>Click
+              to add the new alert to the list.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jqw?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jqx?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jqy?>
+              <guibutton moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jqz?>Cancel</guibutton>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jr0?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jr1?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0jr2?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jr3?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jr4?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jr5?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jr6?>Click
+              to abandon creating the alert, and close the
+              sub-form.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <section role="ITEM">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jr7?>
+
+        <title><?xxe-sn 5bf0j4pnu19 796n4wbk0jr8?>Add Alert Form - Action
+        Buttons</title>
+
+        <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jr9?>The operations
+        that can be performed from this form are listed below. They appear at
+        the bottom of the page. For each of them, a pop-up window will appear
+        to confirm the choice.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jra?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jrb?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jrc?></colspec>
+
+            <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jrd?></colspec>
+
+            <thead>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jre?>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jrf?>
+
+                <entry namest="c1" valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jrg?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jrh?>Operation</para></entry>
+
+                <entry nameend="c2" valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jri?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jrj?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jrk?>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jrl?>
+
+                <entry valign="middle"><?xxe-sn 5bf0j4pnu19 796n4wbk0jrm?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jrn?>
+                <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jro?>Save</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jrp?>Save
+                the new alert definition. <note role="TEXT">
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jrq?>
+
+                    <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jrr?>Remember to click
+                    <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jrs?>Save</emphasis>
+                    when the changes have been made. Navigating away from the
+                    page will lose the changes, even if the <emphasis
+                    role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jrt?>OK</emphasis>
+                    on the sub-form(s) where the changes were made, has been
+                    clicked, and they are shown on the list within the
+                    form.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jru?>
+
+                <entry valign="middle"><?xxe-sn 5bf0j4pnu19 796n4wbk0jrv?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jrw?>
+                <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jrx?>Cancel</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jry?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jrz?>Leave
+                the current page and return to the System Features
+                menu.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0js0?>
+
+                <entry valign="middle"><?xxe-sn 5bf0j4pnu19 796n4wbk0js1?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0js2?>
+                <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0js3?>Help</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0js4?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0js5?>Open
+                a pop-up window displaying the online help
+                pages.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5bf0j4pnu19 796n4wbk0js6?>
+
+    <title><?xxe-sn 5bf0j4pnu19 796n4wbk0js7?>Bank Maintenance - User
+    Profile</title>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0js8?>This section allows
+    the Bank Group Administrator to view and maintain Users for Banks.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0js9?>When you select this
+    option, you are presented with a list of all the existing customer company
+    accounts for your bank. You can search the list by entering search
+    criteria in the <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jsa?>Abbreviated
+    Name</guilabel> and <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jsb?>Name</guilabel>
+    fields at the top of the page.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jsc?>The list of existing
+    customer accounts has the following columns:</para>
+
+    <informaltable role="TEXT">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0jsd?>
+
+      <tgroup cols="2">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jse?>
+
+        <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jsf?></colspec>
+
+        <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jsg?></colspec>
+
+        <thead>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jsh?>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jsi?>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jsj?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jsk?>Field</para></entry>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jsl?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jsm?>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jsn?>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jso?>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jsp?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jsq?><guilabel
+            moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jsr?> Abbreviated
+            Name</guilabel> </para></entry>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jss?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jst?>Abbreviated
+            name that uniquely identifies the Bank. This is part of the login
+            data that a user at the company must give to log into <xi:include
+            href="../entities_en.xml" xpointer="ent_appli"
+            xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jsu?>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jsv?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jsw?>
+            <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jsx?>Name</guilabel>
+            </para></entry>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jsy?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jsz?>Name
+            of the Bank.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jt0?>Unlike most functions
+    in <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>, this function has a second
+    level of list. When you click in the <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jt1?>Abbreviated
+    Name</guilabel> column, you are presented with a list of the selected
+    company's Users. You can search the list by entering search criteria in
+    the <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jt2?>Last
+    Name, First Name </guilabel> and <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jt3?>Login</guilabel>
+    fields at the top of the page. Wild-card's can be used to filter out more
+    selectively the records returned.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jt4?>When the bank group
+    administrator selects this option, a list of all the existing Bank User
+    IDs in the system is returned as a list of items which can be sorted or
+    searched upon.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jt5?>The list of the
+    Bank's User IDs has the following columns:</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jt6?><informaltable>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jt7?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jt8?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jt9?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jta?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jtb?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jtc?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jtd?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jte?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jtf?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jtg?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jth?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jti?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jtj?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jtk?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jtl?>Last
+              Name, First Name</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jtm?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jtn?>First
+              Name and Last Name of the user.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jto?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jtp?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jtq?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jtr?>Login</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jts?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jtt?>Login
+              Id used by the user to log into <xi:include
+              href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>. This login Id
+              uniquely identifies a user account within the
+              Bank.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jtu?>You can modify a
+    Login by clicking the <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jtv?>Edit</guiicon>
+    <inlinemediaobject>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0jtw?>
+
+        <imageobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jtx?>
+
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jty?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon in the right-hand column, view it in
+    non-editable mode by clicking the <guibutton><?xxe-sn 5bf0j4pnu19 796n4wbk0jtz?>View</guibutton>
+    <inlinemediaobject>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0ju0?>
+
+        <imageobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0ju1?>
+
+          <imagedata fileref="../images/icon_popup.gif" role="ICON_POPUP"
+                     width="4.5mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0ju2?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon, or delete it by clicking the <guibutton
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0ju3?>Delete</guibutton>
+    <inlinemediaobject>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0ju4?>
+
+        <imageobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0ju5?>
+
+          <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                     width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0ju6?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0ju7?>Click the <guibutton
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0ju8?>Add a new
+    user</guibutton> button at the bottom of the list to add a new user
+    login.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0ju9?><guiicon
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jua?>Edit</guiicon> and
+    <guibutton moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jub?>Add</guibutton>
+    display the same form, but in the case of <guibutton
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0juc?>Add</guibutton> it is
+    blank (except that the <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jud?>Currency</emphasis>
+    is set to your company's base currency and the <emphasis
+    role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jue?>Type</emphasis> and
+    <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0juf?>Product</emphasis>
+    fields are set to wild-card) and in the case of <guibutton
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jug?>Edit</guibutton> it is
+    preset with the existing details of the authorization. After entering the
+    details, click <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0juh?>Save</emphasis>
+    at the bottom of the form.</para>
+
+    <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jui?>The form is as follows:</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0juj?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0juk?>Bank User Account Form - Main
+      Details</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jul?>The Main Details
+      section of the form is as follows: <informaltable role="TEXT">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jum?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jun?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0juo?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jup?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0juq?></colspec>
+
+            <thead>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jur?>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jus?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jut?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0juu?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0juv?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0juw?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jux?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0juy?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0juz?>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jv0?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jv1?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jv2?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jv3?>Company</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jv4?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jv5?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jv6?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jv7?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jv8?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jv9?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jva?>Reminder
+                of the Bank's abbreviated name that is part of the user
+                identification in <xi:include href="../entities_en.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jvb?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jvc?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jvd?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jve?>Login
+                Id</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jvf?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jvg?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jvh?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jvi?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jvj?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jvk?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jvl?>Login
+                Id that the user will use to log into <xi:include
+                href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/>. This identifies
+                the user uniquely within the company. Maximum of 32
+                characters.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jvm?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jvn?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jvo?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jvp?>Password</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jvq?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jvr?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jvs?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jvt?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jvu?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jvv?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jvw?>(Present
+                only for <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jvx?>Add</emphasis>.)
+                Default password for the user. <note>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jvy?>
+
+                    <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jvz?><orderedlist>
+                        <?xxe-sn 5bf0j4pnu19 796n4wbk0jw0?>
+
+                        <listitem>
+                          <?xxe-sn 5bf0j4pnu19 796n4wbk0jw1?>
+
+                          <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jw2?>The
+                          password policy, which defines the maximum and
+                          minimum length of the password, the characters
+                          accepted, and the combination of characters, is set
+                          up in the system by your administrator.</para>
+                        </listitem>
+
+                        <listitem>
+                          <?xxe-sn 5bf0j4pnu19 796n4wbk0jw3?>
+
+                          <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jw4?>This field
+                          is not displayed if the auto-password generation
+                          feature is enabled for your Bank.</para>
+                        </listitem>
+                      </orderedlist></para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jw5?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jw6?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jw7?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jw8?>Confirm
+                Password</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jw9?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jwa?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jwb?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jwc?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jwd?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jwe?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jwf?>(Present
+                only for <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0jwg?>Add</emphasis>.)
+                Retype the default password. </para><note>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jwh?>
+
+                    <para><?xxe-sn 5bf0j4pnu19 796n4wbk0jwi?>This field is not
+                    displayed if the auto-password generation feature is
+                    enabled for your Bank.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jwj?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jwk?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jwl?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jwm?>First
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jwn?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jwo?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jwp?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jwq?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jwr?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jws?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jwt?>First
+                name of the user. Maximum of 35 characters.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jwu?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jwv?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jww?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jwx?>Last
+                Name</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jwy?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jwz?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jx0?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jx1?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jx2?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jx3?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jx4?>Last
+                name of the user. Maximum of 35 characters.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jx5?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jx6?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jx7?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jx8?>Employee
+                No</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jx9?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jxa?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jxb?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jxc?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jxd?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jxe?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jxf?>Enter
+                Users Employee Number.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jxg?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jxh?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jxi?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jxj?>Department</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jxk?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jxl?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jxm?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jxn?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jxo?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jxp?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jxq?>Department
+                of the user. Up to 3 lines of 35 characters each.
+                </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jxr?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jxs?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jxt?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jxu?>Address</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jxv?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jxw?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jxx?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jxy?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jxz?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> (line 1)</para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jy0?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jy1?>Address
+                of the user. Up to 3 lines of 35 characters each.
+                </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jy2?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jy3?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jy4?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jy5?>Post
+                Code</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jy6?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jy7?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jy8?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jy9?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jya?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jyb?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jyc?>Postal
+                code of the user's address. Up to 16 characters.
+                </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jyd?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jye?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jyf?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jyg?>Status</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jyh?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jyi?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jyj?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jyk?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jyl?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jym?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jyn?>Select
+                from the drop-down list: <literal><?xxe-sn 5bf0j4pnu19 796n4wbk0jyo?>Inactive</literal>
+                or <literal><?xxe-sn 5bf0j4pnu19 796n4wbk0jyp?>Active</literal>.
+                This is useful to temporarily inactivate and disable the
+                user's access to <xi:include href="../entities_en.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/>. Only available
+                when editing an existing user.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0jyq?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0jyr?>Bank User Account Form -
+      Preferences</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0jys?>This section
+      defines the user preferences used to customize the user's <xi:include
+      href="../entities_en.xml" xpointer="ent_appli"
+      xmlns:xi="http://www.w3.org/2001/XInclude"/> pages:<informaltable
+          role="TEXT">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0jyt?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0jyu?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jyv?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jyw?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0jyx?></colspec>
+
+            <thead>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jyy?>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jyz?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jz0?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jz1?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jz2?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jz3?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jz4?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jz5?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0jz6?>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jz7?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jz8?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jz9?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jza?>Time
+                Zone</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jzb?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jzc?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jzd?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jze?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jzf?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jzg?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jzh?>Time
+                zone area for the user. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jzi?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jzj?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jzk?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jzl?>Language</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jzm?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jzn?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0jzo?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0jzp?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0jzq?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jzr?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jzs?>Language
+                to be used on the <xi:include href="../entities_en.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pages for the
+                user. Select from the drop-down list: <literal><?xxe-sn 5bf0j4pnu19 796n4wbk0jzt?>English</literal>
+                or <literal><?xxe-sn 5bf0j4pnu19 796n4wbk0jzu?>French</literal>.
+                This also determines the date and number format presented to
+                the user. Defaults to the company's language.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0jzv?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jzw?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0jzx?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0jzy?>Base
+                Currency</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0jzz?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k00?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k01?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0k02?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k03?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k04?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0k05?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k06?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k07?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k08?>Preferred
+                currency code (three alphabetic characters) for the user.
+                Defaults to the Bank's base currency. Click the magnifying
+                glass icon to select the currency code.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0k09?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0k0a?>Bank User Account Form - Other
+      Details</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k0b?>This section
+      defines additional data about the user:<informaltable>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0k0c?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k0d?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k0e?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k0f?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k0g?></colspec>
+
+            <thead>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k0h?>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0k0i?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k0j?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k0k?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k0l?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k0m?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k0n?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k0o?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k0p?>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0k0q?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k0r?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k0s?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k0t?>Contact
+                Number </guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k0u?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k0v?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k0w?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0k0x?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k0y?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k0z?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k10?>(Optional)
+                Phone number. Maximum of 24 characters.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0k11?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k12?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k13?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k14?>Fax</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k15?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k16?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k17?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0k18?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k19?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k1a?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k1b?>(Optional)
+                Fax number. Maximum of 24 characters.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0k1c?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k1d?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k1e?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k1f?>E-mail</guilabel></para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k1g?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k1h?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k1i?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0k1j?>
+
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k1k?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k1l?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k1m?>Email
+                address. Maximum of 255 characters.</para><note>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k1n?>
+
+                    <para><?xxe-sn 5bf0j4pnu19 796n4wbk0k1o?>This field is
+                    mandatory if the <parameter><?xxe-sn 5fnsfurtu5f nz18ij6eklj5?>security.profile.email.required</parameter>
+                    property is enabled for your Bank.</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0k1p?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0k1q?>Bank User Account Form -
+      Authorization Level</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k1r?>This section
+      defines the authorization assigned to the user. <informaltable
+          role="TEXT">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0k1s?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k1t?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k1u?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k1v?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k1w?></colspec>
+
+            <thead>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k1x?>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0k1y?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k1z?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k20?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k21?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k22?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k23?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k24?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k25?>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0k26?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k27?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k28?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k29?>Authorization
+                Level</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k2a?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k2b?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k2c?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0k2d?>
+
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k2e?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k2f?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k2g?>Select
+                the authorization level of the user from the drop-down list.
+                </para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0k2h?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0k2i?>Bank User Account Form -
+      Roles</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k2j?>This section
+      defines the roles to be assigned to the user. Each role has been set up
+      with the appropriate system privileges to perform that role. The top
+      window shows the roles that are available to be assigned to the user,
+      while the bottom window displays roles that have been assigned to the
+      user:<informaltable role="TEXT">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0k2k?>
+
+          <tgroup cols="3">
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k2l?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k2m?></colspec>
+
+            <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k2n?></colspec>
+
+            <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k2o?></colspec>
+
+            <thead>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k2p?>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0k2q?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k2r?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k2s?>Field</para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k2t?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k2u?>Type</para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k2v?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k2w?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k2x?>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0k2y?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k2z?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k30?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k31?>Upper
+                Section</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k32?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k33?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k34?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0k35?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k36?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k37?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k38?>List
+                of roles that could be assigned to the user. </para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0k39?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k3a?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k3b?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k3c?>Lower
+                Section</guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k3d?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k3e?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k3f?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0k3g?>
+
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k3h?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k3i?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k3j?>List
+                of roles that are assigned to the user.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0k3k?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k3l?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k3m?><guilabel
+                moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k3n?>Add</guilabel>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k3o?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k3p?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k3q?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0k3r?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k3s?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k3t?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k3u?>Attach
+                the roles selected in the list of available roles
+                (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0k3v?>Upper
+                Section</guilabel>) to the user. To select multiple items on a
+                Windows-based PC, hold down <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0k3w?>Ctrl</emphasis>
+                while selecting them. </para><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k3x?>The
+                selected roles are moved to the list of roles granted to the
+                user (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0k3y?>Lower
+                Section</guilabel>).</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5bf0j4pnu19 796n4wbk0k3z?>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k40?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k41?>
+                <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k42?>Remove
+                </guilabel> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k43?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k44?>
+                <inlinemediaobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k45?>
+
+                    <imageobject>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0k46?>
+
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k47?></imagedata>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k48?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k49?>Remove
+                the roles selected from the list of roles currently granted to
+                the user (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0k4a?>Lower
+                Section</guilabel>).</para><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k4b?>The
+                selected entities are moved back to the list of available
+                roles (<guilabel><?xxe-sn 5bf0j4pnu19 796n4wbk0k4c?>Upper
+                Section</guilabel>).</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0k4d?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0k4e?>Bank User Account Form -
+      Action Buttons</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k4f?>The operations that
+      can be performed from this form are listed below. They appear at the
+      bottom of the page. For each of them, a pop up window will appear to
+      confirm the choice.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0k4g?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0k4h?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k4i?></colspec>
+
+          <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k4j?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k4k?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k4l?>
+
+              <entry namest="c1" valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k4m?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k4n?>Operation</para></entry>
+
+              <entry nameend="c2" valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k4o?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k4p?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k4q?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k4r?>
+
+              <entry valign="middle"><?xxe-sn 5bf0j4pnu19 796n4wbk0k4s?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k4t?>
+              <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k4u?>Save</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k4v?><para><?xxe-sn 5g3kc4tktsz nz18ij6eklo5?>Save
+              the new user profile in draft status.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k4w?>
+
+              <entry valign="middle"><?xxe-sn 5bf0j4pnu19 796n4wbk0k4x?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k4y?>
+              <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k4z?>Submit</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k50?><para><?xxe-sn 5g3kc4tktsz nz18ij6eklo6?>Save
+              the user new Profile and submit it.<note>
+                  <?xxe-sn 5g3kc4tktsz nz18ij6eklo7?>
+
+                  <para><?xxe-sn 5g3kc4tktsz nz18ij6eklo8?>The submit action
+                  displays the password on a pop-up if the Bank is configured
+                  for a combination of the auto-password generation and
+                  display the auto-generated password feature. If
+                  Maker-Checker is enabled for your Bank, you'll need to have
+                  Checker privileges to Submit and to view the
+                  password.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k53?>
+
+              <entry valign="middle"><?xxe-sn 5bf0j4pnu19 796n4wbk0k54?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k55?>
+              <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k56?>Cancel</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k57?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k58?>Leave
+              the current page and return to the System Features
+              menu.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k59?>
+
+              <entry valign="middle"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5a?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k5b?>
+              <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5c?>Help</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5d?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k5e?>Open
+              a pop up window displaying the online help pages.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5bf0j4pnu19 796n4wbk0k5f?>
+
+    <title><?xxe-sn 5bf0j4pnu19 796n4wbk0k5g?>Bank Maintenance -
+    Authentication</title>
+
+    <note role="TEXT">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0k5h?>
+
+      <para><?xxe-sn 5bf0j4pnu19 796n4wbk0k5i?>Access to this module must be
+      given with care, and only to the password administrator.</para>
+    </note>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5j?>Reset the main
+    administrator password of a branch.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5k?>This is especially
+    useful whenever a bank administrator has forgotten his or her password. It
+    is also used to activate the initial administrator user if this was not
+    created when the branch was created on the system.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5l?>When you select this
+    option, you are presented with a list of all the existing branches for
+    your Bank Group. You can search the list by entering search criteria in
+    the <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5m?>Abbreviated
+    Name</guilabel> and <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5n?>Name</guilabel>
+    fields at the top of the page.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5o?>The list of existing
+    branches has the following columns:</para>
+
+    <informaltable role="TEXT">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0k5p?>
+
+      <tgroup cols="2">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0k5q?>
+
+        <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5r?></colspec>
+
+        <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5s?></colspec>
+
+        <thead>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0k5t?>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k5u?>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5v?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k5w?>Field</para></entry>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k5x?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k5y?>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0k5z?>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k60?>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k61?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k62?>
+            <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k63?>Abbreviated
+            Name</guilabel> </para></entry>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k64?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k65?>Abbreviated
+            name that uniquely identifies the branch. This is part of the
+            login data that a user at the branch must give to log into
+            <xi:include href="../entities_en.xml" xpointer="ent_appli"
+            xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para></entry>
+          </row>
+
+          <row>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k66?>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k67?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k68?>
+            <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k69?>Name</guilabel>
+            </para></entry>
+
+            <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6a?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k6b?>Name
+            of the branch.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6c?>Unlike most functions
+    in <xi:include href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>, this function has a second
+    level of list. When you click in the <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6d?>Abbreviated
+    Name</guilabel> column, you are presented with a list of the selected
+    bank's users. You can search the list by entering search criteria in the
+    <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6e?>Last Name,
+    First Name </guilabel> and <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6f?>Login</guilabel>
+    fields at the top of the page. Wild-card's can be used to filter out more
+    selectively the records returned.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6g?>When the bank group
+    administrator selects this option, a list of all the existing Bank Users
+    in the system is returned as a list of items which can be sorted or
+    searched upon.</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6h?>The list of the
+    Bank's Users has the following columns:</para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6i?><informaltable>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0k6j?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0k6k?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6l?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6m?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k6n?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k6o?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6p?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k6q?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6r?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k6s?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k6t?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k6u?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6v?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k6w?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6x?>Last
+              Name, First Name</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k6y?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k6z?>First
+              Name and Last Name of the user.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k70?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k71?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k72?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k73?>Login</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k74?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k75?>Login
+              Id used by the user to log into <xi:include
+              href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>. This login Id
+              uniquely identifies a user account within the
+              Bank.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k76?>You can modify a bank
+    administrator's password by clicking the <guiicon
+    moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k77?>Edit</guiicon>
+    <inlinemediaobject>
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0k78?>
+
+        <imageobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0k79?>
+
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k7a?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon in the right-hand column.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0k7b?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0k7c?>Authentication Form - User
+      Details</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k7d?>When you click the
+      <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k7e?>Edit</guiicon>
+      <inlinemediaobject>
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0k7f?>
+
+          <imageobject>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k7g?>
+
+            <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                       width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k7h?></imagedata>
+          </imageobject>
+        </inlinemediaobject> icon, you get the following form. After entering
+      the details, click <emphasis role="bold"><?xxe-sn 5bf0j4pnu19 796n4wbk0k7i?>Submit</emphasis>
+      at the bottom of the form. This resets the bank administrator password,
+      and activates or re-activates the bank administrator user if it has not
+      been created or has been deactivated.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0k7j?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0k7k?>
+
+          <colspec colname="c1" colwidth="3.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k7l?></colspec>
+
+          <colspec colname="c2" colwidth="1.2*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k7m?></colspec>
+
+          <colspec colname="c3" colwidth="5.3*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k7n?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k7o?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k7p?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k7q?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k7r?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k7s?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k7t?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k7u?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k7v?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k7w?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k7x?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k7y?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k7z?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k80?>Company</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k81?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k82?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0k83?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k84?>
+
+                    <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k85?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k86?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k87?>Branch's
+              abbreviated name. This is part of the login data that a user at
+              the branch must give to log into <xi:include
+              href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k88?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k89?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k8a?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k8b?>Login
+              ID</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k8c?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k8d?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0k8e?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k8f?>
+
+                    <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k8g?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k8h?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k8i?>The
+              login Id used by the bank administrator user to log into
+              <xi:include href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>. Uniquely
+              identifies the administrator account within a branch. Normally
+              <literal><?xxe-sn 5bf0j4pnu19 796n4wbk0k8j?>bankadmin</literal>.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k8k?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k8l?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k8m?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k8n?>Name</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k8o?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k8p?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0k8q?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k8r?>
+
+                    <imagedata fileref="../images/char_info.gif" width="4mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k8s?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k8t?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k8u?>Administrator
+              user's full name, normally <literal><?xxe-sn 5bf0j4pnu19 796n4wbk0k8v?>administrator</literal>.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k8w?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k8x?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k8y?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k8z?>Password</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k90?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k91?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0k92?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k93?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k94?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k95?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k96?>New
+              password. <note>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0k97?>
+
+                  <para><?xxe-sn 5bf0j4pnu19 796n4wbk0k98?><orderedlist>
+                      <?xxe-sn 5bf0j4pnu19 796n4wbk0k99?>
+
+                      <listitem>
+                        <?xxe-sn 5bf0j4pnu19 796n4wbk0k9a?>
+
+                        <para><?xxe-sn 5bf0j4pnu19 796n4wbk0k9b?>The password
+                        policy, which defines the maximum and minimum length
+                        of the password, the characters accepted, and the
+                        combination of characters, is set up in the system by
+                        your administrator.</para>
+                      </listitem>
+
+                      <listitem>
+                        <?xxe-sn 5bf0j4pnu19 796n4wbk0k9c?>
+
+                        <para><?xxe-sn 5bf0j4pnu19 796n4wbk0k9d?>This field is
+                        not displayed if the auto-password generation feature
+                        is enabled for your Bank.</para>
+                      </listitem>
+                    </orderedlist></para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k9e?>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k9f?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k9g?>
+              <guilabel moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0k9h?>Confirm
+              Password</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k9i?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k9j?>
+              <inlinemediaobject>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0k9k?>
+
+                  <imageobject>
+                    <?xxe-sn 5bf0j4pnu19 796n4wbk0k9l?>
+
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"><?xxe-sn 5bf0j4pnu19 796n4wbk0k9m?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0k9n?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0k9o?>Retype
+              new password. </para><note>
+                  <?xxe-sn 5bf0j4pnu19 796n4wbk0k9p?>
+
+                  <para><?xxe-sn 5bf0j4pnu19 796n4wbk0k9q?>This field is not
+                  displayed if the auto-password generation feature is enabled
+                  for your Bank.</para>
+                </note></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5bf0j4pnu19 796n4wbk0k9r?>
+
+      <title><?xxe-sn 5bf0j4pnu19 796n4wbk0k9s?>Authentication Form - Action
+      Buttons</title>
+
+      <para role="TEXT"><?xxe-sn 5bf0j4pnu19 796n4wbk0k9t?>The operations that
+      can be performed from this form are listed below. They appear at the
+      bottom of the page. For each of them, a pop up window will appear to
+      confirm the choice.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5bf0j4pnu19 796n4wbk0k9u?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5bf0j4pnu19 796n4wbk0k9v?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k9w?></colspec>
+
+          <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5bf0j4pnu19 796n4wbk0k9x?></colspec>
+
+          <thead>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0k9y?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0k9z?>
+
+              <entry namest="c1" valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0ka0?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0ka1?>Operation</para></entry>
+
+              <entry nameend="c2" valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0ka2?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0ka3?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5bf0j4pnu19 796n4wbk0ka4?>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0ka5?>
+
+              <entry valign="middle"><?xxe-sn 5bf0j4pnu19 796n4wbk0ka6?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0ka7?>
+              <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0ka8?>Save</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0ka9?><para><?xxe-sn 5g3kc4tktsz nz18ij6eklo9?>Save
+              the new authentication in draft status.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0kaa?>
+
+              <entry valign="middle"><?xxe-sn 5bf0j4pnu19 796n4wbk0kab?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0kac?>
+              <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0kad?>Submit</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0kae?><para><?xxe-sn 5g3kc4tktsz nz18ij6ekloa?>Save
+              the new password. The changes take effect the next time the user
+              logs into <xi:include href="../entities_en.xml"
+              xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>. When the password
+              is changed, the password expiry date is computed and stored, and
+              the counter of invalid login attempts is reset. The user is also
+              re-activated if previously inactive.<note>
+                  <?xxe-sn 5g3kc4tktsz nz18ij6eklob?>
+
+                  <para><?xxe-sn 5g3kc4tktsz nz18ij6ekloc?>The submit action
+                  displays the password on a pop-up if the Bank is configured
+                  for a combination of the auto-password generation and
+                  display the auto-generated password feature. If
+                  Maker-Checker is enabled for your Bank, you'll need to have
+                  Checker privileges to Submit and to view the
+                  password.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0kah?>
+
+              <entry valign="middle"><?xxe-sn 5bf0j4pnu19 796n4wbk0kai?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0kaj?>
+              <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0kak?>Cancel</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0kal?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0kam?>Leave
+              the current page and return to the System Features
+              menu.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5bf0j4pnu19 796n4wbk0kan?>
+
+              <entry valign="middle"><?xxe-sn 5bf0j4pnu19 796n4wbk0kao?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0kap?>
+              <guiicon moreinfo="none"><?xxe-sn 5bf0j4pnu19 796n4wbk0kaq?>Help</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5bf0j4pnu19 796n4wbk0kar?><para><?xxe-sn 5bf0j4pnu19 796n4wbk0kas?>Open
+              a pop up window displaying the on-line help
+              pages.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+</chapter>
+<?xxe-revisions
+#4 2024-09-18T06:30:51Z msiripur
+#3 2024-07-26T09:56:56Z anpande2
+1sPEAAABiNFlAAyGoAAAAAQBc4agAAABg8grhYk6fYKwHQAEPzNrNWFnE5xsEwcjBDOBgmhjLDOC
+NRMEQzVjFlMoAQJDB2OCNGP6IhMOMw1DE1OCNXMNM4MDUxYTBBMHIx7Yg4I0Y4cZgZZGgUuBhiec
+d4GDEjSMHoJjmE+IeeFBfII8jHeIBIKpcfJ+d4Jsi0eIAS6CwFUgYpJy
+
+#2 2024-07-26T09:56:19Z anpande2
+1sPEAAABiM9fAAyGoAAAAAQBc4agAAABg8dNhYgSKYKvXwAAEhATgplPMzNDbhMJQwRTgQRDk16B
+l27wfYGpBYo9gZAsboER
+#1 2024-06-26T06:51:55Z anpande2
+1sPEAAABiM9fACmGoAAAABMPc4WQJhMNQ4EUU0FTUBMtM4GMewDeZoSxTYOqPYFIvEmBCgGDx02F
+iBIlgq9fAAAQDhOBmRgjMzNuQ0JTTzOBlBWBl26BryiBmUuBIYEjXA==
+?>

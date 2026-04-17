@@ -1,0 +1,305 @@
+{
+	"screen": "SecureEmailScreen",
+	"isAccordionView": "true",
+	"seOtherMessageToBankGeneralDetails": {
+		"channelsId": {
+			"name": "channelsId",
+			"type": "text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+			"styleClass": [
+				"referenceIDStyle"
+			],
+			"rendered": true,
+			"applicableScreens": [
+				{
+					"tnxTypeCode": "13",
+					"mode": "view",
+					"fieldValueType": "view-mode",
+					"layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin"
+				}
+			]
+		},
+		"applicantEntity": {
+			"name": "applicantEntity",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"type": "text",
+			"applicableScreens": [
+				{
+					"tnxTypeCode": "13",
+					"mode": "view",
+					"fieldValueType": "view-mode",
+					"layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+				}
+			]
+		},
+		"applicantName": {
+			"name": "applicantName",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"type": "text",
+			"hidden": true,
+			"applicableScreens": [
+				{
+					"tnxTypeCode": "13",
+					"mode": "view",
+					"fieldValueType": "view-mode",
+					"layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+				}
+			]
+		},
+		"applicationDate": {
+			"name": "applicationDate",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+			"styleClass": [
+				"margin-side"
+			],
+			"maxlength": 29,
+			"required": true,
+			"type": "text",
+			"applicableScreens": [
+				{
+					"tnxTypeCode": "13",
+					"mode": "view",
+					"fieldValueType": "view-mode",
+					"layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+				}
+			]
+		},
+		"bankReferenceView": {
+			"name": "bankReferenceView",
+			"type": "text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+			"styleClass": [
+				"bankReference"
+			],
+			"applicableScreens": [
+				{
+					"tnxTypeCode": "13",
+					"mode": "view",
+					"fieldValueType": "view-mode",
+					"layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper viewModeMargin"
+				}
+			]
+		},
+		"marginAct": {
+			"name": "marginAct",
+			"type": "text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+			"rendered": true,
+			"styleClass": [
+				"bankReference"
+			],
+			"applicableScreens": [
+				{
+					"tnxTypeCode": "13",
+					"mode": "view",
+					"fieldValueType": "view-mode",
+					"layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper viewModeMargin"
+				}
+			]
+		},
+		"topic": {
+			"name": "topic",
+			"type": "text",
+			"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+			"rendered": true,
+			"styleClass": [
+				"bankReference"
+			],
+			"applicableScreens": [
+				{
+					"tnxTypeCode": "13",
+					"mode": "view",
+					"fieldValueType": "view-mode",
+					"layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper viewModeMargin"
+				}
+			]
+		},
+		"priority": {
+			"name": "priority",
+			"type": "input-dropdown",
+			"source": "codeData",
+			"codeID": "P322",
+			"options": [],
+			"rendered": false,
+			"defaultValue": "",
+			"styleClass": "purchaseTermsValue",
+			"applicableScreens": [
+				{
+					"tnxTypeCode": "13",
+					"mode": "view",
+					"layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin",
+					"parentStyleClass": "viewModeMargin",
+					"fieldValueType": "view-mode-select",
+					"showLabel": false
+				}
+			],
+			"showLabel": true,
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero"
+		},
+		"advicesType": {
+			"name": "advicesType",
+			"type": "input-dropdown",
+			"source": "codeData",
+			"codeID": "P323",
+			"options": [],
+			"rendered": false,
+			"defaultValue": "",
+			"styleClass": "purchaseTermsValue",
+			"applicableScreens": [
+				{
+					"tnxTypeCode": "13",
+					"mode": "view",
+					"layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin",
+					"parentStyleClass": "viewModeMargin",
+					"fieldValueType": "view-mode-select",
+					"showLabel": false
+				}
+			],
+			"showLabel": true,
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero"
+		},
+		"customerInstructionPreview": {
+			"name": "customerInstructions",
+			"type": "text",
+			"layoutClass": "p-col-12",
+			"styleClass": [
+				"customerInstruction"
+			],
+			"hidden": true,
+			"defaultValue": "",
+			"groupChildren": [
+				"customerInstructionText"
+			]
+		},
+		"customerInstructions": {
+			"name": "customerInstruction",
+			"type": "text",
+			"layoutClass": "p-col-12",
+			"previewScreen": false,
+			"defaultValue": "",
+			"styleClass": [
+				"customerInstruction"
+			]
+		},
+		"customerInstructionText": {
+			"name": "customerInstructionText",
+			"grouphead": "customerInstructions",
+			"required": true,
+			"type": "narrative-textarea",
+			"defaultValue": "",
+			"fullWidthView": true,
+			"swift": false,
+			"rows": 5,
+			"cols": 65,
+			"enteredCharCount": 0,
+			"rowCount": 0,
+			"allowedCharCount": 19500,
+			"maxlength": 19500,
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": "messageStyle",
+			"phraseEnabled": true
+		},
+		"subTnxTypeCode": {
+			"name": "subTnxTypeCode",
+			"type": "input-text",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": "subTnxTypeCode",
+			"hidden": true
+		},
+		"actionRequired": {
+			"name": "actionRequired",
+			"type": "input-text",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": "actionRequired",
+			"hidden": true,
+			"previewScreen": false
+		},
+		"id": "seMessageToBankGeneralDetails",
+		"helpId": "GD"
+	},
+	"seFileUploadDetails": {
+		"space3": {
+			"noofspacers": "2",
+			"prefix": "one",
+			"sectionType": "spacerModel",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero"
+		},
+		"fileMaxLimits": {
+			"name": "fileMaxLimits",
+			"type": "text",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": [
+				"fileMaxLimits"
+			],
+			"previewScreen": false
+		},
+		"fileExtnText": {
+			"name": "fileExtnText",
+			"type": "text",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": [
+				"fileMaxLimits"
+			],
+			"previewScreen": false
+		},
+		"fileDragDrop": {
+			"name": "fileUploadDragDrop",
+			"type": "fileUpload-dragdrop",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+			"styleClass": [
+				"DragDropArea"
+			],
+			"previewScreen": false
+		},
+		"browseButton": {
+			"name": "browseButton",
+			"type": "rounded-button",
+			"styleClass": [
+				"browseButton"
+			],
+			"layoutClass": "p-col-2 p-md-2 p-lg-2 p-sm-12 margin-left-radio",
+			"btndisable": true,
+			"previewScreen": false
+		},
+		"fileUploadTable": {
+			"name": "fileUploadTable",
+			"columns": [],
+			"label": "hideControl",
+			"defaultValue": "specialPayment",
+			"type": "input-table",
+			"rendered": true,
+			"data": [],
+			"styleClass": [
+				"fileUploadTable"
+			],
+			"layoutClass": "p-col-12"
+		},
+		"attachments": {
+			"name": "attachments",
+			"rendered": false,
+			"type": "json-obj",
+			"previewScreen": false
+		},
+		"space1": {
+			"noofspacers": "2",
+			"prefix": "one",
+			"sectionType": "spacerModel",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero"
+		},
+		"space2": {
+			"noofspacers": "1",
+			"prefix": "two",
+			"sectionType": "spacerModel",
+			"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero"
+		},
+		"id": "seFileUploadDetailsComponent",
+		"helpId": "AT"
+	}
+}

@@ -1,0 +1,84 @@
+@import './../../../../../../styles/variables.scss';
+
+.iconImage {
+    cursor: pointer;
+    margin: 0 0.4em;
+}
+.actionColumn,
+.actionHeader,
+[class*='Amt'], // If class contains 'Amt' or 'amt' then apply below css
+[class*='amt'],
+.mat-column-actions {
+    text-align: right;
+}
+:host ::ng-deep [dir=rtl] {
+    margin-left: 0;
+    margin-right: auto;
+}
+
+:host ::ng-deep [dir=rtl] .ui-table.ui-table-responsive .ui-table-tbody>tr td.actionColumn,
+[dir='rtl'] .actionHeader,
+[dir='rtl'] [class*='Amt'], // If class contains 'Amt' or 'amt' then apply below css
+[dir='rtl'] [class*='amt'],
+[dir='rtl'] .mat-column-actions {
+    text-align: left !important;
+}
+
+:host ::ng-deep .mat-fcc-form-table-container {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+}
+
+:host ::ng-deep .mat-fcc-form-table-container table#paymentTenors{
+    min-width: 990px;
+}
+
+:host ::ng-deep .mat-data{
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    line-clamp: 5;
+    -webkit-box-orient: vertical;
+}
+        
+:host ::ng-deep .mdc-data-table__header-row {
+    border-bottom: 0.065em solid $GREY-15;
+    background-color: $GHOSTWHITE;
+    
+}
+// For header font
+:host ::ng-deep .mdc-data-table__header-cell {
+    color: #414141;
+    font-weight: bold;
+    font-size: 0.95em ;
+}
+// For row font 
+:host ::ng-deep .mdc-data-table__cell {
+    font-size: 0.9em ;
+}
+:host ::ng-deep .mdc-data-table__row:nth-child(even)  {
+    background-color: $tableEvenrowcolor;
+}
+
+:host ::ng-deep .mdc-data-table__row:nth-child(odd)  {
+    background-color: $tableoddrowcolor
+}
+
+:host ::ng-deep .mdc-data-table__table {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+    border: 1px solid $tableBorderColor;
+  }
+
+:host ::ng-deep .fcc-view-file-icon {
+width: 1.2em;
+margin-right: 0.75em;
+}
+
+:host ::ng-deep .mat-mdc-table .mdc-data-table__row:hover {
+    cursor: context-menu;
+    background-color: $tableRowHover;
+    font-weight: 600 !important;
+}
+ 

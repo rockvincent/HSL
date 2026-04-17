@@ -1,0 +1,2734 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Trade Finance: Export Letter Of Credit;PERM=el_access"
+         id="EL" role="TOPIC">
+  <title>Crédit Documentaire Export</title>
+
+  <para role="TEXT">Un Crédit Documentaire export (EL) ou lettre de crédit est
+  un mécanisme bancaire qui permet aux importateurs d’offrir des conditions
+  sécurisées aux exportateurs. Il s’agit d’un engagement pris par une banque
+  (la banque émettrice) pour le compte de l’acheteur (le demandeur) à payer un
+  vendeur (bénéficiaire) un montant donné sur présentation des documents
+  spécifiés garantissant la fourniture de biens dans des délais spécifiques.
+  Ces documents, conformément aux termes et conditions énoncés dans le crédit
+  documentaire, doivent être présentés en un lieu déterminé. Cette EL est
+  portée par une banque pour approbation par un donneur d’ordre et provenant
+  d’un tiers.</para>
+
+  <para role="TEXT">Alors que le module Crédit Documentaire Import fournit une
+  interface pour le donneur d’ordre pour une création d’un crédit
+  documentaire, ce module Crédit Documentaire Export (EL) fournit une
+  interface au bénéficiaire pour le permettre de recevoir et faire le suivi
+  d’un Crédit Documentaire.</para>
+
+  <para role="TEXT">Ce module Crédit Documentaire Export permet, au nom de
+  l'entreprise (qui est exportateur et bénéficiaire), de recevoir de la part
+  de la Banque notificatrice, une notification de crédits documentaires et des
+  amendements ou mises à jour ultérieurs. Vous pouvez également adresser des
+  messages à la banque pour des événements qui nécessitent votre approbation
+  dans le flux de la transaction en cours, ou pour initier un
+  transfert.</para>
+
+  <section role="ITEM">
+    <title>Terminologie</title>
+
+    <para role="TEXT">Dans cette section du guide d’aide, les termes
+    «<emphasis role="bold">EL</emphasis>", "<emphasis role="bold">Crédit
+    Documentaire</emphasis>", "<emphasis role="bold">EL Export</emphasis> »,
+    et <emphasis role="bold">« Crédit Documentaire export</emphasis> » sont
+    utilisés indifféremment.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Crédit Documentaire export - Navigation</title>
+
+    <para role="TEXT">Pour accéder à la fonction Crédit Documentaire export,
+    dans la barre d’outils, sélectionner <emphasis>Services
+    commerciaux</emphasis> &gt; <emphasis>Crédit Documentaire
+    export</emphasis>.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Fonctions Crédit Documentaire export</title>
+
+    <para role="TEXT">Le menu de ce module présente les groupes de fonctions
+    suivants. Sauf pour <guimenuitem>le Transfert et Cession de
+    Créance</guimenuitem>, elles sont toutes présentées essentiellement telles
+    que décrites dans le chapitre <emphasis>Fonctions</emphasis>. Il n’y a
+    aucun <guimenuitem>Amendement</guimenuitem> possible.</para>
+
+    <variablelist role="TEXT">
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Transfert et Cession de
+        Créance</guimenuitem></term>
+
+        <listitem>
+          <para>Transférez en totalité ou en partie un Crédit Documentaire au
+          bénéfice d’un second bénéficiaire.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Message à la
+        Banque</guimenuitem></term>
+
+        <listitem>
+          <para>Envoyez un message à format libre à la banque notificatrice.
+          Utilisation classique de cette fonction : en tant qu’exportateur,
+          vous pouvez affirmer votre consentement à une demande d’amendement
+          envoyée par le donneur d’ordre.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">En attente</guimenuitem></term>
+
+        <listitem>
+          <para>Visualisez tous les crédits documentaires export, qui ne sont
+          pas encore complétés.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Requête</guimenuitem></term>
+
+        <listitem>
+          <para>Affichez des listes des crédits documentaires export existants
+          en fonction de critères de recherche spécifiques.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Maintenance EL</guimenuitem></term>
+
+        <listitem>
+          <para>Maintenir les EL à valider et purgées</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+
+  <section condition="TITLE=Transfer and Assignee;PERM=el_transfer;ACCESS=EL_TRANS"
+           role="Topic">
+    <title>Transfert et Cession de Créance</title>
+
+    <para role="TEXT">Cette section porte sur les <guimenuitem>Transferts et
+    Cession de Créance</guimenuitem> et les formulaires nécessaires à son
+    utilisation.</para>
+
+    <para role="TEXT">Cela ne peut être effectué que pour un crédit
+    documentaire pour lequel l'entreprise (le principal bénéficiaire) a reçu
+    une notification de la part de la banque notificatrice. Par conséquent,
+    cette fonction affiche une liste de crédits documentaires export existants
+    qui n’ont pas été effacés et qui ne sont pas transférables. Le second
+    bénéficiaire est garanti de recevoir le paiement s’il satisfait aux
+    conditions prévues dans le transfert de crédits, quelles que soient les
+    actions prises par l'entreprise, le principal bénéficiaire. Ainsi un
+    message est envoyé à la banque notificatrice, leur indiquant l’existence
+    du transfert.</para>
+
+    <para role="TEXT">Une fois l’opération terminée, vous pouvez affecter une
+    partie des montants que vous attendez de recevoir vers un crédit
+    documentaire existant en faveur d’un second bénéficiaire. Cela ne peut
+    être effectué que pour un crédit documentaire pour lequel l'entreprise (le
+    principal bénéficiaire) a reçu une notification de la part de la banque
+    notificatrice. Par conséquent, cette fonction affiche une liste de crédits
+    documentaires export existants qui n’ont pas été effacés et qui ne sont
+    pas transférables. Le second bénéficiaire n’est payé que lorsque
+    l'entreprise, le principal bénéficiaire, reçoit des fonds en vertu du
+    crédit documentaire. Ainsi un message est envoyé à la banque
+    notificatrice, leur indiquant l’existence de l’affectation.</para>
+
+    <section role="ITEM">
+      <title>Options transfert et cession de créance</title>
+
+      <para role="TEXT">Cette partie du menu contient plusieurs options,
+      proposant plusieurs façons d’effectuer le transfert d’un crédit
+      documentaire export.<variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Transfert</guimenuitem></term>
+
+            <listitem>
+              <para>Entrez les détails d’un nouveau transfert de crédit
+              documentaire export et soumettez-les à la banque.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Cession de
+            Créance</guimenuitem></term>
+
+            <listitem>
+              <para>Entrez les détails d’une nouvelle cession de créance d'un
+              crédit documentaire export et soumettez-les à la banque.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Editer des
+            transactions</guimenuitem></term>
+
+            <listitem>
+              <para>Editer, complétez et soumettez les dossiers que vous ou un
+              autre utilisateur avez déjà créés et enregistrés, mais pas
+              encore soumis.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Récupérer l'élément non
+            signé</guimenuitem></term>
+
+            <listitem>
+              <para>Passez en revue et soumettez les dossiers que vous ou un
+              autre utilisateur avez déjà créés, mais pas encore soumis faute
+              d’autorisation adéquate.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Transfert et Cession de Créance - Transfert</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée, une liste de
+      dossiers de transferts et de cessions de créances existants est
+      affichée.</para>
+
+      <para role="TEXT">La liste peut être recherchée en saisissant les
+      critères de recherche dans le champ <guilabel
+      moreinfo="none">Identifiant Système</guilabel>, <emphasis
+      role="bold">Entité</emphasis>, <guilabel moreinfo="none">Banque de
+      référence, Donneur d’ordre</guilabel> ou <guilabel
+      moreinfo="none">Devise</guilabel> .</para>
+
+      <para role="TEXT">La liste n’est pas affichée jusqu’à ce que vous ayez
+      entré les critères de recherche et cliqué <emphasis
+      role="bold">Recherche</emphasis>. Pour afficher tous les dossiers,
+      saisissez un astérisque dans n’importe quel champ de recherche.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste de dossiers de
+      transferts et de cession de créance existants sont les
+      suivantes:<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Identifiant Système</guilabel></para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Entité</guilabel></para></entry>
+
+                <entry valign="top"><para>Entité qui a effectué le crédit
+                documentaire export.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Référence
+                bancaire</guilabel></para></entry>
+
+                <entry valign="top"><para>Le numéro de référence interne de la
+                banque notificatrice généré par le back-office pour ce Crédit
+                Documentaire export.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Donneur
+                d’ordre</guilabel></para></entry>
+
+                <entry valign="top"><para>Nom de la personne/du client qui
+                fait la demande.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">DEV.</guilabel></para></entry>
+
+                <entry valign="top"><para>Devise du crédit documentaire
+                transférable.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Montant</guilabel></para></entry>
+
+                <entry valign="top"><para>Montant du crédit documentaire
+                transférable.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’émission</guilabel></para></entry>
+
+                <entry valign="top"><para>Date d’émission du crédit
+                documentaire transférable.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’échéance</guilabel></para></entry>
+
+                <entry valign="top"><para>Date d’échéance du crédit
+                documentaire transférable.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Pour saisir les détails du transfert, cliquez sur l’Id
+      Système requise.</para>
+
+      <section role="ITEM">
+        <title>Formulaire de transfert - Détails généraux</title>
+
+        <para>Le formulaire de saisie pour un transfert ou cession de créance
+        d'un crédit documentaire export est le suivant :</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                complets de la transaction</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Bouton à droite de la ligne de
+                titre Détails généraux.) Ouvrez une fenêtre contextuelle pour
+                afficher tous les détails du crédit documentaire export
+                actuel.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Identifiant Système</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Le numéro de référence unique généré
+                par le système pour ce crédit documentaire, lors de la
+                notification de la banque notificatrice.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Référence
+                bancaire</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Le numéro de référence interne de la
+                banque notificatrice généré par le back-office pour ce crédit
+                documentaire export.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’émission</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Date d’émission du crédit
+                documentaire transférable.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’expiration initiale</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Date d’échéance initiale du crédit
+                documentaire transférable.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’échéance du transfert</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Sélectionnez la date d’échéance du
+                crédit documentaire transférable.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Lieu de
+                validité du transfert</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Lieu de validité du crédit
+                documentaire.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de transfert - Second bénéficiaire</title>
+
+        <para role="TEXT">Vue de cette partie du formulaire dans un transfert.
+        Pour une assignation, vous devez saisir les détails de l’assigné au
+        lieu de ceux du second bénéficiaire.</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guimenu moreinfo="none">Détails du
+                second bénéficiaire</guimenu></para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Nom et adresse du second
+                bénéficiaire. Les différents champs sont décrits ci-dessous.
+                Vous pouvez cliquer sur l’icône de la loupe pour définir ces
+                champs à partir d’une liste de clients maintenue par votre
+                entreprise.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Nom</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Nom du second bénéficiaire.
+                35 caractères maximum.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Adresse</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> (ligne 1)</para></entry>
+
+                <entry valign="top"><para>Adresse du second bénéficiaire.
+                Maximum de 3 lignes de 35 caractères chacune.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de transfert - Détails de transfert</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Notifier
+                les amendements</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_check.gif"
+                                 role="CHAR_CHECK" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cochez la case pour envoyer une
+                notification d’amendements au second
+                bénéficiaire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Facture de
+                substitution</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_check.gif"
+                                 role="CHAR_CHECK" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cochez la case pour une facture de
+                substitution</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Mode
+                Aviser</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Indiquez ici comment l’avis doit
+                être envoyé. Sélectionner dans la liste déroulante :
+                <literal>Directement</literal> ou <literal>Via
+                banque</literal>.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guimenu moreinfo="none">Conseil via
+                banque</guimenu></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Banque qui avise le bénéficiaire des
+                conditions du transfert. Obligatoire si vous avez sélectionné
+                <literal>Via banque</literal> l’option ci-avant. Utilisez
+                l’icône de loupe pour sélectionner parmi une liste de banques
+                de notification directes potentielles que votre entreprise
+                maintient. Les différents champs sont décrits
+                ci-dessous.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Nom de la
+                Banque</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Nom de la banque Jusqu’à
+                35 caractères.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Adresse</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Adresse de la banque. Jusqu’à 3
+                lignes de 35 caractères maximum.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de transfert - Détails sur le montant</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Montant
+                initial de la LC</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Montant initial du crédit
+                documentaire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Transfert
+                total </guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_check.gif"
+                                 role="CHAR_CHECK" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cochez la case pour indiquer un
+                transfert total, ou laissez la case décochée pour indiquer un
+                transfert partiel. Dans le dernier cas, vous devez entrer le
+                montant à transférer dans le champ suivant. Celui-ci doit être
+                inférieur au montant initial.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Montant
+                transféré </guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Entrez le montant à transférer. Le
+                code de devise ne peut pas être mis à jour. Si vous avez coché
+                <guilabel>Transfert total </guilabel>, ce champ est
+                automatiquement réglé sur le montant initial, et ne peut être
+                mis à jour.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de transfert - Détails sur le Transport et
+        narratifs</title>
+
+        <para role="TEXT">Vue de cette partie du formulaire dans un transfert.
+        Pour un transfert, vous devez saisir les détails du destinataire du
+        transfert au lieu de ceux du second bénéficiaire.</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Dernière
+                date d’envoi du transfert </guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>La date limite à laquelle l’envoi
+                doit être fait</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Condition
+                de paiement du transfert</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Condition de paiement du transfert
+                de LC. <programlisting>
+EXW - EX WORKS 
+FCA - FRANCO TRANSPORTEUR 
+FAS - FRANCO LE LONG DU NAVIRE 
+FOB - FRANCO DE BORD 
+CFR - COÛT ET FRET 
+CIF - COÛT, ASSURANCE ET FRET 
+CPT - PORT PAYÉ JUSQU’À 
+CIP - PORT ET ASSURANCE PAYÉ JUSQU’À 
+DAF - LIVRÉ À LA FRONTIÈRE 
+DES - LIVRÉ EXPÉDITION EX QUAI 
+DDU - LIVRÉ DROITS NON ACQUITTÉS 
+DDP - LIVRÉ DROITS NON ACQUITTÉS </programlisting></para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Lieu
+                associé au transfert</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Lieu où le transfert de LC doit être
+                reçu.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Description des marchandises
+                (Transfert)</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_tab.gif"
+                                 role="CHAR_ACTION" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Nombre de jours après la date
+                d’envoi dans lequel les documents doivent être présentés pour
+                paiement, acceptation ou négociation. Cliquez sur l’icône
+                Phrases <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_phrases.gif"/>
+                    </imageobject>
+                  </inlinemediaobject> pour sélectionner depuis une liste
+                prédéfinie.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Délai de
+                présentation (Transfert)</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Nombre de jours après la date
+                d’envoi dans lequel les documents doivent être présentés pour
+                paiement, acceptation ou négociation. Cliquez sur l’icône
+                Phrases <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_phrases.gif"/>
+                    </imageobject>
+                  </inlinemediaobject> pour sélectionner depuis une liste
+                prédéfinie.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Délai
+                d’envoi (Transfert)</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Nombre de jours après la date
+                d’envoi dans lequel les documents doivent être présentés pour
+                paiement, acceptation ou négociation. Cliquez sur l’icône
+                Phrases <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_phrases.gif"/>
+                    </imageobject>
+                  </inlinemediaobject> pour sélectionner depuis une liste
+                prédéfinie.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de transfert - Instructions réservées la
+        banque</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Envoyer
+                des pièces jointes par</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Choisissez l’option d’envoi à la
+                banque notificatrice des pièces jointes à l’appui de la LC.
+                Sélectionner dans la liste déroulante :
+                </para><para><programlisting format="linespecific">
+Transfert SWIFTNet FileAct 
+Transfert par télécopie 
+Transfert par courrier électronique 
+Envoi postal 
+Remise par coursier</programlisting></para><note>
+                    <orderedlist>
+                      <listitem>
+                        <para>Cette liste déroulante apparaît uniquement
+                        lorsque la transaction est reçue d’une banque
+                        autorisée MT798. Cette liste déroulante n’apparaît pas
+                        si la transaction est reçue d’une banque non autorisée
+                        MT798.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para>Cette liste déroulante s’active lorsque vous
+                        ajoutez un fichier dans les <guilabel>Informations
+                        relatives au téléversement de fichier</guilabel> .
+                        Pour plus d’informations sur l’ajout d’un fichier,
+                        reportez-vous à la rubrique <emphasis>Formulaire de
+                        transfert - Détails du téléversement du fichier
+                        </emphasis>.</para>
+                      </listitem>
+                    </orderedlist>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de transfert - Message à format libre</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para>Message à format
+                libre</para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Vous pouvez saisir un message à
+                adressé à la banque notificatrice. Cliquez sur l’icône Phrases
+                <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_phrases.gif"/>
+                    </imageobject>
+                  </inlinemediaobject> pour sélectionner depuis une liste
+                prédéfinie.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de transfert - Détails du téléversement du
+        fichier</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel moreinfo="none"> (Icônes de
+                format de fichier)</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette colonne n’a pas d’en-tête et
+                affiche les icônes du type de fichier. Ce bouton s’affiche une
+                fois que vous avez ajouté un fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Titre</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette colonne indique le titre de
+                tous les documents qui ont été téléversés afférents au crédit
+                documentaire. Ce bouton s’affiche une fois que vous avez
+                ajouté un fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none"> Nom du
+                fichier</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette colonne indique les noms de
+                fichier de tous les documents qui ont été téléversés afférents
+                au crédit documentaire. Ce bouton s’affiche une fois que vous
+                avez ajouté un fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_downloadfile.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour
+                télécharger le fichier vers le système local. Ce bouton
+                s’affiche une fois que vous avez ajouté un
+                fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_trash.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour supprimer
+                le fichier téléversé. Ce bouton s’affiche une fois que vous
+                avez ajouté un fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Ajouter
+                un fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquez sur ce bouton pour joindre
+                un fichier à partir de votre système local afin de fournir des
+                détails supplémentaires relatifs à cette demande de crédit
+                documentaire. Il ouvrira la fenêtre contextuelle contenant les
+                détails du fichier. Saisir le titre pour le téléversement
+                fichier et naviguer vers l’emplacement du fichier, puis
+                sélectionner le fichier à téléverser.</para><note>
+                    <para>La taille maximale autorisée pour chaque fichier
+                    joint est définie dans un fichier de propriétés du
+                    système.</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Transfert et cession de créance - Cession de Créance</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée, une liste de
+      dossiers de transferts et de cession de créance existants est
+      affichée.</para>
+
+      <para role="TEXT">La liste peut être recherchée en saisissant les
+      critères de recherche dans le champ <guilabel
+      moreinfo="none">Identifiant Système</guilabel>, <emphasis
+      role="bold">Entité</emphasis>, <guilabel moreinfo="none">Banque de
+      référence, Donneur d’ordre</guilabel> ou <guilabel
+      moreinfo="none">Devise</guilabel> .</para>
+
+      <para role="TEXT">La liste n’est pas affichée jusqu’à ce que vous ayez
+      entré les critères de recherche et cliqué <emphasis
+      role="bold">Recherche</emphasis>. Pour afficher tous les dossiers,
+      saisissez un astérisque dans n’importe quel champ de recherche.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste de dossiers de
+      transferts et de cession de créance existants sont les suivantes
+      :<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Identifiant Système</guilabel></para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Entité</guilabel></para></entry>
+
+                <entry valign="top"><para>Entité qui a effectué le crédit
+                documentaire export.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Référence
+                bancaire</guilabel></para></entry>
+
+                <entry valign="top"><para>Le numéro de référence interne de la
+                banque notificatrice généré par le back-office pour ce crédit
+                documentaire export.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Donneur
+                d’ordre</guilabel></para></entry>
+
+                <entry valign="top"><para>Nom de la personne/du client qui
+                fait la demande.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">DEV.</guilabel></para></entry>
+
+                <entry valign="top"><para>Devise du crédit documentaire
+                transférable.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Montant</guilabel></para></entry>
+
+                <entry valign="top"><para>Montant du crédit documentaire
+                transférable.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’émission</guilabel></para></entry>
+
+                <entry valign="top"><para>Date d’émission du crédit
+                documentaire transférable.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’échéance</guilabel></para></entry>
+
+                <entry valign="top"><para>Date d’échéance du crédit
+                documentaire transférable.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Pour saisir les détails du transfert, cliquez sur l’Id
+      Système requise.</para>
+
+      <section role="ITEM">
+        <title>Formulaire de cession de créance - Détails généraux</title>
+
+        <para>Le formulaire de saisie pour transférer ou faire une cession de
+        créance de crédit documentaire export est le suivant :</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                complets de la transaction</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Bouton à droite de la ligne de
+                titre Détails généraux.) Ouvrez une fenêtre contextuelle pour
+                afficher tous les détails du crédit documentaire export
+                actuel.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Identifiant Système</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Le numéro de référence unique généré
+                par le système pour ce crédit documentaire, lors de la
+                notification de la banque notificatrice.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Référence
+                bancaire</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Le numéro de référence interne de la
+                banque notificatrice généré par le back-office pour ce Crédit
+                Documentaire export.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Date
+                d’émission</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Date d’émission du Crédit
+                documentaire transférable.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de cession de créance - Détails de l’assigné</title>
+
+        <para role="TEXT">Pour une assignation, vous devez saisir les détails
+        de l’assigné au lieu de ceux du second bénéficiaire.</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guimenu moreinfo="none">Détails de
+                l’assigné</guimenu></para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Nom et adresse du second
+                bénéficiaire. Les différents champs sont décrits ci-dessous.
+                Vous pouvez cliquer sur l’icône de la loupe pour définir ces
+                champs à partir d’une liste de clients maintenue par votre
+                entreprise.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Nom</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Nom du second bénéficiaire.
+                35 caractères maximum.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Adresse</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> (ligne 1)</para></entry>
+
+                <entry valign="top"><para>Adresse du second bénéficiaire.
+                Maximum de 3 lignes de 35 caractères chacune.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de cession de créance - Détails sur le
+        montant</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Montant
+                initial de la LC</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Montant initial du crédit
+                documentaire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Transfert
+                total </guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_check.gif"
+                                 role="CHAR_CHECK" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cochez la case pour indiquer un
+                transfert total, ou laissez la case décochée pour indiquer un
+                transfert partiel. Dans le dernier cas, vous devez entrer le
+                montant à transférer dans le champ suivant. Celui-ci doit être
+                inférieur au montant initial.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Montant
+                transféré </guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Entrez le montant à transférer. Le
+                code de devise ne peut pas être mis à jour. Si vous avez coché
+                <guilabel>Transfert total </guilabel>, ce champ est
+                automatiquement réglé sur le montant initial, et ne peut être
+                mis à jour.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de cession de créance - Instructions réservées la
+        banque</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Envoyer
+                des pièces jointes par</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Choisissez l’option d’envoi à la
+                banque notificatrice des pièces jointes à l’appui de la LC.
+                Sélectionner dans la liste déroulante : </para><para>
+                <programlisting format="linespecific">Transfert SWIFTNet FileAct 
+Transfert par télécopie 
+Transfert par courrier électronique 
+Envoi postal 
+Remise par coursier</programlisting></para><note>
+                    <para>Cette liste déroulante s’active lorsque vous ajoutez
+                    un fichier dans les <guilabel>Informations relatives au
+                    téléversement de fichier</guilabel> . Pour plus
+                    d’informations sur l’ajout d’un fichier, reportez-vous à
+                    la rubrique <emphasis>Formulaire de cession de créance -
+                    Détails du téléchargement du fichier </emphasis>.</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de cession de créance - Message à format
+        libre</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para>Message à format
+                libre</para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Vous pouvez saisir un message à
+                adressé à la banque notificatrice. Cliquez sur l’icône Phrases
+                <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_phrases.gif"/>
+                    </imageobject>
+                  </inlinemediaobject> pour sélectionner depuis une liste
+                prédéfinie.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de cession de créance - Détails du téléchargement du
+        fichier</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel moreinfo="none"> (Icônes de
+                format de fichier)</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette colonne n’a pas d’en-tête et
+                affiche les icônes du type de fichier. Ce bouton s’affiche une
+                fois que vous avez ajouté un fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Titre</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette colonne indique le titre de
+                tous les documents qui ont été téléversés afférents au crédit
+                documentaire. Ce bouton s’affiche une fois que vous avez
+                ajouté un fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none"> Nom du
+                fichier</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette colonne indique les noms de
+                fichier de tous les documents qui ont été téléversés afférents
+                au crédit documentaire. Ce bouton s’affiche une fois que vous
+                avez ajouté un fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_downloadfile.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour
+                télécharger le fichier vers le système local. Ce bouton
+                s’affiche une fois que vous avez ajouté un
+                fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_trash.gif"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour supprimer
+                le fichier téléversé. Ce bouton s’affiche une fois que vous
+                avez ajouté un fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Ajouter
+                un fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cliquez sur ce bouton pour joindre
+                un fichier à partir de votre système local afin de fournir des
+                détails supplémentaires relatifs à cette demande de crédit
+                documentaire. Il ouvrira la fenêtre contextuelle contenant les
+                détails du fichier. Saisir le titre pour le téléversement
+                fichier et naviguer vers l’emplacement du fichier, puis
+                sélectionner le fichier à téléverser.</para><note>
+                    <para>La taille maximale autorisée pour chaque fichier
+                    joint est définie dans un fichier de propriétés du
+                    système.</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Transfert et cession de créance - Editer des transactions</title>
+
+      <para role="TEXT">Cette option permet de compléter un dossier de
+      transfert et de cession de créance que vous ou un autre utilisateur avez
+      déjà commencé et enregistré.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+      visualiser une liste de dossiers de transferts et de cessions de
+      créances préparés et sauvegardés par les utilisateurs dans votre banque,
+      mais pas encore soumis aux clients parce que l’utilisateur n’a pas
+      essayé de les soumettre ou qu’il ne dispose pas de privilèges
+      suffisants.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <emphasis
+      role="bold">Identifiant Système</emphasis> pour ouvrir un message afin
+      de faire d’autres modifications.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Transfert et Cession de créance - Récupérer l'élément non
+      signé</title>
+
+      <para role="TEXT">Cette option permet de compléter un dossier de
+      transfert et de cession de créance que vous ou un autre utilisateur avez
+      déjà commencé sans avoir pu le soumettre.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+      visualiser une liste de dossiers de transferts et de cession de créance
+      à l’exportation préparés et sauvegardés par les utilisateurs dans votre
+      banque, mais pas encore soumis avec succès aux clients parce que
+      l’utilisateur ne disposait pas de privilèges suffisants. Les
+      enregistrements simplement enregistrés sans tentative d’envoi ne sont
+      pas inclus.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <guilabel
+      moreinfo="none">Identifiant Système</guilabel><guilabel moreinfo="none">
+      </guilabel>colonne pour ouvrir le message dans un mode non modifiable,
+      afin d’examiner les données et d’exécuter l’envoi.</para>
+
+      <para role="TEXT">Si vous avez une autorisation suffisante dans votre
+      profil, vous pouvez envoyer plusieurs enregistrements en une seule
+      opération directement à partir de la liste. Un bouton à la fin de la
+      page envoie tous les enregistrements sélectionnés.</para>
+
+      <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+      liste d’enregistrements qui ont été correctement transmis aux clients,
+      ainsi qu’une liste d’enregistrements dont la validation a de nouveau
+      échoué. La liste actualisée des enregistrements non signés est également
+      affichée à ce moment.</para>
+    </section>
+  </section>
+
+  <section condition="TITLE=Export LC: Message to Bank - From Existing LC;PERM=el_access;ACCESS=EL_02"
+           role="TOPIC">
+    <title>Message à l’attention de la banque</title>
+
+    <para role="TEXT">Cette section décrit la partie du menu qui traite du
+    Message à la banque et les formulaires utilisés.</para>
+
+    <section role="ITEM">
+      <title>Options de message à l’attention de la banque</title>
+
+      <para role="TEXT">Cette partie du menu contient plusieurs options de
+      transmission d’un message à format libre destiné à la banque
+      notificatrice.</para>
+
+      <para role="TEXT">Exemple d’utilisation : répondre à des notifications
+      sur des irrégularités dans vos documents présentés à la banque
+      notificatrice, ou indiquer que vous acceptez un amendement aux
+      conditions sous-jacentes du crédit documentaire initié par le donneur
+      d’ordre.<variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">À partir d’une EL
+            existante</guimenuitem></term>
+
+            <listitem>
+              <para>Cette option affiche une liste de crédits documentaires
+              export existants, à savoir, l’exportation de crédit documentaire
+              dont votre entreprise (le principal bénéficiaire) a reçu
+              notification de la part de la banque notificatrice.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Action
+            Requise</guimenuitem></term>
+
+            <listitem>
+              <para>Cette option affiche toute action en instance requise pour
+              remplir les formulaires.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Editer des
+            transactions</guimenuitem></term>
+
+            <listitem>
+              <para>Examiner, remplir et envoyer les enregistrements de
+              messages à l’attention de la banque que vous ou tout autre
+              utilisateur avez déjà créés et enregistrés, mais pas
+              soumis.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Récupérer l'élément non
+            signé</guimenuitem></term>
+
+            <listitem>
+              <para>Examiner et envoyer les enregistrements de messages à
+              l’attention de la banque que vous ou tout autre utilisateur avez
+              créés, sans pour autant avoir été soumis en raison d’une
+              insuffisance d’habilitation.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Message à la banque - D’une EL existante</title>
+
+      <para role="TEXT">Lorsque cette fonction est sélectionnée, une liste de
+      dossiers de transferts et de cession de créance existants est
+      affichée.</para>
+
+      <para role="TEXT">La liste peut être recherchée en saisissant les
+      critères de recherche dans le champ <guilabel
+      moreinfo="none">Identifiant Système</guilabel>, <emphasis
+      role="bold">Entité</emphasis>, <guilabel moreinfo="none">Banque de
+      référence, Donneur d’ordre</guilabel> ou <guilabel
+      moreinfo="none">Devise</guilabel> .</para>
+
+      <para role="TEXT">La liste n’est pas affichée jusqu’à ce que vous ayez
+      entré les critères de recherche et cliqué <emphasis
+      role="bold">Recherche</emphasis>. Pour afficher tous les dossiers,
+      saisissez un astérisque dans n’importe quel champ de recherche.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste de dossiers de
+      transferts et d’assignés existants sont les suivantes :<informaltable
+          role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>Entité qui a effectué le crédit
+                documentaire export.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le numéro de référence interne de la
+                banque notificatrice généré par le back-office pour ce crédit
+                documentaire export.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Donneur
+                d’ordre</guilabel> </para></entry>
+
+                <entry valign="top"><para>Nom de la personne/du client qui
+                fait la demande.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">DEV.</guilabel> </para></entry>
+
+                <entry valign="top"><para>Devise du crédit documentaire
+                transférable.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para>Montant du crédit documentaire
+                transférable.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’émission</guilabel> </para></entry>
+
+                <entry valign="top"><para>Date d’émission du crédit
+                documentaire transférable.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’échéance</guilabel> </para></entry>
+
+                <entry valign="top"><para>Date d’échéance du crédit
+                documentaire transférable.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Pour saisir les détails du transfert, cliquez sur l’Id
+      Système requise.</para>
+
+      <section role="ITEM">
+        <title>D’une EL existante - Détails généraux</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                complets de la transaction</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Bouton à droite de la ligne de
+                titre Détails généraux.) Ouvrez une fenêtre contextuelle pour
+                afficher tous les détails du crédit documentaire export
+                actuel.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le numéro de référence unique généré
+                par le système pour ce crédit documentaire, au moment où
+                celui-ci a été créé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Référence attribuée par le back
+                office de la banque émettrice à ce crédit documentaire une
+                fois que la banque a accusé réception de la demande initiale
+                de crédit documentaire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’émission</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date d’émission du crédit
+                documentaire.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>D’une EL existante - Message à format libre</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Message à
+                format libre</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Texte de votre message à l’attention
+                de la banque. Jusqu’à 100 lignes de 65 caractères chacune.
+                Cliquez sur l’icône Phrases <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_phrases.gif"/>
+                    </imageobject>
+                  </inlinemediaobject> pour sélectionner depuis une liste
+                prédéfinie.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>D’une EL existante - Détails du téléchargement du
+        fichier</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Ajouter
+                un fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le champ de texte et le bouton de
+                navigation, que vous pouvez éventuellement utiliser pour
+                joindre un fichier à partir de votre disque dur local pour
+                donner des détails supplémentaires relatifs à ce
+                message.</para><note>
+                    <para>La taille maximale autorisée pour chaque fichier
+                    joint est définie dans un fichier de propriétés du
+                    système.</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Message à l’attention de la banque - Action Requise</title>
+
+      <para role="TEXT">Lorsque cette fonction est activée, s’affiche une
+      liste de crédits documentaires export nécessitant une intervention de
+      votre part pour compléter le formulaire.</para>
+
+      <para role="TEXT">La liste peut être recherchée en saisissant les
+      critères de recherche dans le champ <guilabel
+      moreinfo="none">Identifiant Système</guilabel>, <emphasis
+      role="bold">Entité</emphasis>, <guilabel moreinfo="none">Banque de
+      référence, Donneur d’ordre</guilabel> ou <guilabel
+      moreinfo="none">Devise</guilabel> .</para>
+
+      <para role="TEXT">Cliquez sur <guilabel moreinfo="none">Identifiant
+      Système</guilabel> pour ouvrir un formulaire et renseigner les
+      détails.</para>
+
+      <section role="ITEM">
+        <title>Action Requise - Détails généraux</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                complets de la transaction</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Bouton à droite de la ligne de
+                titre Détails généraux.) Ouvrez une fenêtre contextuelle pour
+                afficher tous les détails du crédit documentaire export
+                actuel.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le numéro de référence unique généré
+                par le système pour ce crédit documentaire, au moment où
+                celui-ci a été créé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Référence attribuée par le back
+                office de la banque émettrice à ce crédit documentaire une
+                fois que la banque a accusé réception de la demande initiale
+                de crédit documentaire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’émission</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date d’émission du crédit
+                documentaire.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Action Requise - Message à format libre</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Message à
+                format libre</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Texte de votre message à l’attention
+                de la banque. Jusqu’à 100 lignes de 65 caractères chacune.
+                Cliquez sur l’icône Phrases <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_phrases.gif"/>
+                    </imageobject>
+                  </inlinemediaobject> pour sélectionner depuis une liste
+                prédéfinie.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Action Requise - Détails du téléchargement du fichier</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Ajouter
+                un fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le champ de texte et le bouton de
+                navigation, que vous pouvez éventuellement utiliser pour
+                joindre un fichier à partir de votre disque dur local pour
+                donner des détails supplémentaires relatifs à ce
+                message.</para><note>
+                    <para>La taille maximale autorisée pour chaque fichier
+                    joint est définie dans un fichier de propriétés du
+                    système.</para>
+                  </note></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Message à l’attention de la banque - Editer des
+      transactions</title>
+
+      <para role="TEXT">Cette option permet de compléter un dossier de message
+      à la banque que vous ou un autre utilisateur avez déjà commencé et
+      enregistré.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+      visualiser une liste des dossiers de messages à la banque préparés et
+      sauvegardés par les utilisateurs dans votre banque, mais pas encore
+      soumis parce que l’utilisateur n’a pas essayé de les soumettre ou qu’il
+      ne dispose pas de privilèges suffisants.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <emphasis
+      role="bold">Identifiant Système</emphasis> pour ouvrir un message afin
+      de faire d’autres modifications.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Message à l’attention de la banque - Récupérer l'élément non
+      signé</title>
+
+      <para role="TEXT">Cette option permet de compléter un dossier de message
+      à la banque que vous ou un autre utilisateur avez déjà commencé sans
+      avoir pu le soumettre.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+      visualiser une liste de dossiers messages à la banque préparés et
+      sauvegardés par les utilisateurs dans votre banque, mais pas encore
+      soumis parce que l’utilisateur ne disposait pas de privilèges
+      suffisants. Les enregistrements simplement enregistrés sans tentative
+      d’envoi ne sont pas inclus.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <guilabel
+      moreinfo="none">Identifiant Système</guilabel><guilabel moreinfo="none">
+      </guilabel>colonne pour ouvrir le message dans un mode non modifiable,
+      afin d’examiner les données et d’exécuter l’envoi.</para>
+
+      <para role="TEXT">Si vous avez une autorisation suffisante dans votre
+      profil, vous pouvez envoyer plusieurs enregistrements en une seule
+      opération directement à partir de la liste. Chaque enregistrement dans
+      la liste a une case que vous devez cocher pour le sélectionner. Un
+      bouton à la fin de la page envoie tous les enregistrements
+      sélectionnés.</para>
+
+      <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+      liste d’enregistrements qui ont été correctement transmis aux clients,
+      ainsi qu’une liste d’enregistrements dont la validation a de nouveau
+      échoué. La liste actualisée des enregistrements non signés est également
+      affichée à ce moment.</para>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <title>En attente</title>
+
+    <para role="TEXT">Cette fonction affiche une liste de tous les dossiers de
+    crédits documentaires export qui n’ont pas été approuvés par la banque.
+    Ceux-ci peuvent être modifiés ou soumis conformément aux exigences de tout
+    utilisateur dûment habilité.</para>
+
+    <para role="TEXT">La liste peut être recherchée en saisissant les critères
+    de recherche dans le champ <emphasis role="bold">Entité, ID système
+    </emphasis>ou <guilabel moreinfo="none">Donneur d’ordre</guilabel>
+    .</para>
+
+    <para role="TEXT">Pour afficher tous les dossiers, saisissez un astérisque
+    dans n’importe quel champ de recherche.</para>
+
+    <para role="TEXT">Un bouton de Téléchargement du fichier permet de
+    télécharger le fichier au format CSV et Tableur (format MS Excel_. Les
+    colonnes renvoyées dans la liste de crédits documentaires export en
+    instance sont les suivantes :<informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+              Système</guilabel> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+              quand il a été initié.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Entité</guilabel> </para></entry>
+
+              <entry valign="top"><para>Entité qui a effectué le crédit
+              documenatire export.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Type</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le type d’enregistrement. (Nouveau,
+              etc.) </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Statut</guilabel> </para></entry>
+
+              <entry valign="top"><para>L’état de l’EL. (incomplètes,
+              ébauches, etc.).</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Donneur
+              d’ordre</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le donneur d’ordre du crédit
+              documentaire export.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Entrée</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le numéro unique utilisé par le client
+              pour cette EL.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Piste
+              d’audit</guilabel> </para></entry>
+
+              <entry valign="top"><para>Cliquez ici pour voir les détails des
+              amendements faits par l’utilisateur dans une fenêtre
+              contextuelle. </para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>Seules les entrées incomplètes et les ébauches (non
+    autorisées) peuvent être modifiées en cliquant sur l’icône <emphasis
+    role="bold">Modifier</emphasis> <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_edit.gif"/>
+        </imageobject>
+      </inlinemediaobject> sur la colonne de gauche de chaque entrée.</para>
+
+    <para role="TEXT">Les entrées soumises ne peuvent être visualisées qu’à
+    l’aide de l’icône Affichage <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_popup.gif"/>
+        </imageobject>
+      </inlinemediaobject>.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Requête</title>
+
+    <para role="TEXT">Cette fonction affiche une liste de tous les dossiers de
+    crédits documentaires export qui ont été soumis à la banque et approuvés.
+    Ces derniers ne peuvent qu’être visualisés.</para>
+
+    <para role="TEXT">La liste peut être recherchée en saisissant les critères
+    de recherche dans le champ <emphasis role="bold">Entité, ID système, Réf.
+    banque, Donneur d’ordre, </emphasis>ou <guilabel
+    moreinfo="none">Devise</guilabel> .</para>
+
+    <para role="TEXT">La liste n’est pas affichée jusqu’à ce que vous ayez
+    entré les critères de recherche et cliqué <emphasis
+    role="bold">Recherche</emphasis>. Pour Afficher tous les dossiers, entrez
+    un astérisque dans l’un des champs de critères.</para>
+
+    <para role="TEXT">Les colonnes renvoyées dans la liste de crédit
+    documentaire export sont les suivantes :</para>
+
+    <para role="TEXT"><informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+              Système</guilabel> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+              quand il a été initié.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Entité</guilabel> </para></entry>
+
+              <entry valign="top"><para>Entité qui a effectué le crédit
+              documentaire export.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Réf.
+              bancaire</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le numéro de référence que la banque
+              utilise pour identifier ce crédit documentaire.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Donneur
+              d’ordre</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le donneur d’ordre du crédit
+              documentaire export.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Devise</guilabel> </para></entry>
+
+              <entry valign="top"><para>La devise du crédit documentaire
+              export.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Montant</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le montant du crédit documentaire
+              export.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Date
+              d’émission</guilabel> </para></entry>
+
+              <entry valign="top"><para>La date d’émission du crédit
+              documentaire export.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Statut</guilabel> </para></entry>
+
+              <entry valign="top"><para>L’état de l’EL. (incomplètes,
+              ébauches, etc.).</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>Cliquez sur les icônes d’affichage <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_popup.gif"/>
+        </imageobject>
+      </inlinemediaobject> et d’historique <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_file.gif"/>
+        </imageobject>
+      </inlinemediaobject> à gauche de chaque entrée pour afficher les
+    détails.</para>
+  </section>
+
+  <section condition="TITLE=EL Maintenance;PERM=el_access;ACCESS=EL_17"
+           role="TOPIC">
+    <title>Maintenance EL</title>
+
+    <para role="TEXT">Cette fonction permet de tenir des dossiers de crédits
+    documentaires export qui ont été créés, mais qui ne sont plus nécessaires
+    dans le système.</para>
+
+    <section role="ITEM">
+      <title>Maintenance EL - Affectation d’entité</title>
+
+      <para role="TEXT">Répertorie tous les crédits documentaires et y associe
+      une entité Cliquez sur le bouton <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs qui peuvent être
+      utilisés pour filtrer la liste. Ne remplissez que les champs requis pour
+      le filtre.</para>
+
+      <para role="TEXT">Cliquer <guimenu>Définir une entité</guimenu> puis
+      sélectionner <guilabel>Identifiant Système</guilabel>. Afin d’associer
+      une entité pour la LC, cliquez sur l’icône de
+      recherche.<inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_glass.gif"/>
+          </imageobject>
+        </inlinemediaobject> à partir du champ Entité. Cliquez sur le bouton
+      <guibutton>Soumettre</guibutton> pour terminer les modifications.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance EL - Affectation de référence</title>
+
+      <para role="TEXT">Attribuez une référence client à un dossier d’EL qui
+      n’en a actuellement aucune.</para>
+
+      <para role="TEXT">Lorsque vous sélectionnez cette option, une liste
+      d’enregistrements qui n’ont pas de référence attribuée vous est
+      présentée. Cliquez dans la colonne <emphasis role="bold">Identifiant
+      Système</emphasis> pour ouvrir un formulaire qui permet d’attribuer une
+      référence à l’enregistrement.</para>
+
+      <para role="TEXT">À noter que cette action n’est pas validée par rapport
+      à la matrice de compétence. Toutes les transactions de fichiers actuels
+      sont mises à jour.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance EL - EL à valider</title>
+
+      <para role="TEXT">Répertorie et éventuellement supprime les transactions
+      de crédits documentaires export marqués <type>à Valider</type> par
+      l’équipe des Services commerciaux de la banque émettrice. Vous ne pouvez
+      initier d’autres amendements ou messages sur une telle transaction et ne
+      pouvez utiliser ses données qu’à des fins de demande. Cliquez sur le
+      bouton <emphasis role="bold">Options de recherche</emphasis> lien pour
+      afficher les champs qui peuvent être utilisés pour filtrer la liste. Ne
+      remplissez que les champs requis pour le filtre.</para>
+
+      <para role="TEXT">Vous pouvez supprimer un ou plusieurs enregistrements
+      en une seule opération en cochant la case à gauche de l’entrée, puis en
+      cliquant sur le bouton <emphasis role="bold">Supprimer les opérations
+      sélectionnées</emphasis> en bas de la page.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance EL - EL purgées</title>
+
+      <para role="TEXT">Répertorier et éventuellement supprimer les
+      transactions refusées.</para>
+
+      <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+      visualiser une liste de dossiers de crédit documentaires export qui ont
+      été soumis, mais rejetés par la banque et recevoir l’état « Rejeté ».
+      Vous ne pouvez initier d’autres amendements ou messages sur une telle
+      transaction et ne pouvez utiliser ses données qu’à des fins de demande.
+      Cliquez sur le bouton <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs qui peuvent être
+      utilisés pour filtrer la liste. Ne remplissez que les champs requis pour
+      le filtre.</para>
+
+      <para role="TEXT">Vous pouvez supprimer un ou plusieurs enregistrements
+      en une seule opération en cochant la case à gauche de l’entrée, puis en
+      cliquant sur le bouton <emphasis role="bold">Supprimer les opérations
+      sélectionnées</emphasis> en bas de la page.</para>
+    </section>
+  </section>
+</section>

@@ -1,0 +1,16 @@
+<div *ngIf="alertLanguageControls && alertLanguageControls.length > 0">
+    <ng-container *ngFor="let languageControl of alertLanguageControls">
+        <ng-container>
+            {{languageLabel | translate}}: <b>{{languageControl.language}}</b><br>
+        </ng-container>
+
+        <div *ngIf="languageControl?.controls.length > 0">
+            <ng-container *ngFor="let langControl of languageControl?.controls">
+                <fcc-alert-editor [control]="langControl" [form]="languageForm" [langCode]="languageControl.code"
+                    [hostComponentData]="hostComponentData">
+                </fcc-alert-editor>
+            </ng-container>
+        </div>
+        <mat-divider></mat-divider>
+    </ng-container>
+</div>

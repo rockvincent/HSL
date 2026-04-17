@@ -1,0 +1,109 @@
+{
+	"productcode": "N001_FT_BILL",
+	"buttons": [
+	    {
+			"buttonName": "servicePayments",
+			"permission": "no_permission",
+			"buttonClass": "primaryButton",
+			"routerLink": "productScreen?productCode=FT&subProductCode=BILLP&tnxTypeCode=01&mode=INITIATE"
+		}
+	],
+	"tabs": [
+		{
+			"tabName": "registeredBills",
+			"listdefName": "/cash/listdef/customer/FT/customerRegisteredPayeeList",
+			"permission": "ft_billp_save",
+			"index": 0,
+			"selected": "true"
+		},
+		{
+			"tabName": "draft",
+			"listdefName": "/cash/listdef/customer/FT/customerDraftBillPaymentFTList",
+			"permission": "ft_save",
+			"index": 1,
+			"selected": "true",
+			"severalSubmit": "ft_save",
+			"commentsRequired": "false",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission":"ft_save",
+			        "localizationKey": "delete"
+		      	}
+			]
+		},
+		{
+			"tabName": "ftPendingApproval",
+			"listdefName": "/cash/listdef/customer/FT/customerPendingClientCashFTBillList",
+			"permission": "ft_access",
+			"index": 2,
+			"selected": "true",
+			"severalSubmit": "cash_ft_approve",
+			"commentsRequired": "true",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "secondaryButton deleteButton",
+			        "permission":"ft_unsigned_maintain",
+			        "localizationKey": "delete"
+		      	},
+				{
+			        "name": "return",
+			        "type": "submit",
+			        "styleClass": "secondaryButton rejectButton",
+			        "permission":"cash_ft_approve",
+			        "localizationKey": "return"
+		      	},
+		      	{
+			        "name": "approve",
+			        "type": "submit",
+			        "styleClass": "primaryButton approveButton",
+			        "permission":"cash_ft_approve",
+			        "localizationKey": "approve"
+		      	}
+			]
+		},
+		{
+			"tabName": "ftPendingAtBank",
+			"listdefName": "/cash/listdef/customer/FT/customerPendingBankCashFTBillList",
+			"permission": "ft_access",
+			"index": 3,
+			"selected": ""
+		},
+		{
+			"tabName": "ftApproved",
+			"listdefName": "/cash/listdef/customer/FT/customerApprovedBillPaymentFTList",
+			"permission": "ft_access",
+			"index": 4,
+			"selected": ""
+		},
+		{
+			"tabName": "ftRejectedCancelled",
+			"listdefName": "/cash/listdef/customer/FT/customerRejectedBillPaymentFTList",
+			"permission": "ft_access",
+			"index": 5,
+			"selected": "",
+			"severalSubmit": "ft_rejected_maintain",
+			"commentsRequired": "false",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission":"ft_rejected_maintain",
+			        "localizationKey": "delete"
+		      	}
+			]
+		},
+		{
+			"tabName": "ftRecurring",
+			"listdefName": "/cash/listdef/customer/FT/customerRecurringCashFTBillList",
+			"permission": "ft_recurringpayment_access",
+			"index": 6,
+			"selected": ""
+		}
+	]
+}

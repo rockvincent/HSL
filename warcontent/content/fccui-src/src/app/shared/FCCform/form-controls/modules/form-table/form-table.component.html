@@ -1,0 +1,164 @@
+<ng-container [formGroup]="form" fccFormResolver>
+  <div class="p-col-12 p-0" [dir]="dir">
+    <div *ngIf = "control.params.subType !== 'mat'" class="ui-table">
+      <p-table 
+        formControlName="{{ control.key }}"
+        id="{{ control.key }}"
+        [columns]="control.params.columns"
+        [(selection)]="control.params.selectedRow"
+        [value]="control.params.data"
+        class="fcc-ui-table"
+        [responsive]="true"
+        (onRowSelect)="onFormTableRowSelect($event, control.key)"
+        (onRowUnselect)="onFormTableRowUnSelect($event, control.key)"
+        (onHeaderCheckboxToggle)="onFormTableHeaderCheckboxToggle($event,control.key)">
+        <ng-template pTemplate="header" let-columns>
+          <tr>
+            <th
+              scope="col"
+              tabindex="0"
+              *ngIf="control.params.checkBoxRequired"
+              title="{{ 'selectAll' | translate }}"
+              attr.text="{{ 'selectAll' | translate }}"
+              attr.aria-label="{{ 'selectAll' | translate }}"
+              role="checkbox"
+              dir="{{ dir }}"
+              class="checkboxWidth"
+            >
+              <p-tableHeaderCheckbox ariaLabel="{{ 'selectRow' | translate }}"></p-tableHeaderCheckbox>
+            </th>
+
+            <th
+              tabindex="0"
+              id="header"
+              scope="col"
+              *ngFor="let cols of control.params.columns"
+              [ngStyle]="{ width: cols.width, 'text-align': 'center' }"
+            >
+              {{ cols.header | translate }}
+            </th>
+            <th
+              tabindex="0"
+              scope="col"
+              *ngIf="control.params.hasActions"
+              id="col"
+              class="actionHeader"
+            >
+              {{"action"|translate}}
+            </th>
+          </tr>
+        </ng-template>
+        <ng-template
+          pTemplate="body"
+          let-rowData
+          let-columns="{{ control.params.columns }}"
+          let-index="rowIndex"
+        >
+          <tr class="rowDataStyle" tabindex="0">
+            <td role="checkbox" *ngIf="control.params.checkBoxRequired" dir="{{ dir }}">
+              <p-tableCheckbox
+                *ngIf="!rowData.disable"
+                title="{{ 'selectRow' | translate }}"
+                class="ellipisis"
+                [value]="rowData"
+                [disabled]="rowData.disable"
+                ariaLabel="{{ 'selectRow' | translate }}"
+              >
+              </p-tableCheckbox>
+            </td>
+            <td scope="col" tabindex="-1"
+              *ngFor="let cols of control.params.columns"
+              [ngStyle]="{ 'text-align': 'center' }"
+              class="displayChevron"
+            >
+              <span  tabindex="0">{{ rowData[cols.header] }}</span>
+            </td>
+            <td *ngIf="control.params.hasActions" class="actionColumn">
+              <span
+                *ngFor="let action of control.params.actions"
+                [ngSwitch]="action.type"
+              >
+                <span *ngSwitchCase="'EDIT'">
+                  <img
+                    class="iconImage"
+                    tabindex="0"
+                    (click)="onClickEdit('edit', action.name, rowData)"
+                    src="{{
+                      context
+                    }}/content/FCCUI/assets/icons/edit_small.svg"
+                    alt="Edit"
+                  />
+                </span>
+                <span *ngSwitchCase="'DISCARD'">
+                  <img
+                    class="iconImage"
+                    tabindex="0"
+                    (click)="onClickDiscard('discard', action.name, index)"
+                    src="{{
+                      context
+                    }}/content/FCCUI/assets/icons/delete_small.svg"
+                    alt="Delete"
+                  />
+                </span>
+              </span>
+            </td>
+          </tr>
+        </ng-template>
+      </p-table> 
+    </div>
+    <!-- TODO :: sorting to be implemented-->
+    <div *ngIf="control.params.hasError">
+      <br>
+      <span *ngIf="control.params.hasError" id="invalid-error-text" class="invalid-error-text">
+        {{errorHeader | translate}}: {{ control.params.message }}
+      </span>
+      <br><br><br>
+    </div>
+    <div *ngIf = "control.params.subType === 'mat' && dataSource.data.length > 0" class="mat-fcc-form-table-container">     
+      <table mat-table [dataSource]="dataSource" [id]="control.params.key" matSort>
+        <ng-container matColumnDef="{{column}}" *ngFor="let column of columnsList">
+          <th mat-header-cell *matHeaderCellDef [style.width]="widthObject[column]"> {{ column | translate }} </th>
+          <td mat-cell *matCellDef="let dataObject; let i = index;" class="break-word">
+            <span *ngIf="dataObject[column]; else noData" class="mat-data"
+                  title="{{dataObject[column]}}" innerHTML="{{dataObject[column]}}">              
+            </span>
+            <ng-template #noData>
+              <span>—</span>
+            </ng-template>
+          </td>
+        </ng-container>
+        <ng-container matColumnDef="actions" stickyEnd>
+          <th mat-header-cell *matHeaderCellDef [style.width]="widthObject['actions']"> {{ 'action' | translate }} </th>
+          <td mat-cell *matCellDef="let element;let i = index;">
+            <span *ngFor="let action of getActionsList()">
+              <span *ngIf="action ==='View' && showView(element)" title="{{action | translate}}">
+                <img class="iconImage fcc-view-file-icon" tabindex="0" (click)="onClickFormTableAction(action, control.key, i, element)"
+                (keyup.enter)="onClickFormTableAction(action, control.key, i, element)" src="{{contextPath}}/content/FCCUI/assets/icons/view.svg"
+                alt="{{action | translate}}"/>
+              </span>
+              <span *ngIf="action ==='Download'">
+                <a (click)="onClickFormTableAction(action, control.key, i, element)"
+                attr.aria-label = "{{'download' | translate}}" title = "{{'download' | translate}}"
+                style="cursor: pointer" href="javascript:void(0)" tabindex="0" >
+                <em class="pi pi-download fcc-icon fcc-download-icon" aria-label="Download File"  tabindex="0"></em>
+                </a>
+              </span>
+              <span *ngIf="action ==='Edit'" title="{{'edit' | translate}}" (click)="onClickFormTableAction(action, control.key, i, element)"
+                (keyup.enter)="onClickFormTableAction(action, control.key, i, element)">
+                <img class="iconImage" tabindex="0" src="{{contextPath}}/content/FCCUI/assets/icons/edit_small.svg" alt="Edit" />
+              </span>
+              <span *ngIf="action ==='Discard'" title="{{'delete' | translate}}" (click)="onClickFormTableAction(action, control.key, i, element)"
+                (keyup.enter)="onClickFormTableAction(action, control.key, i, element)">
+                <img class="iconImage" tabindex="0" src="{{contextPath}}/content/FCCUI/assets/icons/delete_small.svg" alt="Delete" />
+              </span>
+
+            </span>
+          </td>
+        </ng-container>
+        <tr mat-header-row *matHeaderRowDef="getColumnList()"></tr>
+        <tr mat-row *matRowDef="let row; columns: getColumnList()"></tr>
+      </table>
+    </div>
+    <!-- TODO :: Call custom paginator here -->
+  </div>
+</ng-container>

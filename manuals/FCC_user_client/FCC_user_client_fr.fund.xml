@@ -1,0 +1,1409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title><xi:include href="../entities_fr.xml" xpointer="ent_Fund_T"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+  <para>Dans une transaction d’échange à l’international, vous pourrez
+  utiliser ce <xi:include href="../entities_fr.xml" xpointer="ent_Fund_T"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> module (TF) afin de demander un
+  transfert de fonds, pour lequel la banque (appelée la banque donneur
+  d’ordre) pourra envoyer un accusé de réception en fonction de la réussite de
+  l’opération.</para>
+
+  <section>
+    <title>Tour d’horizon</title>
+
+    <para>La fonction <xi:include href="../entities_fr.xml"
+    xpointer="ent_Fund_T" xmlns:xi="http://www.w3.org/2001/XInclude"/> le
+    module est une simple fonctionnalité de Gestion de trésorerie. Il vous
+    permet, au nom de votre entreprise (le demandeur), de réaliser deux types
+    de transfert: <type>Interne</type>, auquel vous recourez afin de
+    transférer des fonds entre deux comptes dont votre entreprise est
+    titulaire, et <type>Sortant</type>, auquel vous recourez lorsqu’un
+    bénéficiaire externe est le destinataire du transfert, avec,
+    éventuellement, une autre institution bancaire servant d’intermédiaire. Un
+    transfert sortant est également appelé transfert à un tiers.</para>
+  </section>
+
+  <section>
+    <title>Fonctions</title>
+
+    <para>Le menu de ce module présente les groupes de fonctions suivants.
+    Elles sont toutes présentées essentiellement telles que décrites dans le
+    chapitre <emphasis>Fonctions</emphasis>.</para>
+
+    <para>Toutefois, le module <xi:include href="../entities_fr.xml"
+    xpointer="ent_Fund_T" xmlns:xi="http://www.w3.org/2001/XInclude"/> étant
+    associé à un événement unique (l’envoi de la demande de transfert et la
+    réponse de la banque), aucune fonction n’est prévue pour envoyer des
+    amendements ou des messages à format libre à la banque.</para>
+
+    <variablelist>
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Initiation</guimenuitem></term>
+
+        <listitem>
+          <para>Envoyer une demande de transfert de fonds.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+
+    <para>La fonction <guimenuitem role="bold">Transfert de fonds en
+    attente</guimenuitem>, <guimenuitem role="bold">Demande de transfert de
+    fonds</guimenuitem>et <guimenuitem role="bold">Maintenance de transfert de
+    fonds</guimenuitem> parties du menu telles que décrites dans le chapitre
+    <emphasis>Fonctions</emphasis>.</para>
+  </section>
+
+  <section>
+    <title>Initiation de transfert de fonds</title>
+
+    <para>Cette section décrit la fonction Initiation de transfert de fonds et
+    les formulaires y afférents.</para>
+
+    <section>
+      <title>Fonctions Initiation de transfert de fonds</title>
+
+      <para>Cette partie du menu contient plusieurs fonctions, offrant
+      différentes manières de demander un transfert de fonds.</para>
+
+      <section>
+        <title>Interne</title>
+
+        <para>Créer une demande de transfert de fonds pour un transfert entre
+        deux comptes dont votre entreprise est titulaire et qui sont dans la
+        même banque.</para>
+
+        <para>Cette fonction affiche un formulaire vierge. Le formulaire
+        électronique demande quelques informations, telles que les comptes
+        donneur d’ordre et bénéficiaire, ainsi que la devise et le montant du
+        transfert.</para>
+      </section>
+
+      <section>
+        <title>Sortant</title>
+
+        <para>Créer une demande de transfert de fonds pour un transfert d’un
+        compte appartenant à votre entreprise vers un bénéficiaire
+        externe.</para>
+
+        <para>Cette fonction affiche un formulaire vierge. Ce formulaire est
+        semblable au formulaire de transfert interne, mais il contient des
+        champs de saisie supplémentaires, tels que les informations relatives
+        au bénéficiaire, à la devise du compte bénéficiaire et à
+        l’établissement financier tenant le compte.</para>
+      </section>
+
+      <section id="FT_from_template">
+        <title>À partir d’un Modèle</title>
+
+        <para>Créer une demande ou un modèle de transfert de fonds à partir
+        d’un modèle que vous avez créé précédemment.</para>
+
+        <para>La plupart des informations relatives à la transaction sont
+        communiquées par défaut, à l’exception des données clé, telles que la
+        date d’échéance ou la devise ainsi que le montant du nouveau transfert
+        de fonds.</para>
+
+        <para>Cette fonction affiche une liste de vos modèles de transfert de
+        fonds existants. Il est possible d’effectuer une recherche dans la
+        liste en saisissant des critères de recherche dans les <guilabel
+        moreinfo="none">Référence</guilabel> et/ou <guilabel
+        moreinfo="none">Description</guilabel> en haut de la page.</para>
+
+        <para>Les colonnes montrent le <guilabel
+        moreinfo="none">Référence</guilabel> et <guilabel
+        moreinfo="none">Description</guilabel> de chaque modèle. Vous pouvez
+        modifier la description d’un modèle en cliquant sur l’icône <guiicon
+        moreinfo="none">Modifier</guiicon> <inlinemediaobject>
+            <imageobject>
+              <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                         width="4mm"/>
+            </imageobject>
+          </inlinemediaobject> , ou supprimer un modèle en cliquant sur la
+        colonne <guibutton moreinfo="none">Supprimer</guibutton>
+        <inlinemediaobject>
+            <imageobject>
+              <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                         width="4mm"/>
+            </imageobject>
+          </inlinemediaobject> .</para>
+
+        <para>Cliquez dans la colonne <guilabel
+        moreinfo="none">Référence</guilabel> pour ouvrir un nouveau formulaire
+        de transfert de fonds, rempli avec les données du modèle sélectionné.
+        Après avoir renseigné le formulaire, vous pourrez le sauvegarder sous
+        la forme d’un nouveau transfert de fonds ou d’un nouveau
+        modèle.</para>
+      </section>
+
+      <section id="FT_copy_from_lc">
+        <title>Sortant à partir d’une lettre de crédit</title>
+
+        <para>Créer une demande ou un modèle de transfert de fonds à partir
+        d’une demande de Lettre de crédit existante. Utilisée d’une manière
+        semblable à <guisubmenu>À partir d’un Modèle</guisubmenu>.</para>
+
+        <para>Cette fonction affiche une liste de vos lettres de crédit
+        existantes - c’est-à-dire les demandes dont la banque a accusé
+        réception. Il est possible d’effectuer une recherche dans la liste en
+        saisissant des critères de recherche dans les <guilabel
+        moreinfo="none">Identifiant Système</guilabel>, <guilabel
+        moreinfo="none">Référence bancaire</guilabel>, <guilabel
+        moreinfo="none">Bénéficiaire</guilabel> et/ou <guilabel
+        moreinfo="none">Devise</guilabel> en haut de la page.</para>
+
+        <para>Les colonnes montrent le <guilabel moreinfo="none">Identifiant
+        Système</guilabel> (attribué par <xi:include href="../entities_fr.xml"
+        xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>),
+        <guilabel moreinfo="none">Référence bancaire</guilabel>, <guilabel
+        moreinfo="none">Bénéficiaire</guilabel>, <guilabel
+        moreinfo="none">Devise</guilabel>, <guilabel
+        moreinfo="none">Montant</guilabel>, <guilabel moreinfo="none">Date
+        d’émission</guilabel> et <guilabel moreinfo="none">Date
+        d’échéance</guilabel> de chaque lettre de crédit.</para>
+
+        <note>
+          <para>La liste affiche également les enregistrements qui ont été
+          initiés, mais qui ont été rejetés par la banque. Ceux-ci ont
+          <literal>-- Non traités --</literal> dans le champ
+          <guilabel>Référence bancaire</guilabel> colonne.</para>
+        </note>
+
+        <para>Cliquez dans la colonne <guilabel moreinfo="none">Identifiant
+        Système</guilabel> colonne pour ouvrir un nouveau formulaire de
+        transfert de fonds, rempli avec les données de la Lettre de crédit
+        existante sélectionnée. Après avoir renseigné le formulaire, vous
+        pourrez le sauvegarder sous la forme d’un nouveau transfert de fonds
+        ou d’un nouveau modèle.</para>
+      </section>
+
+      <section>
+        <title>Récupérer la version préliminaire</title>
+
+        <para>Comme décrit au chapitre <emphasis>Fonctions</emphasis>.</para>
+      </section>
+
+      <section>
+        <title>Récupérer les éléments non contrôlés</title>
+
+        <para>Comme décrit au chapitre <emphasis>Fonctions</emphasis>.</para>
+      </section>
+    </section>
+
+    <section condition="TITLE=Transfert de Fonds - Initiation;PERM=ft_access;ACCESS=FT_01"
+             role="TOPIC">
+      <title>Formulaire Initiation</title>
+
+      <para>Le formulaire de saisie servant à créer une demande de transfert
+      de fonds comporte plusieurs sections. Le formulaire comprend des
+      différences mineures, selon que l’action est un transfert interne ou un
+      transfert sortant. Elles sont décrites aux emplacements correspondants
+      dans cette section.</para>
+
+      <section role="ITEM">
+        <title>Détails Généraux</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce transfert
+                de fonds.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant du modèle</guilabel>
+                </para></entry>
+
+                <entry valign="top"><para>(<inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject>)</para></entry>
+
+                <entry valign="top"><para>Nom du modèle que vous créez. 20
+                caractères maximum. Obligatoire si vous cliquez
+                <guibutton>Enregistrer sous forme de
+                modèle</guibutton>.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                Client</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Nom, pour une utilisation au sein de
+                votre entreprise, pour le transfert de fonds que vous créez.
+                34caractères maximum. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                la demande</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date à laquelle la création de la
+                demande de transfert de fonds a été commencée <xi:include
+                href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/>. La date par
+                défaut est le jour ouvrable en cours.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’exécution</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date à laquelle vous souhaitez que
+                le transfert soit exécuté.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Devise du
+                transfert de fonds</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Devise dans laquelle vous souhaitez
+                que le transfert soit exécuté.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu
+                moreinfo="none">Informations relatives au demandeur</guimenu>
+                </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Nom et adresse du demandeur et,
+                éventuellement, de l’entité (au sein de la société candidate)
+                faisant la demande. Les différents champs sont décrits
+                ci-dessous. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel>Entité</guilabel></entry>
+
+                <entry valign="top"><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></entry>
+
+                <entry valign="top"><para>Entité faisant la demande. Ce champ
+                n’apparaît que si votre entreprise possède des entités
+                définies et que vous êtes rattaché à une ou plusieurs entités.
+                Si vous êtes rattaché à plus d’une entité, cliquez sur l’icône
+                de loupe pour en sélectionner une. Si vous êtes rattaché à une
+                seule entité, le champ est prédéfini sur cette entité et ne
+                peut pas être modifié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Nom</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom du demandeur. 35 caractères
+                maximum pour le nom. Par défaut, le nom de votre entreprise.
+                </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Adresse</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> (ligne1)</para></entry>
+
+                <entry valign="top"><para>Adresse du demandeur. Maximum de 3
+                lignes de 35 caractères chacune. Par défaut, l’adresse de
+                votre entreprise. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Référence</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Chaîne polyvalente à utiliser à
+                titre de référence pour les données dans cette section. 34
+                caractères maximum.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Compte
+                donneur d’ordre</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro du compte à partir duquel les
+                fonds seront transférés. Vous pouvez utiliser le bouton en
+                haut à droite de ce champ pour choisir dans une liste de
+                comptes.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu
+                moreinfo="none">Informations relatives au
+                bénéficiaire</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Informations relatives au
+                bénéficiaire. Le contenu dépend du type de
+                transfert.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <!-- <para role="TEXT">For the Internal Transfer:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="3.0*" />
+
+          <colspec colname="c2" colwidth="1.0*" />
+
+          <colspec colname="c3" colwidth="6.0*" />
+
+          <tbody>
+            <row>
+              <entry valign="top"><para><guilabel moreinfo="none">Beneficiary
+              account</guilabel></para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" role="CHAR_EXCLA" 
+                               width="2mm" />
+                  </imageobject>
+                </inlinemediaobject><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif" role="CHAR_ACTION" 
+                               width="3mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>The account to be credited must be
+              entered, with the usual popup window capability to inquire the
+              list of predefined accounts.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT">And for the Outgoing Transfer:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="3.0*" />
+
+          <colspec colname="c2" colwidth="1.0*" />
+
+          <colspec colname="c3" colwidth="6.0*" />
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Name</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" role="CHAR_EXCLA" 
+                               width="2mm" />
+                  </imageobject>
+                </inlinemediaobject><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif" role="CHAR_ACTION" 
+                               width="3mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>A maximum of 35 characters for the
+              name of the beneficiary. It can be fetched from the list of
+              predefined customer counterparties of the
+              company.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Address</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" role="CHAR_EXCLA" 
+                               width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> (line 1)</para></entry>
+
+              <entry valign="top"><para>A maximum of 3 lines of 35 characters
+              each.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Reference</guilabel> </para></entry>
+
+              <entry valign="top"><para></para></entry>
+
+              <entry valign="top"><para>A maximum of 34 characters to attach a
+              multi-purpose string associated with the beneficiary to which
+              the transfer is targeted.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Beneficiary
+              Account</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" role="CHAR_EXCLA" 
+                               width="2mm" />
+                  </imageobject>
+                </inlinemediaobject><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif" role="CHAR_ACTION" 
+                               width="3mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>The account to be credited must be
+              entered, with the usual popup window inquiry.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Account
+              Currency</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" role="CHAR_EXCLA" 
+                               width="2mm" />
+                  </imageobject>
+                </inlinemediaobject><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif" role="CHAR_ACTION" 
+                               width="3mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Then the currency of the account above
+              must be specified with the list of available
+              currencies.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>-->
+      </section>
+
+      <!-- <section role="ITEM">
+      <title>Transfer Details</title>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="3.0*" />
+
+          <colspec colname="c2" colwidth="1.0*" />
+
+          <colspec colname="c3" colwidth="5.0*" />
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Field</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Fund
+              Transfer Amount</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" role="CHAR_EXCLA" 
+                               width="2mm" />
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif" role="CHAR_ACTION" 
+                               width="3mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>The currency code (three alphabetic
+              characters) and amount (whose length cannot exceed 15 characters
+              including the delimiters) of the requested transfer.
+              </para><para>An action triggered on the usual
+              <guiicon>search</guiicon> icon lets the user search for the
+              currency code.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Forward
+              Contract Number</guilabel> </para></entry>
+
+              <entry valign="top"><para></para></entry>
+
+              <entry valign="top"><para>A maximum of 34 characters for the
+              client to specify the number of a forward contract to use if
+              required by the current transfer.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Charges
+              Borne By</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_radio.gif" role="CHAR_RADIO"
+                               width="3mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>This field is only available for the
+              outgoing transfers and presents a choice between the applicant
+              and the beneficiary to indicate the party who will bear the fund
+              transfer charges. It is set to the applicant by
+              default.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Message</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif" role="CHAR_ACTION" 
+                               width="3mm" />
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>A text area of up to 100 lines of 65
+              characters for any message related to the fund transfer. This
+              could be a message given by the applicant to the beneficiary to
+              describe the payment it is related to.</para><para>The
+              predefined phrases can be called through the dedicated popup
+              window.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>-->
+
+      <!-- Multi beneficiary version-->
+
+      <section role="ITEM">
+        <title>Informations relatives au bénéficiaire</title>
+
+        <para>Vous pouvez ajouter plusieurs bénéficiaires. Cliquer
+        <guibutton>Ajouter un bénéficiaire</guibutton> pour ouvrir un
+        sous-formulaire afin d’ajouter chacun d’eux.</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry><guilabel moreinfo="none">Compte
+                Bénéficiaire</guilabel></entry>
+
+                <entry><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></entry>
+
+                <entry><para>Numéro du compte à créditer. Utiliser l’icône de
+                loupe pour choisir dans une liste de comptes.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Nom du
+                bénéficiaire</guilabel></para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Nom du bénéficiaire. 34 caractères
+                maximum. Rempli automatiquement lorsque vous utilisez l’icône
+                de loupe pour choisir le compte.</para></entry>
+              </row>
+
+              <row>
+                <entry><guilabel>Adresse</guilabel></entry>
+
+                <entry/>
+
+                <entry><para>(Uniquement pour un transfert sortant) Adresse du
+                bénéficiaire. Maximum de 3 lignes de 35 caractères
+                chacune.</para></entry>
+              </row>
+
+              <row>
+                <entry><guilabel>Montant bénéficiaire</guilabel></entry>
+
+                <entry><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></entry>
+
+                <entry><para>Montant à transférer. La devise est renseignée
+                automatiquement lorsque vous utilisez l’icône de loupe pour
+                choisir le compte.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Référence
+                du transfert</guilabel></para></entry>
+
+                <entry valign="top"><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></entry>
+
+                <entry valign="top"><para>Chaîne polyvalente à utiliser à
+                titre de référence associée au bénéficiaire. 12 caractères
+                maximum.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Informations relatives au transfert</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Montant
+                du transfert de fonds</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Code devise (trois caractères
+                alphabétiques) et montant (15caractères maximum, délimiteurs
+                inclus) du transfert de fonds. Cliquez sur l’icône de la loupe
+                pour définir le code de la devise.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">No. de
+                contrat à terme de gré à gré</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Numéro d’un contrat à terme de gré à
+                gré à utiliser, le cas échéant. 34 caractères
+                maximum.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Frais
+                assumés par</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_radio.gif"
+                                 role="CHAR_RADIO" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Uniquement pour un transfert
+                sortant). Indiquez qui, du demandeur ou du bénéficiaire,
+                assumera les frais entraînés par le transfert de fonds. Par
+                défaut, le demandeur.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Message</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Champ de texte, que vous pouvez
+                éventuellement utiliser pour tout message relatif au transfert
+                de fonds. Il pourrait s’agir d’un message adressé au
+                bénéficiaire afin de décrire le paiement auquel il se
+                rapporte. Jusqu’à 100lignes de 65caractères
+                chacune.</para><para>Vous pouvez utiliser le bouton en haut à
+                droite de ce champ pour sélectionner des expressions
+                prédéfinies à insérer dans le texte.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <!-- End multibeneficiary version -->
+
+      <section role="ITEM">
+        <title>Informations relatives à la banque</title>
+
+        <para>Les transferts interne et sortant diffèrent par le nombre de
+        banques pouvant être sélectionnées. Pour un transfert interne, seule
+        la banque destinataire de la demande (également appelée banque donneur
+        d’ordre) peut être sélectionnée. Pour un transfert sortant ou de
+        tiers, on peut également indiquer les éléments Banque du bénéficiaire
+        et Banque intermédiaire.</para>
+
+        <para>Pour un transfert interne, les informations relatives à la
+        banque donneur d’ordre apparaissent dans deux champs supplémentaires
+        dans la section Informations relatives au transfert, de la manière
+        suivante:</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom de la
+                Banque</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Banque donneur d’ordre, c’est-à-dire
+                la banque à laquelle vous voulez envoyer votre demande de
+                transfert de fonds. La liste déroulante affiche les banques en
+                relation avec votre entreprise.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                des émetteurs</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>La référence (chaîne polyvalente
+                qui, par exemple, peut identifier la ligne de responsabilité)
+                sous laquelle la transaction doit être enregistrée. La liste
+                déroulante affiche les références définies pour la banque
+                donneur d’ordre sélectionnée ci-dessus.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para>Pour un transfert sortant, les informations relatives à la
+        banque figurent dans une section distincte du formulaire Informations
+        relatives à la banque.</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Banque
+                donneur d’ordre</guimenu> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Banque à laquelle vous voulez
+                adresser votre demande de transfert de fonds. Les différents
+                champs sont décrits ci-dessous.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom de la
+                Banque</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom de la banque La liste déroulante
+                affiche une liste de banques en relation avec votre
+                entreprise.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                des émetteurs</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>La référence (chaîne polyvalente
+                qui, par exemple, peut identifier la ligne de responsabilité)
+                sous laquelle la transaction doit être enregistrée. La liste
+                déroulante affiche les références définies pour la banque
+                donneur d’ordre sélectionnée ci-dessus.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Banque
+                détenant le compte</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Banque où se trouve le compte du
+                bénéficiaire Les différents champs sont décrits
+                ci-dessous.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom de la
+                Banque</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Nom de la banque 35caractères
+                maximum. Utilisez l’icône de loupe pour sélectionner parmi une
+                liste de contreparties bancaires potentielles que votre
+                entreprise maintient.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Adresse</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Adresse de la banque. Jusqu’à 3
+                lignes de 35 caractères maximum.</para></entry>
+              </row>
+
+              <row>
+                <entry><guilabel moreinfo="none">Code BIC
+                (SWIFT)</guilabel></entry>
+
+                <entry/>
+
+                <entry>Code BIC de la banque</entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Banque
+                intermédiaire</guimenu> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Facultatif) banque servant
+                d’intermédiaire pour le transfert de fonds. Les différents
+                champs sont décrits ci-dessous.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom de la
+                Banque</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Nom de la banque 35caractères
+                maximum. Utilisez l’icône de loupe pour sélectionner parmi une
+                liste de contreparties bancaires potentielles que votre
+                entreprise maintient.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Adresse</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Adresse de la banque. Jusqu’à 3
+                lignes de 35 caractères maximum.</para></entry>
+              </row>
+
+              <row>
+                <entry><guilabel moreinfo="none">Code BIC
+                (SWIFT)</guilabel></entry>
+
+                <entry/>
+
+                <entry>Code BIC de la banque</entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Instructions pour la banque</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Envoyer
+                le transfert de fonds par</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Uniquement pour un transfert
+                sortant) Procédé auquel vous voulez que la banque d’ordre
+                emploie pour envoyer le transfert de fonds à la banque du
+                bénéficiaire. Les procédés disponibles sont les
+                suivants:</para><programlisting format="linespecific">SWIFT Télex Courrier Courrier recommandé</programlisting></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Compte de
+                frais</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro du compte que vous souhaitez
+                que la banque donneur d’ordre utilise pour tous les frais et
+                commissions afférents à la transaction.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Autres
+                informations</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Toute information supplémentaire qui
+                ne rentrerait dans aucun des énoncés ci-dessus. Maximum de 100
+                lignes de 65 caractères chacune.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Informations relatives au téléversement de fichier
+        optionnel</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Informations relatives au téléversement de
+                fichier optionnel</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Champ de texte et bouton Parcourir,
+                qui peuvent éventuellement être utilisés pour joindre un
+                fichier depuis votre disque dur local afin de donner des
+                détails supplémentaires concernant cette demande de
+                transfert.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section>
+      <title>Opérations</title>
+
+      <para>Les opérations que vous pouvez effectuer à partir des pages
+      d’initiation de transfert de fonds sont répertoriées ci-dessous. Pour
+      chacune d’elles, une fenêtre contextuelle vous demande de confirmer
+      votre choix.</para>
+
+      <informaltable>
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="1.0*"/>
+
+          <colspec colname="c2" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry nameend="c2" namest="c1"
+              valign="top"><para>Opération</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="middle"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_save.gif"
+                               role="ICON_SAVE" width="10mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Sauvegarder</guiicon> </para></entry>
+
+              <entry valign="top"><para>Sauvegarder les détails de la
+              transaction en tant qu’ébauche. La demande de transfert de fonds
+              reste sous forme d’enregistrement en attente et n’est pas encore
+              envoyée à la banque donneur d’ordre. Aucun champ obligatoire
+              n’est validé à ce stade.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_submit.gif"
+                               role="ICON_SUBMIT" width="10mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Soumettre</guiicon> </para></entry>
+
+              <entry valign="top"><para>Envoyer la demande de transfert de
+              fonds à la banque donneur d’ordre. Effectuez cette transaction
+              lorsque toutes les données de la transaction demandées (et
+              obligatoires) ont été saisies et que l’enregistrement qui en
+              résulte est prêt pour envoi.</para><para>En fonction de votre
+              niveau d’autorité (en particulier le montant que vous êtes
+              habilité à valider sans signature supplémentaire), la demande
+              est envoyée aux services administratifs des Services commerciaux
+              de la banque, ou elle reste non signée dans l’espace de travail
+              du client.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_preview.gif"
+                               role="ICON_PREVIEW" width="10mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Prévisualiser</guiicon> </para></entry>
+
+              <entry valign="top"><para>Cette action est proposée en mode non
+              modifiable seulement (consultation d’un dossier non contrôlé)
+              Ouvrir une nouvelle fenêtre contextuelle avec les détails de
+              l’enregistrement non signé, ce qui permet d’imprimer facilement
+              son contenu.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_template.gif"
+                               role="ICON_TEMPLATE" width="10mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Modèle</guiicon> </para></entry>
+
+              <entry valign="top"><para>Sauvegarder les données de la
+              transaction saisies en tant que modèle. Le nom du modèle est
+              donné dans le <guilabel moreinfo="none">Identifiant du
+              modèle</guilabel> champ, qui est donc obligatoire. Si un modèle
+              existant porte déjà ce nom, il est remplacé par le nouveau nom.
+              </para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_cancel.gif"
+                               role="ICON_CANCEL" width="10mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Annuler</guiicon> </para></entry>
+
+              <entry valign="top"><para>Quitter la page en cours et retourner
+              au menu principal transfert de fonds.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_help.gif"
+                               role="ICON_HELP" width="10mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Aide</guiicon> </para></entry>
+
+              <entry valign="top"><para>Ouvrir une fenêtre contextuelle
+              affichant les pages d’aide en ligne.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section condition="TITLE=Transfert de Fonds - Demande et Maintenance;PERM=ft_access;ACCESS=FT_17"
+           role="TOPIC">
+    <title>Demande et maintenance</title>
+
+    <para>La fonction <guimenuitem role="bold">Transfert de fonds en
+    attente</guimenuitem>, <guimenuitem role="bold">Demande de transfert de
+    fonds</guimenuitem>et <guimenuitem role="bold">Maintenance de transfert de
+    fonds</guimenuitem> parties du menu telles que décrites dans le chapitre
+    <emphasis>Fonctions</emphasis>.</para>
+  </section>
+</chapter>

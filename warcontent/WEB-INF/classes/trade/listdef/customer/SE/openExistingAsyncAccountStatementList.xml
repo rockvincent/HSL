@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" default_order="ref_id" default_order_type="d" page="10" data_key="ref_id">
+	
+	<column name="ref_id" align="center" width="10em" loca_key="REFERENCEID" hidden="y"/>
+	<column name="entity" align="left" width="20%" loca_key="ENTITY" hidden="y"/>
+	<column name="statement_file_name" align="left" width="20%" loca_key="DOCUMENT_NAME"/>
+	<column name="account_number" align="center" width="18%" loca_key="ACCOUNT_NO"/>
+	<column name="appl_date" align="left" width="12%" loca_key="STATEMENT_REQUESTED_DATE"/>
+    <column name="statement_start_date" align="left" width="12%" loca_key="STATEMENT_START_DATE"/>  
+    <column name="statement_end_date" align="left" width="12%" loca_key="STATEMENT_END_DATE"/>    
+    <column name="file_upload_status" align="left" width="12%" loca_key="UPLOAD_STATUS">
+		<script>
+			value = value + "_ASTMT";
+			value;
+		</script>
+	</column>
+	
+	<column name="action" align="right" width="7%" loca_key="ACTIONS">
+		<url action="y">
+			<parameter name="PRODUCT_CODE" column="product_code"/>
+			<parameter name="SUB_PRODUCT_CODE" column="sub_product_code"/>
+			<parameter name="FILE_UPLOAD_STATUS" column="file_upload_status"/>
+			<parameter name="ACCOUNT_NO" column="account_number"/>
+			<parameter name="ENTITY" column="entity"/>
+			<parameter name="TRANSACTION_STAT_CODE" business_code="N004_ACKNOWLEDGED"/>
+			<parameter name="ACTION_FILTER" value="STMTD"/>
+		</url>
+	</column>
+	
+	<column name="tnx_id" hidden="y"/>
+	<column name="tnx_stat_code" hidden="y"/>
+	<column name="tnx_type_code" hidden="y"/>
+	<column name="product_code" hidden="y"/>
+	<column name="sub_product_code" hidden="y"/>
+	<column name="se_type" hidden="y"/>
+	<column name="attachment_id" hidden="y"/>
+	<!-- parameters -->
+	<parameter
+		name="statement_file_name"
+		loca_key="DOCUMENT_NAME"
+		input="y"
+		default=""/>
+	<parameter
+		name="account_number"
+		size="20"
+		max_length="20"
+		loca_key="ACCOUNT_NO"
+		input="y"
+		default=""/>
+	<parameter
+		name="appl_date"
+		type="range"
+		loca_key="STATEMENT_REQUESTED_DATE"
+		input="y"
+		default="blank"/>
+	
+	<!-- candidates -->	
+	<candidate name="secure_email">
+		<filter>
+			<criteria>
+				<column name="tnx_stat_code"/>
+				<operator type="equal"/>
+				<value type="code">
+					N004_ACKNOWLEDGED
+				</value>
+			</criteria>
+			<criteria>
+				<column name="account_number"/>
+				<operator type="like"/>
+				<value type="parameter">
+					account_number
+				</value>
+			</criteria>
+			<criteria>
+				<column name="statement_file_name"/>
+				<operator type="like"/>
+				<value type="parameter">
+					statement_file_name
+				</value>
+			</criteria>
+			<criteria>
+				<column name="appl_date"/>
+				<operator type="supOrEqual"/>
+				<value type="parameter">
+					appl_date@from
+				</value>
+			</criteria>
+			<criteria>
+				<column name="appl_date"/>
+				<operator type="infOrEqual"/>
+				<value type="parameter">
+					appl_date@to
+				</value>
+			</criteria>
+			<criteria>
+				<column name="se_type"/>
+				<operator type="equal"/>
+				<value type="code">
+					N430_Statement
+				</value>
+			</criteria>
+		</filter>	
+	</candidate>
+
+</listdef>

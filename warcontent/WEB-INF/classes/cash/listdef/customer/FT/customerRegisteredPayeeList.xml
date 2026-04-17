@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ListDef xml for phrases Look Up -->
+<listdef ordered="y" default_order="payee_name" default_order_type="a" distinct="n" page="20">
+
+	<column name="entity" align="left" width="12%" loca_key="ENTITY" columnFilterType="input-multiselect"/>
+	<column name="bank_abbv_name" align="left" width="12%" 
+		loca_key="BANK_NAME" columnFilterType="input-multiselect"/>
+	<column name="payee_category" align="left" width="15%" loca_key="PAYEE_CATEGORY" columnFilterType="input-multiselect">
+	<script>
+		value = row.getColumnValue("payee_category").toString();
+		if (!("".equals(""+value+"")))
+		{
+			value = com.misys.portal.common.tools.CashUtils.retrievePayeeCategory(value);
+		}
+		value;
+	</script>
+	</column>
+	<column name="payee_name" align="left" width="15%" loca_key="PAYEE_NAME"/>
+	<column name="payee_code" align="left" width="12%" loca_key="PAYEE_CODE" columnFilterType="input-multiselect"/>
+	
+	<column name="action" align="right" width="14%" loca_key="ACTIONS">
+		<url action="y">
+		<parameter name="PRODUCT_CODE" column="product_code" value="FT"/>
+		<parameter name="SUB_PRODUCT_CODE" column="sub_product_code" value="BILLP"/>
+			<parameter name="ACTION_FILTER_PAYMENT" value="P" />
+		</url>
+	</column>
+	
+	<column name="payee_type" hidden="y" showCode="y"/>
+	<column name="cur_code" hidden="y" showCode="y"/>
+	<column name="master_payee_id" hidden="y" showCode="y"/>
+	<column name="customer_payee_id" hidden="y" showCode="y"/>
+	<column name="product_code" hidden="y" showCode="y" value="FT"/>
+	<column name="sub_product_code" hidden="y" showCode="y" value="BILLP"/>
+	
+		<parameter
+		name="entity"
+		size="35"
+		max_length="35"
+		loca_key="ENTITY"
+		input="y"
+		default=""
+		multiple="y"
+		type="Entity"/>
+		<parameter 
+		name="bank_abbv_name" 
+		loca_key="BANK_NAME" 
+		size="20"
+		max_length="65" 
+		input="y"
+		multiple="y"
+		type='Bank'
+		default=""/>
+		<parameter
+		name="payee_name"
+		size="20"
+		max_length="20"
+		loca_key="PAYEE_NAME"
+		input="y"
+		default=""/>
+		<parameter
+		name="payee_code"
+		size="20"
+		max_length="20"
+		loca_key="PAYEE_CODE"
+		input="y"
+		default=""/>
+	<!-- candidates -->
+	<candidate name="CustomerPayee">
+		<filter>
+			<criteria>
+				<column name="payee_name"/>
+				<operator type="like"/>
+				<value type="parameter">
+					payee_name
+				</value>
+			</criteria>
+			<criteria>
+				<column name="payee_code"/>
+				<operator type="like"/>
+				<value type="parameter">
+					payee_code
+				</value>
+			</criteria>
+			<criteria>
+				<column name="entity"/>
+				<operator type="in"/>
+				<value type="parameter">
+					entity
+				</value>
+			</criteria>
+			<criteria>
+				<column name="bank_abbv_name"/>
+				<operator type="in"/>
+				<value type="parameter">
+					bank_abbv_name
+				</value>
+			</criteria>
+			<criteria>
+				<column name="status"/>
+				<operator type="like"/>
+				<value type="string">
+					A
+				</value>
+			</criteria>
+			<criteria>
+				<column name="payee_type"/>
+				<operator type="like"/>
+				<value type="string">
+					02
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+</listdef>

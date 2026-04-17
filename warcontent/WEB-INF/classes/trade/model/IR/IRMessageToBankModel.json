@@ -1,0 +1,200 @@
+{
+  "screen": "InwardRemittanceScreen",
+  "isAccordionView": "true",
+  "irGeneralDetails": {
+    "channelsId": {
+      "name": "channelsId",
+      "type": "text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "referenceIDStyle"
+      ],
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin"
+        }
+      ]
+    },
+    "bankReference": {
+      "name": "bankReference",
+      "type": "text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+      "styleClass": [
+        "bankReference"
+      ],
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper viewModeMargin"
+        }
+      ]
+    },
+    "remittanceDate": {
+      "name": "remittanceDate",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "required": true,
+      "type": "text",
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+        }
+      ]
+    },
+    "remittanceType": {
+      "name": "remittanceType",
+      "type": "input-dropdown",
+      "source": "codeData",
+      "options": [],
+      "layoutClass": "p-md-6 p-lg-6 p-sm-12 rightwrapper applicant_bene_add2_style",
+      "styleClass": [
+        "margin-all-side"
+      ],
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode-select",
+          "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+        }
+      ]
+    },
+    "remitterNm": {
+      "name": "remitterNm",
+      "type": "text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-all-side"
+      ],
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+        }
+      ]
+    },
+    "customerInstructionPreview": {
+      "name": "customerInstructions",
+      "type": "text",
+      "layoutClass": "p-col-12",
+      "styleClass": [
+        "customerInstruction"
+      ],
+      "hidden": true,
+      "groupChildren": [
+        "customerInstructionText"
+      ],
+      "rendered": false
+    },
+    "settlementAmount": {
+      "name": "settlementAmount",
+      "type": "text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": [
+        "settlementAmount"
+      ],
+      "rendered": false,
+      "previewScreen": false,
+      "groupChildren": [
+        "currency",
+        "amount"
+      ]
+    },
+    "currency": {
+      "name": "currency",
+      "type": "input-text",
+      "layoutClass": "p-col-4 p-md-4 p-lg-4 p-sm-12 leftwrapper widthForCur",
+      "styleClass": [
+        "ccy"
+      ],
+      "grouphead": "settlementAmount",
+      "clubbedHeaderText": "settlementAmount",
+      "clubbedList": [
+        "currency",
+        "amount"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "readonly": true
+    },
+    "amount": {
+      "name": "amount",
+      "type": "input-text",
+      "grouphead": "settlementAmount",
+      "clubbed": true,
+      "layoutClass": "p-col-5 p-md-5 p-lg-5 p-sm-12 Amt",
+      "styleClass": [
+        "Amt"
+      ],
+      "rendered": false,
+      "readonly": true
+    },
+    "customerInstructions": {
+      "name": "customerInstruction",
+      "type": "text",
+      "layoutClass": "p-col-12",
+      "previewScreen": false,
+      "styleClass": [
+        "customerInstruction"
+      ]
+    },
+    "customerInstructionText": {
+      "name": "customerInstructionText",
+      "grouphead": "customerInstructions",
+      "required": true,
+      "type": "narrative-textarea",
+      "swift": false,
+      "rows": 5,
+      "enteredCharCount": 0,
+      "rowCount": 0,
+      "fullWidthView": true,
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "phraseEnabled": true,
+      "styleClass": "messageStyle",
+      "phraseEnabled": true
+    },
+    "transmissionMode": {
+	     "name": "transmissionMode",
+	     "type": "input-text",
+	     "hidden": true
+	},
+    "subTnxTypeCode": {
+      "name": "subTnxTypeCode",
+      "type": "input-text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": "subTnxTypeCode",
+      "hidden": true,
+      "rendered": false
+    },
+    "actionRequired": {
+      "name": "actionRequired",
+      "type": "input-text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": "actionRequired",
+      "hidden": true,
+      "previewScreen": false,
+      "rendered": false
+    },
+    "id": "irGeneralDetailsComponent",
+    "helpId": "GD"
+  },
+  "fileUploadDetails": {
+    "fileUploadModel": {
+		"sectionType": "fileUploadModel"
+	},
+    "id": "fileUploadDetailsComponent",
+    "helpId": "AT"
+  }
+}

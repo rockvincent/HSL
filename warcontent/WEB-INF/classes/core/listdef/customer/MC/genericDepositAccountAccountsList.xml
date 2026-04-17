@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" default_order="modified_dttm" default_order_type="d" actionListName="LIST_WIDGET_ACTIONS_DEPOSIT_ACCOUNTS" groupedEntity="true">
+
+	<column name="acct_name" align="left" width="10%" loca_key="ACCOUNT_NAME"/>
+	<column name="account_no" align="left" width="11%" loca_key="ACCOUNT_NO"/>
+	<column name="account_type" hidden="y"/>
+	<column name="useraccount@EntityAccount@entity@abbv_name" align="left" width="9%"  loca_key="ENTITY" groupedColumn="entity" groupedValues = "y"/>
+	<column name="bank_abbv_name" align="left" width="10%"  loca_key="BANK_NAME" columnFilterType="input-multiselect"/>
+	<column name="owner_type" align="left" width="10%" loca_key="OWNER_TYPE" hidden="y"><script>value = row.getColumnValue("owner_type");value;</script></column>
+	<column name="account_type_code" align="left" width="10%" loca_key="ACCOUNT_TYPE" showAsDefault="n" hidden="y"><script>value = row.getColumnValue("account_type");value;</script></column>
+	<column name="nickname" align="left" width="12%" loca_key="nickName" hidden="y"/>
+	<column name="cur_code" align="left" width="4%" loca_key="CURCODE" columnFilterType="input-multiselect"/>
+	<column name="principal_amount" align="right" width="11%" loca_key="OPENING_AMOUNT"/>
+	    <!-- <column name="RunningStatement@AvailableBalance@convertedAmt" paramCur="account_ccy" align="right" width="19%" loca_key="EQUIVALENT_CURRENT_AMOUNT"/> -->
+	    <column name="convertedPrincipal_amount" align="right" width="25%" paramCur="account_ccy" loca_key="EQUIVALENT_CURRENT_AMOUNT"/>
+	<column name="RunningStatement@AvailableBalance@amt" align="right" width="11%" loca_key="CURRENT_AMOUNT"/>
+	<column name="maturity_amount" align="right" width="11%" loca_key="BALANCE_AT_MATURITY"/>
+	<column name="interest_rate_credit" align="left" width="11%" loca_key="INTEREST_RATE"/>
+	<column name="end_date" align="left" width="10%" loca_key="MATURITY_DATE"/>
+    <column name="modified_dttm" hidden="y"/>
+    <column name="account_id" align="left" width="5%" loca_key="ACCOUNT_ID" hidden="y"/>
+    <column name="useraccount@favourite" size="2" max_length="2" loca_key="FAVOURITE" hidden="y"/>
+    <column name="action" align="right" width="14%"  loca_key="ACTIONS">
+    <url action="y" actionName="ACTIONS_LIST">
+	   	<parameter name="ACCOUNT_NO" column="account_no"/>
+		<parameter name="ENTITY" column="useraccount@EntityAccount@entity@abbv_name"/>
+    </url>
+	</column>
+   
+    <!-- parameters -->
+	<parameter name="account_type" size="2" max_length="2" input="y" default="all" loca_key="ACCOUNT_TYPE" type="AccountType"/>
+	<parameter name="account_no" size="50" max_length="50" input="y" default="" multiple="y" loca_key="ACCOUNT_NUMBER" type="AccountNo"/>
+	<parameter name="bank_abbv_name" size="2" max_length="2" input="y" loca_key="BANK_NAME" type="" />
+	<parameter name="entity" size="20"	max_length="35" loca_key="ENTITY" input="y" default="" multiple="y" type="Entity"/>
+	<parameter name="bank" size="20"	max_length="35" loca_key="BANK" input="y" default="" multiple="y" type="bank"/>
+	<parameter name="cur_code" input="y" size="3" max_length="3" loca_key="CURCODE" default="" multiple="y" type="Currency"/>
+	<parameter name="favourite" size="2" max_length="2" input="y"  default="" multiple="y" loca_key="FAVOURITE" type="AccountType"/>
+	<parameter name="account_ccy" input="y" size="3" max_length="3" loca_key="ACCOUNT_CCY" default="" hidden="false" type="AccountType"/>
+
+	<candidate name="account">
+		<filter>
+			<criteria>
+				<column name="account_type" />
+				<operator type="equal" />
+				<value type="parameter">
+					account_type
+				</value>
+			</criteria>
+			<criteria>
+				<column name="UserAccount@EntityAccount@entity@abbv_name"/>
+				<operator type="in"/>
+				<value type="parameter">
+					entity
+				</value>
+			</criteria>
+			<criteria>
+				<column name="bank_abbv_name"/>
+				<operator type="in"/>
+				<value type="parameter">
+					bank
+				</value>
+			</criteria>
+			<criteria>
+				<column name="account_no" />
+				<operator type="in" />
+				<value type="parameter">
+					account_no
+				</value>
+			</criteria>
+			<criteria>
+                <column name="useraccount@favourite" />
+                <operator type="in" />
+                <value type="parameter">
+                    favourite
+                </value>
+             </criteria>
+               <criteria>
+				<column name="owner_type"/>
+				<operator type="different"/>
+				<value type="code">
+				N081_OTHER_BANK
+				</value>
+			</criteria>
+             <criteria>
+				<column name="useraccount@context_key" />
+				<operator type="equal" />
+				<value type="string">
+				View STMT
+				</value>
+			</criteria>
+			<criteria>
+				<column name="useraccount@context_value" />
+				<operator type="equal" />
+				<value type="string">
+				Y
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+	<!-- <aggregate type='sum' align="right"
+		name='principal_amount'>
+		<column name='principal_amount' />
+	</aggregate>
+	<aggregate type='groupsum' align="right" distinctCol="account_no"
+		name='RunningStatement@AvailableBalance@amt'>
+		<column name='RunningStatement@AvailableBalance@amt' />
+	</aggregate>
+	<aggregate type='groupsum' align="right" distinctCol="account_no"
+		name='maturity_amount'>
+		<column name='maturity_amount' />
+	</aggregate> -->
+	<aggregate type='groupsum' align="right" distinctCol="account_no"
+		name='convertedPrincipal_amount'>
+		<column name='convertedPrincipal_amount' />
+	</aggregate>
+	</listdef>

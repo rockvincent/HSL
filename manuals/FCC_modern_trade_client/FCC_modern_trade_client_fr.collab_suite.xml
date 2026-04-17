@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=Suite de Collaboration;PERM=collaboration_access;ACCESS=CS"
+         id="CollaborationSuite">
+  <title><xi:include href="../entities_fr.xml" xpointer="ent_Collaboration_S"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> Module</title>
+
+  <para role="TEXT">La <xi:include href="../entities_fr.xml"
+  xpointer="ent_Collaboration_S" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+  améliore le niveau de communication entre les différents acteurs des
+  opérations de commerce international.</para>
+
+  <note>
+    <para role="TEXT"><itemizedlist>
+        <listitem>
+          <para>La Suite de Collaboration est disponible pour les utilisateurs
+          clients, le middle-office, les modules de trésorerie, de commerce et
+          de prêt.</para>
+        </listitem>
+
+        <listitem>
+          <para role="TEXT">Pour les contreparties, cela ne s’applique qu’à la
+          finance de la chaîne d’approvisionnement (Supply Chain
+          Finance).</para>
+        </listitem>
+      </itemizedlist></para>
+  </note>
+
+  <section role="ITEM">
+    <title>Aperçu</title>
+
+    <para role="TEXT">En tant qu’utilisateur client, vous pouvez:</para>
+
+    <itemizedlist role="TEXT">
+      <listitem>
+        <para role="TEXT">Créez une liste de tâches pour un événement
+        quelconque.</para>
+      </listitem>
+
+      <listitem>
+        <para role="TEXT">Assigner des tâches aux utilisateurs de votre
+        entreprise et en assurer le suivi par le biais de rapports et d’un
+        système d’automatisation d'alertes.</para>
+      </listitem>
+
+      <listitem>
+        <para role="TEXT">Assigner des tâches à la banque de l’entreprise et
+        communiquer avec ladite banque durant la phase de préparation d’une
+        transaction.</para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT">Il existe 3 types de tâches:</para>
+
+    <itemizedlist role="TEXT">
+      <listitem>
+        <para role="TEXT">Tâche privée - Créée, maintenue et visible
+        uniquement par l’utilisateur qui l’a créée.</para>
+      </listitem>
+
+      <listitem>
+        <para role="TEXT">Tâche publique - créée par un utilisateur initial.
+        Elle est visible pour tous les utilisateurs de la même entreprise et
+        de la même entité, comme celle attachée à la transaction à laquelle la
+        tâche est associée</para>
+      </listitem>
+
+      <listitem>
+        <para role="TEXT">Tâche assignée - créée par un utilisateur initial et
+        assignée à l’un des utilisateurs suivants:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para role="TEXT">Un autre utilisateur de la même société: la
+            tâche n’est visible que par l’utilisateur initial et l’utilisateur
+            cessionnaire, et seuls ces utilisateurs peuvent mettre à jour son
+            statut,</para>
+          </listitem>
+
+          <listitem>
+            <para role="TEXT">Une partie externe, i.e. la banque: la tâche est
+            visible par tous les utilisateurs de la même entité que
+            l’utilisateur initial, ainsi que par tous les utilisateurs de la
+            société externe.</para>
+          </listitem>
+        </itemizedlist>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT">Typiquement, une tâche est une requête de l’utilisateur
+    actuel à la banque pour compléter la transaction. Tout utilisateur ayant
+    accès à une tâche peut y ajouter un commentaire. Ces commentaires sont
+    visibles par les utilisateurs selon les mêmes règles que la visibilité
+    d’une tâche</para>
+
+    <para role="TEXT">Vous pouvez définir des alertes:</para>
+
+    <itemizedlist role="TEXT">
+      <listitem>
+        <para role="TEXT">Lors de la création d’une tâche, vous pouvez cocher
+        la case <guimenu>Notifier l’émetteur par e-mail</guimenu>, pour que
+        des alertes par e-mail vous soient envoyées lors de la survenue d’un
+        événement sur cette tâche.</para>
+      </listitem>
+
+      <listitem>
+        <para role="TEXT">“Tout en attribuant une tâche, vous pouvez cocher la
+        case <guimenu>Notifier l’utilisateur assigné par e-mail</guimenu>,
+        pour que l’utilisateur assigné reçoive une alerte par e-mail” is the
+        French translation of the given sentence.</para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT">Lorsque la <application id="ent_Collaboration_S">Suite
+    de collaboration</application> est activée, une liste de tâches,
+    initialement vide, est créée pour chaque transaction gérée dans
+    <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> telle que, par exemple,
+    l’initiation, les modifications et plus encore. Cette liste de tâches est
+    gérée par les utilisateurs de votre entreprise jusqu’à ce que la
+    transaction soit soumise à la banque. À partir de ce moment, la liste des
+    tâches est gelée mais les utilisateurs de l’entreprise peuvent toujours
+    accéder à l’historique des tâches et des commentaires de la
+    transaction.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Tâche</title>
+
+    <para role="TEXT">L’interface utilisateur client dispose de trois options
+    différentes pour créer des tâches. Cette section décrit les différentes
+    façons dont la fonctionnalité de tâche peut être utilisée. Les sections
+    ultérieures de ce chapitre décrivent en détail la mise en page des
+    tâches.</para>
+
+    <section role="ITEM">
+      <title>Fenêtre Collaboration (Tâches)</title>
+
+      <para>Lorsque vous utilisez une fonction qui initie une transaction
+      telle que <guilabel>Request Letter of Credit</guilabel>, le formulaire
+      s’ouvre a l’onglet <guilabel>Tâches</guilabel> à côté de
+      <guilabel>Section</guilabel> dans le menu de navigation latéral. Cette
+      fenêtre est généralement appelée la <guilabel>Collaboration
+      Window</guilabel>. Vous pouvez cliquer dessus pour voir les tâches
+      existantes sur la transaction ou créer une nouvelle tâche.</para>
+
+      <para role="TEXT">Pour créer une nouvelle tâche sur la transaction,
+      cliquez sur <guilabel>Créer une tâche</guilabel>, remplissez un petit
+      sous-formulaire et cliquez sur <guilabel>Créer</guilabel>. En supposant
+      que vous créez une tâche pour la transaction <guisubmenu>Initiation
+      LC</guisubmenu> et enregistrez la tâche. Vous pouvez rouvrir le
+      formulaire depuis l’onglet Drafts pour voir la tâche dans la liste de la
+      <guilabel>Collaboration Window</guilabel>. La même vue est disponible
+      pour tout autre utilisateur autorisé.</para>
+
+      <para role="TEXT">Pour répondre à une tâche, vous pouvez ajouter un
+      commentaire en cliquant sur <guilabel>Commentaires</guilabel> à côté de
+      son entrée pour afficher tous ses commentaires existants, puis cliquer
+      sur <guilabel>Ajouter un commentaire</guilabel>. Les utilisateurs autres
+      que le créateur ne peuvent pas modifier la tâche, mais peuvent ajouter
+      des commentaires. Ces commentaires forment généralement une conversation
+      entre le créateur d’une tâche et la personne qui l’exécute.</para>
+
+      <para role="TEXT">Chaque tâche a une action en attente sur la carte de
+      tâche. Cela marque la tâche comme terminée. L’utilisateur peut marquer
+      la tâche comme terminée. Une fois cela fait, le créateur ne peut plus
+      modifier la tâche, mais les gens peuvent toujours y ajouter des
+      commentaires.</para>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <title>Fenêtre Collaboration</title>
+
+    <para role="TEXT">Cette section décrit en détail la fenêtre de
+    collaboration.</para>
+
+    <para role="TEXT">Dans le formulaire de saisie pour chaque événement de
+    chaque produit et dans l’écran des détails de la transaction dans
+    l’historique, il y a une fenêtre pour gérer les tâches associées à la
+    transaction en cours, où vous pouvez effectuez les opérations
+    suivantes:</para>
+
+    <itemizedlist>
+      <listitem>
+        <para role="TEXT">Définir une nouvelle tâche</para>
+      </listitem>
+
+      <listitem>
+        <para>Mettre à jour une tâche existante</para>
+      </listitem>
+
+      <listitem>
+        <para role="TEXT">Ajouter un nouveau commentaire à une tâche.</para>
+      </listitem>
+    </itemizedlist>
+
+    <section role="TEXT">
+      <title>Détails du champ</title>
+
+      <para role="TEXT">La fenêtre de collaboration est appelée <emphasis
+      role="bold">Tâches</emphasis> et répertorie toutes les tâches assignées
+      et publiques sur cette transaction. Les champs pour chaque tâche sont
+      décrits ci-dessous:</para>
+
+      <informaltable role="">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="3.0*"/>
+
+          <colspec colname="c3" colwidth="5.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para role="TEXT"><guimenu>Soi-même, Public,
+              Assigner</guimenu></para></entry>
+
+              <entry valign="top"><para role="TEXT">Sélectionnez le type de
+              tâche que vous souhaitez créer:</para><itemizedlist>
+                  <listitem>
+                    <para><type>Soi-même</type>: À remplir par le créateur de
+                    la tâche.</para>
+                  </listitem>
+
+                  <listitem>
+                    <para role="TEXT"><type>Public</type>: Peut être fait par
+                    n’importe qui dans votre entreprise.</para>
+                  </listitem>
+
+                  <listitem>
+                    <para role="TEXT"><type>Assigner</type>: Attribuez une
+                    tâche à une autre entité ou banque sélectionnée par
+                    l’utilisateur.</para>
+                  </listitem>
+                </itemizedlist></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><emphasis role="bold">Titre de la
+              tâche</emphasis></entry>
+
+              <entry valign="top"><para>Entrez le nom de la
+              tâche.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Description de la
+              tâche</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Entrez les détails de la
+              tâche.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><emphasis
+              role="bold">Entité</emphasis></entry>
+
+              <entry valign="top"><para>Spécifiez l’entité, au cas où
+              l’utilisateur serait associé à plusieurs entités. Cette entité
+              sera également utilisée pour la création de
+              transactions.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Notifier l’émetteur par
+              e-mail</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Cochez la case pour
+              recevoir une notification par e-mail en cas d’événement
+              survenant sur cette tâche.<note>
+                  <para>La notification est désactivée par défaut. Cochez la
+                  case pour l’activer. Ceci s’applique uniquement aux tâches
+                  publiques et aux tâches assignées.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Messagerie
+              électronique</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">La valeur par défaut est
+              votre adresse e-mail habituelle définie dans votre profil.
+              Sinon, ce champ est obligatoire si la case ci-dessus <guilabel
+              moreinfo="none">Notify issuer by email</guilabel> est
+              cochée.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Assigner à la banque</guilabel></para></entry>
+
+              <entry valign="top"><para>Assigner la tâche à la
+              banque.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><emphasis
+              role="bold">Cessionnaire</emphasis></entry>
+
+              <entry valign="top"><para>Traduire de l’anglais au français: Nom
+              de l’utilisateur dans le cas où la tâche est attribuée à un
+              autre utilisateur de l’entité. Nom de la banque dans le cas où
+              la tâche est attribuée à la banque.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Notifier le cessionnaire par
+              e-mail</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Cochez la case pour
+              envoyer une notification par e-mail au destinataire.<note>
+                  <para>La notification est désactivée par défaut. Cochez la
+                  case pour l’activer. Ceci s’applique uniquement aux tâches
+                  assignées.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Messagerie
+              électronique</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Adresse e-mail du
+              destinataire où la notification par e-mail sera envoyée. Le
+              champ est rempli automatiquement avec l’adresse e-mail du
+              destinataire.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para
+              role="TEXT"><guibutton>Créer</guibutton></para></entry>
+
+              <entry valign="top"><para role="TEXT">Ajoutez la tâche à la
+              liste des tâches et fermez le sous-formulaire.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guibutton
+              moreinfo="none">Annuler</guibutton></para></entry>
+
+              <entry valign="top"><para role="TEXT">Fermez le sous-formulaire
+              sans ajouter la tâche à la liste.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Sous-formulaire Commentaires</title>
+
+      <para role="TEXT">Lorsque vous cliquez sur <emphasis
+      role="bold">Commentaire</emphasis> sur une carte de tâche répertoriée
+      dans la fenêtre de collaboration, le sous-formulaire suivant
+      apparaît:</para>
+
+      <informaltable role="">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="373*"/>
+
+          <colspec colname="c1" colwidth="627*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              role="bold">Ajouter un Commentaire</guilabel></para></entry>
+
+              <entry valign="top"><para>Zone de texte dans laquelle vous
+              pouvez entrer le nouveau commentaire.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <title>Liste des Tâches</title>
+
+    <para role="TEXT">Toutes les tâches associées à l’événement apparaissent
+    sous forme de cartes les unes après les autres en fonction du type de
+    tâche et de l’affectation.</para>
+
+    <para>Créateur de tâches: pourra voir toutes les tâches associées à
+    l’événement.</para>
+
+    <para>Assigné aux tâches: pourra voir toutes les tâches qui lui sont
+    assignées ainsi que les tâches publiques.</para>
+
+    <para>Le créateur ou l’assigné à la tâche peut marquer la tâche comme
+    terminée en cliquant sur <emphasis role="bold">Action en attente.
+    </emphasis>Le même bouton peut être utilisé pour ouvrir une tâche
+    terminée.</para>
+
+    <para/>
+  </section>
+</chapter>

@@ -1,0 +1,682 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title>Fonctions</title>
+
+  <para>Pour chaque produit, un module vous permet d’initier, d’amender et de contrôler les opérations commerciales pour le compte de votre société.</para>
+
+  <para>Tous ces modules sont constitués d’ensembles de fonctions semblables. Le présent chapitre aborde les fonctions de base que présentent tous ces modules.</para>
+
+  <para>Pour les fonctionnalités de base communes à tous les modules, telles que la terminologie de base et le comportement de listes, voir les chapitres <emphasis>Introduction</emphasis>
+ et <emphasis>Mise en route</emphasis>.</para>
+
+  <section>
+    <title>Portlets</title>
+
+    <para>Les listes des avis récents et transactions en attente récentes dans le portlet Événements commerciaux de votre page d’accueil font apparaître les événements récents dans tous les modules. Ces listes sont fournies par le <xi:include href="../entities_fr.xml" xpointer="ent_Trade_C" xmlns:xi="http://www.w3.org/2001/XInclude"/> module. Voir le chapitre
+    <emphasis>Module Calendrier commercial</emphasis> pour de plus amples informations.</para>
+  </section>
+
+  <section>
+    <title>Validation et soumission</title>
+
+    <para>Deux types de validation sont effectués lorsque vous renseignez un formulaire de saisie.</para>
+
+    <para>Premièrement, chaque champ est validé une fois qu’il a été renseigné. Toutes les erreurs susceptibles d’être détectées par validation locale du champ sont signalées par un message contextuel apparaissant dès lors que le curseur quitte le champ.</para>
+
+    <para>Lorsque vous avez renseigné un formulaire et que vous cliquez
+    <guibutton>Soumettre</guibutton>, un contrôle du formulaire est effectué pour vérifier que tous les champs obligatoires sont renseignés. Dans le cas contraire, un message d’erreur apparaîtra et le premier champ obligatoire non renseigné sera mis en surbrillance.</para>
+  </section>
+
+  <section>
+    <title>Menu principal</title>
+
+    <para>Le menu principal de <xi:include href="../entities_fr.xml" xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/> se trouve dans la partie inférieure gauche de votre page d’accueil. Il se compose de liens vers les menus de chaque module.</para>
+
+    <para>Le nombre d’éléments du menu principal varie donc en fonction du nombre de modules auxquels vous avez accès.</para>
+  </section>
+
+  <section>
+    <title>Fonctions</title>
+
+    <para>Cette rubrique répertorie les fonctions de base que vous trouverez dans un module type. Pour accéder au menu d’un module, cliquez sur le lien approprié dans le menu principal de votre page d’accueil. Les fonctions du module d’un type donné de produit ne se rapportent qu’à ce type de produit. Seuls les produits de votre société s’affichent (vous ne verrez jamais les produits d’autres sociétés).</para>
+
+    <para>La suite du présent chapitre porte sur ces fonctions de base. Les noms de ces fonctions peuvent varier légèrement d’un module à l’autre, certains modules pouvant ne pas présenter toutes ces fonctions ou en disposer d’autres. Ces différences sont évoquées dans les chapitres de chaque module.</para>
+
+    <para>Dans de nombreux cas, le nom de la fonction ou de l’ensemble de fonctions comprend le nom ou l’abréviation du produit géré par le module. Par exemple, dans le module Lettre de crédit (LC), l’élément de menu illustré ici
+    <guimenuitem moreinfo="none">Initiation</guimenuitem> est <guimenuitem moreinfo="none">Initiation de LC</guimenuitem>.</para>
+
+    <para>Dans le présent chapitre, s’il est nécessaire d’inclure le type de produit, nous l’appelons <replaceable>type de produit</replaceable>. Ainsi, dans le module LC, <replaceable>type de produit</replaceable> il s’agit de LC.</para>
+
+    <para>Voici les fonctions de base :</para>
+
+    <variablelist>
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Initiation</guimenuitem></term>
+
+        <listitem>
+          <para>Ensemble de fonctions permettant de créer une demande d’initiation de produit, puis de la soumettre à la banque.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Amendement</guimenuitem></term>
+
+        <listitem>
+          <para>Ensemble de fonctions permettant de créer une demande d’amendement de produit, puis de la soumettre à la banque.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Message à l’attention de la banque</guimenuitem></term>
+
+        <listitem>
+          <para>Ensemble de fonctions permettant de créer un message à format libre au sujet d’un produit, puis de le soumettre à la banque. Dans certains modules, cela s’appelle <guimenuitem>Mise à jour</guimenuitem>.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">En attente</guimenuitem></term>
+
+        <listitem>
+          <para>Fonction permettant d’afficher une liste des transactions en attente de votre société ; autrement dit, celles présentant le statut Ébauche ou Non contrôlée, voire qui sont en attente d’une réponse de la banque. Vous pourrez ouvrir les transactions afin de les modifier ou de les soumettre.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Demande</guimenuitem></term>
+
+        <listitem>
+          <para>Fonction permettant d’afficher une liste de produits initiés par votre société, ce qui vous permet de voir les détails et éventuellement de les imprimer sur papier.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Maintenance</guimenuitem></term>
+
+        <listitem>
+          <para>Ensemble de fonctions permettant d’effectuer des tâches de maintenance, y compris la suppression des transactions obsolètes.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+
+  <section>
+    <title>Opérations</title>
+
+    <para>La plupart des fonctions affichent un formulaire, muni de boutons sur lesquels il faut cliquer après l’avoir renseigné. Ces boutons sont les suivants. Ces boutons n’apparaissent pas tous dans chaque formulaire.</para>
+
+    <informaltable>
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="1.0*"/>
+
+        <colspec colname="c3" colwidth="8.0*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para>Opération</para></entry>
+
+            <entry valign="top"><para>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="middle"><para> <guiicon moreinfo="none">Sauvegarder</guiicon> </para></entry>
+
+            <entry valign="top"><para>Enregistrer la transaction sous forme d’ébauche, afin que vous ou tout autre utilisateur puissiez continuer à travailler sur celle-ci ultérieurement. Aucune validation n’est effectuée. Elle n’est pas envoyée à la banque.</para><para>Non présents sur <guibutton>Récupérer les éléments non contrôlés</guibutton> formulaires, car ils ne peuvent être modifiés. </para></entry>
+          </row>
+
+          <row>
+            <entry valign="middle"><para> <guiicon moreinfo="none">Soumettre</guiicon> </para></entry>
+
+            <entry valign="top"><para>Envoyer la transaction à la banque. Le formulaire est validé, tel que décrit à la section <emphasis>Validation et soumission</emphasis>. </para><para>Si vous ne disposez pas des autorisations requises (par exemple, pour traiter le montant demandé), un message d’erreur apparaîtra et la transaction ne sera pas envoyée. Son statut passe alors sur non contrôlée.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="middle"><para> <guiicon moreinfo="none">Modèle</guiicon> </para></entry>
+
+            <entry valign="top"><para>Enregistrer la transaction sous forme de modèle, afin qu’elle serve de base à de nouvelles transactions pour vous ou tout autre utilisateur. Aucune validation n’est effectuée. Elle n’est pas envoyée à la banque.</para><para>Présent sur les formulaires d’initiation de nouveau fichier.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="middle"><para> <guiicon moreinfo="none">Prévisualiser</guiicon></para></entry>
+
+            <entry valign="top"><para>Ouvrir une fenêtre contextuelle avec tous les détails de la transaction non signée et un bouton <guibutton>Imprimer</guibutton> pour l’imprimer.</para><para>Présent sur les <guibutton>Récupérer les éléments non contrôlés</guibutton> formulaires. </para></entry>
+          </row>
+
+          <row>
+            <entry valign="middle"><para> <guiicon moreinfo="none">Annuler</guiicon> </para></entry>
+
+            <entry valign="top"><para>Quitter le formulaire sans l’enregistrer, puis revenir au menu principal du module.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="middle"><para> <guiicon moreinfo="none">Aide</guiicon> </para></entry>
+
+            <entry valign="top"><para>Ouvrir une fenêtre contextuelle affichant l’aide en ligne.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+
+  <section>
+    <title>Fonctions d’initiation</title>
+
+    <para>La fonction <guisubmenu>Initiation</guisubmenu> partie du menu présentant des fonctions de création d’une initiation de produit et sa soumission à la banque.</para>
+
+    <section>
+      <title>From Scratch</title>
+
+      <para>Créer une initiation de produit à partir de zéro (from scratch), puis l’envoyer éventuellement à la banque. Dans certains modules, vous pourrez également l’enregistrer sous forme de modèle à partir duquel il sera possible de créer ces initiations.</para>
+
+      <para>Cette fonction affiche un formulaire de saisie permettant de dresser une description des détails du produit demandé. Ce formulaire sert à créer votre initiation, à la valider, à l’enregistrer sous forme d’ébauche, puis à la soumettre à la banque (sous réserve de disposer des autorisations requises), voire à l’enregistrer en tant que modèle.</para>
+
+      <para>Le formulaire de saisie est différent pour chaque produit. Pour une description détaillée de ces formulaires de saisie, voir les chapitres propres à chaque produit.</para>
+    </section>
+
+    <section>
+      <title>À partir d’un Modèle</title>
+
+      <para>Créer une initiation de produit à partir d’un modèle, puis la soumettre éventuellement à la banque.</para>
+
+      <para>Cette fonction affiche une liste des modèles d’initiation créés par des utilisateurs de votre société. Vous pouvez modifier un modèle, en cliquant sur son
+      <guiicon moreinfo="none">Modifier</guiicon> <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT" width="4mm"/>
+          </imageobject>
+        </inlinemediaobject> icône, ou le supprimer en cliquant sur sa <guibutton moreinfo="none">Supprimer</guibutton> <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH" width="4mm"/>
+          </imageobject>
+        </inlinemediaobject> .</para>
+
+      <para>Cliquez dans la colonne <guilabel moreinfo="none">Référence</guilabel> colonne pour afficher le même formulaire de saisie que pour <guimenuitem>From Scratch</guimenuitem>, mais initialisé avec les données du modèle. Ce formulaire sert à créer votre initiation, à la valider, à l’enregistrer sous forme d’ébauche, puis à la soumettre à la banque (sous réserve de disposer des autorisations requises), ou à l’enregistrer une nouvelle fois en tant que modèle.</para>
+    </section>
+
+    <section>
+      <title>Copier à partir de</title>
+
+      <para>Créer une initiation de produit à partir d’un produit existant du même type.</para>
+
+      <para>Cette fonction affiche une liste des produits existants de votre société, autrement dit ceux ayant été approuvés par la banque en réponse à une demande d’initiation de votre société.</para>
+
+      <para>Cliquez dans la colonne <guilabel moreinfo="none">Identifiant Système</guilabel> colonne pour afficher le même formulaire de saisie que pour <guimenuitem>From Scratch</guimenuitem>, mais initialisés avec les données du produit existant. Ce formulaire sert à créer votre initiation, à la valider, à l’enregistrer sous forme d’ébauche, puis à la soumettre à la banque (sous réserve de disposer des autorisations requises), voire à l’enregistrer en tant que modèle.</para>
+    </section>
+
+    <section>
+      <title>Récupérer la version préliminaire</title>
+
+      <para>Continuer à travailler sur une initiation de produit que vous ou tout autre utilisateur avez déjà commencée et enregistrée.</para>
+
+      <para>Cette fonction affiche une liste d’initiations de produits présentant le statut Ébauche ou Non contrôlée créées par des utilisateurs de votre société.</para>
+
+      <para>Cliquez dans la colonne <guilabel moreinfo="none">Identifiant Système</guilabel> colonne permettant d’ouvrir l’initiation afin de la modifier, ce après quoi vous pourrez de nouveau la valider, l’enregistrer en tant qu’ébauche, la soumettre à la banque (sous réserve de disposer des autorisations requises), voire l’enregistrer sous forme de modèle.</para>
+    </section>
+
+    <section>
+      <title>Récupérer les éléments non contrôlés</title>
+
+      <para>Soumettre à la banque une initiation de produit que vous ou tout autre utilisateur avez précédemment commencée, mais que vous n’avez pas pu soumettre.</para>
+
+      <para>Cette fonction affiche la liste des initiations de produit non contrôlées créées par des utilisateurs de votre société.</para>
+
+      <para>Cliquez dans la colonne <guilabel moreinfo="none">Identifiant Système</guilabel> colonne pour afficher un récapitulatif en lecture seule de l’initiation, à partir duquel vous pouvez soumettre celle-ci à la banque (sous réserve de disposer des autorisations requises). Vous ne pouvez pas modifier l’initiation à partir de cette fonction.</para>
+
+      <para>Vous pouvez soumettre plusieurs initiations à la fois directement à partir de la liste. Cliquer sur la case au début de toute ligne pour sélectionner celle-ci, puis cliquer sur <guibutton>Soumettre</guibutton> à la fin de la liste pour soumettre toutes les initiations sélectionnées. Le système vérifiera que vous disposez des autorisations requises pour procéder à des soumissions multiples.</para>
+    </section>
+  </section>
+
+  <section>
+    <title>Fonctions d’amendement</title>
+
+    <para>La fonction <guisubmenu>Amendement</guisubmenu> partie du menu présentant des fonctions de création d’amendement de produit existant et de soumission de l’amendement à la banque.</para>
+
+    <section>
+      <title>À partir d'un document existant</title>
+
+      <para>Créer une mise à jour de produit existant et la soumettre éventuellement à la banque.</para>
+
+      <para>Cette fonction affiche une liste des produits existants de votre société, autrement dit ceux ayant été approuvés par la banque en réponse à une demande d’initiation de votre société.</para>
+
+      <para>Cliquer sur une ligne pour ouvrir un formulaire de saisie. Ce formulaire sert à créer votre mise à jour et à l’enregistrer sous forme d’ébauche, voire à la soumettre à la banque (sous réserve de disposer des autorisations requises).</para>
+
+      <para>Impossible d’ouvrir un produit depuis cette liste si son statut est
+      <literal>Annulé</literal>.</para>
+
+      <para>Le formulaire de saisie est différent pour chaque produit. Pour une description détaillée de ces formulaires de saisie, voir les chapitres propres à chaque produit.</para>
+    </section>
+
+    <section>
+      <title>Récupérer la version préliminaire</title>
+
+      <para>Continuer à travailler sur une mise à jour que vous ou tout autre utilisateur avez déjà commencée et enregistrée.</para>
+
+      <para>Cette fonction affiche une liste de mises à jour Ébauches et Non contrôlées créées par des utilisateurs de votre société.</para>
+
+      <para>Cliquer sur une ligne pour ouvrir la mise à jour afin de la modifier, ce après quoi vous pouvez l’enregistrer une nouvelle fois ou la soumettre (sous réserve de disposer des autorisations requises).</para>
+    </section>
+
+    <section>
+      <title>Récupérer les éléments non contrôlés</title>
+
+      <para>Soumettre à la banque une mise à jour que vous ou tout autre utilisateur avez précédemment commencée, mais que vous n’avez pas pu soumettre.</para>
+
+      <para>Cette fonction affiche une liste de mises à jour non signées créées par des utilisateurs de votre société.</para>
+
+      <para>Cliquer sur une ligne pour afficher un récapitulatif en lecture seule de la mise à jour, à partir duquel vous pouvez soumettre celle-ci à la banque (sous réserve de disposer des autorisations requises). Vous ne pouvez pas modifier la mise à jour à partir de cette fonction.</para>
+    </section>
+  </section>
+
+  <section>
+    <title>Message à l’attention de la banque (ou mise à jour)</title>
+
+    <para>La fonction <guisubmenu>Message à l’attention de la banque</guisubmenu> (appelé
+    <guimenuitem>Mise à jour</guimenuitem> dans certains modules) partie du menu présentant des fonctions de création de messages à format libre relatif à un produit existant et des fonctions de soumission à la banque.</para>
+
+    <section>
+      <title>À partir d'un document existant</title>
+
+      <para>Créer un message relatif à un produit existant et le soumettre éventuellement à la banque.</para>
+
+      <para>Cette fonction affiche une liste des produits existants de votre société, à savoir, ceux ayant été approuvés par la banque.</para>
+
+      <para>Cliquer sur une ligne pour ouvrir un formulaire de saisie. Ce formulaire sert à créer votre message et à l’enregistrer sous forme d’ébauche, voire à le soumettre à la banque (sous réserve de disposer des autorisations requises).</para>
+
+      <para>Impossible d’ouvrir un produit depuis cette liste si son statut est
+      <literal>Annulé</literal>.</para>
+    </section>
+
+    <section>
+      <title>À partir d’irrégularité</title>
+
+      <para>Créer un message en réponse à un message de rapport de la banque et le soumettre éventuellement à la banque.</para>
+
+      <para>Cette fonction affiche une liste des produits de votre société pour lesquels un message de la banque est en attente, du type Réponse à une irrégularité. Pour un message de ce type, la banque demande une réponse de votre société.</para>
+
+      <para>Cliquer sur une ligne pour ouvrir un formulaire de saisie. Ce formulaire sert à créer votre message et à l’enregistrer sous forme d’ébauche, voire à le soumettre à la banque (sous réserve de disposer des autorisations requises).</para>
+    </section>
+
+    <section>
+      <title>Demande du client à valider</title>
+
+      <para>Créer un message en réponse à un message de rapport de la banque et le soumettre éventuellement à la banque.</para>
+
+      <para>Cette fonction affiche une liste des produits de votre société pour lesquels un message de la banque est en attente, de type Instructions client, Réponse de consentement ou Réponse à un amendement. Pour l’un quelconque de ces types de messages, la banque attend une réponse de votre société.</para>
+
+      <para>Cliquer sur une ligne pour ouvrir un formulaire de saisie. Ce formulaire sert à créer votre message et à l’enregistrer sous forme d’ébauche, voire à le soumettre à la banque (sous réserve de disposer des autorisations requises).</para>
+    </section>
+
+    <section>
+      <title>Récupérer la version préliminaire</title>
+
+      <para>Continuer à travailler sur un message que vous ou tout autre utilisateur avez déjà commencé et enregistré.</para>
+
+      <para>Cette fonction affiche une liste des messages de type Ébauche ou Non contrôlé créés par des utilisateurs de votre société.</para>
+
+      <para>Cliquer sur une ligne pour ouvrir le message afin de le modifier, ce après quoi vous pouvez l’enregistrer une nouvelle fois ou le soumettre (sous réserve de disposer des autorisations requises).</para>
+    </section>
+
+    <section>
+      <title>Récupérer les éléments non contrôlés</title>
+
+      <para>Soumettre à la banque un message que vous ou tout autre utilisateur avez précédemment commencé, mais que vous n’avez pas pu soumettre.</para>
+
+      <para>Cette fonction affiche une liste de messages non contrôlés, créés par des utilisateurs de votre société.</para>
+
+      <para>Cliquer sur une ligne pour afficher un formulaire en lecture seule indiquant le message, à partir duquel vous pouvez soumettre celui-ci à la banque, sous réserve de disposer des autorisations requises. Vous ne pouvez pas modifier la mise à jour à partir de cette fonction.</para>
+    </section>
+  </section>
+
+  <section>
+    <title>Demande et maintenance</title>
+
+    <para>Cette section aborde les fonctions de demande et de maintenance figurant dans les parties <guisubmenu>En attente</guisubmenu>,<guisubmenu> Demande</guisubmenu>et<guisubmenu> Maintenance</guisubmenu> du menu.</para>
+
+    <para>Tout d’abord, nous décrivons le champ <guibutton>Format de sortie</guibutton> , commun à plusieurs de ces fonctions.</para>
+
+    <section>
+      <title>Format de sortie</title>
+
+      <para>Certaines fonctions de cette partie du menu présentent une fonctionnalité vous permettant de choisir la destination et le format des listes qu’elles affichent.</para>
+
+      <para>En dessous des champs de critères de recherche se trouve un champ <guilabel moreinfo="none">Format de sortie</guilabel> , dans lequel vous choisissez la destination et le format à partir d’une liste déroulante :</para>
+
+      <itemizedlist>
+        <listitem>
+          <para><type>Écran</type> (par défaut) affiche la liste sur la même page Web, dans le format de liste normale.</para>
+        </listitem>
+
+        <listitem>
+          <para><type>CSV</type> télécharge le rapport dans votre machine en tant que fichier à valeurs séparées par une virgule.</para>
+        </listitem>
+
+        <listitem>
+          <para><type>Tableur</type> télécharge le rapport dans votre machine en tant que <productname class="trade">fichier compatible avec</productname>
+ Microsoft Excel.</para>
+        </listitem>
+      </itemizedlist>
+
+      <para>Normalement vous devez utiliser l’option <literal>CSV</literal> ou
+      <literal>Tableur</literal> option pour d’exporter la liste sous forme de rapport, ce qui vous permet de l’utiliser ou de la personnaliser dans vos outils de productivité de bureau. Lorsque vous cliquez <guibutton>Recherche</guibutton>, le navigateur affiche l’invite de téléchargement de fichiers, ce qui vous permet de choisir d’enregistrer le fichier ou de l’ouvrir. Son ouverture lance <productname>Excel</productname> si ce dernier est disponible sur votre poste de travail.</para>
+    </section>
+
+    <section id="LN_pending_lcs" role="ITEM">
+      <title>En attente</title>
+
+      <para role="TEXT">Contrôler le statut des transactions en attente et éventuellement les modifier ou les soumettre.</para>
+
+      <para role="TEXT">Cette fonction affiche une liste des transactions de votre société qui sont en attente, autrement dit, celles présentant le statut ébauche, non contrôlée ou en attente d’une réponse de la banque.</para>
+
+      <para role="TEXT">La fonction <emphasis role="bold">Type</emphasis> colonne de la liste indique le type de transaction :</para>
+
+      <itemizedlist role="TEXT">
+        <listitem>
+          <para><type>Nouveau</type> (une initiation)</para>
+        </listitem>
+
+        <listitem>
+          <para><type>Amender</type> (un amendement)</para>
+        </listitem>
+
+        <listitem>
+          <para><type>Message</type> (un message à format libre)</para>
+        </listitem>
+      </itemizedlist>
+
+      <para role="TEXT">La fonction <emphasis role="bold">Statut</emphasis> colonne indique le statut actuel de la transaction :</para>
+
+      <itemizedlist role="TEXT">
+        <listitem>
+          <para><type>Incomplet</type> (Ébauche)</para>
+        </listitem>
+
+        <listitem>
+          <para><type>Non contrôlé</type> (Non signée)</para>
+        </listitem>
+
+        <listitem>
+          <para><literal>Envoyée</literal> (en attente d’une réponse de la banque)</para>
+        </listitem>
+      </itemizedlist>
+
+      <para role="TEXT">Chaque transaction apparaît avec une ou deux des trois icônes d’action suivantes, en fonction de son statut :</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Symbole</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Ouvrir la transaction pour la modifier (revient au même que de la sélectionner dans <guimenuitem moreinfo="none">Récupérer la version préliminaire</guimenuitem>). Ce bouton est présent pour les transactions dont le statut est Incomplète (Ébauche) ou Non contrôlée (Non signée).</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_lock.gif" role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Ouvrir la transaction dans un formulaire non modifiable afin de la soumettre à la banque (revient au même que de la sélectionner dans
+              <guisubmenu>Récupérer les éléments non contrôlés</guisubmenu>). Ce bouton est présent pour les transactions dont le statut est Non contrôlée (Non signée).</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_popup.gif" role="ICON_POPUP" width="4.5mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Ouvrir une fenêtre contextuelle affichant les détails du produit. Ce bouton est présent pour les transactions ayant été soumises à la banque.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section id="LN_inquiry" role="ITEM">
+      <title>Demande</title>
+
+      <para>Vérifier le statut, les détails et l’historique des produits.</para>
+
+      <para>Cette fonction affiche une liste des produits existants de votre société, à savoir, ceux ayant été approuvés par la banque.</para>
+
+      <para role="TEXT">La fonction <emphasis role="bold">Statut</emphasis> colonne indique le statut actuel du produit et peut présenter les valeurs suivantes :</para>
+
+      <itemizedlist role="TEXT">
+        <listitem>
+          <para><type>Nouveau</type> est le statut d’un produit après une initiation réussie,</para>
+        </listitem>
+
+        <listitem>
+          <para><type>Amendée</type> est son statut après application d’un amendement,</para>
+        </listitem>
+
+        <listitem>
+          <para><type>Mise à jour</type> est le statut générique généralement donné par la banque à la suite d’un message à format libre.</para>
+        </listitem>
+
+        <listitem>
+          <para><type>Autre</type> statuts sont disponibles pour la banque et peuvent être utilisés librement par ses Services commerciaux lorsqu’est générée une transaction de banque à client (voir le <emphasis>Guide utilisateur - Banque</emphasis> pour de plus amples informations sur les fonctionnalités de rapports de banque). C’est ce pourquoi le statut d’enregistrement d’une transaction pourrait être
+          <type>Acceptée</type>, <type>Réglé</type>, <type>Annulé</type>,
+          <type>Étendu</type> ou <type>Effacées</type>.</para>
+        </listitem>
+      </itemizedlist>
+
+      <para role="TEXT">Chaque dossier est représenté avec deux icônes d’action : </para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Symbole</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_popup.gif" role="ICON_POPUP" width="4.5mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Ouvrir une fenêtre contextuelle affichant les détails actuels du produit.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_folder.gif" role="ICON_FOLDER" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>(Historique) Afficher le tableau de bord de produit, décrit dans la section <emphasis>Tableau de bord de produit</emphasis>. </para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance</title>
+
+      <para role="TEXT">Les fonctions de cette partie du menu permettent d’effectuer diverses tâches de maintenance.</para>
+
+      <note role="TEXT">
+        <para>Les dossiers supprimés sont physiquement effacés du système. Toutes suppressions doivent par conséquent être réalisées avec précaution !</para>
+      </note>
+
+      <section role="TEXT">
+        <title>Définir une entité</title>
+
+        <para>Présent seulement si votre société présente des entités.</para>
+
+        <para>Attribuer une entité à un produit qui en est actuellement dépourvu.</para>
+
+        <para>Cette fonction affiche la liste des produits n’ayant aucune entité d’attribuée. Cliquez dans la colonne <guilabel>Identifiant Système</guilabel> colonne pour ouvrir un formulaire à partir duquel vous pourrez attribuer une entité. Toutes les transactions du produit sélectionné sont mises à jour.</para>
+
+        <para>Aucune autorisation particulière n’est requise pour cette action.</para>
+      </section>
+
+      <section>
+        <title>Définir une référence</title>
+
+        <para>Attribuer une référence client à un produit qui en est actuellement dépourvu.</para>
+
+        <para>Cette fonction affiche une liste des produits qui n’ont aucune référence d’attribuée. Cliquez dans la colonne <guilabel>Identifiant Système</guilabel> colonne pour ouvrir un formulaire à partir duquel vous pouvez attribuer une référence. Toutes les transactions du produit sélectionné sont mises à jour.</para>
+
+        <para>Aucune autorisation particulière n’est requise pour cette action.</para>
+      </section>
+
+      <section role="TEXT">
+        <title>Non contrôlée</title>
+
+        <para>Supprimer les transactions présentant le statut Ébauche ou non contrôlée, qui sont obsolètes et ne seront jamais soumises.</para>
+
+        <para>Cette fonction affiche une liste des transactions sous le statut d’Ébauche ou non contrôlée.</para>
+
+        <para>Cliquer sur les lignes pour les sélectionner (cliquer n’importe où dans la ligne, une coche apparaîtra sur l’extrémité gauche), puis cliquer sur <guibutton>Supprimer les opérations sélectionnées</guibutton> à la fin de la liste pour les supprimer. Le système vérifiera que vous disposez des autorisations requises.</para>
+      </section>
+
+      <section role="TEXT">
+        <title>Effacées</title>
+
+        <para>Supprimer les transactions effacées.</para>
+
+        <para>Cette fonction affiche une liste des transactions marquées comme <type>Effacées</type> par la banque.</para>
+
+        <para>Vous ne pourrez initier d’autres amendements ou messages sur cette transaction et ne pourrez l’utiliser qu’à des fins de demande ou comme base d’une nouvelle transaction à l’aide de la fonction <guibutton>Copier à partir de</guibutton>
+ , si le module dispose d’une telle fonction.</para>
+
+        <para>Cliquer sur les lignes pour les sélectionner (cliquer n’importe où dans la ligne, une coche apparaîtra sur l’extrémité gauche), puis cliquer sur <guibutton>Supprimer les opérations sélectionnées</guibutton> à la fin de la liste pour les supprimer. Le système vérifiera que vous disposez des autorisations requises.</para>
+      </section>
+
+      <section role="TEXT">
+        <title>Rejetée</title>
+
+        <para>Supprimer les transactions rejetées.</para>
+
+        <para>Cette fonction affiche une liste des transactions ayant été rejetées (marquées comme <type>Non traitée</type>) par la banque.</para>
+
+        <para>Vous ne pourrez initier d’autres amendements ou messages sur cette transaction et ne pourrez l’utiliser qu’à des fins de demande ou comme base d’une nouvelle transaction à l’aide de la fonction <guibutton>Copier à partir de</guibutton>
+ , si le module dispose d’une telle fonction.</para>
+
+        <para>Cliquer sur les lignes pour les sélectionner (cliquer n’importe où dans la ligne, une coche apparaîtra sur l’extrémité gauche), puis cliquer sur <guibutton>Supprimer les opérations sélectionnées</guibutton> à la fin de la liste pour les supprimer. Le système vérifiera que vous disposez des autorisations requises.</para>
+      </section>
+    </section>
+  </section>
+
+  <section>
+    <title>Tableau de bord de produit</title>
+
+    <para>Lorsque vous cliquez <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_folder.gif" role="ICON_FOLDER" width="4mm"/>
+        </imageobject>
+      </inlinemediaobject> dans une ligne de la liste affichée par la
+    <guimenuitem>Demande</guimenuitem> fonction, une page s’affiche et donne tous les détails relatifs au produit de la ligne sur laquelle vous avez cliqué. Cette page s’appelle Tableau de bord du produit. Il comporte un certain nombre de portlets :</para>
+
+    <itemizedlist>
+      <listitem>
+        <para>Affichage du récapitulatif consolidé</para>
+
+        <para>Informations de référence de base relatives au produit, par exemple son identifiant système.</para>
+      </listitem>
+
+      <listitem>
+        <para>En cours</para>
+
+        <para>Graphique indiquant l’encours</para>
+      </listitem>
+
+      <listitem>
+        <para>Actions</para>
+
+        <para>Menu de liens permettant d’initier des actions appropriées ou de nouveaux produits connexes directement à partir de cette page.</para>
+      </listitem>
+
+      <listitem>
+        <para>Historique</para>
+
+        <para>Liste d’événements propres à ce produit. Cliquer <guibutton>Basculer vers l’historique de fil</guibutton> ou <guibutton>Basculer vers l’historique standard</guibutton> pour passer d’une vue à l’autre.</para>
+      </listitem>
+
+      <listitem>
+        <para>Transactions en attente</para>
+
+        <para>Liste de transactions portant sur ce produit, qui sont en attente. Cette liste est semblable à la liste décrite pour la
+        <guimenuitem>En attente</guimenuitem> fonction (voir la section
+        <emphasis>En attente</emphasis>), mais possède des entrées spécifiques au produit.</para>
+      </listitem>
+
+      <listitem>
+        <para>Affichage des charges consolidées</para>
+
+        <para>Liste de charges consolidées.</para>
+      </listitem>
+
+      <listitem>
+        <para>Liste de pièces jointes</para>
+
+        <para>Liste d’éléments joints aux transactions portant sur le produit. Vous pouvez cliquer sur une ligne dans la liste pour télécharger une pièce jointe.</para>
+      </listitem>
+    </itemizedlist>
+
+    <section>
+      <title>Rapport sur historique</title>
+
+      <para>Dans le portlet Historique se trouvant dans le tableau de bord du produit, vous pouvez cliquer dans la <emphasis role="bold">Communiquer</emphasis> colonne de date pour ouvrir une fenêtre contextuelle indiquant tous les détails pour chaque événement. Dans la fenêtre contextuelle, la
+      <guilabel moreinfo="none">Détails de l’événement</guilabel> section indique les principaux détails de l’événement. Elle affiche toute instruction supplémentaire et pièce jointe ajoutée par des utilisateurs de votre société, ainsi que les commentaires de la banque et les pièces jointes dans les messages de rapports.</para>
+
+      <para>Voici quelques exemples de différents types de transactions :</para>
+
+      <itemizedlist>
+        <listitem>
+          <para>Pour une initiation, un récapitulatif des détails du nouveau produit, tels que le système et les numéros de référence, le montant et les dates, sont affichés. Le système affiche également l’ensemble complet des données soumises par un utilisateur de votre société pour initier le produit.</para>
+        </listitem>
+
+        <listitem>
+          <para>Pour un amendement, seules les informations relatives à l’amendement lui-même sont présentées, comme l’augmentation du montant, une nouvelle date d’expiration ou de tolérance.</para>
+        </listitem>
+
+        <listitem>
+          <para>Pour un message de la banque adressé au client, seul un rappel des références et le type de la transaction (<type>Rapports</type>) sont affichés, ainsi que les champs de texte d’instructions et de commentaire.</para>
+        </listitem>
+      </itemizedlist>
+
+      <para>Si l’unité <guilabel moreinfo="none">Détails de l’événement</guilabel> un en-tête dans la fenêtre contextuelle montre la <guilabel moreinfo="none">Date/Heure de publication</guilabel>, ce qui désigne l’heure à laquelle l’événement de transaction validée a été émis par votre société à la banque.</para>
+
+      <para role="TEXT">La fonction <guilabel moreinfo="none">Date/Heure</guilabel>
+ champ qui accompagne un <guilabel moreinfo="none">Message de la banque</guilabel> en-tête désigne l’heure à laquelle le message de rapport a été émis par la banque au client.</para>
+
+      <para role="TEXT">Vous pouvez également exporter le rapport de l’historique sous format de fichier externe  au format <type>PDF</type> PDF, en cliquant sur <emphasis role="bold"><literal><literal>Exporter</literal></literal></emphasis>.</para>
+    </section>
+  </section>
+</chapter>

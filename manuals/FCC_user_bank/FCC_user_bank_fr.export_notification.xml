@@ -1,0 +1,2731 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE section PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Middle Office Trade: Notifications Export; PERM=tradeadmin_ec_access"
+         id="EL" role="TOPIC">
+  <title>Exporter les notifications</title>
+
+  <para role="TEXT">Ce module permet à un utilisateur de la banque au nom de
+  la banque notificatrice, dans une transaction de lettre de crédit, de créer
+  de nouvelles notifications de lettre de crédit d’exportation aux clients de
+  la banque (les bénéficiaires de la lettre de crédit). Après avoir reçu une
+  notification d’une lettre de crédit d’importation d’un tiers, un utilisateur
+  de banque peut créer une lettre de crédit d’exportation, pour avertir leur
+  client de la transaction. <indexterm>
+      <primary>Exporter les notifications</primary>
+    </indexterm></para>
+
+  <section role="ITEM">
+    <title>Notification d’exportation – Navigation</title>
+
+    <para role="TEXT">Après avoir sélectionné l’option <emphasis
+    role="bold">Middle Office de commerce</emphasis> à partir de la liste de
+    l’Administrateur sur la page d’accueil, la fonction <emphasis
+    role="bold">Notification d’exportation</emphasis> peut être sélectionnée
+    sur le côté gauche du menu de navigation.<indexterm>
+        <primary>Exporter les notifications</primary>
+
+        <secondary>Navigation</secondary>
+      </indexterm><indexterm>
+        <primary>Navigation</primary>
+
+        <secondary>Exporter les notifications</secondary>
+      </indexterm><graphic fileref="./images/BUG_MidOff_export_nav.jpg"
+    width="160mm"/></para>
+  </section>
+
+  <section role="ITEM">
+    <title>Options de notification d’exportation</title>
+
+    <para role="TEXT">Lorsque la fonction <emphasis role="bold">Notification
+    d’exportation</emphasis> est sélectionnée à partir du menu de navigation
+    du module Administration de commerce, un nombre d’options sont
+    affichées.</para>
+
+    <para role="TEXT"><inlinegraphic align="center" contentwidth="50mm"
+    fileref="./images/BUG_MidOff_export_options.jpg" width="100mm"/></para>
+
+    <para role="TEXT">Les options suivantes sont disponibles: <indexterm>
+        <primary>Options</primary>
+
+        <secondary>Exporter les notifications</secondary>
+      </indexterm><indexterm>
+        <primary>Exporter les notifications</primary>
+
+        <secondary>Options</secondary>
+      </indexterm><variablelist role="TEXT">
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Standard</guimenuitem></term>
+
+          <listitem>
+            <para>Créer une lettre de crédit d’exportation standard à créer
+            par la banque.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Format libre</guimenuitem></term>
+
+          <listitem>
+            <para>Créer une notification de lettre de crédit d’exportation en
+            Format libre.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Modifier des
+          transactions</guimenuitem></term>
+
+          <listitem>
+            <para>Passer en revue, compléter et soumettre une Lettre de crédit
+            d’exportation que vous ou un autre utilisateur avez déjà créée et
+            enregistrée à partir d’un enregistrement existant.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Récupérer des éléments non
+          signés</guimenuitem></term>
+
+          <listitem>
+            <para>Passer en revue, compléter et soumettre une Lettre de crédit
+            d’exportation que vous ou un autre utilisateur avez déjà créée
+            mais pas encore soumise, faute d’autorisation adéquate.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+  </section>
+
+  <section condition="TITLE=Notifications Export: Standard;PERM=tradeadmin_el_create_reporting;ACCESS=EL_01"
+           id="EL_Standard" role="ITEM">
+    <title>Notification d’exportation – Standard</title>
+
+    <para role="TEXT">Cette option est utilisée pour créer une notification de
+    lettre de crédit d’exportation, à partir d’un formulaire vierge.</para>
+
+    <para role="TEXT"><graphic
+    fileref="./images/BUG_MidOff_export_standard.jpg" width="160mm"/>Cliquer
+    sur le sous-menu Standard <guisubmenu>de la notification
+    d’exportation</guisubmenu> ouvre un formulaire de saisie avec les sections
+    suivantes.<indexterm>
+        <primary>Standard</primary>
+
+        <secondary>Exporter les notifications</secondary>
+      </indexterm><indexterm>
+        <primary>Exporter les notifications</primary>
+
+        <secondary>Standard</secondary>
+      </indexterm></para>
+
+    <section role="ITEM">
+      <title>Formulaire Standard – Détails sur la transaction</title>
+
+      <para role="TEXT">Cette première section récapitule certaines
+      informations clés liées à la tâche en cours:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Code
+              produit</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Code Produit. Toujours réglé sur
+              <type>Lettre de crédit d’exportation</type>.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <xi:include href="../entities_en.xml"
+              xpointer="System_ID"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier que
+              vous créez.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+              de la transaction</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cet événement
+              que vous associez à cette transaction. Ce champ ne s’affiche que
+              si la transaction a précédemment été exécutée par la
+              banque</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Type de
+              transaction</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Rappelons qu’il s’agit de la phase de
+              création (<type>Nouveau</type>) de cette
+              notification.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire standard – Détails du message de rapports</title>
+
+      <para role="TEXT">Ce groupe de sections vous permet d’ajouter des
+      détails supplémentaires au message de rapports, spécifiques à
+      l’événement en cours de notification et ainsi non joints aux détails de
+      base du fichier:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Référence
+              bancaire</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Identifiant de référence attribué par
+              le back-office de la banque à cette notification de lettre de
+              crédit d’exportation. Généralement dénommée référence
+              back-office.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Commentaire</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Saisissez le texte pour fournir des
+              informations supplémentaires. Cliquez sur l’icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases communes. Maximum de
+              30lignes de 65 caractères. </para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire standard – Ajouter un frais</title>
+
+      <para role="TEXT">Cliquer sur le bouton <emphasis role="bold">Ajouter un
+      frais</emphasis> dans cette section du formulaire permet au client
+      d’être débité pour le traitement de la transaction. Les champs dans le
+      formulaire contextuel sont décrits ci-dessous:<informaltable>
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Frais</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Type de frais. Sélectionnez dans la
+                liste déroulante: <type>Frais d’émission</type>,
+                Commission<type>,</type> ou <type>Autre</type>.
+                </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Description</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Description du frais. Cliquez sur
+                l’icône <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_list.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> de la liste à droite du champ pour
+                sélectionner parmi une liste de phrases
+                communes.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Montant du frais. Cliquez sur
+                l’icône Loupe <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_fieldopts.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> sur la droite du champ, pour
+                sélectionner la devise.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Statut</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Statut du frais Sélectionnez dans la
+                liste déroulante: <type>Réglé</type>, <type>Annulé</type>, ou
+                <type>Différé</type>.</para></entry>
+              </row>
+
+              <row>
+                <entry><guilabel> Date de règlement</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry><para>Date à laquelle le frais doit être
+                payé.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire standard – Détails du téléversement de fichier</title>
+
+      <para role="TEXT">Cliquez sur le bouton <emphasis role="bold">Ajouter un
+      fichier</emphasis> dans cette section du formulaire. Permet de
+      téléverser des fichiers et de les joindre à cette transaction (Max
+      5fichiers de 1Mo chacun). Il contient les champs suivants:<informaltable
+          role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Ajouter un
+                fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Optionnellement, la liste de
+                fichiers dans votre disque dur local fournit des détails
+                supplémentaires relatifs à cette notification. Cliquez sur
+                <guibutton>Ajouter un fichier</guibutton> pour afficher un
+                formulaire déroulant pour ajouter un fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"/>
+
+                <entry valign="top"/>
+
+                <entry valign="top"/>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Titre</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Titre du fichier téléversé. Jusqu’à
+                255caractères. Cela s’affichera sur le serveur de
+                l’utilisateur client comme lien pour télécharger le
+                fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Champ de texte et bouton
+                <guibutton>Parcourir</guibutton> que vous utilisez pour
+                joindre le fichier depuis votre disque dur
+                local.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire standard – Détails généraux</title>
+
+      <para role="TEXT">Après avoir saisi les détails de la notification, les
+      détails de la Lettre de crédit d’exportation doivent également être
+      saisis. Ils sont décrits dans ce formulaire et dans les sections
+      suivantes.<informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                de la banque émettrice</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Identifiant de référence utilisé
+                dans votre banque pour identifier la
+                transaction.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’émission</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date à laquelle la <glossterm>lettre
+                de crédit</glossterm> d’exportation a été créée (et par
+                conséquent approuvée). La date par défaut est le jour ouvrable
+                en cours.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’expiration</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date limite à laquelle les documents
+                de la Lettre de Crédit doivent être présentés. La date doit
+                être valide après la date d’émission et la dernière date
+                d’expédition. Ce champ est obligatoire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Lieu
+                d’expiration</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Lieu d’expiration de la Lettre de
+                Crédit. 29caractères au maximum. Par défaut à la chaîne
+                <literal moreinfo="none">Dans le pays du
+                bénéficiaire</literal>. Ce champ est
+                obligatoire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"/>
+
+                <entry valign="top"/>
+
+                <entry valign="top"/>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guimenu
+                moreinfo="none">Informations relatives au
+                bénéficiaire</guimenu> </para></entry>
+
+                <entry valign="top"><para> </para></entry>
+
+                <entry valign="top"><para>Nom et adresse du bénéficiaire. Les
+                différents champs sont décrits ci-dessous. Cliquez sur l’icône
+                Loupe <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_options.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> à droite du titre de la section pour
+                définir ces champs dans une liste de contrepartie, maintenue
+                par l’administrateur de votre banque.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel role="bold"> Identifiant
+                société</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top">Entité du bénéficiaire. Ce champ
+                n’apparaît que si la société cliente possède des entités
+                définies.</entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel role="bold">
+                Destinataire</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top">Nom abrégé du bénéficiaire. Non modifiable
+                – le nom saisi à l’aide de l’icône Loupe ne peut pas être
+                modifié.</entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Nom</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom du bénéficiaire. 35caractères au
+                maximum. Ce champ est obligatoire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Adresse</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> (ligne1)</para></entry>
+
+                <entry valign="top"><para>Adresse du bénéficiaire. Maximum de
+                3lignes de 35caractères chacune. Ce champ est
+                obligatoire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"/>
+
+                <entry valign="top"/>
+
+                <entry valign="top"/>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu
+                moreinfo="none">Informations relatives</guimenu> <emphasis
+                role="bold"> <guimenu moreinfo="none">au donneur
+                d’ordre</guimenu> </emphasis> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Nom et adresse du donneur d’ordre
+                et, éventuellement, de l’entité (au sein de la société
+                candidate) faisant la demande. Les différents champs sont
+                décrits ci-dessous.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Nom</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom du donneur d’ordre. 35caractères
+                au maximum. Ce champ est obligatoire. Cliquez sur l’icône
+                Loupe <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_options.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> à droite du titre de la section pour
+                définir ces champs dans une liste de donneurs d’ordres,
+                maintenue par l’administrateur de votre banque.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Adresse</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> (ligne1)</para></entry>
+
+                <entry valign="top"><para>Adresse du donneur d’ordre. Maximum
+                de 3lignes de 35caractères chacune. Ce champ est
+                obligatoire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Référence</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Chaîne multi-usage à utiliser à
+                titre de référence pour les données dans cette section.
+                34caractères au maximum.</para> <note>
+                    <para>Ce champ apparaît uniquement si la banque ne
+                    souhaite pas définir et utiliser des références
+                    spécifiques par banque. Si tel est le cas, un champ
+                    de<guilabel moreinfo="none"> Référence émetteur</guilabel>
+                    apparaît à la place, dans la section <guilabel
+                    moreinfo="none">Banque émettrice</guilabel> ).</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <entry valign="top"/>
+
+                <entry valign="top"/>
+
+                <entry valign="top"/>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guimenu moreinfo="none">Banque
+                émettrice</guimenu> </para></entry>
+
+                <entry valign="top"><para> </para></entry>
+
+                <entry valign="top"><para>Nom et adresse du bénéficiaire. Les
+                différents champs sont décrits ci-dessous. Cliquez sur l’icône
+                Loupe <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_options.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> à droite du titre de la section pour
+                définir ces champs dans une liste de contrepartie, maintenue
+                par l’administrateur de votre banque.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom de la
+                banque</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom de la banque émettrice. Ce champ
+                est obligatoire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Adresse</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> (ligne1)</para></entry>
+
+                <entry valign="top"><para>Adresse de la banque émettrice.
+                Maximum de 3lignes de 35caractères chacune. Ce champ est
+                obligatoire.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire standard – Informations sur le montant</title>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guimenu moreinfo="none">Formulaire
+              de lettre de crédit</guimenu> </para></entry>
+
+              <entry valign="top"><para><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_check.gif"
+                               role="CHAR_CHECK" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><para>Caractéristiques de cette Lettre de
+              Crédit. Les différents champs sont décrits ci-dessous.</para>
+              <programlisting format="linespecific">Irrevocable - Place a check mark here to make this LC irrevocable. 
+              By default, check mark is present.
+Transferable - Place a check mark here to make this LC transferable. 
+                   By default, check mark is present.                 </programlisting></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guimenu moreinfo="none">Instructions
+              de confirmation</guimenu> </para></entry>
+
+              <entry valign="top"><para><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_radio.gif"
+                               role="CHAR_RADIO" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><para>Indiquez dans le groupe des boutons
+              d’option, si la banque notificatrice doit confirmer la réception
+              de la Lettre de Crédit par la banque émettrice. Les boutons
+              individuels sont décrits ci-dessous.
+              </para><para><programlisting format="linespecific">Confirm - The Advising Bank will be asked to confirm.
+May Add - The Advising Bank and the beneficiary can choose whether to 
+          confirm.  
+Without - No confirmation is required.             </programlisting></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guimenu moreinfo="none">Confirmation
+              bancaire</guimenu> </para></entry>
+
+              <entry valign="top"><para><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_radio.gif"
+                               role="CHAR_RADIO" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><para>Spécifiez si la banque a confirmé la
+              <glossterm>lettre de crédit</glossterm> (oui ou
+              non).</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Montant de
+              la lettre de crédit</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Code de devise (trois caractères
+              alphabétiques) et montant (maximum 15caractères, séparateurs
+              compris) de la Lettre de Crédit. Cliquez sur l’icône Loupe
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_fieldopts.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> à la droite du champ, pour sélectionner
+              le code de devise.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Montant de
+              l’encours</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Saisissez le montant de l’encours de
+              la lettre de crédit.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guimenu moreinfo="none">Variation de
+              retrait</guimenu> </para></entry>
+
+              <entry valign="top"><para><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><para>Montant par lequel la somme retirée
+              peut être supérieure ou inférieure au montant indiqué dans la
+              lettre de crédit. Les différents champs sont décrits ci-dessous.
+              </para><para><programlisting format="linespecific"><guilabel
+                    moreinfo="none">Tolerance (+)</guilabel> - Percentage of the LC amount for which an excess in drawing
+                is permitted. Maximum of two digits.
+<guilabel moreinfo="none">Tolerance (-)</guilabel> - Percentage of the LC amount for which a shortfall in 
+                drawing is permitted. Maximum of two digits.           </programlisting></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Montant de
+              crédit max.</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Terme de crédit maximal qui qualifie
+              le <glossterm>montant</glossterm> de la lettre de crédit. La
+              seule valeur autorisée dans la zone de liste est
+              <type>N’EXCÈDANT PAS</type>.</para><para>Les champs de Tolérance
+              Positive et Négative sont mutuellement exclusifs avec le terme
+              de crédit maximal.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Frais de la
+              banque émettrice</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_radio.gif"
+                               role="CHAR_RADIO" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Indiquez, à partir des options, qui,
+              du donneur d’ordre ou du bénéficiaire, prendra en charge les
+              frais de la banque émettrice. Par défaut, le donneur
+              d’ordre.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Frais hors
+              du pays</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_radio.gif"
+                               role="CHAR_RADIO" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Indiquez, à partir des options, qui,
+              du donneur d’ordre ou du bénéficiaire, prendra en charge les
+              frais hors du pays. Par défaut le bénéficiaire. </para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire standard – Détails du paiement</title>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guimenu moreinfo="none">Crédit
+              réalisable auprès de</guimenu> </para></entry>
+
+              <entry valign="top"><para> </para></entry>
+
+              <entry valign="top"><para>Banque autorisée à payer, accepter ou
+              négocier le crédit. Les différents champs sont décrits
+              ci-dessous. Cliquez sur l’icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_options.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> Loupe sur la droite du titre de la
+              section, pour définir ces champs parmi une liste de
+              contreparties bancaires potentielles, maintenue par la
+              banque.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Nom de la
+              banque</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Nom de la banque 35caractères au
+              maximum. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Adresse</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Adresse de la banque. Un maximum de 3
+              lignes de 35caractères au maximum chacune.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guimenu moreinfo="none">Crédit
+              réalisable par</guimenu> </para></entry>
+
+              <entry valign="top"><para><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_radio.gif"
+                               role="CHAR_RADIO" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><para>Spécifiez dans le groupe de boutons
+              d’option, la façon dont les documents seront disponibles au
+              donneur d’ordre. La sélection par défaut est <literal
+              moreinfo="none">Paiement</literal>. Les champs ultérieurs seront
+              modifiés ou deviendront disponibles selon votre sélection, comme
+              décrit ci-dessous: </para> <para> <programlisting
+              format="linespecific"><guilabel moreinfo="none">Payment          </guilabel>- The Sight payment option is automatically selected.
+<guilabel moreinfo="none">Acceptance       </guilabel>- The Maturity Date and Draft term payment options are available.
+<guilabel moreinfo="none">Negotiation  </guilabel>    - The Maturity Date and Draft term payment options are available. 
+                   The Drawee Details field is defaulted to "Issuing Bank".
+<guilabel moreinfo="none">Deferred Payment </guilabel>- The Maturity Date and Draft term payment options are available.
+<guilabel moreinfo="none">Mixed Payment    </guilabel>- This option is used when the payment is a mix of the various 
+                   methods allowed. It is further described in the following field.  
+</programlisting> </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Paiement/
+              Effet au</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Saisissez les détails de paiement.
+              Cliquez sur l’icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases communes.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"/>
+
+              <entry valign="top"/>
+
+              <entry valign="top"/>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Détails du
+              Tiré</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cette section comprend les détails
+              bancaires du tiré, cliquez sur l’icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_options.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> Loupe à droite du titre de la section,
+              pour définir ces champs parmi une liste de tirés bancaires
+              potentiels maintenus par la banque. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Nom de la
+              banque</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Nom de la banque du tiré. 35caractères
+              au maximum. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Adresse</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Adresse de la banque du tiré. Un
+              maximum de 3lignes de 35caractères au maximum
+              chacune.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire standard – Détails d’expédition</title>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Expédition
+              en provenance de</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Lieu de livraison d’origine des
+              marchandises. Jusqu’à 65caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Lieu de
+              chargement</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Port de chargement ou aéroport de
+              départ. Jusqu’à 65caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Lieu de
+              déchargement</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Port de déchargement ou aéroport de
+              destination. Jusqu’à 65caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Expédition
+              à destination de</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Lieu de destination des marchandises
+              expédiées. Jusqu’à 65caractères.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Chargement
+              partiel</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Indique si la livraison partielle des
+              marchandises est autorisée. Sélectionnez dans la liste
+              déroulante: <type>AUTORISÉ</type>, ou <type>NON AUTORISÉ.</type>
+              </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Transbordement</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Indique si le transbordement des
+              marchandises est autorisé. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Dernière
+              date d’expédition</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cette date doit être une date valide
+              avant la date d’échéance.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Incoterm</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>L’incoterm décrivant les
+              responsabilités du vendeur et de l’acheteur figurant dans la
+              transaction en cours. La liste déroulante affiche les valeurs
+              (Incoterms 2000) disponibles:</para> <programlisting
+              format="linespecific">EXW - EX Works
+FCA - Free Carrier 
+FAS - Free Alongside Ship
+FOB - Free On Board
+CFR - Cost And Freight
+CIF - Cost, Insurance And Freight
+CPT - Carriage Paid to
+CIP - Carriage And Insurance Paid to
+DAT - Delivered At Terminal
+DEP - Delivered EX Place
+DEQ - Delivered EX Quay
+DDU - Delivered Duty Unpaid
+DDP - Delivered Duty Paid</programlisting></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Lieu
+              associé</guilabel> </para></entry>
+
+              <entry valign="top"><para><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><para>Nom du lieu géographique connu par les
+              partenaires commerciaux, où le risque passe d’une partie
+              commerciale à l’autre selon l’Incoterm sélectionné ci-dessus.
+              Jusqu’à 60 caractères.</para><para>Obligatoire si un Incoterm a
+              été sélectionné.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire standard – Narratifs</title>
+
+      <para role="TEXT">Vous pouvez cliquer sur le bouton en haut à droite de
+      chaque champ pour sélectionner des phrases prédéfinies à insérer.</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Description
+              des marchandises</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><para>Description des marchandises et/ou
+              <glossterm>services</glossterm> couverts par la Lettre de
+              Crédit. Jusqu’à 300lignes de 65caractères chacune. Limitée
+              automatiquement à 100lignes, si vous sélectionnez le
+              <glossterm>mode d’envoi SWIFT</glossterm>. Cliquez sur l’icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases
+              communes.</para><para>(Balise SWIFT équivalente:
+              45A)</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Documents
+              Requis </guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><para>Description des documents nécessaires
+              pour accompagner la Lettre de crédit. Cliquez sur l’icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases communes.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Conditions
+              Supplémentaires</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><para>Description des autres conditions de
+              la Lettre de Crédit. Jusqu’à 300 lignes de 65caractères chacune.
+              Limitée automatiquement à 100lignes, si vous sélectionnez le
+              mode d’envoi <glossterm>SWIFT</glossterm>. Cliquez sur l’icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases
+              communes.</para><para>(Balise SWIFT équivalente:
+              47A)</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Détails des
+              frais</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top">Détails des frais liés à cette Lettre de
+              crédit. Cliquez sur l’icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases communes.</entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Délai de
+              présentation</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><para>Nombre de jours après la date d’envoi
+              dans lequel les documents doivent être présentés pour paiement,
+              acceptation ou négociation. Jusqu’à 4lignes de 35 caractères.
+              Cliquez sur l’icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases
+              communes.</para><para>(Balise SWIFT équivalente:
+              48)</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Autres
+              informations</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top">D’autres informations pertinentes liées à
+              cette Lettre de crédit. Cliquez sur l’icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases communes.</entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Instructions Paiement</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top">Instructions supplémentaires du paiement.
+              Cliquez sur l’icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases communes.</entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Montant
+              Supplémentaire</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><para>Les montants supplémentaires
+              disponibles pour le bénéficiaire selon les termes du crédit,
+              tels que l’assurance, le fret, intérêt, etc. Jusqu’à 4lignes de
+              35 caractères. Cliquez sur l’icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases
+              communes.</para><para>(Balise SWIFT équivalente:
+              39C)</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire Standard – Boutons d’action</title>
+
+      <para role="TEXT">Les opérations pouvant être effectuées à partir de ce
+      formulaire sont listées ci-dessous. Elles s’affichent en haut (et en
+      bas) de chaque page Web appropriée. Pour chacun d’eux, une fenêtre
+      contextuelle apparaîtra pour confirmer le choix effectué.</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry nameend="c2" namest="c1"
+              valign="top"><para>Opération</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Sauvegarder</guiicon> </para></entry>
+
+              <entry valign="top"><para>Sauvegarder les détails de la
+              transaction (y compris le statut, la référence back-office
+              possible, et toutes les modifications facultatives des détails
+              de la transaction) comme ébauche. Le message reste à l’état
+              d’enregistrement en attente sans être envoyé au client. Aucun
+              champ obligatoire n’est validé à ce stade.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Soumettre</guiicon> </para></entry>
+
+              <entry valign="top"><para>Envoyer le message au client.
+              Effectuez cette transaction lorsque toutes les données de la
+              transaction demandées (et obligatoires) ont été saisies et que
+              l’enregistrement qui en résulte est prêt pour envoi.
+              </para><para>Selon le profil de compétence des utilisateurs (en
+              particulier, le montant qu’ils sont autorisés à valider sans
+              signature supplémentaire), l’amendement sera soit envoyé au
+              client ou restera dans l’espace de travail de la banque sous le
+              statut «non signé». </para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Annuler</guiicon> </para></entry>
+
+              <entry valign="top"><para>Quitter la page en cours et retourner
+              au menu principal <xi:include href="../entities_en.xml"
+              xpointer="ent_Trade_MO"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> .</para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Aide</guiicon> </para></entry>
+
+              <entry valign="top"><para>Ouvrir une fenêtre contextuelle
+              affichant les pages d’aide en ligne.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section condition="TITLE=Notifications Export: Format Libre;PERM:tradeadmin_el_create_reporting;ACCESS=EL_02"
+           id="EL_Free" role="ITEM">
+    <title>Notification d’exportation – Format libre</title>
+
+    <para role="TEXT">Cette option est utilisée pour créer une notification de
+    Lettre de crédit d’exportation sous format libre. Puisque les conditions
+    d’une lettre de crédit d’exportation reçue de la banque émettrice sont
+    souvent exprimées comme texte libre, ou sous la forme d’une lettre non
+    structurée, l’option <guisubmenu>Format libre</guisubmenu> est proposée
+    pour permettre à un utilisateur bancaire agissant au nom de la banque
+    notificatrice, de signaler ces instructions de format libre aux
+    clients.<indexterm>
+        <primary>Format libre</primary>
+
+        <secondary>Exporter les notifications</secondary>
+      </indexterm><indexterm>
+        <primary>Exporter les notifications</primary>
+
+        <secondary>Format libre</secondary>
+      </indexterm></para>
+
+    <para role="TEXT"><graphic fileref="./images/BUG_MidOff_export_free.jpg"
+    width="160mm"/>Comme les conditions d’une lettre de crédit d’exportation
+    reçues de la banque émettrice sont sont souvent exprimées comme texte
+    libre, ou sous la forme d’une lettre non structurée, l’option
+    <guisubmenu>Format libre</guisubmenu> est proposée pour permettre à un
+    utilisateur bancaire agissant au nom de la banque notificatrice, de
+    signaler aux clients des instructions de format libre.</para>
+
+    <section role="ITEM">
+      <title>Formulaire format libre – Détails de transaction</title>
+
+      <para role="TEXT">Cette première section récapitule certaines
+      informations clés liées à la tâche en cours:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Code
+              produit</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Code Produit. Toujours réglé sur
+              <type>Lettre de crédit d’exportation</type>.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <xi:include href="../entities_en.xml"
+              xpointer="System_ID"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier que
+              vous créez.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+              de la transaction</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cet événement
+              que vous associez à cette transaction. Ce champ ne s’affiche que
+              si la transaction a précédemment été exécutée par la
+              banque</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Type de
+              transaction</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Rappelons qu’il s’agit de la phase de
+              création (<type>Nouveau (Format libre)</type>) de cette
+              notification.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire format libre – Détails du message de rapports</title>
+
+      <para role="TEXT">Ce groupe de sections vous permet d’ajouter des
+      détails supplémentaires au message de rapports, spécifiques à
+      l’événement en cours de notification et ainsi non joints aux détails de
+      base du fichier:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Référence
+              bancaire</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Référence attribuée par le back-office
+              de votre banque à cette notification de lettre de crédit
+              d’exportation. Généralement dénommée référence
+              back-office.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Commentaire</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Texte pour donner des détails
+              supplémentaires. Cliquez sur l’icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases communes. Maximum de
+              30lignes de 65 caractères. </para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire format libre – Ajouter des détails des frais</title>
+
+      <para role="TEXT">Cliquer sur le bouton <emphasis role="bold">Ajouter un
+      frais</emphasis> dans cette section du formulaire permet au client
+      d’être débité pour le traitement de la transaction. Il contient les
+      champs suivants:<informaltable>
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Frais</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Type de frais. Sélectionnez dans la
+                liste déroulante: <type>Frais d’émission</type>,
+                Commission<type>,</type> ou <type>Autre</type>.
+                </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Description</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Description du frais. Cliquez sur
+                l’icône <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_list.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> de la liste à droite du champ pour
+                sélectionner parmi une liste de phrases
+                communes.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Montant du frais. Cliquez sur
+                l’icône Loupe <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_fieldopts.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> sur la droite du champ, pour
+                sélectionner la devise.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Statut</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Statut du frais Sélectionnez dans la
+                liste déroulante: <type>Réglé</type>, <type>Annulé</type>, ou
+                <type>Différé</type>.</para></entry>
+              </row>
+
+              <row>
+                <entry><guilabel> Date de règlement</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry><para>Date à laquelle le frais doit être
+                payé.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire format libre – Détails du téléversement de
+      fichier</title>
+
+      <para role="TEXT">Cliquez sur le bouton <emphasis role="bold">Ajouter un
+      fichier</emphasis> dans cette section du formulaire. Permet de
+      téléverser des fichiers et de les joindre à cette transaction (Max
+      5fichiers de 1Mo chacun). Il contient les champs suivants:<informaltable
+          role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Ajouter un
+                fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Optionnellement, la liste de
+                fichiers dans votre disque dur local fournit des détails
+                supplémentaires relatifs à cette notification. Cliquez sur
+                <guibutton>Ajouter un fichier</guibutton> pour afficher un
+                formulaire déroulant pour ajouter un fichier.</para><note>
+                    <para>Par défaut, la taille maximale autorisée pour un
+                    fichier joint est de 5Mo. Cela peut être modifié par la
+                    banque.</para>
+                  </note></entry>
+              </row>
+
+              <row>
+                <entry valign="top"/>
+
+                <entry valign="top"/>
+
+                <entry valign="top"/>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Titre</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Titre du fichier téléversé. Jusqu’à
+                255caractères. Cela s’affichera sur le serveur de
+                l’utilisateur client comme lien pour télécharger le
+                fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Champ de texte et bouton
+                <guibutton>Parcourir</guibutton> que vous utilisez pour
+                joindre le fichier depuis votre disque dur
+                local.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire format libre – Détails généraux</title>
+
+      <para role="TEXT">Après avoir saisi les détails de la notification, les
+      détails de la Lettre de crédit d’exportation doivent également être
+      saisis. Ils sont décrits dans ce formulaire et dans les sections
+      suivantes.<informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                de la banque émettrice</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Identifiant de référence utilisé
+                dans votre banque pour identifier la
+                transaction.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’émission</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date à laquelle la <glossterm>lettre
+                de crédit</glossterm> d’exportation a été créée (et par
+                conséquent approuvée). La date par défaut est le jour ouvrable
+                en cours.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’expiration</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date limite à laquelle les documents
+                de la Lettre de Crédit doivent être présentés. La date doit
+                être valide après la date d’émission et la dernière date
+                d’expédition. Ce champ est obligatoire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Lieu
+                d’expiration</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Lieu d’expiration de la Lettre de
+                Crédit. 29caractères au maximum. Par défaut à la chaîne
+                <literal moreinfo="none">Dans le pays du
+                bénéficiaire</literal>. Ce champ est
+                obligatoire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"/>
+
+                <entry valign="top"/>
+
+                <entry valign="top"/>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guimenu
+                moreinfo="none">Informations relatives au
+                bénéficiaire</guimenu> </para></entry>
+
+                <entry valign="top"><para> </para></entry>
+
+                <entry valign="top"><para>Nom et adresse du bénéficiaire. Les
+                différents champs sont décrits ci-dessous. Cliquez sur l’icône
+                Loupe <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_options.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> à la droite du titre de la section,
+                pour régler ces champs à partir d’une liste des Bénéficiaires,
+                maintenue par un administrateur de la banque.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel role="bold"> Identifiant
+                société</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top">Entité du bénéficiaire. Ce champ
+                n’apparaît que si la société cliente possède des entités
+                définies.</entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel role="bold">
+                Destinataire</guilabel></entry>
+
+                <entry valign="top"><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></entry>
+
+                <entry valign="top">Saisissez le bénéficiaire</entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Nom</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom du bénéficiaire. 35caractères au
+                maximum. Ce champ est obligatoire.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Adresse</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> (ligne1)</para></entry>
+
+                <entry valign="top"><para>Adresse du bénéficiaire. Maximum de
+                3lignes de 35caractères chacune. Ce champ est
+                obligatoire.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire format libre – Détails du montant</title>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guimenu moreinfo="none">Formulaire
+              de lettre de crédit</guimenu> </para></entry>
+
+              <entry valign="top"><para><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_check.gif"
+                               role="CHAR_CHECK" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><para>Caractéristiques de cette Lettre de
+              Crédit. (Toujours irrévocable).</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Montant de
+              la lettre de crédit</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Code de devise (trois caractères
+              alphabétiques) et montant (maximum 15caractères, séparateurs
+              compris) de la Lettre de Crédit. Cliquez sur l’icône Loupe
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_fieldopts.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> à la droite du champ, pour sélectionner
+              le code de devise.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Montant de
+              l’encours</guilabel> </para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top">Montant de la <glossterm>lettre de
+              crédit</glossterm> dû.</entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire format libre – Narratifs</title>
+
+      <para role="TEXT">Vous pouvez cliquer sur le bouton en haut à droite de
+      chaque champ pour sélectionner des phrases prédéfinies à insérer.</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Type</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Description
+              des marchandises</guilabel> (non étiquetée)</para></entry>
+
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_tab.gif"
+                               role="CHAR_ACTION" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Description des marchandises et/ou
+              services couverts par la Lettre de Crédit. Jusqu’à 300 lignes de
+              65caractères chacune. Limitée automatiquement à 100lignes, si
+              vous sélectionnez le mode d’envoi <glossterm>SWIFT</glossterm>.
+              Cliquez sur l’icône <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_list.jpg"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> de la liste à droite du champ pour
+              sélectionner parmi une liste de phrases
+              communes.</para><para>(Balise SWIFT équivalente:
+              45A)</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire format libre – Boutons d’action</title>
+
+      <para role="TEXT">Les opérations pouvant être effectuées à partir de ce
+      formulaire sont listées ci-dessous. Elles s’affichent en haut (et en
+      bas) de chaque page Web appropriée. Pour chacun d’eux, une fenêtre
+      contextuelle apparaîtra pour confirmer le choix effectué.</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry nameend="c2" namest="c1"
+              valign="top"><para>Opération</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Sauvegarder</guiicon> </para></entry>
+
+              <entry valign="top"><para>Sauvegarder les détails de la
+              transaction (y compris le statut, la référence back-office
+              possible, et toutes les modifications facultatives des détails
+              de la transaction) comme ébauche. Le message reste à l’état
+              d’enregistrement en attente sans être envoyé au client. Aucun
+              champ obligatoire n’est validé à ce stade.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Soumettre</guiicon> </para></entry>
+
+              <entry valign="top"><para>Envoyer le message au client.
+              Effectuez cette transaction lorsque toutes les données de la
+              transaction demandées (et obligatoires) ont été saisies et que
+              l’enregistrement qui en résulte est prêt pour envoi.
+              </para><para>Selon le profil de compétence des utilisateurs (en
+              particulier, le montant qu’ils sont autorisés à valider sans
+              signature supplémentaire), l’amendement sera soit envoyé au
+              client ou restera dans l’espace de travail de la banque sous le
+              statut «non signé». </para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Annuler</guiicon> </para></entry>
+
+              <entry valign="top"><para>Quitter la page en cours et retourner
+              au menu principal <xi:include href="../entities_en.xml"
+              xpointer="ent_Trade_MO"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> .</para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Aide</guiicon> </para></entry>
+
+              <entry valign="top"><para>Ouvrir une fenêtre contextuelle
+              affichant les pages d’aide en ligne.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <title>Notification d’exportation – Modifier les transactions</title>
+
+    <para role="TEXT">Cette option est utilisée pour compléter une
+    notification de lettre de crédit d’exportation qu’un utilisateur a déjà
+    établie et sauvegardée, pour être complétée à une date ultérieure. Une
+    fois cette option sélectionnée, vous pourrez visualiser une liste de
+    notifications de lettre de crédit d’exportation établies et sauvegardées
+    par des utilisateurs de la banque, n’ayant pas encore été soumises aux
+    clients, soit parce que l’utilisateur à l’origine de la saisie n’a pas
+    tenté de les soumettre, soit parce qu’il ne disposait pas de privilèges
+    suffisants.<indexterm>
+        <primary>Récupérer</primary>
+
+        <secondary>Exporter l’ébauche des notifications</secondary>
+      </indexterm><indexterm>
+        <primary>Modifier des transactions</primary>
+
+        <secondary>Exporter les notifications</secondary>
+      </indexterm><indexterm>
+        <primary>Exporter les notifications</primary>
+
+        <secondary>Modifier des transactions</secondary>
+      </indexterm></para>
+
+    <para role="TEXT"><graphic fileref="./images/BUG_MidOff_export_edit.jpg"
+    width="160mm"/></para>
+
+    <para role="TEXT">Cliquez sur le lien <emphasis role="bold">Options de
+    recherche</emphasis> pour afficher les champs pouvant être utilisés pour
+    filtrer la liste. Ne remplissez que les champs requis pour le filtre. Les
+    colonnes dans la liste sont <xi:include href="../entities_en.xml"
+    xpointer="System_ID" xmlns:xi="http://www.w3.org/2001/XInclude"/>,
+    <guilabel moreinfo="none">Société</guilabel>, <guilabel
+    moreinfo="none">Devise</guilabel>, <guilabel moreinfo="none">Montant, Nom
+    de l’utilisateur</guilabel> (de la personne qui était à l’origine de la
+    création du message), <guilabel moreinfo="none">Date d’envoi</guilabel> et
+    <emphasis role="bold">Statut</emphasis> de chaque message.</para>
+
+    <para role="TEXT">Cliquez sur la colonne <emphasis role="bold">
+    <xi:include href="../entities_en.xml" xpointer="System_ID"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></emphasis> de l’entrée
+    nécessaire pour l’ouvrir aux fins d’autres modifications.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Notification d’exportation – Récupérer les lettres non
+    signées</title>
+
+    <para role="TEXT">Cette option est utilisée par un utilisateur bancaire
+    autorisé pour soumettre une notification de lettre de crédit d’exportation
+    qu’un utilisateur bancaire a déjà établie mais n’a pas pu soumettre en
+    raison d’autorisations insuffisantes.<indexterm>
+        <primary>Récupérer des éléments non signés</primary>
+
+        <secondary>Exporter les notifications</secondary>
+      </indexterm><indexterm>
+        <primary>Exporter les notifications</primary>
+
+        <secondary>Récupérer des éléments non signés</secondary>
+      </indexterm><indexterm>
+        <primary>Récupérer</primary>
+
+        <secondary>Notification d’exportation non signée</secondary>
+      </indexterm></para>
+
+    <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+    visualiser une liste de notifications de lettre de crédit d’exportation
+    établies et sauvegardées par des utilisateurs de la banque, n’ayant pu les
+    soumettre aux clients parce qu’ils ne disposaient pas de privilèges
+    suffisants. Les enregistrements simplement sauvegardés sans tentative
+    d’envoi ne sont pas inclus.</para>
+
+    <para role="TEXT"><graphic
+    fileref="./images/BUG_MidOff_export_unsigned.jpg" width="160mm"/></para>
+
+    <para role="TEXT">Cliquez sur le lien <emphasis role="bold">Options de
+    recherche</emphasis> pour afficher les champs pouvant être utilisés pour
+    filtrer la liste. Ne remplissez que les champs requis pour le
+    filtre.</para>
+
+    <para role="TEXT">Cliquez sur la colonne <emphasis role="bold">
+    <xi:include href="../entities_en.xml" xpointer="System_ID"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></emphasis> de l’entrée
+    nécessaire pour l’ouvrir dans un mode non modifiable, afin de consulter
+    les données et d’effectuer la soumission. Si l’habilitation suffisante est
+    attribuée dans le profil des utilisateurs, plusieurs enregistrements
+    peuvent être soumis en une seule opération directement à partir de la
+    liste. Chaque enregistrement dans la liste présente une case qui doit être
+    cochée pour le sélectionner. Un bouton <emphasis
+    role="bold">Soumettre</emphasis> à la fin de la page, soumet tous les
+    enregistrements sélectionnés.</para>
+
+    <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+    liste d’enregistrements qui a convenablement été transmise aux clients,
+    ainsi qu’une liste d’enregistrements dont la validation a à nouveau
+    échoué. La liste actualisée des enregistrements non signés s’affiche à
+    nouveau.</para>
+  </section>
+</section>

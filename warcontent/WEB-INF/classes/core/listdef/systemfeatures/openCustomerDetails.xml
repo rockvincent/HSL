@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ListDef xml for trade bank details Look Up -->
+<listdef ordered="y" default_order="abbv_name"
+	default_order_type="a" page="10">
+
+	 <batch type="submit">
+		<parameter name="SCREEN" value="AL_SCREEN" />
+		<parameter name="OPERATION_CODE"
+			binding_code="OPERATION_MULTIPLE_SUBMIT" />
+		<parameter name="OPTION_CODE"
+			binding_code="OPTION_REBUILD_LIST_PENDING" />
+		<parameter name="abbv_name" column="abbv_name" />
+		<parameter name="name" column="name" />
+		<parameter name="company_id" column="company_id" />
+		<parameter name="VERSION" column="version" />
+	</batch> 
+	
+<!--open_custoemr_details is added for identifying this particular listdef in Company.java, the candidate file, please dont remove it   -->
+	<column name="open_customer_details" hidden="y"/>
+	<column name="abbv_name" align="left" width="15%"
+		loca_key="ABBVNAME" columnFilterType="input-multiselect" />
+	<column name="name" align="left" width="15%" loca_key="NAME"
+		columnFilterType="input-multiselect" />
+	<column name="address_line_1" align="left" width="15%"
+		loca_key="ADDRESSLINE1" />
+	<column name="address_line_2" align="left" width="15%"
+		loca_key="ADDRESSLINE2" />
+	<column name="company_id" hidden="y" />
+	<column name="owner_id" hidden="y" />
+
+
+	<parameter name="abbv_name" loca_key="ABBVNAME" size="16"
+		max_length="35" input="y" />
+	<!-- <parameter name="name" loca_key="COMPANYNAME" size="16" max_length="35" 
+		input="y" /> -->
+	<candidate name="Company">
+		<filter>
+			<!-- <criteria> <column name="name"/> <operator type="like"/> <value type="parameter"> 
+				name </value> </criteria> -->
+			<criteria>
+				<column name="abbv_name" />
+				<operator type="like" />
+				<value type="parameter">
+					abbv_name
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+
+	<filter>
+		<criteria>
+			<column name="company_id" />
+			<operator type="equal" />
+			<value type="CustomerBank@customer_id">
+			</value>
+		</criteria>
+	</filter>
+
+</listdef>

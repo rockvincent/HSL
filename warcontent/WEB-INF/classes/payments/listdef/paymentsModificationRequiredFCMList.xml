@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <listdef page="10" hideSearch="true" source="GenericInputSource" category="fcm"
+	parentNodePath="allTabsList/data" customInterfaceService="paymentsListing" customComponentName="getAllTab" filterParam ="DRAFT,PENDINGSUBMIT,REJECTED,PARTIALLYREJECTED,PENDINGREPAIR,VERIFIERREJECTED,PENDINGMYAPPROVAL,PENDINGAPPROVAL,MIXED" 
+	ordered="y" module="C" default_order="methodOfPayment" default_order_type="d" actionListName="MODIFICATION_REQUIRED_PAYMENTS_STATUS_LIST_ACTION">
+
+	<column name="initiationDate" align="left" width="12%" loca_key="initiationDate" columnFilterType="input-multiselect"/>
+	
+	<column name="debtor@debtorIdentification" align="left" width="12%" loca_key="clientCode" isColumnSortDisabled="y" />
+	
+	<column name="debtor@name" align="left" width="12%" loca_key="clientName"/>
+	
+	<column name="debtorAccount@id@other@id" align="left" width="12%" loca_key="debitAccount" isColumnSortDisabled="y" />
+	
+	<column name="creditor@creditorIdentification" align="left" width="12%" loca_key="beneficiaryCode" isColumnSortDisabled="y" />
+	
+	<column name="creditor@creditorName" align="left" width="12%" loca_key="benificiaryName" isColumnSortDisabled="y" />
+	
+	<column name="paymentReferenceNumber" align="left" width="15%" loca_key="paymentBatchReferenceId" isColumnSortDisabled="y" columnFilterType="input-multiselect"/>
+		
+	<column name="fileName" align="left" width="12%" isColumnSortDisabled="y" loca_key="fileName" columnFilterType="input-multiselect"/>
+	
+	<column name="methodOfPayment" align="left" width="10%" loca_key="package" isColumnSortDisabled="y" columnFilterType="input-multiselect"/>
+	
+	<column name="controlSum" align="left" width="12%" loca_key="totalAmt" />
+	
+	<column name="parentBatchReference" align="left" width="12%" isColumnSortDisabled="y" loca_key="parentTrackingId"/>
+	
+	<column name="controlTotal" align="left" width="12%" loca_key="batchCount" isColumnSortDisabled="y" />
+
+	<column name="isConfidentialPayment" align="left" width="12%" loca_key="isConfidentialPayment" hidden="y"/>
+	
+	<column name="debtorAccount@currency" align="left" width="12%" loca_key="CUR_CODE" hidden="y"/>
+	
+	<column name="batchStatus" align="left" width="12%" loca_key="Status" remarkValueColumn="rejectRemark" showColorCodeColumn="batchStatus"
+	remarkApplicabilityList="Rejected,Verifier Rejected" isColumnSortDisabled="y" columnFilterType="input-multiselect"/>
+	
+	<column name="isBatchPayment" align="left" width="12%" loca_key="" hidden="y"/>
+	
+	<column name="paymentReference" align="left" width="12%" loca_key="" hidden="y"/>
+		
+	<column name="rejectRemark" align="left" width="12%" loca_key="" hidden="y"/>
+	
+	<column name="pageUrl" hidden="y">
+	<script>
+			value ="payment-listing";
+			value;
+    </script>		
+	</column>
+	
+	<column name="action" align="right" width="8%" loca_key="ACTIONS">
+	    <url fcmAction="y" actionName="ACTIONS_LIST">
+	    	   	<parameter name="PAYMENTS_STATUS" column="batchStatus"/>
+	    	   	<parameter name="PAYMENT_REFERENCE_NUMBER" column="paymentReferenceNumber"/>
+	    </url>
+	</column>
+	
+	<parameter name="methodOfPayment" size="35" max_length="35"
+	loca_key="package" input="y" default="" multiple="y" type="Beneficiary" />
+
+	<parameter name="controlSum" input="y" loca_key="totalAmt" />
+	
+	<parameter name="parentBatchReference" input="y" loca_key="parentTrackingId" />
+	
+	<parameter name="debtor@debtorIdentification" size="35" max_length="35"
+	loca_key="clientCodeAndName" input="y" default="" type="input-dropdown-filter" />
+	
+	<parameter name="batchStatus" size="35" max_length="35"
+	loca_key="Status" input="y" default="" type="Beneficiary" />
+
+	<parameter name="fileName"  input="y" loca_key="fileName" max_length="80"/>
+
+	<parameter
+		name="initiationDate"
+		type="range"
+		loca_key="DATE"
+		input="y"
+		default="blank"/>
+		
+	<candidate name="fcmpayments">
+		<filter>
+			<criteria>
+				<column name="methodOfPayment" />
+				<operator type="like" />
+				<value type="parameter">
+					methodOfPayment
+				</value>
+			</criteria>
+			<criteria>
+				<column name="controlSum" />
+				<operator type="like" />
+				<value type="parameter">
+					controlSum
+				</value>
+			</criteria>
+			<criteria>
+				<column name="parentBatchReference" />
+				<operator type="like" />
+				<value type="parameter">
+					parentBatchReference
+				</value>
+			</criteria>
+			<criteria>
+				<column name="debtor@debtorIdentification" />
+				<operator type="like" />
+				<value type="parameter">
+					debtor@debtorIdentification
+				</value>
+			</criteria>
+			<criteria>
+				<column name="batchStatus" />
+				<operator type="like" />
+				<value type="parameter">
+					batchStatus
+				</value>
+			</criteria>
+			<criteria>
+				<column name="initiationDate"/>
+				<operator type="supOrEqual"/>
+				<value type="parameter">
+					initiationDate@from
+				</value>
+			</criteria>
+			<criteria>
+				<column name="initiationDate"/>
+				<operator type="infOrEqual"/>
+				<value type="parameter">
+					initiationDate@to
+				</value>
+			</criteria>
+			<criteria>
+				<column name="fileName" />
+				<operator type="like" />
+				<value type="parameter">
+					fileName
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+</listdef>

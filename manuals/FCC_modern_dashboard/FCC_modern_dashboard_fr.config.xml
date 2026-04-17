@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title>Configuration</title>
+
+  <section role="ITEM">
+    <title>Fichier de propriétés</title>
+
+    <section>
+      <title>Aperçu</title>
+
+      <para><productname id="ent_appli">Finastra Corporate Channels</productname> est personnalisable via des fichiers de propriétés dédiés stockés dans le répertoire <filename moreinfo="none">./config</filename> à la racine de l’arborescence des répertoires webapp :</para>
+
+      <itemizedlist>
+        <listitem>
+          <para><filename>fcc_ux.properties</filename> est le fichier de configuration maître pour la personnalisation du Tableau de bord moderne. Il spécifie les autres fichiers de propriétés à charger. Le chemin d’accès à ces fichiers de propriétés doit être ajusté.</para>
+        </listitem>
+      </itemizedlist>
+    </section>
+
+    <section>
+      <title>Conventions de nommage</title>
+
+      <para>Les fichiers de configuration utilisent des paires propriété-valeur. Certains préfixes standard sont appliqués aux propriétés pour les classer :</para>
+
+      <itemizedlist>
+        <listitem>
+          <para><literal>.url</literal> lorsque la propriété est une URL.</para>
+        </listitem>
+
+        <listitem>
+          <para><literal>.file</literal> lorsque la propriété est un fichier.</para>
+        </listitem>
+
+        <listitem>
+          <para><literal>.directory</literal> lorsque la propriété est un répertoire.</para>
+        </listitem>
+
+        <listitem>
+          <para><literal>.classname</literal> lorsque la propriété est un nom de classe Java qualifié.</para>
+        </listitem>
+
+        <listitem>
+          <para><literal>.interval</literal> lorsque la propriété est un intervalle de temps en secondes.</para>
+        </listitem>
+      </itemizedlist>
+
+      <note>
+        <para><itemizedlist>
+            <listitem>
+              <para>Tous les chemins d’accès aux noms de fichiers suivent les conventions de nommage Unix (même si le serveur d’applications s’exécute sous Windows) et sont donnés par rapport à la racine de l’application web.</para>
+            </listitem>
+
+            <listitem>
+              <para>Les lignes de commentaires commencent par le caractère
+              <literal>#</literal>.</para>
+            </listitem>
+          </itemizedlist></para>
+      </note>
+    </section>
+
+    <section>
+      <title>fcc_ux.properties</title>
+
+      <para>Il s’agit du fichier de configuration du Tableau de bord Moderne.</para>
+
+      <para><literal>Description:</literal> Propriété permettant d’activer le tableau de bord moderne basé sur Angular. <programlisting>#Propriété pour activer angular enable.fccui = false</programlisting></para>
+
+      <para><literal>Description:</literal> Propriété pour configurer le jour de début de la semaine pour obtenir la liste des événements du calendrier de la semaine correspondante.
+      <programlisting>#Cette date permet de configurer le jour de début de la semaine pour obtenir la liste des événements du calendrier de la semaine correspondante. calendarevents.week.start.day = SUNDAY</programlisting></para>
+
+      <para><literal>Description:</literal> Propriété pour configurer le jour de début de la semaine pour obtenir la liste des événements du calendrier de la semaine correspondante.
+      <programlisting>#Cette date permet de configurer le jour de début de la semaine pour obtenir la liste des événements du calendrier de la semaine correspondante.  calendarevents.week.start.day = SUNDAY</programlisting></para>
+
+      <para><literal>Description:</literal> Propriété permettant de définir par défaut le nombre de jours de notification récents. <programlisting>#Ceci s’agit par défaut du nombre de jours de notification récents recent.notification.day.count = 3</programlisting></para>
+    </section>
+  </section>
+</chapter>

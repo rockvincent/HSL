@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" distinct = "n" default_order="ref_id" default_order_type="a" page="10">
+	
+	<column name="ref_id" align="left" width="12%" loca_key="FT_REFERENCEID" columnFilterType="input-multiselect"/>
+	<column name="applicant_act_name" align="left" width="13%" loca_key="TransferFrom" columnFilterType="input-multiselect"/>
+	<column name="Counterparty@counterparty_name" align="left" width="13%" loca_key="TransferTo" columnFilterType="input-multiselect"/>
+	<column name="ft_cur_code" align="left" width="5%" loca_key="CURCODE" columnFilterType="input-multiselect"/>
+	<column name="ft_amt" align="right" width="12%" loca_key="AMOUNT" columnFilterType="input-multiselect"/>
+
+	<column name="status" align="left" width="11%" loca_key="STATUS" columnFilterType="input-multiselect">
+		<script>
+		if(value.equals(""))
+		{
+			var tnxStatCode = row.getColumnValue("tnx_stat_code");
+			value = com.misys.portal.common.localization.Localization.getDecode(language,"N004",tnxStatCode.toString());
+		}
+		value;
+		</script>
+	</column> 
+    <column name="prod_stat_code" align="left" width="11%" loca_key="PRODUCT_STATUS" columnFilterType="input-multiselect">
+		<script>
+		if(value.equals(""))
+		{
+			var prodStatCode = row.getColumnValue("prod_stat_code");
+			value = com.misys.portal.common.localization.Localization.getDecode(language,"N005",prodStatCode.toString());
+		}
+		value;
+		</script>
+	</column>
+	<column name="action" align="right" width="10%" loca_key="ACTIONS">
+		<url action="y">
+			<parameter name="PRODUCT_CODE" column="product_code"/>
+			<parameter name="SUB_PRODUCT_CODE" column="sub_product_code"/>
+			<parameter name="TRANSACTION_TYPE_CODE" column="tnx_type_code"/>
+			<parameter name="TRANSACTION_STAT_CODE" business_code="N004_INCOMPLETE"/>
+			<parameter name="ACTION_FILTER" value="V"/>
+		</url>
+	</column>
+	
+	<column name="Counterparty@cpty_bank_code" align="right" width="10em" loca_key="BANK_CODE" hidden="y"/>
+	<column name="Counterparty@cpty_branch_code" align="right" width="10em" loca_key="BRANCH_CODE" hidden="y"/>
+	<column name="tnx_id" align="center" width="10em" loca_key="TRANSACTIONID" hidden="y"/>
+	<column name="Counterparty@cpty_bank_swift_bic_code" align="right" width="10em" loca_key="IFSC_CODE" hidden="y"/>
+	
+	<column name="entity" loca_key="ACCOUNT_NO" hidden="y"/>
+	<column name="company_id" loca_key="ACCOUNT_NO" hidden="y"/>
+	<column name="bulk_ref_id" loca_key="ACCOUNT_NO" hidden="y"/>
+	<column name="bulk_tnx_id" loca_key="ACCOUNT_NO" hidden="y"/>
+	<column name="tnx_type_code" loca_key="ACCOUNT_NO" hidden="y" showCode="y"/>
+	<column name="sub_tnx_type_code" loca_key="ACCOUNT_NO" hidden="y"/>
+	<column name="product_code" loca_key="ACCOUNT_NO" hidden="y" showCode="y"/>
+	<column name="sub_product_code" loca_key="ACCOUNT_NO" hidden="y" showCode="y"/>
+	<column name="tnx_stat_code" loca_key="ACCOUNT_NO" hidden="y"/>
+	<column name="prod_stat_code"  loca_key="ACCOUNT_NO" hidden="y"/>
+	
+	
+	<!-- parameters -->
+	<parameter name="FT_REFERENCEID" loca_key="FT_REFERENCEID"/>
+	<parameter name="TRANSFER_FROM" loca_key="TransferFrom" max_length="65"/>
+	<parameter name="TRANSFER_TO" loca_key="TransferTo" max_length="65" />
+	<parameter name="CURCODE" size="3" max_length="3"
+	loca_key="CURCODE" default="" multiple="y" type="Currency" />
+	<parameter name="STATUS_FT" loca_key="STATUS"  size="35" max_length="35" 
+	 input="y" default="" type="Beneficiary" multiple="y" />
+	<parameter name="bulk_ref_id" loca_key="REFID" rendered="false" hidden="y"/>
+	<parameter name="bulk_tnx_id" loca_key="TNXID" rendered="false" hidden="y"/>
+
+	<candidate name="fundtransfer_in_bulk">
+		<filter>
+			<criteria>
+				<column name="ref_id"/>
+				<operator type="like"/>
+				<value type="parameter">FT_REFERENCEID</value>
+			</criteria>
+			<criteria>
+				<column name="applicant_act_name"/>
+				<operator type="like"/>
+				<value type="parameter">TRANSFER_FROM</value>
+			</criteria>
+			<criteria>
+				<column name="Counterparty@counterparty_name"/>
+				<operator type="like"/>
+				<value type="parameter">TRANSFER_TO</value>
+			</criteria>
+			<criteria>
+				<column name="ft_cur_code"/>
+				<operator type="in"/>
+				<value type="parameter">CURCODE</value>
+			</criteria>
+			<criteria>
+				<column name="tnx_stat_code"/>
+				<operator type="in"/>
+				<value type="parameter">STATUS_FT</value>
+			</criteria>
+			<criteria>
+				<column name="bulk_ref_id"/>
+				<operator type="equal"/>
+				<value type="parameter">bulk_ref_id</value>
+			</criteria>
+			<criteria>
+				<column name="bulk_tnx_id"/>
+				<operator type="equal"/>
+				<value type="parameter">bulk_tnx_id</value>
+			</criteria>
+		</filter>
+	</candidate>
+	
+</listdef>

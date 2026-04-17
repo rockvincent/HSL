@@ -1,0 +1,2445 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter id="Paper_Instruments">
+  <title>Instruments papier</title>
+
+  <section condition="TITLE=Services Liés au Cash Management: Instruments Papier;PERM=ft_paperinstrument_access"
+           id="PI" role="TOPIC">
+    <title><xi:include href="../entities_fr.xml" xpointer="ent_Paper_instr"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></title>
+
+    <para role="TEXT">, le <emphasis role="bold">Instruments papier</emphasis>
+    la fonction permet le transfert de fonds à effectuer par des méthodes
+    autres que le transfert de fonds électronique, où les comptes du payeur et
+    du bénéficiaire sont détenus par des banques distinctes. Ces options
+    permettent d’utiliser d’anciennes méthodes d’autorisation, telles que les
+    ordres caissiers, les traites à vue et les chèques. Des demandes sont
+    adressées aux banques par le tireur, pour émettre les instruments papier
+    demandés et les envoyer au bénéficiaire.</para>
+
+    <section role="ITEM">
+      <title>Instruments papier - Navigation</title>
+
+      <para role="TEXT">Pour accéder à la <emphasis role="bold">Instruments
+      papier</emphasis> fonction, dans la barre d’outils, sélectionner
+      <emphasis>Services de trésorerie</emphasis> &gt; <emphasis>Instruments
+      papier</emphasis>.</para>
+
+      <para role="TEXT">Par ailleurs, selon la fonction de services de
+      trésorerie déjà sélectionnée, le lien vers la fonction instruments
+      papier peut être accessible dans le menu de navigation de gauche.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Instruments papier - Options</title>
+
+      <para role="TEXT">La fonction Instruments papier permet d’accéder au
+      module de transfert de fonds mis à disposition par le portail
+      Trésorerie. Après la sélection <emphasis>Services de
+      trésorerie</emphasis> &gt; <emphasis>Instruments papier</emphasis> à
+      partir de la barre d’outils, un certain nombre d’options sont mises à
+      disposition pour la fonction Instruments papier dans le menu de
+      navigation de gauche.</para>
+
+      <para role="TEXT">Les options suivantes sont disponibles pour la
+      fonction Instruments papier.</para>
+
+      <para role="TEXT"><variablelist>
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Ordre
+            caissier</guimenuitem></term>
+
+            <listitem>
+              <para>Créer un nouvel ordre caissier pour paiement en faveur
+              d’un bénéficiaire.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Traite à
+            vue</guimenuitem></term>
+
+            <listitem>
+              <para>Créer une nouvelle traite à vue de paiement en faveur d’un
+              bénéficiaire.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">À partir d’un
+            Modèle</guimenuitem></term>
+
+            <listitem>
+              <para>Créer un nouvel ordre caissier ou une nouvelle traite à
+              vue à partir d’un modèle existant.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Copier à partir
+            de</guimenuitem></term>
+
+            <listitem>
+              <para>Créer un nouvel ordre caissier ou une nouvelle traite à
+              vue à partir d’un enregistrement existant.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Modifier des
+            transactions</guimenuitem></term>
+
+            <listitem>
+              <para>Passer en revue, compléter et soumettre les
+              enregistrements déjà créés et sauvegardés par un utilisateur,
+              qui n'ont pas été soumis.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry>
+            <term><guimenuitem moreinfo="none">Récupérer des éléments non
+            signés</guimenuitem></term>
+
+            <listitem>
+              <para>Passer en revue et soumettre les enregistrements d'un
+              utilisateur n'ayant pas été soumis faute d’habilitation
+              suffisante.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section condition="TITLE=Instruments Papier: Ordre Caissier;PERM=ft_pico_access;ACCESS=PICO_01"
+             id="CS_PI_new" role="ITEM">
+      <title>Instruments papier - Ordre caissier</title>
+
+      <para role="TEXT">L'option Ordre caissier demande à la banque d’émettre
+      un ordre caissier au profit du bénéficiaire indiqué. Lorsque cette
+      option est sélectionnée dans le menu de navigation latéral de la
+      <emphasis>Services de trésorerie</emphasis> &gt; <emphasis>Instruments
+      papier</emphasis> page, le système demande des détails sur l’entité et
+      le compte sur lequel l’ordre caissier doit être tiré.</para>
+
+      <para role="TEXT">Les détails nécessaires sont les suivants:</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel
+                moreinfo="none">Entité</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer l’entité qui doit être à
+                l’origine du paiement. Cliquez sur l’icône Loupe pour afficher
+                et sélectionnez à partir d’une liste d’Entités
+                valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">Transférer
+                de</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer le numéro de compte à
+                partir duquel le paiement doit être tiré. Cliquer sur l’icône
+                Loupe pour afficher et faire un choix dans une liste de
+                comptes valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Paiement
+                récurrent</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_check.gif"
+                                 role="CHAR_CHECK" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cocher cette case si l'ordre doit
+                être effectué à intervalles réguliers.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Lorsque tous les champs ont été renseignés, cliquer
+      sur le bouton <emphasis role="bold">Ok</emphasis> bouton pour préciser
+      les autres détails du paiement.</para>
+
+      <para role="TEXT">Les sections suivantes décrivent les détails requis
+      pour remplir un nouvel ordre caissier.</para>
+
+      <section role="ITEM">
+        <title>Formulaire d’ordre caissier - Détails généraux</title>
+
+        <para role="TEXT">La section informations générales décrit les données
+        déjà saisies.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Entité</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>L’entité qui doit être à l’origine
+                  du paiement. Cliquez sur l’icône Loupe pour afficher et
+                  sélectionnez à partir d’une liste d’Entités
+                  valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Transférer
+                  de</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro de compte à partir
+                  duquel le paiement doit être effectué. Cliquer sur l’icône
+                  Loupe pour afficher et faire un choix dans une liste de
+                  comptes valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Type
+                  Produit</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le type de produit demandé sur
+                  l’écran initial. (configurer sur ordre
+                  caissier).</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>La banque tenant le compte duquel
+                  doit provenir le paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant Système</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro de référence unique
+                  généré par <xi:include href="../entities_fr.xml"
+                  xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette
+                  demande de paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant du modèle</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer un identifiant de modèle,
+                  si un modèle doit être créé.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  la demande</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Date du jour</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire d'ordre caissier - Détails sur le paiement
+        récurrent</title>
+
+        <para role="TEXT">Indiquer les détails sur les paiements récurrents
+        comme suit. Cette section ne s’affiche que si <emphasis>Paiement
+        récurrent</emphasis> est sélectionné sur le premier <emphasis>Écran
+        d'ordre caissier</emphasis> .</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">Date de
+                  début</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date prévue pour le
+                  premier paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Mode de
+                  fréquence</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner la fréquence du
+                  paiement depuis le menu déroulant. Options disponibles:
+                  <programlisting format="linespecific">Quotidien
+Hebdomadaire
+Mensuel
+Trimestriel</programlisting></para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Aucun
+                  transfert</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nombre de
+                  paiements/transferts à effectuer.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  fin:</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date prévue pour le
+                  dernier paiement.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <note>
+          <para>Soit <guilabel>Aucun transfert</guilabel> , ou <guilabel>Date
+          de fin:</guilabel> sera affiché sur la base de la configuration
+          sélectionnée par votre administrateur.</para>
+        </note>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire d’ordre caissier - Détails sur le
+        bénéficiaire</title>
+
+        <para role="TEXT">Indiquer les coordonnées du compte destinataire du
+        transfert comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Nom du
+                  bénéficiaire</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nom du bénéficiaire du
+                  paiement. Cliquer sur l’icône Loupe pour afficher et
+                  sélectionner dans une liste des bénéficiaires
+                  définis.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Adresse</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Saisir l’adresse du bénéficiaire.
+                  (si un bénéficiaire est sélectionné dans la liste, les
+                  coordonnées seront automatiquement
+                  renseignées).</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code
+                  postal</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Saisir le code postal du
+                  bénéficiaire. </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Pays</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Saisir le pays du bénéficiaire.
+                  Cliquer sur l’icône Loupe pour afficher et sélectionner dans
+                  une liste de codes de pays.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire d’ordre caissier - Détails sur la
+        transaction</title>
+
+        <para role="TEXT">Indiquer les détails sur la transaction comme
+        suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Montant</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le montant pour lequel
+                  l’ordre caissier doit être effectué.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Réf. client
+                  </guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de référence du
+                  client pour le paiement / la facture.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Mode de
+                  remise</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Choisir le mode de remise de
+                  l’ordre caissier depuis le menu déroulant. Les options
+                  valables sont les suivantes:<programlisting
+                  format="linespecific">Courrier au donneur d’ordre - envoyer l’ordre au donneur d’ordre pour son traitement
+Courrier au bénéficiaire - envoyer l’ordre directement au Bénéficiaire
+Encaisser depuis succursale - permettre à l’ordre d’être encaissé depuis une succursale spécifique
+Courrier à d'autres - envoyer par courrier l’ordre à une adresse autre que celle du donneur d’ordre ou du bénéficiaire
+</programlisting></para><para>Pour chacune de ces options, il vous sera
+                  demandé de fournir différentes informations.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                  de paiement</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les détails de l’ordre
+                  caissier. Cliquer sur le bouton situé à droite de ce champ,
+                  pour sélectionner des phrases prédéfinies à insérer dans ce
+                  champ. Ces informations seront imprimées sur les conseils
+                  d’ordres caissiers.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  valeur</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date de l’ordre
+                  caissier.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><emphasis role="bold"> Encaisser auprès
+                  de la succursale</emphasis></entry>
+
+                  <entry valign="top"/>
+
+                  <entry valign="top"><para>Les détails suivants sont demandés
+                  lorsque le mode de remise est </para><emphasis>Encaisser
+                  auprès de la succursale.</emphasis></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><emphasis role="bold"> Succursale de la
+                  banque</emphasis></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top">Sélectionner les codes banque et
+                  succursale auprès desquels l’ordre doit être encaissé.
+                  Cliquez sur l’icône Loupe pour obtenir une liste de codes
+                  banques / succursales.</entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><emphasis role="bold"> Nom des
+                  encaisseurs</emphasis></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nom de la personne
+                  autorisée à encaisser l’ordre caissier.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><emphasis role="bold"> Identification
+                  des encaisseurs</emphasis></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les détails
+                  d’identification que l’encaisseur doit impérativement
+                  présenter.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><emphasis role="bold"> Courrier à
+                  d’autres</emphasis></entry>
+
+                  <entry valign="top"/>
+
+                  <entry valign="top"><para>Les détails suivants sont demandés
+                  lorsque le mode de remise est </para><emphasis> Courrier à
+                  d’autres.</emphasis></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><emphasis role="bold"> Nom et adresse
+                  d’envoi de courrier</emphasis></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nom et l’adresse de
+                  substitution auxquels envoyer l’ordre.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none"> Code
+                  postal</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le code postal de
+                  l’adresse de courrier de substitution. </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Pays</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le pays de l'adresse de
+                  courrier de substitution. Cliquer sur l’icône Loupe pour
+                  afficher et sélectionner dans une liste de codes de
+                  pays.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire d’ordre caissier - Détails sur conseils pour
+        bénéficiaire</title>
+
+        <para role="TEXT">Indiquer les détails sur les conseils pour
+        bénéficiaire, le cas échéant, comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Conseils pour
+                  bénéficiaire</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_check.gif"
+                                   role="CHAR_CHECK" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cocher cette case si un conseil
+                  pour bénéficiaire doit être envoyé au
+                  bénéficiaire.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Détails sur
+                  la destination</guilabel></entry>
+
+                  <entry valign="top"><para> </para></entry>
+
+                  <entry valign="top"><para>Les champs suivants apparaissent
+                  si un conseil pour bénéficiaire est
+                  nécessaire.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Adresse
+                  électronique</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_check.gif"
+                                   role="CHAR_CHECK" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cocher cette case si le conseil
+                  doit être envoyé par courrier électronique. Si cette case
+                  est cochée, indiquer l’adresse de courrier électronique
+                  ci-dessous.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Imprimer</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_check.gif"
+                                   role="CHAR_CHECK" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cocher cette case pour imprimer
+                  l'ordre caissier.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Contenus du conseil</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les détails suivants pour
+                  le conseil pour bénéficiaire, le cas échéant.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant du bénéficiaire</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer l’identifiant du
+                  bénéficiaire</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Nom du
+                  payeur</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nom du payeur, par
+                  exemple, l’entité et la société effectuant le
+                  paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Numéro
+                  de référence du payeur</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de référence
+                  utilisé par le payeur.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Message
+                  au format libre</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Saisir un message pour le
+                  bénéficiaire. Cliquer sur le bouton situé à droite de ce
+                  champ, pour sélectionner des phrases prédéfinies à insérer
+                  dans ce champ.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Format
+                  de tableau</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le format du message
+                  depuis la liste déroulante.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Format
+                  de tableaux</guilabel> </para></entry>
+
+                  <entry valign="top"><para> </para></entry>
+
+                  <entry valign="top"><para>Cette section s'affiche lorsque le
+                  format de tableau est sélectionné comme
+                  <emphasis>Facture</emphasis>.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Ajouter
+                  une ligne</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur le bouton Ajouter une
+                  ligne pour ajouter une nouvelle ligne au
+                  tableau.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Référence</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nombre ou nom du point
+                  de référence .</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Description</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Saisir la description de
+                  l’élément.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">DEV.</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la devise
+                  utilisée.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Prix
+                  unitaire</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le prix unitaire de l'
+                  élément.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Qté</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la quantité de l'
+                  élément.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Ok</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Cliquer sur le bouton Ok pour
+                  sauvegarder la ligne.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Remarques sur la transaction</guilabel> (La
+                  référence est uniquement utilisée dans les services
+                  bancaires par Internet d’affaires)</para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer toute remarque pertinente
+                  supplémentaire pour ce paiement. Cliquer sur le bouton situé
+                  à droite de ce champ, pour sélectionner des phrases
+                  prédéfinies à insérer dans ce champ.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire d’ordre caissier - Boutons d’action</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Nom</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Sauvegarder</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour
+                sauvegarder la demande d'ordre caissier en cours. La demande
+                d’ordre caissier sera sauvegardée sous le statut d’«Ébauche»;
+                elle pourra être mise à jour et finalisée à une date
+                ultérieure.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Soumettre</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette option soumettra la demande
+                d’ordre caissier pour présentation à la banque. Si d’autres
+                autorisations sont nécessaires, celles-ci seront retenues sous
+                le statut «non signée» jusqu’à soumission par un utilisateur
+                autorisant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Modèle</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour créer un
+                modèle de formulaire avec les informations actuelles
+                préenregistrées. Le nom du modèle doit être indiqué dans la
+                section Détails généraux. Ce processus peut ensuite être
+                utilisé à un stade ultérieur pour créer davantage de demandes
+                d’ordre caissier assorties de détails
+                semblables.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Annuler</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour annuler
+                la création de la demande d’ordre caissier en cours et pour
+                effacer tous les détails.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Aide</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Ce bouton affiche une fonction
+                d’aide en ligne qui décrit les champs associés aux demandes
+                d’ordre caissier.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para role="TEXT">À noter que la banque doit encore approuver cette
+        demande.</para>
+      </section>
+    </section>
+
+    <section condition="TITLE=Instruments Papier: Traite à Vue;PERM=ft_pidd_access;ACCESS=PIDD_01"
+             id="CS_PI_Demand" role="ITEM">
+      <title>Instruments papier - Traite à vue</title>
+
+      <para role="TEXT">Cette option, sélectionnée dans le menu de navigation
+      latéral, demande à la banque d’émettre une traite à vue au profit du
+      bénéficiaire indiqué. Lorsque cette option est sélectionnée dans le menu
+      de navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Instruments papier</emphasis> page, le système demande
+      des détails sur le compte de l’entité sur lequel la traite à vue doit
+      être tirée.</para>
+
+      <para role="TEXT">Les détails nécessaires sont les suivants:</para>
+
+      <para role="TEXT"><informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel
+                moreinfo="none">Entité</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer l’entité qui doit être à
+                l’origine du paiement. Cliquez sur l’icône Loupe pour afficher
+                et sélectionnez à partir d’une liste d’Entités
+                valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">Transférer
+                de</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Indiquer le numéro de compte à
+                partir duquel le paiement doit être tiré. Cliquer sur l’icône
+                Loupe pour afficher et faire un choix dans une liste de
+                comptes valides.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Paiement
+                récurrent</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_check.gif"
+                                 role="CHAR_CHECK" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Cocher cette case si la traite à vue
+                doit être effectuée à intervalles réguliers.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>Lorsque tous les champs ont été renseignés, cliquer
+      sur le bouton <emphasis role="bold">Ok</emphasis> bouton pour préciser
+      les autres détails du paiement. Les sections suivantes décrivent les
+      détails nécessaires pour compléter une nouvelle traite à vue.</para>
+
+      <section role="ITEM">
+        <title>Formulaire de traite à vue - Détails généraux</title>
+
+        <para role="TEXT">La section informations générales décrit les données
+        déjà saisies.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Entité</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>L’entité qui doit être à l’origine
+                  du paiement. Cliquez sur l’icône Loupe pour afficher et
+                  sélectionnez à partir d’une liste d’Entités
+                  valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Transférer
+                  de</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro de compte à partir
+                  duquel le paiement doit être effectué. Cliquer sur l’icône
+                  Loupe pour afficher et faire un choix dans une liste de
+                  comptes valides.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Type
+                  Produit</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le type de produit demandé sur
+                  l’écran initial. (configurer sur traite à
+                  vue)</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Banque</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>La banque tenant le compte duquel
+                  doit provenir le paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant Système</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Le numéro de référence unique
+                  généré par <xi:include href="../entities_fr.xml"
+                  xpointer="ent_appli"
+                  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette
+                  demande de paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Identifiant du modèle</guilabel>
+                  </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer un identifiant de modèle,
+                  si un modèle doit être créé.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  la demande</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_info.gif"
+                                   role="CHAR_INFO" width="4mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Date du jour</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de traite à vue - Détails sur le paiement
+        récurrent</title>
+
+        <para role="TEXT">Indiquer les détails sur les paiements récurrents
+        comme suit. Cette section ne s’affiche que si <emphasis>Paiement
+        récurrent</emphasis> est sélectionné sur le premier <emphasis>Traite à
+        vue</emphasis> .</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">Date de
+                  début</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date prévue pour le
+                  premier paiement.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Mode de
+                  fréquence</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner la fréquence du
+                  paiement depuis le menu déroulant. Options disponibles:
+                  <programlisting format="linespecific">Quotidien
+Hebdomadaire
+Mensuel
+Trimestriel</programlisting></para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Aucun
+                  transfert</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nombre de
+                  paiements/transferts à effectuer.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  fin:</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date prévue pour le
+                  dernier paiement.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+
+        <note>
+          <para>Soit <guilabel>Aucun transfert</guilabel> , ou <guilabel>Date
+          de fin:</guilabel> sera affiché sur la base de la configuration
+          sélectionnée par votre administrateur.</para>
+        </note>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de traite à vue - Détails sur le
+        bénéficiaire</title>
+
+        <para role="TEXT">Indiquer les coordonnées du compte destinataire du
+        transfert comme suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Nom</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nom du bénéficiaire du
+                  paiement. Cliquer sur l’icône Loupe pour afficher et
+                  sélectionner dans une liste des bénéficiaires
+                  définis.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Adresse</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Saisir l’adresse du bénéficiaire.
+                  (si un bénéficiaire est sélectionné dans la liste, les
+                  coordonnées seront automatiquement
+                  renseignées).</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Code
+                  postal</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Saisir le code postal du
+                  bénéficiaire. </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Pays</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Saisir le pays du bénéficiaire.
+                  Cliquer sur l’icône Loupe pour afficher et sélectionner dans
+                  une liste de codes de pays.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de traite à vue - Détails sur la transaction</title>
+
+        <para role="TEXT">Indiquer les détails sur la transaction comme
+        suit.</para>
+
+        <para role="TEXT"><informaltable role="TEXT">
+            <tgroup cols="3">
+              <colspec colname="c1" colwidth="2.0*"/>
+
+              <colspec colname="c2" colwidth="1.0*"/>
+
+              <colspec colname="c3" colwidth="6.0*"/>
+
+              <thead>
+                <row>
+                  <entry valign="top"><para>Champ</para></entry>
+
+                  <entry valign="top"><para>Type</para></entry>
+
+                  <entry valign="top"><para>Description</para></entry>
+                </row>
+              </thead>
+
+              <tbody>
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none">
+                  Montant</guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject></para></entry>
+
+                  <entry valign="top"><para>Indiquer le montant pour lequel la
+                  traite à vue doit être effectuée.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Tirée
+                  dans le pays</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le pays dans lequel la
+                  traite doit être tirée. Cliquer sur l’icône Loupe pour
+                  afficher et sélectionner dans une liste de codes de
+                  pays.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><guilabel moreinfo="none"> Réf. client
+                  </guilabel></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le numéro de référence du
+                  client pour le paiement / la facture.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Mode de
+                  remise</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject></para></entry>
+
+                  <entry valign="top"><para>Sélectionner le mode de remise de
+                  la traite à vue depuis le menu déroulant. Les options
+                  valables sont les suivantes:<programlisting
+                  format="linespecific">Courrier au donneur d’ordre - envoyer l’ordre au donneur d’ordre pour son traitement
+Courrier au bénéficiaire - envoyer l’ordre directement au bénéficiaire
+Encaisse auprès de succursale - permettre à l’ordre d’être encaissé auprès d'une succursale spécifique
+Courrier aux autres - envoyer par courrier l’ordre à une adresse autre que celle du donneur d’ordre ou du bénéficiaire
+</programlisting></para><para>Pour chacune de ces options, il vous sera
+                  demandé de fournir différentes informations.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                  de paiement</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les détails de la traite
+                  à vue. Cliquer sur le bouton situé à droite de ce champ,
+                  pour sélectionner des phrases prédéfinies à insérer dans ce
+                  champ. Ces informations seront imprimées sur les conseils de
+                  traites à vue.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel moreinfo="none">Date de
+                  valeur</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_arrow.gif"
+                                   role="CHAR_ARROW" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer la date de la traite à
+                  vue. (s'il ne s'agit pas d'un paiement
+                  récurrent)</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><emphasis role="bold"> Encaisser auprès
+                  de la succursale</emphasis></entry>
+
+                  <entry valign="top"/>
+
+                  <entry valign="top"><para>Les détails suivants sont demandés
+                  lorsque le mode de remise est </para><emphasis>Encaisser
+                  auprès de la succursale.</emphasis></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><emphasis role="bold"> Succursale de la
+                  banque</emphasis></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Sélectionner les codes banque et
+                  succursale auprès desquels la traite à vue doit être
+                  encaissée. Cliquez sur l’icône Loupe pour obtenir une liste
+                  de codes banques / succursales.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><emphasis role="bold"> Nom des
+                  encaisseurs</emphasis></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nom de la personne
+                  autorisée à encaisser la traite à vue.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><emphasis role="bold"> Identification
+                  des encaisseurs</emphasis></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer les détails
+                  d’identification que l’encaisseur doit impérativement
+                  présenter.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><emphasis role="bold"> Courrier à
+                  d’autres</emphasis></entry>
+
+                  <entry valign="top"/>
+
+                  <entry valign="top"><para>Les détails suivants sont demandés
+                  lorsque le mode de remise est </para><emphasis> Courrier à
+                  d’autres.</emphasis></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><emphasis role="bold"> Nom et adresse
+                  d’envoi de courrier</emphasis></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le nom et l’adresse de
+                  substitution auxquels envoyer la traite à
+                  vue.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para><guilabel moreinfo="none"> Code
+                  postal</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le code postal de
+                  l’adresse de courrier de substitution. </para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Pays</guilabel> </para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer le pays de l'adresse de
+                  courrier de substitution. Cliquer sur l’icône Loupe pour
+                  afficher et sélectionner dans une liste de codes de
+                  pays.</para></entry>
+                </row>
+
+                <row>
+                  <entry valign="top"><para> <guilabel
+                  moreinfo="none">Remarques sur la transaction</guilabel> (La
+                  référence est uniquement utilisée dans les services
+                  bancaires par Internet d’affaires)</para></entry>
+
+                  <entry valign="top"><para> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_excla.gif"
+                                   role="CHAR_EXCLA" width="2mm"/>
+                      </imageobject>
+                    </inlinemediaobject> <inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="../images/char_action.gif"
+                                   role="CHAR_ACTION" width="3mm"/>
+                      </imageobject>
+                    </inlinemediaobject> </para></entry>
+
+                  <entry valign="top"><para>Indiquer toute remarque pertinente
+                  supplémentaire pour ce paiement. Cliquer sur le bouton situé
+                  à droite de ce champ, pour sélectionner des phrases
+                  prédéfinies à insérer dans ce champ.</para></entry>
+                </row>
+              </tbody>
+            </tgroup>
+          </informaltable></para>
+      </section>
+
+      <section role="ITEM">
+        <title>Formulaire de traite à vue - Boutons d’action</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Nom</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Sauvegarder</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour
+                sauvegarder la demande de traite à vue en cours. La demande de
+                traite à vue sera sauvegardée sous un statut d’«Ébauche» et
+                pourra être mise à jour et finalisée à une date
+                ultérieure.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><guilabel moreinfo="none">
+                Soumettre</guilabel></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cette option soumettra la demande de
+                traite à vue pour présentation à la banque. Si d’autres
+                autorisations sont nécessaires, celles-ci seront retenues sous
+                le statut «non signée» jusqu’à soumission par un utilisateur
+                autorisant.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Modèle</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour créer un
+                modèle de formulaire avec les informations actuelles
+                préenregistrées. Le nom du modèle doit être indiqué dans la
+                section Détails généraux. Ce processus peut ensuite être
+                utilisé à un stade ultérieur pour créer davantage de demandes
+                de traite à vue assorties de détails
+                semblables.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Annuler</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Cliquer sur ce bouton pour annuler
+                la création de la demande de traite à vue en cours et pour
+                effacer tous les détails.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Aide</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Ce bouton affiche une fonction
+                d’aide en ligne qui décrit les champs associés à la demande de
+                traite à vue.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+
+        <para>À noter que la banque doit encore approuver cette
+        demande.</para>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Instruments papier - À partir d’un modèle</title>
+
+      <para role="TEXT">À la création d’un nouvel ordre caissier ou d’une
+      nouvelle traite à vue, un modèle sauvegardé précédemment pourra être
+      utilisé pour renseigner az préalable les champs communs du formulaire
+      approprié. Les modèles doivent avoir été créés à un stade antérieur pour
+      les utiliser (voir <emphasis>Formulaire d’ordre caissier - Boutons
+      d’action</emphasis> , ou<emphasis> Formulaire de traite à vue - Boutons
+      d’action</emphasis> pour plus d’informations sur la création de
+      modèles.)</para>
+
+      <para role="TEXT">L’option « À partir d’un modèle » permet d’utiliser un
+      modèle préalablement créé servant de base pour un nouvel ordre ou une
+      nouvelle traite. Pour utiliser le modèle, sélectionner cette option dans
+      le menu de navigation latéral de la <emphasis>Services de
+      trésorerie</emphasis> &gt; <emphasis>Instruments papier</emphasis> page,
+      pour afficher une liste de modèles existants.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Il s’agit de <guilabel
+      moreinfo="none">Référence</guilabel>, <emphasis
+      role="bold">Entité</emphasis> , ou <guilabel
+      moreinfo="none">Description</guilabel> . Pour afficher tous les modèles,
+      entrez un astérisque dans l’un quelconque des champs de critères.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste des modèles sont
+      décrites comme suit :<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Référence</guilabel> </para></entry>
+
+                <entry valign="top"><para>Nom du modèle</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>Entité à laquelle le modèle est
+                associé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Description</guilabel> </para></entry>
+
+                <entry valign="top"><para>Une description du
+                modèle</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Chaque enregistrement est représenté avec une ou
+      plusieurs des icônes d’action suivantes à gauche de l’entrée, selon son
+      statut :</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Symbole</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_edit.gif"
+                               role="ICON_EDIT" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer pour ouvrir le modèle en mode
+              Édition afin de modifier ses détails</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_trash.gif"
+                               role="ICON_LOCK" width="4mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><para>Cliquer pour supprimer le
+              modèle.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT">Sélectionnez un modèle en cliquant sur le champ
+      Référence de l’entrée requise.</para>
+
+      <para role="TEXT">Compléter ou modifier les champs requis dans le reste
+      du formulaire, puis cliquer sur le <emphasis
+      role="bold">Soumettre</emphasis> bouton en haut (ou en bas) de l’écran
+      lorsque vous êtes prêt.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Instruments papier - Copier à partir de</title>
+
+      <para role="TEXT">Sélectionner cette option dans le menu de navigation
+      latéral pour créer un nouvel ordre caissier ou une nouvelle traite à
+      vue, en vous servant d’un élément existant pour modèle. Lorsque cette
+      option est sélectionnée dans le menu de navigation latéral de la
+      <emphasis>Services de trésorerie</emphasis> &gt; <emphasis>Instruments
+      papier</emphasis> page, une liste des ordres et des traites existants
+      s'affichera.</para>
+
+      <para role="TEXT">Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Il s’agit de <guilabel moreinfo="none">Identifiant
+      système, entité </guilabel> , ou <guilabel
+      moreinfo="none">DEV.</guilabel> . Pour afficher tous les ordres et
+      traites, saisissez un astérisque dans n’importe quel champ de critère.
+      La liste n'est affichée que lorsque vous avez saisi les critères de
+      recherche et cliqué sur le <emphasis role="bold">Recherche</emphasis>
+      bouton .</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste des transactions
+      existantes sont décrites comme suit :<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                lorsque l'instrument papier a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>L’entité à laquelle le paiement est
+                associé.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">DEV.</guilabel> </para></entry>
+
+                <entry valign="top"><para>La devise du
+                paiement.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para>Le montant du
+                paiement.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Sélectionner une entrée à copier, en cliquant sur le
+      champ <emphasis role="bold">Identifiant Système</emphasis> de l’entrée
+      requise. Le formulaire d’ébauche / d’ordre standard s’affichera, avec la
+      plupart des champs renseignés avec les valeurs de la demande initiale.
+      Compléter ou modifier les champs requis dans le formulaire, puis cliquer
+      sur le <emphasis role="bold">Soumettre</emphasis> bouton en haut (ou en
+      bas) de l’écran lorsque vous êtes prêt.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Instruments papier - Modifier transactions</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée dans le menu de
+      navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Instruments papier</emphasis> page, elle permet de
+      compléter une demande d'ordre caissier et de traite à vue que
+      l'utilisateur a déjà entamée et sauvegardée. Cliquer sur le <emphasis
+      role="bold">Options de recherche</emphasis> lien pour afficher les
+      champs utilisables pour filtrer la liste. Ne remplir que les champs
+      requis pour le filtre.</para>
+
+      <para role="TEXT">Lorsqu’elle est sélectionnée, cette option présente
+      une liste de demandes d'ordre caissier et de traite à vue ayant été
+      établies et sauvegardées par des utilisateurs de la banque, mais non
+      encore soumises aux clients, soit parce que l’utilisateur à l’origine de
+      la saisie n’a pas tenté de les soumettre, soit parce qu’il ne disposait
+      pas de privilèges suffisants.</para>
+
+      <para role="TEXT">Cliquer sur le lien <emphasis role="bold">Identifiant
+      Système</emphasis> colonne de l'entrée nécessaire pour l'ouvrir aux fins
+      d'autres modifications. Lorsque vous cliquez dessus, l’icône <emphasis
+      role="bold">Piste d’audit</emphasis> l’icône affichera l'utilisateur
+      ayant créé la transaction et tous les utilisateurs l’ayant modifiée,
+      autorisée ou vérifiée.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Instruments papier - Récupérer les éléments non signés</title>
+
+      <para role="TEXT">Lorsque cette option est sélectionnée dans le menu de
+      navigation latéral de la <emphasis>Services de trésorerie</emphasis>
+      &gt; <emphasis>Instruments papier</emphasis> page, cette option permet à
+      un utilisateur autorisé de soumettre des demandes d'ordre caissier et de
+      traite à vue qu'un utilisateur a déjà entamées sans avoir pu les
+      soumettre. Cliquer sur le <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs utilisables pour
+      filtrer la liste. Ne remplir que les champs requis pour le
+      filtre.</para>
+
+      <para role="TEXT">Lorsqu’elle est sélectionnée, cette option présente
+      une liste de demandes d'ordre caissier et de traite à vue ayant été
+      établies et sauvegardées par des utilisateurs de la banque, mais non
+      encore soumises aux clients parce que l'utilisateur ne disposait pas de
+      privilèges suffisants. Les enregistrements simplement sauvegardés sans
+      tentative de soumission ne sont pas inclus. Cliquer sur le <emphasis
+      role="bold">Options de recherche</emphasis> lien pour afficher les
+      champs utilisables pour filtrer la liste. Ne remplir que les champs
+      requis pour le filtre.</para>
+
+      <para role="TEXT">Cliquer sur le lien <emphasis role="bold">Identifiant
+      Système</emphasis> colonne de l’entrée nécessaire pour l’ouvrir dans un
+      mode non modifiable, afin de consulter les données et d’effectuer la
+      soumission. Lorsque vous cliquez dessus, l’icône <emphasis
+      role="bold">Piste d’audit</emphasis> l’icône affichera l'utilisateur
+      ayant créé la transaction et tous les utilisateurs l’ayant modifiée,
+      autorisée ou vérifiée.</para>
+
+      <para role="TEXT">Si l’autorisation est suffisante dans le profil des
+      utilisateurs , plusieurs dossiers peuvent être soumis en une seule
+      opération directement à partir de la liste. Chaque enregistrement de la
+      liste présente une case qui est cochée en cas de sélection. Un bouton à
+      la fin de la page soumet tous les enregistrements sélectionnés.</para>
+
+      <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+      liste d’enregistrements qui ont été correctement transmis aux clients,
+      ainsi qu’une liste d’enregistrements dont la validation a de nouveau
+      échoué. La liste actualisée des enregistrements non signés est également
+      affichée à ce moment.</para>
+    </section>
+  </section>
+</chapter>

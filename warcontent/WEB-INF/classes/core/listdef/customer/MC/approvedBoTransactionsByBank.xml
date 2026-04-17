@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xsl:stylesheet [
+  <!ENTITY nbsp "&#160;">
+]>
+<listdef ordered="y" default_order="tnx_id" default_order_type="d" page="10" js_binding="misys.binding.common.listdef_mc" search_columns="2">
+
+	<column name="ref_id" align="center" width="11em" loca_key="REFERENCEID"/>
+	<column name="entity" align="left" width="8%" loca_key="ENTITY"/>
+
+	<column name="product_code" align="center" width="8%" loca_key="PRODUCT"/>
+	<column name="sub_product_code" align="center" width="10%" loca_key="PRODUCT_SUBTYPE"/>
+
+	<column name="cust_ref_id" align="left" width="10%" loca_key="CUSTOMER_REFERENCEID"/>
+	<column name="value_date" hidden="y" />
+	<column name="maturity_date" align="center" width="6em" loca_key="MATURITYDATEGENERALINQUIRY">
+		<script>	
+				var maturity_date = row.getColumnValue("maturity_date");
+				var productCode = row.getColumnValue("product_code");
+				var value_date = row.getColumnValue("value_date"); ;
+		        if("TD".equals(""+productCode+""))
+		          {
+						if( maturity_date == null  || "".equals(""+maturity_date+""))
+						{
+							value = com.misys.portal.common.tools.ConvertTools.normalizeXML(value_date.getValue(),language);
+						}
+						else
+						{
+							value = maturity_date ;
+						}
+				}
+			 value;
+		</script>
+	</column>
+	<column name="counterparty_name" align="left" width="10%" loca_key="COUNTERPARTY">
+	</column>
+	<column name="bo_deal_name" align="left" width="15%" loca_key="DEAL" columnFilterType="input-multiselect"/>
+	<column name="bo_facility_name" align="left" width="15%" loca_key="FACILITY" columnFilterType="input-multiselect">
+		<script>
+			var productCode = row.getColumnValue("product_code");
+				if(("BK".equals(""+productCode+"")))
+				{   
+						value = row.getColumnValue("ObjectDataString@bulk_facility_name");
+				}
+			value;
+		</script>	
+	</column>
+	<column name="bo_ref_id" align="left" width="15%" loca_key="FACILITY" columnFilterType="input-multiselect"/>
+	<column name="cur_code" align="left" width="8%" loca_key="CURCODE" columnFilterType="input-multiselect"/>				
+	<column name="tnx_id" hidden="y"/>
+	<column name="entity" hidden="y"/>
+	<column name="product_code" hidden="y"/>
+	<column name="product_code_val" hidden="y">
+	<script>
+			value =row.getColumnValue("product_code");
+			value;
+    </script>		
+	</column>
+	<column name="tnx_type_code" hidden="y">
+	<script>
+		var tnxTypeCode = (""+row.getColumnValue("tnx_type_code")+"").toString();
+		var subTnxTypeCode = (""+row.getColumnValue("sub_tnx_type_code")+"").toString();
+			
+		if ("14".equals(""+tnxTypeCode+"") &amp;&amp; "61".equals(""+subTnxTypeCode+""))
+		{
+			value = com.misys.portal.common.localization.Localization.getDecode(language,"N003",subTnxTypeCode);
+		}
+		else
+		{
+			value = com.misys.portal.common.localization.Localization.getDecode(language,"N002",tnxTypeCode);
+		}
+		value;
+	</script>
+	</column>
+	<column name="sub_tnx_type_code" hidden="y"/>
+	<column name="ObjectDataNumber@counterparty_nb" hidden="y"/>
+	<column name="counterparty_name" hidden="y"/>
+	<column name="tnx_stat_code" hidden="y" isCodeField="y" codeId="N004"/>
+	<column name="ObjectDataString@bulk_facility_name" hidden="y"/>	
+	<column name="tnx_stat_code_val" hidden="y">
+		<script>
+			value = row.getColumnValue("tnx_stat_code");
+			value;
+		</script>
+	</column>
+	<column name="prod_stat_code" hidden="y" isCodeField="y" codeId="N005"/>
+	<column name="prod_stat_code_val" hidden="y">
+		<script>
+			value = row.getColumnValue("prod_stat_code");
+			value;
+		</script>
+	</column>
+	<column name="sub_tnx_stat_code" hidden="y"/>
+	<column name="sub_tnx_stat_code_val" hidden="y">
+		<script>
+			value = row.getColumnValue("sub_tnx_stat_code");
+			value;
+		</script>
+	</column>
+	<column name="CrossReference@ref_id" hidden="y"/>
+	<column name="sub_product_code" hidden="y"/>
+	<column name="sub_product_code_val" hidden="y">
+		<script>
+			value = row.getColumnValue("sub_product_code");
+			value;
+		</script>
+	</column>
+	<column name="tnx_type_code_val" hidden="y">
+		<script>
+				value =row.getColumnValue("tnx_type_code");
+				value;
+	    </script>		
+	</column>
+	<column name="sub_tnx_type_code_val" hidden="y">
+		<script>
+				value =row.getColumnValue("sub_tnx_type_code");
+				value;
+	    </script>		
+	</column>		
+	<column name="transaction_type" align="left" width="10%" loca_key="LOAN_TRANSACTION_TYPE" columnFilterType="input-multiselect">
+		<script>
+			var tnxTypeCode = row.getColumnValue("tnx_type_code");
+			var subTnxTypeCode = row.getColumnValue("sub_tnx_type_code");
+			var productCode = row.getColumnValue("product_code");
+			var subProductCode = row.getColumnValue("sub_product_code");			
+						
+			if(!("".equals(""+tnxTypeCode+"")))
+			{
+			  if("01".equals(""+tnxTypeCode+"") &amp;&amp; "97".equals(""+subTnxTypeCode+""))
+				{				
+					if(("BK".equals(""+productCode+""))) {						
+	 					value = com.misys.portal.common.localization.Localization.getGTPString(language, "LOAN_REPRICING_ANGULAR");
+					}else{
+						value= "";
+					}
+				}
+				else if("03".equals(""+tnxTypeCode+""))
+				{
+					value = com.misys.portal.common.localization.Localization.getGTPString(language, "LISTDEF_PRODUCT_TYPE_INCREASE");
+				}
+				else if("13".equals(""+tnxTypeCode+"") &amp;&amp; "16".equals(""+subTnxTypeCode+""))
+				{
+					value = com.misys.portal.common.localization.Localization.getGTPString(language, "LN_LISTDEF_PRODUCT_TYPE_PAYMENT");
+				}
+				else if("BLFP".equals(""+subProductCode+""))
+				{
+					value = "";
+				}
+				else
+				{
+					value = com.misys.portal.common.localization.Localization.getGTPString(language, "LOAN_DRAWDOWN");
+				}
+			}
+			
+			value;
+		</script>	
+	</column>			
+	<column name="tnx_cur_code" hidden="y"/>
+	<column name="tnx_amt" hidden="y"/>
+	<column name="bulk_ref_id" hidden="y"/>
+	<column name="bo_inp_dttm" align="center" width="6em" loca_key="INP_DTTM"/>
+	
+	<column alias="status" loca_key="STATUS">
+	<script>
+	    var prodCode = (""+row.getColumnValue("product_code")+"").toString();
+	    var subProdCode =(""+row.getColumnValue("sub_product_code")+"").toString();
+		var prodStatCode = (""+row.getColumnValue("prod_stat_code")+"").toString();
+		var tnxStatCode = (""+row.getColumnValue("tnx_stat_code")+"").toString();
+		var tnxTypeCode = (""+row.getColumnValue("tnx_type_code")+"").toString();
+		var subTnxStatCode =(""+row.getColumnValue("sub_tnx_stat_code")+"").toString();
+	
+		value = com.misys.portal.webservices.apis.repository.TransactionSearchRepositoryImpl.getStatusCode(prodCode, subProdCode, prodStatCode, tnxStatCode, tnxTypeCode, subTnxStatCode, language);
+	</script>		
+	</column> 
+	
+	<parameter
+		name="parameter1"
+		type="AvailableProducts"
+		size=""
+		max_length=""
+		loca_key="PRODUCTCODE"
+		input="y"
+		default=""
+		search_column="1"/>
+		<parameter
+		name="bo_ref_id"
+		size="14"
+		max_length="20"
+		loca_key="REFERENCEID"
+		default="*"
+		input="y"
+		search_column="28"/>
+	<!-- candidates -->	
+	<candidate name="parameter1" >
+    	<filter>
+			<criteria>
+				<column name="bo_ref_id"/>
+				<operator type="like"/>
+				<value type="parameter">
+					bo_ref_id
+				</value>
+			</criteria>
+			
+ </filter>
+ 
+ </candidate>
+    
+</listdef>

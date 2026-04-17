@@ -1,0 +1,191 @@
+<div [ngClass]="menuToggleFlag === 'true' ? 'horMenuCssClass productCompGrid' : 'verMenuCssClass productCompGrid'" *ngIf="leftSectionEnabled && !inputParams">
+  <div class="p-grid wrapper">
+        <div class="p-col-8">
+        </div>
+        <div class="p-col-4 saveSection" *ngIf = "dir === 'ltr' && (container?.type !== 'alertGeneralDetails') && showSaveButton">
+          <span class="savedTimer" *ngIf="showSavedTimeText">
+            {{ savedTime }}
+          </span>
+          <span role="button" tabindex="0" id="saveButton" class="saveTabButton" (click)="saveData()" (keydown.enter)="saveData()">
+            <span class="progressSpinner" *ngIf="showProgresssSpinner">
+              <p-progressSpinner
+                [style]="{ width: '0.9em', height: '0.9em' }"
+                strokeWidth="5"
+                fill="transparent"
+              ></p-progressSpinner>
+            </span>
+            {{ save }}
+          </span>
+        </div>
+        <div class="p-col-4 saveSectionArabic"  *ngIf = "dir === 'rtl' && showSaveButton">
+          <span class="savedTimer" *ngIf="showSavedTimeText">
+            {{ savedTime }}
+          </span>
+          <span tabindex="0" id="saveButton" class="saveTabButton" (click)="saveData()" (keydown.enter)="saveData()">
+            <span class="progressSpinner" *ngIf="showProgresssSpinner">
+              <p-progressSpinner
+                [style]="{ width: '0.9em', height: '0.9em' }"
+                strokeWidth="5"
+                fill="transparent"
+              ></p-progressSpinner>
+            </span>
+            {{ save }}
+          </span>
+        </div>
+  </div>
+  <div class="p-grid tabSection">
+    <div class ="p-col-3">
+      <div *ngIf="isLoanCutOffBanner" class ="alingmentDiv">
+      </div>
+      <h2 class="sectionHeader">
+        <span id="{{lcHeaderKey}}">{{lcHeaderKey | translate}}</span>
+        </h2>
+    </div>
+    <div class="p-col-9 p-grid rightSideForm">
+      <!-- <div [class]="mainheaderStyle"><span><bdi>{{productFormKey}}</bdi>{{productformrefId}}</span></div>
+      <div tabindex="0"
+           class="viewButton"
+           (click)="onClickView()"
+           (keydown.enter)="onClickView()"
+           *ngIf="isViewDetailEnabled()">{{ view }}</div> -->
+           <div>
+            <dynamic-component-content class="dynamicCompStyle"
+                  type= "{{ formHeaderComponent }}"  [data] = "formHeaderInputData">
+            </dynamic-component-content>
+          </div>
+  </div>
+</div>
+  <div class="p-grid tabSection"  dir={{dir}}>
+    <div class="p-col-3 p-md-3" >
+      <p-selectButton [ngClass]="{ removeCursorPointer: removeCursorPointer }" tabindex="0" [options]="types" [(ngModel)]="selectedType" (onOptionClick)="onOptionClick($event)" styleClass="tabButton"></p-selectButton>
+        <div class="progressBarItem">
+        <div [ngClass]="{ displayStepper: tasks === true }" >
+        <div class="progressBarValue">{{ value }} %</div>
+        <div class="proBar">
+          <mat-progress-bar  [value]="value"></mat-progress-bar>
+        </div>
+      </div>
+      <div *ngIf="isCreateTaskDisable" class="note-task p-col-8">
+        <Span>{{'noteTask' | translate}}</Span>
+      </div>
+      </div>
+    </div>
+  </div>
+  <div class='p-grid'>
+    <div class="p-col-3" [ngClass]="{ displayStepper: tasks === true }">
+      <mat-fcc-stepper [inputParams]="stepperParams" (indexChangeEvent)="updateIndexEvent($event)" #stepper></mat-fcc-stepper>
+    </div>
+    <div *ngIf="tasks" class="p-col-3">
+      <div *ngIf="hasCreateTaskPermission">
+        <button role="button" [disabled]="isCreateTaskDisable" [ngClass]="isCreateTaskDisable ? 'buttonDown' : 'buttonup'" tabindex="0" pButton class="createTaskButton" title="{{'createTask' | translate}}" label="{{'createTask' | translate}}" (click)="onCreateTask()">
+        </button>
+      </div>
+      <div dir={{dir}} class="leftSection">
+        <fcc-task-listing [taskInputParams]="taskInputParams" ></fcc-task-listing></div>
+    </div>
+    <div class="p-col-9 sectionCol9">
+      <div [class]="styleClassName" *ngIf="setSystemID && showSaveButton"> {{ channelReference }}: {{ channelRefID }}</div>
+      <div class="returnCommentsStyle" dir={{dir}} *ngIf="reviewComments && container && (container.type !== 'summaryDetails')">
+        <p-inplace closable="closable" active=true>
+          <span pInplaceDisplay  tabindex="0" class="material-icons">message</span>
+          <span pInplaceContent>
+            <mat-card class="example-card">
+              <mat-card-header>
+                <mat-card-title>{{ reviewCommentsHeader }}</mat-card-title>
+              </mat-card-header>
+              <mat-card-content>
+                <p class="workBreak" [innerHTML]="reviewComments"></p>
+              </mat-card-content>
+            </mat-card>
+          </span>
+        </p-inplace>
+      </div>
+      <div class="section-top" id="autoFocusDiv">
+        <dynamic-component-content  [templateRef]="childTemplate" class="dynamicCompStyle" tabindex="0" type="{{componentType}}" #container id="autoFocusComp1"></dynamic-component-content>
+        <dynamic-component-content style="display: none;" #hiddenContainer id="autoFocusComp2"></dynamic-component-content>
+        <!--Template for the child product which will projected in Parent dynamic component-->
+        <ng-template #childTemplate>
+            <fcc-child-product [inputParams] = "childProductCompParams"></fcc-child-product>
+        </ng-template>
+      </div>
+    </div>
+  </div>
+  <!-- TODO: JSON to have the list of buttons displayed -->
+  <div [ngClass] = "IEview ? 'buttonDisplayIE p-grid' : 'buttonDisplay p-grid'">
+    <div class="p-col-3"></div>
+    <div class="p-col-9 sectionMessageStyle" dir = {{dir}} aria-live="assertive">
+      <span class="warningHeaderStyle" *ngIf="container && (container.type === 'summaryDetails' || container.type === 'alertGeneralDetails') && !isParentFormValid">
+        <span class="material-icons warningAmberStyle" title="{{'warning'| translate}}" role="img">
+           warning
+        </span>
+        <p class="warningBodyStyle" [innerHTML]="warningBody"></p>
+      </span>
+      <div [ngClass] = "buttonStyle">
+        <button role="button" *ngIf="container && (container.type !== 'summaryDetails' || container.type !== items[0]) && displayExitButton" pButton class="secondaryButton" label='{{exit}}' (click)="onClickCancel()" id="exit"></button>
+        <button role="button" *ngIf="container && (container.type !== items[0])" pButton [class]="" class="secondaryButton" label={{previous}} (click)="onClickPrevious()" id="previous"></button>
+        <button role="button" *ngIf="container && (container.type !== 'summaryDetails' && container.type !== 'alertGeneralDetails')" pButton class="primaryButton" label={{next}} (click)="onClickNext()" id="next"></button> 
+        <button role="button" *ngIf="container && (container.type === 'summaryDetails') && isParentFormValid" pButton class="primaryButton" label="{{Submit}}" [disabled]="submitClicked" (click)="submit()" id="submit"></button>
+        <button role="button" *ngIf="container && (container.type === 'alertGeneralDetails') && items.length === 2" pButton class="primaryButton" label={{Submit}} [disabled]="!isParentFormValid" (click)="saveData()" id="submit"></button> 
+      <!-- && items.length to be managed for Alerts 'AL' -->
+        </div>
+    </div>
+  </div>
+</div>
+
+<!-- Below Code is used to render view screen. Not yet handled -->
+<div class="p-col-12" *ngIf="inputParams" >
+  <!-- issummaryLoaded added for checking all summary details loaded or not.So that summary details will be visible to user (MPS-85427) -->
+
+      <div *ngIf="componentType === 'summaryDetails'" [ngClass]="{'summaryVisible':issummaryLoaded, 'summaryHidden':!issummaryLoaded}">
+        <dynamic-component-content  stateType = "{{stateType}}"  stateId = "{{stateId}}" isMasterView = "{{isMasterView}}" accordionViewRequired="{{accordionViewRequired}}" class="dynamicCompStyle" type="{{componentType}}" #container></dynamic-component-content>
+        <dynamic-component-content  style="display: none;" #hiddenContainer ></dynamic-component-content>
+      </div>
+
+      <div *ngIf="componentType !== 'summaryDetails' ">
+        <dynamic-component-content class="dynamicCompStyle" tabindex="0" type="{{componentType}}"  childComponentParams = "{{childComponentParams}}" #container></dynamic-component-content>
+        <div [ngClass] = "addFTbuttonStyle" *ngIf = "showAddFTButtons" >
+          <button role="button" *ngIf="container && childProductContext"
+            pButton class="secondaryButton"
+            label={{cancelTransaction}}
+            (click)="cancelChildTransaction(true)"
+            id="cancelTransaction"></button>
+          <button role="button" *ngIf="container && childProductContext && inputParams && !inputParams.childtnxId"
+            pButton class="primaryButton"
+            label={{addTransaction}}
+            (click)="saveChildTransaction()"
+            id="addTransaction"></button>
+          <button role="button" *ngIf="container && childProductContext && inputParams && inputParams.childtnxId"
+            pButton class="primaryButton"
+            label={{updateChildTransaction}}
+            [disabled]="disableUpdateBtn"
+            (click)="saveChildTransaction()"
+            id="updateChildTransaction"></button>
+        </div>
+      </div>
+
+</div>
+<div class="p-col-12" *ngIf="isamendmentComparisonEnabled">
+  <!-- <div *ngIf="showSpinner">
+    <mat-spinner [diameter]="50"></mat-spinner>
+  </div> -->
+  <!-- <ng-template> -->
+    <div class="spinnerStyle spinner comparison-spinner" [ngClass]="{'summaryVisible': !issummaryLoaded, 'summaryHidden': issummaryLoaded}">
+      <p-progressSpinner
+        [style]="{ width: '4em', height: '4em' }"
+        strokeWidth="5"
+        fill="transparent"
+        animationDuration=".5s"
+      ></p-progressSpinner>
+    </div>
+
+    <!-- <mat-spinner class="comparison-spinner" [ngClass]="{'summaryVisible': !issummaryLoaded, 'summaryHidden': issummaryLoaded}" [diameter]="30"></mat-spinner> -->
+
+  <div *ngIf="componentType === 'summaryDetails'" [ngClass]="{'summaryVisible':issummaryLoaded, 'summaryHidden':!issummaryLoaded}">
+    <div style="display:flex">
+      <fcc-amend-comparison-view [productCode] = "productCode" [masterTransactionHeader] = 'transaction1Header' [TransactionHeader] = 'transaction2Header' #container3></fcc-amend-comparison-view>
+    </div>
+  </div>
+<!-- </ng-template> -->
+<dynamic-component-content style="display: none;" #hiddenContainer></dynamic-component-content>
+</div>
+<dynamic-component-content style="display: none;" #container2></dynamic-component-content>

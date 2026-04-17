@@ -1,0 +1,40 @@
+@import './../../../../../../styles/variables.scss';
+
+:host ::ng-deep .table-header {
+  color: $VIOLET-F100;
+  font-size: 1.125em;
+  font-weight: 500;
+  background-color: $White-Lilac;
+  border-radius: 0.125em;
+  padding-top: 0.5em;
+  padding-bottom: 0.5em;
+}
+
+:host ::ng-deep .pad-all {
+  padding: 1em;
+}
+
+:host ::ng-deep .padding_zero{
+  padding: 0;
+}
+
+:host ::ng-deep .padding_vertical_zero {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+:host ::ng-deep .displayChevron {
+  word-wrap: break-word;
+}
+
+::ng-deep {
+  table > thead > tr > th:focus {
+    outline: 0 none;
+    outline-offset: 0;
+    box-shadow: inset $ui-tabenu-nav-itemLinkFocusBoxShadow;
+  }
+
+}
+:host ::ng-deep .rowDataStyle:focus{
+  outline: 0.125em solid $VIOLET-F100;
+}

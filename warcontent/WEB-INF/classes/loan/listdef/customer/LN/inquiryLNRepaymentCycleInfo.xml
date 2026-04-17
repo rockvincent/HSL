@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef  ordered="y" huge="N" forceDisplaySearch='y' default_order="cycleNo"
+	help="LIST_HELP_INQUIRY" page="500" source="loaniq_Repayment">
+	
+	<column name="itemNo" align="left" width="6%" loca_key="LN_REPAYMENT_ITEM_NO" isColumnSortDisabled="y"/>
+	<column name="currentOutstandingAmt" hidden="y" columnFilterType="input-multiselect" >
+	<script>
+			var currentOutstandingAmt = row.getColumnValue("currentOutstandingAmt");
+			var loan_ccy = row.getColumnValue("loan_ccy");
+			value = com.misys.portal.loan.loaniq.LoanIQAdapter.getFormatedAmount(""+currentOutstandingAmt+"",""+loan_ccy+"",""+language+"");
+			value;
+		</script>
+	</column>
+	<column name="repaymentType" hidden="y" columnFilterType="input-multiselect" />
+	<column name="repaymentTypeCode" hidden="y" columnFilterType="input-multiselect" />
+	<column name="repaymentFrequency" hidden="y"  columnFilterType="input-multiselect" />
+	<column name="hasUnscheduledItems" hidden="y"  columnFilterType="input-multiselect" />
+	<column name="startDate" hidden="y"  columnFilterType="input-multiselect" >
+	<script>
+			var startDate = row.getColumnValue("startDate");
+			value = com.misys.portal.common.tools.LoanUtils.convertApiDateToFccDate(""+startDate+"",""+language+"");
+			value;
+		</script> 
+	</column>
+	<column name="endDate" hidden="y"  columnFilterType="input-multiselect" >
+	<script>
+			var endDate = row.getColumnValue("endDate");
+			value = com.misys.portal.common.tools.LoanUtils.convertApiDateToFccDate(""+endDate+"",""+language+"");
+			value;
+		</script> 
+	</column>
+	<column name="cycleDueDate" hidden="y"  columnFilterType="input-multiselect" >
+	<script>
+			var cycleDueDate = row.getColumnValue("cycleDueDate");
+			value = com.misys.portal.common.tools.LoanUtils.convertApiDateToFccDate(""+cycleDueDate+"",""+language+"");
+			value;
+		</script> 
+	</column>
+	<column name="dueDate" align="left" width="6%" loca_key="LN_REPAYMENT_DUE_DATE" columnFilterType="input-multiselect" isColumnSortDisabled="y">
+		 <script>
+			var dueDate = row.getColumnValue("dueDate");
+			value = com.misys.portal.common.tools.LoanUtils.convertApiDateToFccDate(""+dueDate+"",""+language+"");
+			value;
+		</script> 
+	</column>
+	<column name="paymentAmt" align="right" width="10%" loca_key="LN_REPAYMENT_PAYMENT_AMT"  columnFilterType="input-multiselect" isColumnSortDisabled="y">
+	<script>
+			var paymentAmt = row.getColumnValue("paymentAmt");
+			var loan_ccy = row.getColumnValue("loan_ccy");
+			value = com.misys.portal.loan.loaniq.LoanIQAdapter.getFormatedAmount(""+paymentAmt+"",""+loan_ccy+"",""+language+"");
+			value;
+		</script> 
+	</column>
+	<column name="interestAmt" align="right" width="10%" loca_key="LN_REPAYMENT_INTEREST_AMT"  columnFilterType="input-multiselect" isColumnSortDisabled="y">
+	<script>
+			var interestAmt = row.getColumnValue("interestAmt");
+			var loan_ccy = row.getColumnValue("loan_ccy");
+			value = com.misys.portal.loan.loaniq.LoanIQAdapter.getFormatedAmount(""+interestAmt+"",""+loan_ccy+"",""+language+"");
+			value;
+		</script> 
+	</column>
+		<column name="principleAmt" align="right" width="10%" loca_key="LN_REPAYMENT_PRINCIPLE_AMT" columnFilterType="input-multiselect" isColumnSortDisabled="y">
+		<script>
+			var principleAmt = row.getColumnValue("principleAmt");
+			var loan_ccy = row.getColumnValue("loan_ccy");
+			value = com.misys.portal.loan.loaniq.LoanIQAdapter.getFormatedAmount(""+principleAmt+"",""+loan_ccy+"",""+language+"");
+			value;
+		</script>
+	</column>
+	<column name="unpaidPrincipleAmt" align="right" width="10%" loca_key="LN_REPAYMENT_UNPAID_PRINCIPLE_AMT" columnFilterType="input-multiselect" isColumnSortDisabled="y">
+		<script>
+			var unpaidPrincipleAmt = row.getColumnValue("unpaidPrincipleAmt");
+			var loan_ccy = row.getColumnValue("loan_ccy");
+			value = com.misys.portal.loan.loaniq.LoanIQAdapter.getFormatedAmount(""+unpaidPrincipleAmt+"",""+loan_ccy+"",""+language+"");
+			value;
+		</script>
+	</column>
+	<column name="unpaidInterestAmt" align="right" width="10%" loca_key="LN_REPAYMENT_UNPAID_INTEREST_AMT"  columnFilterType="input-multiselect" isColumnSortDisabled="y">
+	<script>
+			var unpaidInterestAmt = row.getColumnValue("unpaidInterestAmt");
+			var loan_ccy = row.getColumnValue("loan_ccy");
+			value = com.misys.portal.loan.loaniq.LoanIQAdapter.getFormatedAmount(""+unpaidInterestAmt+"",""+loan_ccy+"",""+language+"");
+			value;
+		</script> 
+	</column>
+	
+
+	<column name="remainingAmt" align="right" width="10%" loca_key="LN_REPAYMENT_REMAINING_AMT" columnFilterType="input-multiselect" isColumnSortDisabled="y">
+		<script>
+			var remainingAmt = row.getColumnValue("remainingAmt");
+			var loan_ccy = row.getColumnValue("loan_ccy");
+			value = com.misys.portal.loan.loaniq.LoanIQAdapter.getFormatedAmount(""+remainingAmt+"",""+loan_ccy+"",""+language+"");
+			value;
+		</script>
+	</column>	
+	
+	<column name="loan_ccy" hidden="y" columnFilterType="input-multiselect" />	
+	<column name="hasInterest" hidden="y" columnFilterType="input-multiselect" />
+	<column name="hasUnscheduledItems" hidden="y"  columnFilterType="input-multiselect" />
+	<column name="hasPendingTransaction" hidden="y" columnFilterType="input-multiselect" />
+	
+		<!-- candidates -->	
+	<candidate name="loanInterestDetails" >
+	</candidate>
+	
+</listdef>
+

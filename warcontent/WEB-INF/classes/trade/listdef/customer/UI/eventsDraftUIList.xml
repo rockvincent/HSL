@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" default_order="inp_dttm" default_order_type="d" page="20" data_key="tnx_id" permission="bg_save">
+
+	
+	<column alias="event" columnFilterType="input-multiselect" isColumnSortDisabled="y" isClubbedField="y" clubbedFieldsList="tnx_type_code, sub_tnx_type_code"/>
+	<column name="inp_dttm" showTime="y"/>
+	<column name="sub_tnx_stat_code" loca_key="SUB_TNX_STAT_CODE" columnFilterType="input-multiselect" showCode="y" isColumnSortDisabled="y">
+		<script>
+		if (value.equals("")){
+			var tnxStatCode = row.getColumnValue("tnx_stat_code");
+			var subTnxStatCode = row.getColumnValue("sub_tnx_stat_code");
+			
+			if ("01".equals(""+tnxStatCode+"")) {
+				if ("".equals(""+subTnxStatCode+"") || "01".equals(""+subTnxStatCode+"")){
+					value = com.misys.portal.common.localization.Localization.getDecode(language,"N015","01");
+				} 
+				else if("18".equals(""+subTnxStatCode+"") || "26".equals(""+subTnxStatCode+"") || "27".equals(""+subTnxStatCode+"")) {
+					value = com.misys.portal.common.localization.Localization.getDecode(language,"N015",subTnxStatCode);
+				}
+			} 
+		}
+		else {
+			value = com.misys.portal.common.localization.Localization.getDecode(language,"N015",value);
+		}
+		value;
+		</script>
+	</column>
+	<column alias="amount" loca_key="amount" isClubbedField="y" clubbedFieldsList="tnx_cur_code, tnx_amt"/>
+	<column name="action" align="right" width="14%" loca_key="ACTIONS" hidden="y">
+		<url action="y">
+			<parameter name="PRODUCT_CODE" column="product_code"/>
+			<parameter name="SUB_PRODUCT_CODE" column="sub_product_code"/>
+			<parameter name="TRANSACTION_TYPE_CODE" column="tnx_type_code"/>
+			<parameter name="TRANSACTION_STAT_CODE" business_code="N004_INCOMPLETE"/>
+			<parameter name="ACTION_FILTER" value="VEAR"/>
+		</url>
+	</column>
+	<!-- hidden columns -->
+	<column name="ref_id" hidden="y" />
+	<column name="tnx_id" hidden="y"/>
+	<column name="product_code" hidden="y" showCode="y"/>
+	<column name="sub_product_code" hidden="y" showCode="y"/>
+	<column name="tnx_stat_code" isCodeField="y" showCode="y" codeId="N004" hidden="y"/>
+	<column name="prod_stat_code" hidden="y" showCode="y" isColumnSortDisabled="y" isCodeField="y" codeId="N005" />
+	<column name="tnx_type_code" showCode="y" isColumnSortDisabled="y" isCodeField="y" codeId="N002" hidden="y"/>
+	<column name="sub_tnx_type_code" showCode="y" isColumnSortDisabled="y" hidden="y" isCodeField="y" codeId="N003"/>
+	<column name="tnx_cur_code" columnFilterType="input-multiselect" hidden="y"/>
+	<column name="tnx_amt" hidden="y"/>
+	<column name="action" loca_key="ACTIONS" hidden="y">
+		<url action="y">
+			<parameter name="PRODUCT_CODE" column="product_code"/>
+			<parameter name="SUB_PRODUCT_CODE" column="sub_product_code"/>
+			<parameter name="TRANSACTION_TYPE_CODE" column="tnx_type_code"/>
+			<parameter name="TRANSACTION_STAT_CODE" business_code="N004_INCOMPLETE"/>
+			<parameter name="ACTION_FILTER" value="VEAR"/>
+		</url>
+	</column>
+	<column name="product_code" hidden="y" showCode="y"/>
+	<column name="sub_product_code" hidden="y" showCode="y"/>
+	<column name="action_req_code" hidden="y" showCode="y"/>
+	
+	
+	<!-- Parameters -->
+	<parameter name="tnx_type_code" size="12" max_length="20" loca_key="TRANSACTION_TYPE_CODE" input="y" multiple="y" default="" hidden="true" isCodeField="y" codeId="N002"/>
+	<parameter name="sub_tnx_type_code" size="12" max_length="20" loca_key="SUB_TRANSACTION_TYPE_CODE" input="y" multiple="y" default="" isCodeField="y" codeId="N003" hidden="true"/>
+	<parameter name="event" size="12" max_length="20" loca_key="event" input="y" multiple="y" default="" isClubbed="y" type="TnxTypeSubTnxType" clubbedFieldsList="tnx_type_code,sub_tnx_type_code"/>
+    <parameter size="12" max_length="20" name="sub_tnx_stat_code" type="AvailableTradeSubTnxStatus" loca_key="SUB_TNX_STAT_CODE" input="y" default="" isCodeField="y" codeId="N015" multiple="y" hidden="false"/>
+	<parameter name="inp_dttm" type="range" range_from_label="BO_RELEASE_DATE_FROM" range_to_label="BO_RELEASE_DATE_TO" input="y"  default="blank"/>
+	<parameter name="tnx_cur_code" hidden="false" type="Currency" input="y" size="3" max_length="3" loca_key="CURCODE" multiple="y" default=""/>
+	<parameter name="tnx_amt" type="AmountRange" loca_key="AMOUNT" range_from_label="AMOUNT_FROM" range_to_label="AMOUNT_TO" default="blank" search_column="2"/>
+	<parameter name="ref_id" loca_key="CHANNEL_REFERENCE" input="y" default="" hidden="true" />
+	<parameter name="prod_stat_code" input="y" multiple="y" default="" hidden="true" isCodeField="y" codeId="N005"/>
+	<parameter name="tnx_stat_code" input="y" multiple="y" default="" isCodeField="y" codeId="N004" hidden="true"/>
+
+		
+	<!-- Candidates -->	
+	
+	<candidate name="issued_undertaking">
+		<filter>
+			<criteria>
+				<column name="ref_id"/>
+				<operator type="like"/>
+				<value type="parameter">
+					ref_id
+				</value>
+			</criteria>
+			<criteria>
+				<column name="tnx_type_code"/>
+				<operator type="in"/>
+				<value type="parameter">
+					tnx_type_code
+				</value>
+			</criteria>
+			<criteria>
+					<column name="sub_tnx_type_code"/>
+					<operator type="in"/>
+					<value type="parameter">
+						sub_tnx_type_code
+					</value>
+			</criteria>
+			<criteria>
+				<column name="sub_tnx_stat_code"/>
+				<operator type="in"/>
+				<value type="parameter">
+					sub_tnx_stat_code
+				</value>
+			</criteria>
+			<criteria>
+				<column name="inp_dttm"/>
+				<operator type="supOrEqual"/>
+				<value type="parameter">
+					inp_dttm@from
+				</value>
+			</criteria>
+			<criteria>
+				<column name="inp_dttm"/>
+				<operator type="infOrEqual"/>
+				<value type="parameter">
+					inp_dttm@to
+				</value>
+			</criteria>
+			<criteria>
+				<column name="tnx_cur_code"/>
+				<operator type="in"/>
+				<value type="parameter">
+					tnx_cur_code
+				</value>
+			</criteria>
+			<criteria>
+				<column name="tnx_amt" />
+				<operator type="supOrEqual" />
+				<value type="parameter">
+					tnx_amt@fromAmount
+				</value>
+			</criteria>
+			<criteria>
+				<column name="tnx_amt" />
+				<operator type="infOrEqual" />
+				<value type="parameter">
+					tnx_amt@toAmount
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+	<filter or="y">
+		<criteria>
+			<column name="tnx_stat_code"/>
+			<operator type="equal"/>
+			<value type="code">
+				N004_INCOMPLETE
+			</value>
+		</criteria>
+	</filter>
+</listdef>

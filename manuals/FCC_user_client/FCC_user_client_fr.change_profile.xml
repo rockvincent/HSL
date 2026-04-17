@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=Fonctionnalité Système - Modifier le Profil;ACCESS=SY_PROFILE"
+         role="TOPIC">
+  <title>Module Modifier le profil</title>
+
+  <para role="TEXT">Vous utilisez le module <xi:include
+  href="../entities_fr.xml" xpointer="ent_Change_P"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> pour consulter et mettre à jour
+  votre langue et votre mot de passe. Aucune compétence particulière n’est
+  nécessaire pour utiliser cette fonctionnalité.</para>
+
+  <section role="ITEM">
+    <title>Fonctions</title>
+
+    <para role="TEXT">Ce module dispose d’une seule fonction,
+    <guimenuitem>Modifier le profil</guimenuitem> dans le menu Fonctions
+    système.</para>
+
+    <para role="TEXT">Cette fonction affiche un formulaire permettant de
+    mettre à jour votre profil.</para>
+
+    <para role="TEXT">Après avoir saisi vos modifications, cliquez
+    <guilabel>Sauvegarder</guilabel> au bas du formulaire.</para>
+
+    <para>Après modification du mot de passe, la date d’expiration du mot de
+    passe est calculée avant d’être mémorisée, et le compteur de tentatives de
+    connexion incorrectes est remis à zéro.</para>
+
+    <para>Selon les paramètres du système, il se peut que le nouveau mot de
+    passe soit comparé aux mots de passe précédemment utilisés et soit rejeté.
+    Ce qui vous empêche de tout simplement réutiliser un même mot de
+    passe.</para>
+
+    <para role="TEXT">Le formulaire se présente comme suit:</para>
+
+    <informaltable role="TEXT">
+      <tgroup cols="3">
+        <colspec colname="c1" colwidth="3.0*"/>
+
+        <colspec colname="c2" colwidth="1.0*"/>
+
+        <colspec colname="c3" colwidth="5.0*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para>Champ</para></entry>
+
+            <entry valign="top"><para>Type</para></entry>
+
+            <entry valign="top"><para>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="top"><para> <guimenu moreinfo="none">Informations
+            utilisateur</guimenu> </para></entry>
+
+            <entry valign="top"><para/></entry>
+
+            <entry valign="top"><para>Il s’agit d’un rappel/résumé du profil
+            utilisateur.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Société</guilabel> </para></entry>
+
+            <entry valign="top"><para> <inlinemediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/char_info.gif"
+                             role="CHAR_INFO" width="4mm"/>
+                </imageobject>
+              </inlinemediaobject> </para></entry>
+
+            <entry valign="top"><para>Le nom en abrégé de votre société. Cela
+            fait partie de l’identification de l’utilisateur dans <xi:include
+            href="../entities_fr.xml" xpointer="ent_appli"
+            xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Nom de
+            connexion</guilabel> </para></entry>
+
+            <entry valign="top"><para> <inlinemediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/char_info.gif"
+                             role="CHAR_INFO" width="4mm"/>
+                </imageobject>
+              </inlinemediaobject> </para></entry>
+
+            <entry valign="top"><para>Votre identifiant de
+            connexion.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Nom</guilabel> </para></entry>
+
+            <entry valign="top"><para> <inlinemediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/char_info.gif"
+                             role="CHAR_INFO" width="4mm"/>
+                </imageobject>
+              </inlinemediaobject> </para></entry>
+
+            <entry valign="top"><para>Votre prénom et votre nom de famille.
+            Jusqu’à 35 caractères.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Langue</guilabel> </para></entry>
+
+            <entry valign="top"><para> <inlinemediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/char_arrow.gif"
+                             role="CHAR_ARROW" width="2mm"/>
+                </imageobject>
+              </inlinemediaobject> <inlinemediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/char_excla.gif"
+                             role="CHAR_EXCLA" width="2mm"/>
+                </imageobject>
+              </inlinemediaobject> </para></entry>
+
+            <entry valign="top"><para>Langue à utiliser dans les <xi:include
+            href="../entities_fr.xml" xpointer="ent_appli"
+            xmlns:xi="http://www.w3.org/2001/XInclude"/> pages auxquelles vous
+            accéderez. Permet également de définir le format des dates et des
+            nombres. Sélectionner <literal>Français</literal> ou
+            <literal>Anglais</literal> depuis la liste
+            déroulante.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guimenu moreinfo="none">Mot de
+            passe</guimenu> </para></entry>
+
+            <entry valign="top"><para/></entry>
+
+            <entry valign="top"><para>Cette section sert à modifier votre mot
+            de passe.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Modifier le
+            mot de passe</guilabel> </para></entry>
+
+            <entry valign="top"><para> <inlinemediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/char_check.gif"
+                             role="CHAR_CHECK" width="3mm"/>
+                </imageobject>
+              </inlinemediaobject> </para></entry>
+
+            <entry valign="top"><para>Cocher cette case pour indiquer que vous
+            souhaitez changer votre mot de passe. Les champs suivants relatifs
+            au mot de passe sont alors obligatoires. <note>
+                <para>La politique relative aux mots de passe, qui définit les
+                longueurs minimale et maximale du mot de passe, les caractères
+                acceptés et les combinaisons de caractères, est configurée
+                dans le système par votre administrateur.</para>
+              </note></para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Ancien mot de
+            passe</guilabel> </para></entry>
+
+            <entry valign="top"><para>(<inlinemediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/char_excla.gif"
+                             role="CHAR_EXCLA" width="2mm"/>
+                </imageobject>
+              </inlinemediaobject>)</para></entry>
+
+            <entry valign="top"><para>Ancien mot de passe. </para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Nouveau mot
+            de passe</guilabel> </para></entry>
+
+            <entry valign="top"><para>(<inlinemediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/char_excla.gif"
+                             role="CHAR_EXCLA" width="2mm"/>
+                </imageobject>
+              </inlinemediaobject>)</para></entry>
+
+            <entry valign="top"><para>Nouveau mot de passe.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Confirmer le
+            mot de passe</guilabel> </para></entry>
+
+            <entry valign="top"><para>(<inlinemediaobject>
+                <imageobject>
+                  <imagedata fileref="../images/char_excla.gif"
+                             role="CHAR_EXCLA" width="2mm"/>
+                </imageobject>
+              </inlinemediaobject>)</para></entry>
+
+            <entry valign="top"><para>Saisir à nouveau le mot de
+            passe.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+</chapter>

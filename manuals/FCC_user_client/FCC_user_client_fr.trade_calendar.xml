@@ -1,0 +1,515 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=Echéancier;PERM=400;ACCESS=OTH_CAL" role="TOPIC">
+  <title>Module <application>Echéancier</application></title>
+
+  <section>
+    <title>Aperçu</title>
+
+    <para>L’objectif des fonctionnalités liées au calendrier de<xi:include
+    href="../entities_fr.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> est de fournir aux clients de
+    l’import/export un front-end en ligne pour leur permettre de suivre les
+    différents événements liés à leurs transactions de commerce international
+    initiées par l’intermédiaire du Portail, ainsi que tout événement
+    personnalisé (comme les rendez-vous ou les rappels) lié à l’activité de
+    leur entreprise, de la même manière qu’ils le feraient par le biais d’un
+    calendrier électronique partagé.</para>
+
+    <para>Ce module leur permet de surveiller les dates clés liées aux
+    produits gérés par le système, ainsi que d’ajouter leurs propres
+    événements ou alertes personnalisés, transformant ainsi leur page Portail
+    en un planificateur automatisé et personnalisé.</para>
+
+    <para>À l’intérieur du portail, le calendrier est intégré à la page
+    d’accueil personnalisée du client où sont mis en évidence les événements
+    enregistrés pour la journée en cours. Il est également accessible sous
+    forme d’application plein écran où l’on peut afficher des listes
+    mensuelles ou quotidiennes d’événements. Pour tout événement lié à une
+    transaction existante, un lien dédié permettra à l’utilisateur d’accéder
+    au détail et à l’historique de la transaction d’un simple clic de
+    souris.</para>
+
+    <para>Les chapitres suivants décrivent les trois principales composantes
+    de l'<application moreinfo="none">Calendrier Commercial</application>
+    module.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Navigation</title>
+
+    <para role="TEXT">Ce calendrier montre la date du jour en fonction du
+    fuseau horaire de l'utilisateur, mais sert surtout de table de matière
+    permettant d'accéder aux évènements à une date particulière passée ou
+    future.</para>
+
+    <para role="TEXT">Chaque jour du mois en cours est aussi un hyperlien
+    permettant à l'utilisateur d'accéder aux évènements du jour sélectionné.
+    De la même manière le mois est un hyperlien vers une vue détaillée des
+    évènements du mois. Les mois précédants et suivants sont accédés par les
+    deux flèches autour du mois courant.</para>
+
+    <para>This sample view of the calendar was taken on the 29th of August
+    2000:</para>
+
+    <para><inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="images/user_client-fig.calendar.gif"/>
+        </imageobject>
+      </inlinemediaobject></para>
+
+    <para>En cliquant sur la flèche à droite du nom du mois, l’utilisateur
+    sera amené à l’application Calendrier plein écran qui affichera la liste
+    des événements liés à septembre 2000.</para>
+
+    <para>En cliquant par exemple sur le lien du 23ème jour, l’utilisateur
+    accédera à la liste des événements du 23 août 2000.</para>
+  </section>
+
+  <section>
+    <title>Composante Des événements Commerciaux</title>
+
+    <para>Ce deuxième élément est affiché sur la page d’accueil du client. Il
+    récapitule les événements clés de la date actuelle et affiche diverses
+    alertes liées aux transactions en attente ou aux notifications récentes.
+    Cette section de l’écran est composée de trois sous-sections, chacune
+    d’entre elles couvrant un type spécifique d’événements.</para>
+
+    <section>
+      <title>L’événement du jour</title>
+
+      <para>Ce paragraphe affiche un résumé de tous les événements de la
+      journée en cours. Ces événements sont tirés de l’ensemble des
+      transactions liées à l’entreprise de l’utilisateur actuel ainsi que de
+      tous les événements personnalisés ajoutés manuellement par n’importe
+      quel utilisateur de cette entreprise.</para>
+
+      <para>Les postes transactionnels affichés sont les enregistrements
+      portant une date clé égale à la date d’activité actuelle. Les dates clés
+      suivantes sont abordées :</para>
+
+      <itemizedlist>
+        <listitem>
+          <para>Lettres de crédit (LC, EL, SI, SR) : dates d’émission,
+          d’expiration et de dernière expédition.</para>
+        </listitem>
+
+        <listitem>
+          <para>Garanties d’expédition (SG) et garanties bancaires (BG) : date
+          d’émission et date d’expiration éventuelle.</para>
+        </listitem>
+
+        <listitem>
+          <para>Collections documentaires (CE, IC) : date de candidature,
+          tenor_maturity_date et tenor_start_date.</para>
+        </listitem>
+
+        <listitem>
+          <para>Financement / Prêtes / Escomptes (TF) : date d’émission et
+          date d’échéance.</para>
+        </listitem>
+      </itemizedlist>
+
+      <para>Chaque référence associée agit comme un lien hypertexte qui
+      renvoie l’utilisateur à la page d’historique de l’enregistrement de
+      transaction en cours, où il peut obtenir plus de détails sur
+      l’enregistrement.</para>
+
+      <para>Cette section propose également un<guilabel
+      moreinfo="none">Ajouter</guilabel> <guilabel moreinfo="none">
+      lien</guilabel> pour permettre à l’utilisateur d’ajouter ses propres
+      événements dans le calendrier. Ils peuvent être privés (ils ne seront
+      vus que par l’utilisateur actuel) ou publics (partagés par toute
+      l’entreprise de l’utilisateur).</para>
+    </section>
+
+    <section>
+      <title>Dernières Transactions en Attente</title>
+
+      <para>Le deuxième paragraphe présente la liste des dernières
+      transactions en cours initiées au sein de l’entreprise (pour tout
+      produit et tout type de transaction, qu’il s’agisse d’initiations, de
+      modifications ou de messages en format libre), à un stade incomplet ou
+      non contrôlé et donc pas encore envoyées à la banque.</para>
+
+      <para>Devant chaque référence dans un tel état en attente, le code
+      produit ainsi que le code de type de transaction (<type>Nouvelle</type>,
+      <type>Amender</type>, ou Mettre à jour/<type>Message</type>). Ces
+      références agissent comme des liens hypertexte qui ouvrent
+      l’enregistrement de transaction dans le mode approprié pour
+      l’enregistrement sélectionné. Par conséquent, une transaction qui n’a
+      besoin d’être signée serait rouverte sous sa forme non modifiable, et un
+      enregistrement incomplet dirigerait l’utilisateur vers le formulaire
+      d’édition relatif à son type de transaction.</para>
+
+      <para>Afin d’éviter de surcharger la page d’accueil avec trop
+      d’informations, le paragraphe n’affiche par défaut que les 5
+      transactions les plus récentes (triées par leurs horodatages de date
+      d’entrée respectifs). Ce paramètre peut être ajusté en définissant une
+      valeur différente dans le fichier de configuration approprié.</para>
+    </section>
+
+    <section>
+      <title>Dernières Notifications</title>
+
+      <para>Le dernier paragraphe présente les notifications les plus récentes
+      envoyées à l’entreprise par les services commerciaux de la banque. À
+      côté d’un horodatage indiquant la date système du serveur au moment où
+      le message a été généré par la banque, le numéro de référence de la
+      transaction est affiché avec son code produit, son type et le statut de
+      l’accusé de réception. Cette référence est également un lien hypertexte
+      qui ouvre l’enregistrement de la transaction en mode historique. À
+      partir de cette page, une fenêtre contextuelle plus détaillée détaillant
+      l’événement peut être lancée.</para>
+
+      <para>Étant donné que certains messages peuvent être liés à une
+      transaction accusée de réception ou finalement rejetée par la banque à
+      laquelle elle a été initialement envoyée, un statut vert ou rouge peut
+      être attaché aux éléments affichés selon qu’elle a été menée à bien ou
+      non.</para>
+
+      <para>En ce qui concerne les dernières transactions en attente, le
+      paragraphe n’affiche que les 5 notifications les plus récentes, et ce
+      paramètre par défaut peut être ajusté dans le fichier de configuration
+      approprié.</para>
+    </section>
+  </section>
+
+  <section>
+    <title><application moreinfo="none">Calendrier Commercial</application>
+    Application</title>
+
+    <section role="ITEM">
+      <title>Menu</title>
+
+      <para role="TEXT">Ce module offre à l'utilisateur l'ensemble des
+      fonctionnalités du calendrier partagé avec sa société. Il est composé
+      d'un menu sur la gauche regroupant les composants du calendrier, ainsi
+      qu'un champ de saisie d'une date, destiné à accéder rapidement à
+      n'importe quelle date future ou passée sans passer par la vue
+      calendaire. La date peut être saisie comme dans le reste de
+      l'application, soit complètement formattée, soit dans sa version
+      abbrégée, selon la langue de l'utilisateur.</para>
+
+      <informalexample>
+        <para><replaceable>DD/MM/YYYY</replaceable> ou
+        <replaceable>DDMMYY</replaceable> pour un utilisateur français, et
+        <replaceable>MM/DD/YYYY</replaceable> ou
+        <replaceable>MMDDYY</replaceable> pour un utilisateur
+        américain.</para>
+      </informalexample>
+
+      <para role="TEXT">L'<guimenuitem
+      moreinfo="none">Echéancier</guimenuitem> peut être accédé à partir de la
+      page d'accueil en cliquant sur un jour donné ou sur le nom du mois en
+      cours. Dans le premier cas de figure, la partie droite de l'écran montre
+      tous les évènements du jour sélectionné, lequel sera d'ailleurs mis en
+      surbrillance. Dans le second cas, la liste consolide tous les évènements
+      du mois sélectionné. Dans les deux cas, un boutton <guibutton
+      moreinfo="none">Ajout</guibutton> en bas de page permet d'ajouter des
+      évènements personnalisés, publiques ou privés.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Liste des Evènements</title>
+
+      <para>La liste des événements affichés pour la journée ou le mois en
+      cours peut être ajustée en fonction de deux paramètres supplémentaires
+      :<xi:include href="../entities_fr.xml" xpointer="ent_appli"
+      xmlns:xi="http://www.w3.org/2001/XInclude"/> assignée <guilabel
+      moreinfo="none">System Id</guilabel> d’une transaction pour filtrer les
+      événements personnalisés et se concentrer sur ceux d’un enregistrement
+      de transaction spécifique, ou le<guilabel moreinfo="none">Produi pour
+      réduire la liste aux seuls enregistrements de transaction portant un
+      code produit spécifique. Le t</guilabel> pour réduire la liste aux seuls
+      enregistrements de transaction portant un code produit spécifique. Le
+      <guilabel moreinfo="none">System Id</guilabel> Le modèle de recherche
+      peut utiliser des caractères génériques pour élargir la portée de la
+      recherche.</para>
+
+      <para>The columns returned are described in the following table:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="1.0*"/>
+
+          <colspec colname="c2" colwidth="1.5*"/>
+
+          <thead>
+            <row>
+              <entry><para>Champ</para></entry>
+
+              <entry><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry><para><guilabel>Date</guilabel></para></entry>
+
+              <entry><para>Le jour de l'évènement.</para></entry>
+            </row>
+
+            <row>
+              <entry><para><guilabel>Type</guilabel></para></entry>
+
+              <entry><para>Cette colonne montre le code produit pour les
+              évènements marquant les dates clés d'une transaction, ou le
+              mot-clé <systemitem>Evénement Libre</systemitem> pour les
+              évènements ajoutés manuellement dans le
+              calendrier.</para></entry>
+            </row>
+
+            <row>
+              <entry><para><guilabel>Titre</guilabel></para></entry>
+
+              <entry><para>La définition de la date clé pour les évènements
+              liés à une transaction (<guilabel>Date d'Emission</guilabel>,
+              <guilabel>Date de Validité</guilabel>, <guilabel>Date de
+              Maturité</guilabel>, <guilabel>Date Limite
+              d'Expédition</guilabel>, <guilabel>Date de Demande</guilabel>).
+              Dans le cas des évènements libres, le titre choisi par
+              l'utilisateur lors de la saisie des détails de l'évènement
+              apparaît dans cette colonne.</para></entry>
+            </row>
+
+            <row>
+              <entry><para><guilabel>Système Id</guilabel></para></entry>
+
+              <entry><para>Lorsque l'évènement marque une date clé d'une
+              transaction, la référence générée par <xi:include
+              href="../entities_fr.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette
+              transaction. C'est également un hyperlien permettant d'ouvrir
+              une nouvelle fenêtre de type 'popup', montrant les détails du
+              dossier.</para><para>Cette colonne sera vide pour les évènements
+              libres.</para></entry>
+            </row>
+
+            <row>
+              <entry><para><guilabel>Nom Utilisateur</guilabel></para></entry>
+
+              <entry><para>Pour un évènement libre, le nom de l'utilisateur
+              ayant saisi l'évènement</para></entry>
+            </row>
+
+            <row>
+              <entry><para><guilabel>Action</guilabel></para></entry>
+
+              <entry><para>Pour tout évènement libre, l'utilisateur peut
+              éditer, supprimer ou simplement consulter les détails de
+              l'évènement, comme décrit ci-dessous. La colonne restera
+              blanche, et aucune action n'est alors proposée quand l'évènement
+              est lié à une transaction.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Ajouter /Modifier un Evènement</title>
+
+      <para>Lorsque l’utilisateur clique sur l’icône <guiicon
+      moreinfo="none">Modifier</guiicon> <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                       width="4mm"/>
+          </imageobject>
+        </inlinemediaobject> d’un enregistrement d’événement, un formulaire de
+      saisie est renvoyé avec les détails actuels de cet événement
+      personnalisé. L’utilisateur peut modifier la date, le titre ou la
+      description de cet événement.</para>
+
+      <para>Le même formulaire mais vide s’affiche lorsque l’utilisateur a
+      cliqué sur le<guiicon moreinfo="none">Ajoutez</guiicon> l’icône
+      d’événement dans la page de la liste des événements.</para>
+
+      <para>The following input fields are available:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="3.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry><para>Champ</para></entry>
+
+              <entry><para>Type</para></entry>
+
+              <entry><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry><para><guilabel>Date</guilabel></para></entry>
+
+              <entry><para><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry><para>La date de l'évènement. Changer la date d'un
+              évènement existant le déplacera automatiquement à cette nouvelle
+              date.</para> <para>Le mode de saisie standard des dates est
+              disponible ici, et la date peut ainsi être saisie complète ou
+              abrégée, dans les deux cas en tenant compte de la locale de
+              l'utilisateur.</para></entry>
+            </row>
+
+            <row>
+              <entry><para><guilabel>Titre</guilabel></para></entry>
+
+              <entry><para><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry><para>35 caractères maximum pour saisir le titre de
+              l'évènement. Ce titre apparaît dans les listes
+              d'évènements.</para></entry>
+            </row>
+
+            <row>
+              <entry><para><guilabel>Type</guilabel></para></entry>
+
+              <entry><para><inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"/>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry><para>L'utilisateur peut choisir de rendre l'évènement
+              <type>Public</type> pour le partager avec ses collègues et par
+              exemple annoncer des évènements concernant la société, ou
+              <type>Privé</type> pour son agenda particulier.</para></entry>
+            </row>
+
+            <row>
+              <entry><para><guilabel>Description</guilabel></para></entry>
+
+              <entry/>
+
+              <entry><para>Une zone texte permettant de saisir les détails de
+              l'évènement, sur 30 lignes de 65 caractères
+              maximum.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para>Les opérations qui peuvent être effectuées à partir de la page
+      sont répertoriées ci-dessous. Pour chacun d’entre eux, une fenêtre
+      pop-up de confirmation demandera à l’utilisateur de confirmer son
+      choix.</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="3">
+          <colspec colname="c1" colwidth="1.0*"/>
+
+          <colspec colname="c2" colwidth="1.0*"/>
+
+          <colspec colname="c3" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry nameend="c2" namest="c1"
+              valign="top"><para>Operation</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="middle"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_save.gif"
+                               role="ICON_SAVE" width="10mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Sauver</guiicon> </para></entry>
+
+              <entry valign="top"><para>Les détails de l'évènement, nouveau ou
+              mis à jour, seront sauvés, suivi par un message de confirmation.
+              Les modifications sont prises en compte
+              immédiatement.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_cancel.gif"
+                               role="ICON_CANCEL" width="10mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Annuler</guiicon> </para></entry>
+
+              <entry valign="top"><para>Par cette opération, l'utilisateur
+              quitte l'écran et est ramené au calendrier affichant la liste
+              des évènements du jour.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="../images/icon_help.gif"
+                               role="ICON_HELP" width="10mm"/>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Aide</guiicon> </para></entry>
+
+              <entry valign="top"><para>Le bouton d'Aide permet d'ouvrir un
+              Pop Up d'accès à l'aide en ligne.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section role="ITEM">
+      <title>Effacer un Evènement</title>
+
+      <para role="TEXT">Lorsque l'utilisateur clique sur le boutton <guibutton
+      moreinfo="none">Effacer</guibutton> <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                       width="4mm"/>
+          </imageobject>
+        </inlinemediaobject> d'un évènement personnalisé, un message de
+      confirmation précède l'effacement définitif de l'évènement. Un évènement
+      publique peut être effacé par tout utilisateur de la companie, tandis
+      qu'un évènement privé ne peut l'être que par son créateur.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Afficher un Evènement</title>
+
+      <para role="TEXT">En cliquant l'icone de <guiicon
+      moreinfo="none">Visualisation</guiicon> <inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_popup.gif" role="ICON_POPUP"
+                       width="4.5mm"/>
+          </imageobject>
+        </inlinemediaobject> , l'utilisateur accède à la date, le titre et la
+      description de l'évènement dans une forme non éditable.</para>
+    </section>
+  </section>
+</chapter>

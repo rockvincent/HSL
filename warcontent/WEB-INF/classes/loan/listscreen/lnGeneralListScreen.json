@@ -1,0 +1,125 @@
+{
+	"productcode" : "N001_LN",
+	"buttons": [
+		{
+			"buttonName": "drawdownHeader",
+			"permission": "ln_lndr_drawdown",
+			"buttonClass": "primaryButton",
+			"routerLink": "",
+			"listdefDialogEnable": "true",
+			"dialogPopupName": "facilityListForDrawdown",
+			"listScreenOption": "facilityListPopup",
+			"tnxTypeCode": "01",
+			"mode": "INITIATE",
+			"productCode": "LN"
+		}
+	],
+	"tabs": [{
+			"tabName": "draft",
+			"listdefName": "/loan/listdef/customer/LN/customerDraftLNList",
+			"permission": "ln_save",
+			"index": 0,
+			"selected": "true",
+			"buttonList": [
+			{
+					"name": "delete",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission":"ln_save",
+			        "localizationKey": "discard"
+			        }
+			]
+		},
+		{
+			"tabName": "uiPendingApproval",
+			"listdefName": "/loan/listdef/customer/LN/customerPendingClientLNList",
+			"permission": "ln_access",
+			"index": 0,
+			"selected": "true",
+			"commentsRequired": "true",
+			"buttonList": [
+				{
+				    "name": "delete",
+			        "type": "submit",
+			        "styleClass": "secondaryButton deleteHard",
+			        "permission":"ln_unsigned_maintain",
+			        "localizationKey": "discard"
+			        },
+			        {
+			        "name": "return",
+			        "type": "submit",
+			        "styleClass": "secondaryButton rejectButton",
+			        "permission": "ln_approve",
+			        "localizationKey": "return"
+		      	},
+		      	{
+			        "name": "approve",
+			        "type": "submit",
+			        "styleClass": "primaryButton approveButton",
+			        "permission": "ln_approve",
+			        "localizationKey": "approve"
+		      	}
+			]
+		},
+		{
+			"tabName": "uiPendingBankApproval",
+			"listdefName": "/loan/listdef/customer/LN/customerPendingBankLNList",
+			"permission": "ln_access",
+			"index": 2,
+			"selected": ""
+		},
+		{
+			"tabName": "live",
+			"listdefName": "/loan/listdef/customer/LN/customerActiveLNList",
+			"permission": "ln_access",
+			"index": 3,
+			"selected": "",
+			"displayInputSwitch": {
+				"display": "true",
+				"label": "multiSelectionForRollover",
+				"infoLabel": "rolloverCriteriaInfo",
+				"listdefName":"/loan/listdef/customer/LN/customerActiveLNRPNList",
+				"disableHeaderCheckbox": "true",
+				"filterParams" : {
+					"pricing_option": "",
+					"bo_facility_id": "",
+					"cur_code": "",
+					"repricing_date": "",
+					"borrower_reference": ""
+				}
+			}
+		},
+		{
+			"tabName": "rejected",
+			"listdefName": "/loan/listdef/customer/LN/customerRejectedLNList",
+			"permission": "ln_access",
+			"index": 4,
+			"selected": "",
+			"commentsRequired": "false",
+			"buttonList": [
+				{
+			        "name": "deleteClear",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission": "ln_rejected_maintain",
+			        "localizationKey": "deleteClear"
+		      	}
+			]
+		},
+		{
+			"tabName": "other",
+			"listdefName": "/loan/listdef/customer/LN/customerOtherLNList",
+			"permission": "ln_access",
+			"index": 5,
+			"selected": ""
+		}
+	],
+	"bottomButtons": [
+		{
+			"buttonName": "rollover",
+			"buttonClass": "primaryButton", 
+			"permission": "bk_lnrpn_save",
+			"routerLink": "productScreen?productCode=BK&subProductCode=LNRPN&tnxTypeCode=01&mode=INITIATE&option=BK_LOAN_REPRICING"
+		}
+	]
+}

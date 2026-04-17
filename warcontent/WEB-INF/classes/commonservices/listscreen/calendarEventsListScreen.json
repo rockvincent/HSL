@@ -1,0 +1,27 @@
+{
+	"productcode": "CALENDAR_EVENTS_LIST",
+	"buttons": [
+		{
+			"buttonName": "createEventButton",
+			"permission": "event_admin",
+			"buttonClass": "primaryButton",
+			"routerLink": "staticDataScreen?option=calendarEvents&operation=CREATE&category=CALENDAR"
+		}
+	],
+	"tabs": [
+		{
+			"tabName": "autoCreated",
+			"listdefName": "/commonservices/listdef/customer/calendarEvents/customerProductCalendarEventsList",
+			"permission": "event_access",
+			"index": 0,
+			"selected": "true"
+		},
+		{
+			"tabName": "manuallyCreated",
+			"listdefName": "/commonservices/listdef/customer/calendarEvents/customerStaticCalendarEventsList",
+			"permission": "event_access",
+			"index": 1,
+			"selected": ""
+		}
+	]
+}

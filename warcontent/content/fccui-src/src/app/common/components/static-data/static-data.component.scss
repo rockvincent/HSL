@@ -1,0 +1,147 @@
+button#create {
+    margin-left: 1em;
+  }
+
+  .buttonStyle {
+    padding: 0.5em;
+  }
+  
+  .stickyDiv {
+    position: absolute;
+    right: 2.5em;
+  }
+  
+  .stickyDivArabic {
+    position: absolute;
+    bottom: 1em;
+    left: 2.5em;
+  }
+  .stickyDivIE {
+    position: absolute;
+    right: 4.2em;
+  }
+  
+  .stickyDivIEArabic {
+    position: absolute;
+    left: 4.2em;
+  }
+
+  .staticDataCompGrid {
+    padding: 1.5em;
+    padding-top: 2em;
+  }
+
+  .horMenuCssClass {
+    margin-top: 6em;
+  }
+
+  .event-calender .section-top {
+    padding: inherit;
+    left: 13em;
+    position: relative;
+}
+
+.event-calender .fcc-form-header, .fcc-form-header h3{
+    left:14em;
+    position: relative;
+}
+
+.event-calender .staticDataCompGrid .tabSection{
+  left: 13em;
+  position: relative;
+}
+
+.event-calender .sectionHeader{
+  left: 11em;
+  position: relative;
+  margin-left: -2.8em;
+  font-size: 1.57em;
+}
+
+.calEventDirRtl .staticDataCompGrid .tabSection{
+  left:0em;
+  right:12em;
+  position: relative;
+}
+
+
+.calEventDirRtl .section-top{
+  left:0em;
+  right:7em;
+}
+
+.calEventDirRtl .sectionHeader{
+    left: 0em;
+    right: 6.3em;
+    position: relative;
+    margin-right: -1.8em;
+    font-size: 1.57em;
+}
+
+::ng-deep .calEventDirRtl{
+ .fcc-form-header.fcc-form-header{
+  left:0em;
+  right:16.1em;
+  }
+}
+
+.event-calender .stickyDiv,.calEventDirRtl .stickyDivArabic{
+    display: flex;
+    padding: 2em 2.5em;
+    position: sticky;
+    bottom: 0em;
+    z-index: 999;
+    background-color: white;
+}
+
+.event-calender .stickyDiv button{
+    position: absolute;
+    bottom: 1em;
+    right: 2.5em;
+}
+
+.calEventDirRtl .stickyDivArabic button{
+  position: absolute;
+  bottom: 1em;
+  left: 2.5em;
+}
+
+@media only screen  and  (max-width: 800px) and  (min-width: 768px) {
+   ::ng-deep .header-right.header-right{
+      right: 5em;
+        position: relative;
+   }
+
+   .p-grid.p-grid{
+    left: 6em;
+      position: relative;
+ }
+
+
+
+ :host ::ng-deep .fcc-form-header.fcc-form-header{
+     left: 11em;
+  }
+  
+  :host ::ng-deep .event-calender .section-top.section-top{
+       left:0;   
+    }
+
+    :host ::ng-deep .dynamicCompStyle.dynamicCompStyle fcc-create-calendar-event {
+      right: 6em;
+     position: relative;
+   }
+
+   .event-calender .sectionHeader.sectionHeader{
+        left:0em;
+   }
+
+   .calEventDirRtl .dynamicCompStyle {
+     left: 14em;
+     position: relative;
+   }
+  
+   .calEventDirRtl #calendarEventsCREATE {
+    padding-right: 1.3em
+   }
+}

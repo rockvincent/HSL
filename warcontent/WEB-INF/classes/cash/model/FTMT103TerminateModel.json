@@ -1,0 +1,1251 @@
+{
+  "screen": "FundTransferScreen",
+  "isAccordionView": "true",
+  "showPreviewDateField": true,
+  "ftmt103generalDetails": {
+  "ftEntity": {
+      "name": "ftEntity",
+      "type": "view-mode",
+      "rendered": true,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true
+    },
+  	"Bank": {
+      "name": "Bank",
+      "type": "view-mode",
+      "rendered": true,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true
+    },
+    "transferType": {
+      "name": "transferType",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true
+    },
+     "ftTransferFrom": {
+      "name": "ftTransferFrom",
+      "type": "view-mode",
+      "rendered": true,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true
+    },
+    "ftBeneficiaryHeader": {
+      "name": "ftBeneficiaryHeader",
+      "type": "view-mode",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_bottom_zero",
+      "styleClass": [
+      	"customerInstruction"
+      ],
+      "groupChildren": [
+        "ftTerminateBeneficiaryName",
+        "ftBeneficiaryclubbedAddress",
+        "ftBeneficiaryFirstAddress",
+        "ftBeneficiarySecondAddress",
+        "ftBeneficiaryThirdAddress",
+        "ftBeneficiaryFourthAddress",
+        "ftBeneficiaryfullAddress",
+        "ftBeneficiarydepartment",
+        "ftBeneficiarysubDepartment",
+        "ftBeneficiarystreetName",
+        "ftBeneficiarybuildingNumber",
+        "ftBeneficiarybuildingName",
+        "ftBeneficiaryfloor",
+        "ftBeneficiarypostBox",
+        "ftBeneficiaryroom",
+        "ftBeneficiarypostCode",
+        "ftBeneficiarytownName",
+        "ftBeneficiarytownLocation",
+        "ftBeneficiarydistrictName",
+        "ftBeneficiarycountrySubDiv",
+        "ftBeneficiarycountry",
+        "ftBeneficiaryLEI"
+      ],
+      "showLabel": true
+    },
+   "ftTerminateBeneficiaryName": {
+      "name": "ftTerminateBeneficiaryName",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+    "ftBeneficiaryclubbedAddress": {
+      "name": "ftBeneficiaryclubbedAddress",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": true,
+      "previewScreen": true,
+      "showLabel": true,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+    "ftBeneficiaryFirstAddress": {
+      "name": "ftBeneficiaryFirstAddress",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "previewScreen": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader",
+      
+      "clubbedHeaderText": "ftBeneficiaryclubbedAddress",
+      "clubbedList": [
+        "ftBeneficiaryFirstAddress",
+        "ftBeneficiarySecondAddress"
+      ],
+      "clubbedDelimiter": ","
+    },
+    "ftBeneficiarySecondAddress": {
+      "name": "ftBeneficiarySecondAddress",
+      "type": "view-mode",
+      "previewScreen": true,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+    "ftBeneficiaryfullAddress": {
+      "name": "ftBeneficiaryfullAddress",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "previewScreen": true,
+      "rendered": true,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+    "ftBeneficiarydepartment": {
+      "name": "ftBeneficiarydepartment",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "grouphead": "ftBeneficiaryHeader",
+      "rendered": false,
+      "clubbedHeaderText": "ftBeneficiaryfullAddress",
+      "clubbedList": [
+        "ftBeneficiarydepartment",
+        "ftBeneficiarysubDepartment",
+        "ftBeneficiarystreetName",
+        "ftBeneficiarybuildingNumber",
+        "ftBeneficiarybuildingName",
+        "ftBeneficiaryfloor",
+        "ftBeneficiarypostBox",
+        "ftBeneficiaryroom",
+        "ftBeneficiarypostCode",
+        "ftBeneficiarytownName",
+        "ftBeneficiarytownLocation",
+        "ftBeneficiarydistrictName",
+        "ftBeneficiarycountrySubDiv",
+        "ftBeneficiarycountry"
+      ],
+      "clubbedDelimiter": ","
+    },
+    "ftBeneficiarysubDepartment": {
+      "name": "ftBeneficiarysubDepartment",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+    "ftBeneficiarystreetName": {
+      "name": "ftBeneficiarystreetName",
+      "type": "view-mode",
+     "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+    "ftBeneficiarybuildingNumber": {
+      "name": "ftBeneficiarybuildingNumber",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+    "ftBeneficiarybuildingName": {
+      "name": "ftBeneficiarybuildingName",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+    "ftBeneficiaryfloor": {
+      "name": "ftBeneficiaryfloor",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+     "ftBeneficiarypostBox": {
+      "name": "ftBeneficiarypostBox",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+     "ftBeneficiaryroom": {
+      "name": "ftBeneficiaryroom",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+     "ftBeneficiarypostCode": {
+      "name": "ftBeneficiarypostCode",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+     "ftBeneficiarytownName": {
+      "name": "ftBeneficiarytownName",
+      "type": "view-mode",
+     "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+     "ftBeneficiarytownLocation": {
+      "name": "ftBeneficiarytownLocation",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+     "ftBeneficiarydistrictName": {
+      "name": "ftBeneficiarydistrictName",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+    "ftBeneficiarycountrySubDiv": {
+      "name": "ftBeneficiarycountrySubDiv",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+    "ftBeneficiarycountry": {
+      "name": "ftBeneficiarycountry",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "grouphead": "ftBeneficiaryHeader"
+    },
+    "ftBeneficiaryAccHeader": {
+      "name": "ftBeneficiaryAccHeader",
+      "type": "view-mode",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_bottom_zero",
+      "styleClass": [
+      	"customerInstruction"
+      ],
+      "groupChildren": [
+       "ftBeneficiaryAccount",
+       "ftBeneficiaryCurCode"
+      ],
+      "showLabel": true
+      
+    },
+     "ftBeneficiaryAccount": {
+      "name": "ftBeneficiaryAccount",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "ftBeneficiaryAccHeader"
+    },
+    "ftBeneficiaryCurCode": {
+      "name": "ftBeneficiaryCurCode",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "ftBeneficiaryAccHeader"
+    },
+    "ftBeneficiaryBankHeader": {
+      "name": "ftBeneficiaryBankHeader",
+      "type": "view-mode",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_bottom_zero",
+      "styleClass": [
+      	"customerInstruction"
+      ],
+      "groupChildren": [
+        "ftBeneficiaryBankswiftCode",
+        "ftBeneficiaryBankName",
+        "ftBeneficiaryBankclubbedAddress",
+        "ftBeneficiaryBankFirstAddress",
+        "ftBeneficiaryBankSecondAddress",
+        "ftBeneficiaryBankfullAddress",
+        "ftBeneficiaryBankdepartment",
+        "ftBeneficiaryBanksubDepartment",
+        "ftBeneficiaryBankstreetName",
+        "ftBeneficiaryBankbuildingNumber",
+        "ftBeneficiaryBankbuildingName",
+        "ftBeneficiaryBankfloor",
+        "ftBeneficiaryBankpostBox",
+        "ftBeneficiaryBankroom",
+        "ftBeneficiaryBankpostCode",
+        "ftBeneficiaryBanktownName",
+        "ftBeneficiaryBanktownLocation",
+        "ftBeneficiaryBankdistrictName",
+        "ftBeneficiaryBankcountrySubDiv",
+        "ftBeneficiaryBankcountry",
+        "ftBeneficiaryBankBranchAddress"
+      ],
+      "showLabel": true
+    },
+   "ftBeneficiaryBankswiftCode": {
+              "name": "ftBeneficiaryBankswiftCode",
+              "type": "view-mode",
+              "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+              "grouphead": "ftBeneficiaryBankHeader",
+              "showLabel": true
+    },
+     "ftBeneficiaryBankName": {
+      "name": "ftBeneficiaryBankName",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "grouphead": "ftBeneficiaryBankHeader",
+      "showLabel": true
+    },
+    "ftBeneficiaryBankclubbedAddress": {
+      "name": "ftBeneficiaryBankclubbedAddress",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "previewScreen": true,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+    
+    "ftBeneficiaryBankFirstAddress": {
+      "name": "ftBeneficiaryBankFirstAddress",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "grouphead": "ftBeneficiaryBankHeader",
+      "previewScreen": true,
+      "rendered": false,
+      "clubbedHeaderText": "ftBeneficiaryBankclubbedAddress",
+      "clubbedList": [
+        "ftBeneficiaryBankFirstAddress",
+        "ftBeneficiaryBankSecondAddress",
+        "ftBeneficiaryBankcountry"
+      ],
+      "clubbedDelimiter": ","
+    },
+    "ftBeneficiaryBankSecondAddress": {
+      "name": "ftBeneficiaryBankSecondAddress",
+      "type": "view-mode",
+      "rendered": false,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "previewScreen": true,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+    "ftBeneficiaryBankcountry": {
+      "name": "ftBeneficiaryBankcountry",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+    "ftBeneficiaryBankfullAddress": {
+      "name": "ftBeneficiaryBankfullAddress",
+      "type": "view-mode",
+      
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "previewScreen": true,
+      "showLabel": true,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+    "ftBeneficiaryBankdepartment": {
+      "name": "ftBeneficiaryBankdepartment",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "previewScreen": true,
+      "grouphead": "ftBeneficiaryBankHeader",
+      "clubbedHeaderText": "ftBeneficiaryBankfullAddress",
+      "clubbedList": [
+        "ftBeneficiaryBankdepartment",
+        "ftBeneficiaryBanksubDepartment",
+        "ftBeneficiaryBankstreetName",
+        "ftBeneficiaryBankbuildingNumber",
+        "ftBeneficiaryBankbuildingName",
+        "ftBeneficiaryBankfloor",
+        "ftBeneficiaryBankpostBox",
+        "ftBeneficiaryBankroom",
+        "ftBeneficiaryBankpostCode",
+        "ftBeneficiaryBanktownName",
+        "ftBeneficiaryBanktownLocation",
+        "ftBeneficiaryBankdistrictName",
+        "ftBeneficiaryBankcountrySubDiv"
+      ],
+      "clubbedDelimiter": ","
+    },
+    "ftBeneficiaryBanksubDepartment": {
+      "name": "ftBeneficiaryBanksubDepartment",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "previewScreen": true,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+    "ftBeneficiaryBankstreetName": {
+      "name": "ftBeneficiaryBankstreetName",
+      "type": "view-mode",
+     "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "previewScreen": true,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+    "ftBeneficiaryBankbuildingNumber": {
+      "name": "ftBeneficiaryBankbuildingNumber",
+      "type": "view-mode",
+      "previewScreen": true,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+    "ftBeneficiaryBankbuildingName": {
+      "name": "ftBeneficiaryBankbuildingName",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+    "ftBeneficiaryBankfloor": {
+      "name": "ftBeneficiaryBankfloor",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+     "ftBeneficiaryBankpostBox": {
+      "name": "ftBeneficiaryBankpostBox",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+     "ftBeneficiaryBankroom": {
+      "name": "ftBeneficiaryBankroom",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+     "ftBeneficiaryBankpostCode": {
+      "name": "ftBeneficiaryBankpostCode",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+     "ftBeneficiaryBanktownName": {
+      "name": "ftBeneficiaryBanktownName",
+      "type": "view-mode",
+     "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+     "ftBeneficiaryBanktownLocation": {
+      "name": "ftBeneficiaryBanktownLocation",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+     "ftBeneficiaryBankdistrictName": {
+      "name": "ftBeneficiaryBankdistrictName",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+    "ftBeneficiaryBankcountrySubDiv": {
+      "name": "ftBeneficiaryBankcountrySubDiv",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+     "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryBankHeader"
+    },
+    "ftBeneficiaryBankBranchAddress": {
+      "name": "ftBeneficiaryBankBranchAddress",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "grouphead": "ftBeneficiaryBankHeader",
+      "showLabel": true,
+      "previewScreen": true
+    },
+    "ftBeneficiaryBankBranchFirstAddress": {
+      "name": "ftBeneficiaryBankBranchFirstAddress",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      
+      "clubbedHeaderText": "ftBeneficiaryBankBranchAddress",
+      "clubbedList": [
+       "ftBeneficiaryBankBranchFirstAddress",
+        "ftBeneficiaryBankBranchSecondAddress",
+        "ftBeneficiaryBankBranchThirdAddress"
+      ],
+      "clubbedDelimiter": ",",
+      "previewScreen": true,
+      "rendered": false,
+      "grouphead": "ftBeneficiaryBankBranch"
+    },
+    "ftBeneficiaryBankBranchSecondAddress": {
+      "name": "ftBeneficiaryBankBranchSecondAddress",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "previewScreen": true,
+      "grouphead": "ftBeneficiaryBankBranch"
+    },
+    "ftBeneficiaryBankBranchThirdAddress": {
+      "name": "ftBeneficiaryBankBranchThirdAddress",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbed": true,
+      "rendered": false,
+      "previewScreen": true,
+      "grouphead": "ftBeneficiaryBankBranch"
+    },
+    "ftIntermediaryBank": {
+      "name": "ftIntermediaryBank",
+      "type": "view-mode",
+      "showLabel": true,
+      "previewScreen": true,
+      "rendered": true,
+       "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_bottom_zero",
+      "styleClass": [
+      	"customerInstruction"
+      ],
+      "groupChildren": [
+        "ftIntermediaryBankswiftCode",
+        "ftIntermediaryBankName",
+        "ftIntermediaryBankFirstAddress",
+        "ftIntermediaryBankSecondAddress",
+        "ftIntermediaryBankdepartment",
+        "ftIntermediaryBanksubDepartment",
+        "ftIntermediaryBankstreetName",
+        "ftIntermediaryBankbuildingNumber",
+        "ftIntermediaryBankbuildingName",
+        "ftIntermediaryBankfloor",
+        "ftIntermediaryBankpostBox",
+        "ftIntermediaryBankroom",
+        "ftIntermediaryBankpostCode",
+        "ftIntermediaryBanktownName",
+        "ftIntermediaryBanktownLocation",
+        "ftIntermediaryBankdistrictName",
+        "ftIntermediaryBankcountrySubDiv",
+        "ftIntermediaryBankcountry"
+      ],
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankswiftCode": {
+      "name": "ftIntermediaryBankswiftCode",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "previewScreen": true,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankName": {
+      "name": "ftIntermediaryBankName",
+      "type": "view-mode",
+      "rendered": true,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "previewScreen": true,
+      "grouphead": "ftIntermediaryBank"
+    },
+     "ftIntermediaryBankclubbedAddress": {
+      "name": "ftIntermediaryBankclubbedAddress",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "previewScreen": true,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankFirstAddress": {
+      "name": "ftIntermediaryBankFirstAddress",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbedHeaderText": "ftIntermediaryBankclubbedAddress",
+      "clubbedList": [
+        "ftIntermediaryBankFirstAddress",
+        "ftIntermediaryBankSecondAddress"
+      ],
+      "clubbedDelimiter": ",",
+      "previewScreen": true,
+      "rendered": false,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankSecondAddress": {
+      "name": "ftIntermediaryBankSecondAddress",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "rendered": false,
+      "previewScreen": true,
+      "clubbed": true,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankfullAddress": {
+      "name": "ftIntermediaryBankfullAddress",
+      "type": "view-mode",
+      
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankdepartment": {
+      "name": "ftIntermediaryBankdepartment",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbedHeaderText": "ftIntermediaryBankfullAddress",
+      "clubbedList": [
+        "ftBeneficiaryBankdepartment",
+        "ftBeneficiaryBanksubDepartment",
+        "ftBeneficiaryBankstreetName",
+        "ftBeneficiaryBankbuildingNumber",
+        "ftBeneficiaryBankbuildingName",
+        "ftBeneficiaryBankfloor",
+        "ftBeneficiaryBankpostBox",
+        "ftBeneficiaryBankroom",
+        "ftBeneficiaryBankpostCode",
+        "ftBeneficiaryBanktownName",
+        "ftBeneficiaryBanktownLocation",
+        "ftBeneficiaryBankdistrictName",
+        "ftBeneficiaryBankcountrySubDiv"
+      ],
+      "clubbedDelimiter": ",",
+      "rendered": false,
+      "previewScreen": true,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBanksubDepartment": {
+      "name": "ftIntermediaryBanksubDepartment",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "grouphead": "ftIntermediaryBank",
+      "previewScreen": true,
+      "clubbed": true,
+      "rendered": false
+    },
+    "ftIntermediaryBankstreetName": {
+      "name": "ftIntermediaryBankstreetName",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "grouphead": "ftIntermediaryBank",
+      "previewScreen": true,
+      "clubbed": true,
+      "rendered": false
+    },
+    "ftIntermediaryBankbuildingNumber": {
+      "name": "ftIntermediaryBankbuildingNumber",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "previewScreen": true,
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankbuildingName": {
+      "name": "ftIntermediaryBankbuildingName",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "previewScreen": true,
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankfloor": {
+      "name": "ftIntermediaryBankfloor",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "previewScreen": true,
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankpostBox": {
+      "name": "ftIntermediaryBankpostBox",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "previewScreen": true,
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankroom": {
+      "name": "ftIntermediaryBankroom",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "previewScreen": true,
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankpostCode": {
+      "name": "ftIntermediaryBankpostCode",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "previewScreen": true,
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBanktownName": {
+      "name": "ftIntermediaryBanktownName",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "previewScreen": true,
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBanktownLocation": {
+      "name": "ftIntermediaryBanktownLocation",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+     "previewScreen": true,
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankdistrictName": {
+      "name": "ftIntermediaryBankdistrictName",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "previewScreen": true,
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankcountrySubDiv": {
+      "name": "ftIntermediaryBankcountrySubDiv",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "previewScreen": true,
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftIntermediaryBank"
+    },
+    "ftIntermediaryBankcountry": {
+      "name": "ftIntermediaryBankcountry",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "previewScreen": true,
+      "clubbed": true,
+      "rendered": false,
+      "grouphead": "ftIntermediaryBank"
+    },
+     "ftTransaction": {
+      "name": "ftTransaction",
+      "type": "view-mode",
+      "rendered": true,
+      "previewScreen": true,
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_bottom_zero",
+      "styleClass": [
+      	"customerInstruction1"
+      ],
+      "showLabel": true,
+      "groupChildren" : [
+        "ftclubbedAmt",
+      	"ftCurCode",
+      	"ftAmt",
+      	"ftChargeOption",
+      	"ftDebitAcc",
+      	"customerReference",
+      	"ftPaymentDetailsForBene"
+      ]
+    },
+     "ftCurCode": {
+      "name": "ftCurCode",
+      "type": "view-mode",
+      "rendered": false,
+      "previewScreen": true,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "clubbedHeaderText": "ftAmt",
+      "clubbedList": [
+        "ftCurCode",
+        "ftAmt"
+      ],
+      "clubbedDelimiter": " ",
+      "showLabel": false,
+      "grouphead": "ftTransaction"
+    },
+    "ftAmt": {
+      "name": "ftAmt",
+      "type": "view-mode",
+      "rendered": true,
+      "previewScreen": true,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "clubbed": true,
+      "grouphead": "ftTransaction"
+    },
+    "ftChargeOption": {
+		"name": "ftChargeOption",
+		"type": "view-mode",
+		"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+		"grouphead": "ftTransaction"
+	},
+	"ftDebitAcc": {
+		"name": "ftDebitAcc",
+		"type": "view-mode",
+		"layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+		"grouphead": "ftTransaction"
+	},
+	"customerReference": {
+      "name": "customerReference",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "ftTransaction"
+    },
+    "ftPaymentDetailsForBene": {
+      "name": "ftPaymentDetailsForBene",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "ftTransaction"
+    },
+    "ftTransferDate": {
+      "name": "ftTransferDate",
+      "type": "view-mode",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "ftTransaction"
+    },
+    
+    "ftInstructionsToBank": {
+    	"name": "ftInstructionsToBank",
+		"type": "view-mode",
+		 "rendered": true,
+      "showLabel": true,
+      "previewScreen": true,
+		"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_bottom_zero",
+   	    "styleClass": [
+      	"customerInstruction"
+      ]
+	},
+    "recurringTransfer": {
+      "name": "recurringTransfer",
+      "type": "view-mode",
+      "rendered": true,
+      "showLabel": true,
+      "previewScreen": true,
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_bottom_zero",
+      "styleClass": [
+      	"customerInstruction"
+      ],
+      "groupChildren": [
+        "ftRecurringTransferToggle",
+        "recurringftStartDate",
+        "recurringftFrequency",
+        "recurringrecuronOptions",
+        "recurringrecuronOptionsDummy",
+        "recurringftEndDate",
+        "recurringftNoOfTransactions"
+      ]
+    },
+     "ftRecurringTransferToggle": {
+      "name": "ftRecurringTransferToggle",
+      "type": "view-mode",
+      "previewScreen": false,
+      "rendered": false,
+      "showLabel": false,
+      "grouphead": "recurringTransfer"
+    },
+    "recurringftStartDate": {
+      "name": "recurringftStartDate",
+      "type": "view-mode",
+      "rendered": true,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "recurringTransfer"
+    },
+    "recurringftFrequency": {
+      "name": "recurringftFrequency",
+      "type": "view-mode",
+      "rendered": true,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "recurringTransfer"
+    },
+    "recurringrecuronOptions": {
+      "name": "recurringrecuronOptions",
+      "type": "view-mode",
+      "rendered": false,
+      "hidden": true,
+      "previewScreen": false,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "recurringTransfer"
+    },
+    "recurringrecuronOptionsDummy": {
+	  "name": "recurringrecuronOptionsDummy",
+      "type": "view-mode",
+      "rendered": false,
+      "hidden": true,
+      "previewScreen": false,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "recurringTransfer"
+    },
+    "recurringftEndDate": {
+      "name": "recurringftEndDate",
+      "type": "view-mode",
+      "rendered": true,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "recurringTransfer"
+    },
+    "recurringftNoOfTransactions": {
+      "name": "recurringftNoOfTransactions",
+      "type": "view-mode",
+      "rendered": true,
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin",
+      "styleClass": [
+      	"subheader-title"
+      ],
+      "showLabel": true,
+      "grouphead": "recurringTransfer"
+    },
+	"notifyBeneficiary": {
+      "name": "notifyBeneficiary",
+      "type": "view-mode",
+      "rendered": true,
+      "showLabel": true,
+      "previewScreen": true,
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_bottom_zero",
+      "styleClass": [
+      	"customerInstruction"
+      ],
+      "groupChildren": [
+      	"bene_email_1",
+      	"ftNotifyBeneficiaryToggle"
+      ]
+    },
+	"bene_email_1": {
+		"name": "bene_email_1",
+		"type": "view-mode",
+		"rendered": true,
+		"showLabel": true,
+		"previewScreen": true,
+		"grouphead": "notifyBeneficiary",
+		"styleClass": [
+        "subheader-title"
+      ],
+      "layoutClass": "p-col-5 p-md-5 p-lg-5 p-sm-12 leftwrapper viewModeMargin"
+	},
+	"ftNotifyBeneficiaryToggle": {
+      "name": "ftNotifyBeneficiaryToggle",
+      "type": "view-mode",
+      "grouphead": "notifyBeneficiary",
+      "rendered": false
+    },
+     "ftTransactionRemarksHeader": {
+      "name": "ftTransactionRemarksHeader",
+      "type": "view-mode",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_bottom_zero",
+      "styleClass": [
+      	"customerInstruction"
+      ],
+      "groupChildren": [
+        "ftTransactionComment"
+      ],
+      "showLabel": true
+    },
+    "ftTransactionComment": {
+    	"name": "ftTransactionComment",
+		"type": "narrative-textarea",
+  		"typeOfRegex": "Z",
+		"rendered": true,
+		"rows": 2,
+		"cols": 46,
+		"maxRowCount": 5,
+		"resize": true,
+		"rowCount": 0,
+		"swift": false,
+		"enteredCharCount": 0,
+		"allowedCharCount": 230,
+		"maxlength": 230,
+		"layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+		"styleClass": [
+			"margin-side"
+		],
+		"directive": true,
+		"grouphead": "ftTransactionRemarksHeader",
+		"phraseEnabled": true
+	},
+    "tnxAmt": {
+	      "name": "tnxAmt",
+	      "type": "input-text",
+	      "hidden": true,
+	      "previewScreen": false
+	 },
+	 "tnxCurCode": {
+	      "name": "tnxCurCode",
+	      "type": "input-text",
+	      "hidden": true,
+	      "previewScreen": false
+	  },
+    "id": "Mt103TerminateGeneralDetailsComponent",
+    "helpId": "GD"
+  }
+}

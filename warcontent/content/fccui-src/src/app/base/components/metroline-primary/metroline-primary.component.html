@@ -1,0 +1,73 @@
+<div id="primary" class="horizontal-pane">
+  <div [ngClass]="{ hideArrows: showNodes[0].index === nodes[0].index,
+    'metorline-direction-button-left': langDir !== 'rtl', 
+    'metorline-direction-button-right': langDir === 'rtl' }">
+    <span class="content metrolineIcon">
+          <mat-icon class="mat-icons-left" *ngIf="showNodes[0].index !== nodes[0].index"
+          (click)="onNavigate('right');">{{ langDir !== 'rtl' ? 'keyboard_arrow_left' : 'keyboard_arrow_right' }}</mat-icon>
+    </span>
+  </div>
+  <div class="metroline-cards-primary">
+    <!-- <mat-icon  
+    class= "metroline-inner-left-icon" 
+    [disabled]="showNodes[0].index === nodes[0].index" 
+    (click)="onNavigate('inner-left');">first_page</mat-icon> -->
+   <div *ngFor="let node of showNodes;let i = index;" class="node-style" @myInsertRemoveTrigger>
+      <span *ngIf="node" 
+        class="nameClass" 
+        [ngClass]="{ nonClickable: (node.styleClass === 'closed-icon' || node.styleClass === 'expiry-icon')}"
+        (keyup.enter)="onClickTnx(node)" 
+        (click)="onClickTnx(node)" 
+        tabindex= "{{(node.styleClass === 'closed-icon' || node.styleClass === 'expiry-icon') ? '0' : '0' }}">{{node.name}}
+      </span><br>
+      <!-- <mat-icon svgIcon="alert_error"></mat-icon> -->
+      <span tabindex="0" class="expiryDetailsClass" *ngIf="node && node.isExpiryNode">
+        {{node.tnxId}}
+      </span>
+      <span tabindex="0" class="refDetailsClass" *ngIf="node && node.boTnxId">
+        {{node.boTnxId}}
+      </span>
+      <span tabindex="0" class="refDetailsClass" *ngIf="node && !node.boTnxId && node.impBillRefId && node.type === 'EVENT'">
+        {{node.impBillRefId}} 
+        <mat-icon *ngIf="node.actionReqCode">alert_error</mat-icon>
+      </span>
+      <span tabindex="0" class="refDetailsClass" *ngIf="node && !node.boTnxId && node.impBillRefId && node.type !== 'EVENT'">
+        {{node.tnxId}}
+        <mat-icon *ngIf="node.actionReqCode">alert_error</mat-icon>
+      </span>
+      <span tabindex="0" class="refDetailsClass" *ngIf="node && !node.boTnxId && node.claimReference">
+        {{node.claimReference}} 
+      </span>
+      <span tabindex="0" class="refDetailsClass" *ngIf="node && !node.boTnxId && node.tnxId && !node.impBillRefId && !node.claimReference && !node.isExpiryNode">
+        {{node.tnxId}}       
+      </span>
+      
+      <div class="boxItem" *ngIf="node">
+        <button tabindex="0" mat-mini-fab [ngClass]="(node.styleClass + ' ' + (node.active === true ? 'current-card-shadow-animate' : ''))" (click)="onMatMiniFabClicked(node);">
+          <mat-icon [ngClass]="node.styleClass" class="mat-icons-step">
+            {{ langDir !== 'rtl' ? node.icon : (node.icon === 'keyboard_arrow_right' ? 'keyboard_arrow_left' : node.icon) }}
+          </mat-icon>
+        </button>
+        <div *ngIf="node.showStep" class="vertical-line"></div>
+        <div *ngIf="node.index !== nodes.length" class="emptyDiv"></div>
+      </div>
+    </div>
+    <!-- <button > -->
+      <!-- <mat-icon class= "metroline-inner-right-icon" 
+      (click)="onNavigate('inner-right');" 
+      [disabled]="showNodes[showNodes.length-1].index === nodes.length">last_page</mat-icon> -->
+    <!-- </button> -->
+  </div>
+  <div [ngClass]="{ hideArrows: (showNodes[showNodes.length-1].index === nodes.length),
+    'metorline-direction-button-right': langDir !== 'rtl', 
+    'metorline-direction-button-left': langDir === 'rtl' }" 
+    *ngIf="showNodes && showNodes.length > 0 && nodes && nodes.length > 0">
+    <!-- <button mat-mini-fab (click)="onNavigate('left');" [disabled]="showNodes[showNodes.length-1].index === nodes.length">
+      <mat-icon class="mat-icons-step">keyboard_arrow_right</mat-icon>
+    </button> -->
+    <span class="content metrolineIcon">
+      <mat-icon class="mat-icons-left" *ngIf="(showNodes[showNodes.length-1].index !== nodes.length) " 
+      (click)="onNavigate('left');">{{ langDir !== 'rtl' ? 'keyboard_arrow_right' : 'keyboard_arrow_left' }}</mat-icon>
+</span>
+  </div>
+</div>

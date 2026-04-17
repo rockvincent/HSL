@@ -1,0 +1,60 @@
+import {
+  AfterViewInit,
+  Component,
+  EventEmitter,
+  Output,
+  Input,
+  OnInit,
+  ChangeDetectorRef
+} from '@angular/core';
+import { FCCBase } from './../../../../../base/model/fcc-base';
+import {
+  FCCMVFormControl,
+  FCCFormGroup,
+} from './../../../../../base/model/fcc-control.model';
+import {
+  IDataEmittterModel,
+  IUpdateFccBase,
+} from '../../form-control-resolver/form-control-resolver.model';
+
+@Component({
+  selector: 'fcc-input-switch',
+  templateUrl: './input-switch.component.html',
+  styleUrls: ['./input-switch.component.scss'],
+})
+export class InputSwitchComponent
+  extends FCCBase
+  implements OnInit, AfterViewInit, IUpdateFccBase
+{
+  @Input() control!: FCCMVFormControl;
+  @Input() form!: FCCFormGroup;
+  @Input() mode!: string;
+  @Input() hostComponentData!: any | null;
+  @Output() controlDataEmitter: EventEmitter<IDataEmittterModel> =
+    new EventEmitter<IDataEmittterModel>();
+  compData = new Map<string, any>();
+  checked = false;
+
+  constructor(protected cdr: ChangeDetectorRef) {
+    super();
+  }
+
+  ngOnInit(): void {
+    //eslint : no-empty-function
+    if (this.control){
+      this.checked = this.control.value === 'Y'?true:false;
+    }
+    this.control.valueChanges.subscribe(() => {
+      if (this.control) {
+          this.checked = this.control.value === 'Y' ? true : false;
+          this.cdr.detectChanges();
+      }
+    });
+  }
+  ngAfterViewInit(): void {
+    this.controlDataEmitter.emit({
+      control: this.control,
+      data: this.compData,
+    });
+  }
+}

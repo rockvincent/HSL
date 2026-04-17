@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<listdef ordered="y" default_order="last_maintenance_date" default_order_type="d" page="20">
+
+	<column name="creation_date" align="left" width="13%"  loca_key="uploadDate"/>
+	<column name="product_type" align="left" width="13%"  loca_key="beneficiaryProductType" columnFilterType="input-multiselect"/>
+	<column name="Attachment@file_name" align="left" width="12%" loca_key="FILE_NAME"/>
+	<column name="status" align="left" width="12%"  loca_key="FILE_STATUS" columnFilterType="input-multiselect" isCodeField="y" codeId="N801" showDisplayValue="y"/>
+	<column name="description" align="left" width="12%" loca_key="description" isColumnSortDisabled="y"/>
+	<column name="makerId@login_id" align="left" width="12%" loca_key="makerName"/>
+	<column name="tnx_stat_code" hidden = "y" />
+	<column name="maker_dttm" hidden = "y" />
+	<column name="tnx_id" hidden = "y" />
+	<column name="last_maintenance_date" hidden="y"/>
+	<column name="maker_id" hidden = "y" />
+	<column name="attachment_id" hidden = "y" />
+	<column name="checker_id" hidden = "y" />
+	<column name="bene_upload_id" hidden = "y" />
+	<column name="feature_id" hidden = "y">
+		<script>
+			value = row.getColumnValue("bene_upload_id"); 
+			value;
+		</script>	
+	</column>
+	<column name="other_id" hidden = "y">
+		<script>
+			value = row.getColumnValue("product_type"); 
+			value;
+		</script>	
+	</column>
+	<column name="action" width="9%" align="right" loca_key="ACTION_S">
+		<url action="y">
+			<parameter name="PRODUCT_MODULE" value="beneficiary_file_upload"/>
+			<parameter name="OPTION" value="BENEFICIARY_FILE_UPLOAD_MC"/>
+			<parameter name="TRANSACTION_TYPE_CODE" column="tnx_type_code"/>
+			<parameter name="TRANSACTION_STAT_CODE" business_code="N004_CHECKER_RETURN"/>
+			<parameter name="ACTION_FILTER_ADMIN_BENE_EC" value="ADMIN_BENE_EC"/>
+		</url>
+	</column>
+
+	<!-- parameters -->
+	
+	<parameter
+		name="creation_date"
+		type="range"
+		loca_key="uploadDate"
+		input="y"
+		default="blank"/>
+	
+	<parameter
+		name="product_type"
+		size="35"
+		max_length="35"
+		loca_key="beneficiaryProductType"
+		input="y"
+		multiple="y"
+		default=""
+		showCode="y"
+		isCodeField="y"
+		codeId="C017"/>
+		
+	<parameter
+		name="file_name"
+		size="35"
+		max_length="35"
+		loca_key="FILE_NAME"
+		input="y"/>
+		
+	<parameter
+		name="file_status"
+		size="35"
+		max_length="35"
+		loca_key="FILE_STATUS"
+		input="y"
+		multiple="y"
+		default=""
+		showCode="y"
+		isCodeField="y"
+		codeId="N081"
+		multiple_values="01,02,03,04,05"/>
+		
+	<parameter
+		name="maker_name"
+		loca_key="makerName"
+		size="35"
+		max_length="35"
+		input="y"
+		config_maxLength="" />
+	
+
+	<filter>
+		<criteria>
+			<column name="creation_date"/>
+			<operator type="supOrEqual"/>
+			<value type="parameter">
+				creation_date@from
+			</value>
+		</criteria>
+		<criteria>
+			<column name="creation_date"/>
+			<operator type="infOrEqual"/>
+			<value type="parameter">
+				creation_date@to
+			</value>
+		</criteria>
+		<criteria>
+			<column name="product_type"/>
+			<operator type="in"/>
+			<value type="parameter">
+				product_type
+			</value>
+		</criteria>
+		
+		<criteria>
+			<column name="Attachment@file_name"/>
+			<operator type="like"/>
+			<value type="parameter">
+				file_name
+			</value>
+		</criteria>
+		
+		<criteria>
+			<column name="makerId@login_id"/>
+			<operator type="like"/>
+			<value type="parameter">
+				maker_name
+			</value>
+		</criteria>
+		
+		<criteria>
+			<column name="tnx_type_code"/>
+			<operator type="in"/>
+			<value type="parameter">
+				tnx_type_code
+			</value>
+		</criteria>
+		
+		<criteria>
+			<column name="status"/>
+			<operator type="in"/>
+			<value type="parameter">
+				file_status
+			</value>
+		</criteria>
+		
+		
+	</filter>
+		
+	
+	<!-- candidates -->
+	<candidate name="beneficiaryFileUploadTnx">
+		<filter>
+			<criteria>
+				<column name="tnx_stat_code" />
+				<operator type="equal" />
+				<value type="code">
+					N004_CHECKER_RETURN
+				</value>
+			</criteria>
+		</filter>	
+
+	</candidate>
+	
+		
+</listdef>

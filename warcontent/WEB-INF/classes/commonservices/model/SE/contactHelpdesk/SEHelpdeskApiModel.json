@@ -1,0 +1,78 @@
+{	
+	"companyName": {
+		"write_api_field": "company_name",
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "company_full_name"
+		}
+	},
+	"transactionType": "tnx_type_code",
+	"channelsId": {
+		"read_api_field": "ref_id"
+	},
+	"applicantEntity": "entity",
+	"applicantName": "applicant_name",
+	"applicationDate": "appl_date",
+	"topicHelpDesk": "topic",
+	"subTopic": "sub_topic",
+	"seBankNameList": {
+		"write_api_field": "issuing_bank",
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "name"
+		}
+	},
+	"issuingBankName": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "name"
+		}
+	},
+	"issuerReferenceList": "applicant_reference",
+	"customerInstructions": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "free_format_text",
+			"field": "text"
+		}
+	},
+	"customerInstructionText": {
+		"write_api_field": "free_format_text",
+		"read_api_field": {
+			"type": "complex",
+			"section": "free_format_text",
+			"field": "text"
+		}
+	},
+	"attachmentsList": {
+		"read_api_field": {
+			"type": "json",
+			"field": "attachments"
+		}
+	},
+	"attachments": "attachments",
+	"fileUploadTable": {
+		"read_api_field": "attachments"
+	},
+	"subProdCode": "sub_product_code",
+	"otherSubProductText": {
+		"write_api_field": "sub_product_code_text",
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "sub_product_code_text"
+		}
+	},
+	"issueDate": "iss_date",
+	"releaseDate": "release_dttm",
+	"bankReferenceView": "bo_ref_id",
+	"boReleaseDate": "bo_release_dttm",
+	"reportingStatus": "prod_stat_code",
+	"systemID": "ref_id",
+	"transactionStatus": "transactionStatus",
+	"Entity": "entity",
+	"TnxTypeCode": "tnx_type_code"
+}

@@ -1,0 +1,907 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Trade Finance: Import Collection;PERM=ic_access"
+         id="IC" role="TOPIC">
+  <title>Remise Documentaire Import</title>
+
+  <para role="TEXT">Comme nous l’avons expliqué dans le chapitre Remise
+  documentaire export, une Remise documentaire est une méthode de paiement
+  utilisée dans le commerce international, par laquelle l’exportateur confie
+  le traitement des documents commerciaux à des banques et leur donne des
+  instructions concernant l’envoi de ces documents à l’importateur.</para>
+
+  <para role="TEXT">Les deux conditions d’envoi les plus communes sont les
+  suivantes :</para>
+
+  <variablelist>
+    <varlistentry>
+      <term><type>Documents contre paiement</type> (D/P)</term>
+
+      <listitem>
+        <para>Les documents ne seront publiés que si l’importateur effectue un
+        paiement immédiat conformément à l’accord contracté entre
+        l’exportateur et l’importateur. Désigné sous le nom de Remise à
+        vue.</para>
+      </listitem>
+    </varlistentry>
+
+    <varlistentry>
+      <term><type>Documents contre acceptation</type> (D/A)</term>
+
+      <listitem>
+        <para>Les documents ne seront publiés que si l’importateur accepte la
+        version préliminaire d’accompagnement, encourant ainsi une obligation
+        de payer à une date future déterminée. Désigné sous le nom de
+        remise.</para>
+      </listitem>
+    </varlistentry>
+  </variablelist>
+
+  <para role="TEXT">Tandis que le module Remise Documentaire Export fournit
+  une interface pour le tireur (l’exportateur) pour lui permettre de faire une
+  demande de remise documentaire, ce module Remise Documentaire Import (IC)
+  fournit une interface pour le tiré (l’importateur) pour lui permettre de
+  recevoir une Remise documentaire et d’en faire le suivi.</para>
+
+  <section role="ITEM">
+    <title>Terminologie</title>
+
+    <para role="TEXT">Dans cette section du guide d’aide, «<emphasis
+    role="bold">Le module IC</emphasis>", "<emphasis role="bold">Remise
+    Documentaire</emphasis>» et «<emphasis role="bold">Remise Documentaire
+    Import</emphasis>» sont utilisés indifféremment. Les termes «<emphasis
+    role="bold">enregistrer</emphasis>» et «<emphasis
+    role="bold">transaction</emphasis>» se rapportent tous deux aux saisies
+    effectuées dans le système relatives à la fonction examinée.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Tour d’horizon</title>
+
+    <para role="TEXT">La fonction Remise Documentaire Import vous permet, au
+    nom de votre société (qui est tiré, acheteur et importateur) de recevoir
+    une notification des Remises Documentaires et des mises à jour
+    ultérieures, de la part de la Banque Présentatrice/d’Encaissement. Vous
+    pouvez également adresser des messages à la banque pour des événements qui
+    nécessitent votre approbation ou acceptation dans le flux de la
+    transaction en cours.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Remise documentaire import - Navigation</title>
+
+    <para role="TEXT">Pour accéder à la remise documentaire import, à partir
+    de la barre d’outils, sélectionnez <emphasis>Services
+    commerciaux</emphasis> &gt; <emphasis>Remise Documentaire
+    Import</emphasis>.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Fonctions de Remise documentaire import</title>
+
+    <para role="TEXT">Le menu de ce module présente les groupes de fonctions
+    suivants. Elles sont toutes présentées essentiellement telles que décrites
+    dans le chapitre <emphasis>Fonctions</emphasis>.</para>
+
+    <variablelist role="TEXT">
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Message à la
+        banque</guimenuitem></term>
+
+        <listitem>
+          <para>Envoyez un message à format libre à la Banque Présentatrice
+          concernant une Remise documentaire Import dont la banque vous a
+          avisé. Exemple d’utilisation typique de cette fonction: vous
+          confirmez votre acceptation des documents présentés par le tireur et
+          sa Banque Remettante.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">En attente</guimenuitem></term>
+
+        <listitem>
+          <para>Envoyez un message à format libre à la Banque Présentatrice
+          concernant une Remise documentaire import dont la banque vous a
+          avisé. Exemple d’utilisation typique de cette fonction: vous
+          confirmez votre acceptation des documents présentés par le tireur et
+          sa Banque Remettante.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Recherche d’IC</guimenuitem></term>
+
+        <listitem>
+          <para>Envoyez un message à format libre à la Banque Présentatrice
+          concernant une remise documentaire import dont la banque vous a
+          avisé. Exemple d’utilisation typique de cette fonction: vous
+          confirmez votre acceptation des documents présentés par le tireur et
+          sa Banque Remettante.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Maintenance IC</guimenuitem></term>
+
+        <listitem>
+          <para>Envoyez un message à format libre à la Banque Présentatrice
+          concernant une remise documentaire import dont la banque vous a
+          avisé. Exemple d’utilisation typique de cette fonction: vous
+          confirmez votre acceptation des documents présentés par le tireur et
+          sa Banque Remettante.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+
+  <section condition="TITLE=Import Collection: Message to Bank;ACCESS=IC_02"
+           id="IC_Free" role="ITEM">
+    <title>Message à l’attention de la banque</title>
+
+    <para role="TEXT">Cette section porte sur les <guimenuitem>Message à
+    l’attention de la banque</guimenuitem> parties du menu et les formulaires
+    qu’il utilise.</para>
+
+    <section role="ITEM">
+      <title>Options de message à l’attention de la banque</title>
+
+      <para role="TEXT">Cette partie du menu contient plusieurs options de
+      transmission d’un message à format libre destiné à la Banque
+      Présentatrice.</para>
+
+      <para role="TEXT">Exemple d’utilisation typique: le statut de votre
+      acceptation ou de votre refus d’un ensemble de documents présentés par
+      l’exportateur.<variablelist>
+          <varlistentry role="TEXT">
+            <term><guimenuitem moreinfo="none">À partir d’un IC
+            existant</guimenuitem></term>
+
+            <listitem>
+              <para>Cette option affiche une liste de remises documentaires
+              import existantes, à savoir, des remises documentaires import
+              dont votre société (le principal bénéficiaire) a reçu
+              notification de la part de la Banque Présentatrice.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry role="TEXT">
+            <term><guimenuitem moreinfo="none">Editer des
+            transactions</guimenuitem></term>
+
+            <listitem>
+              <para>Passez en revue, complétez et soumettez les dossiers de
+              remise documentaire import que vous ou un autre utilisateur avez
+              déjà créés et enregistrés, mais pas encore soumis.</para>
+            </listitem>
+          </varlistentry>
+
+          <varlistentry role="TEXT">
+            <term><guimenuitem moreinfo="none">Récupérer l'élément non
+            signé</guimenuitem></term>
+
+            <listitem>
+              <para>Passez en revue et soumettez les dossiers de remise
+              documentaire import que vous ou un autre utilisateur avez déjà
+              créés, mais pas encore soumis faute d’autorisation
+              adéquate.</para>
+            </listitem>
+          </varlistentry>
+        </variablelist></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Message à la banque - À partir d’un IC existant</title>
+
+      <para role="TEXT">Lorsque cette fonction est sélectionnée, une liste de
+      dossiers de remises documentaires import existantes est affichée.</para>
+
+      <para role="TEXT">La liste peut être recherchée en saisissant les
+      critères de recherche dans le champ <guilabel
+      moreinfo="none">Identifiant Système</guilabel>, <emphasis
+      role="bold">Entité</emphasis>, <guilabel moreinfo="none">Référence
+      bancaire, Tireur</guilabel> ou <guilabel
+      moreinfo="none">Devise</guilabel> .</para>
+
+      <para role="TEXT">La liste n’est pas affichée jusqu’à ce que vous ayez
+      entré les critères de recherche et cliqué <emphasis
+      role="bold">Recherche</emphasis>. Pour afficher tous les dossiers,
+      saisissez un astérisque dans n’importe quel champ de recherche.</para>
+
+      <para role="TEXT">Les colonnes renvoyées dans la liste de description à
+      2 colonnes sont les suivantes:<informaltable role="TEXT">
+          <tgroup cols="2">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="8.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                quand il a été initié.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Entité</guilabel> </para></entry>
+
+                <entry valign="top"><para>Entité qui a effectué le
+                dépôt.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Réf.
+                banque</guilabel> </para></entry>
+
+                <entry valign="top"><para>référence utilisée par la banque
+                pour identifier la remise documentaire import.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Tireur</guilabel> </para></entry>
+
+                <entry valign="top"><para>Tireur de la remise documentaire
+                import.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">DEV.</guilabel> </para></entry>
+
+                <entry valign="top"><para>Devise de la remise documentaire
+                import.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para>Montant encours dans la remise
+                documentaire import.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">En
+                cours</guilabel> </para></entry>
+
+                <entry valign="top"><para>Statut de la remise documentaire
+                import</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Création
+                </guilabel> </para></entry>
+
+                <entry valign="top"><para>Date de création de la remise
+                documentaire import</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+
+      <para role="TEXT">Cliquez sur le champ identifiant système pour
+      sélectionner l’entrée requise.</para>
+
+      <section role="ITEM">
+        <title>À partir d’un IC existant - Détails généraux</title>
+
+        <para>Le formulaire de saisie pour créer un message à format libre se
+        présente de la manière suivante:</para>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                complets de la transaction</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Bouton à droite de la ligne de
+                titre Détails généraux.) Ouvrez une fenêtre contextuelle pour
+                afficher tous les détails de la remise documentaire import
+                actuelle.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique ayant été
+                généré par <xi:include href="../entities_fr.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette remise
+                documentaire import lorsqu’elle a été créée.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Référence attribuée par les services
+                administratifs de la banque à cette remise documentaire import
+                lorsque la banque a créé l’IC.</para></entry>
+              </row>
+
+              <row>
+                <entry><guilabel> Type de message</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry><para>Sélectionner dans la liste déroulante:
+                <literal>Acceptation, Correspondance</literal> ou
+                <literal>Demande de règlement</literal>. Si vous sélectionnez
+                <literal>Demande de règlement</literal>, les champs
+                <guilabel>Montant au débit</guilabel> et <guilabel>Contrat à
+                terme de gré à gré</guilabel>, décrits ci-dessous, seront
+                disponibles.</para></entry>
+              </row>
+
+              <row>
+                <entry><guilabel>Montant du règlement</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry><para>Devise et montant requis pour le règlement.
+                Uniquement disponible si <literal>Demande de
+                règlement</literal> est choisi dans le <guilabel>Type de
+                message</guilabel> ci-dessus.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Contrat à
+                terme de gré à gré</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro du compte que la Banque
+                Émettrice doit utiliser pour débiter tout montant principal au
+                cours de la durée de vie de la transaction. </para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>À partir d’un IC existant - Message à format libre</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Message à
+                format libre</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Texte de votre message à l’attention
+                de la banque. Jusqu’à 100lignes de 65caractères chacune.
+                Cliquez sur le bouton situé à droite de ce champ pour
+                sélectionner des phrases prédéfinies à insérer dans ce
+                champ.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>À partir d’un IC existant - Détails du téléversement du
+        fichier</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Ajouter
+                un fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Liste de zéro ou plusieurs fichiers
+                d’un disque dur local à joindre à cette demande de Remise
+                documentaire import, afin de donner des détails
+                supplémentaires. Cliquer <guimenuitem>Ajouter un
+                fichier</guimenuitem> pour ajouter un fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Titre</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Titre du fichier téléversé. Jusqu’à
+                255caractères. (affiché après un clic sur <emphasis
+                role="bold">Ajouter un fichier</emphasis> )</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Champ de texte et bouton
+                <guibutton>Parcourir</guibutton> , pour joindre le fichier
+                depuis le disque dur local. (affiché après un clic sur
+                <emphasis role="bold">Ajouter un fichier</emphasis>
+                )</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+
+    <section role="ITEM">
+      <title>Message à l’attention de la banque - Editer des
+      transactions</title>
+
+      <para role="TEXT">Cette option permet de compléter des dossiers de
+      message à la banque que vous ou un autre utilisateur avez déjà lancés et
+      enregistrés.</para>
+
+      <para role="TEXT">Lorsqu’elle est sélectionnée, cette option présente
+      une liste d’enregistrements de messages à l’attention de la banque qui
+      ont été préparés et enregistrés par des utilisateurs dans votre banque,
+      mais non encore soumis, soit parce que l’utilisateur à l’origine de la
+      saisie n’a pas tenté de les envoyer, soit parce qu’il ne disposait pas
+      de privilèges suffisants.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <emphasis
+      role="bold">Identifiant Système</emphasis> pour ouvrir un message afin
+      de faire d’autres modifications.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Message à l’attention de la banque - Récupérer l'élément non
+      signé</title>
+
+      <para role="TEXT">Cette option permet de soumettre et d’autoriser des
+      dossiers de message à la banque que vous ou un autre utilisateur avez
+      déjà commencés sans avoir pu les soumettre.</para>
+
+      <para role="TEXT">Lorsqu’elle est sélectionnée, cette option présente
+      une liste d’enregistrements de messages à l’attention de la banque
+      préparés et enregistrés par des utilisateurs dans votre banque mais qui
+      n’ont pas été correctement soumis parce que l’utilisateur ne disposait
+      pas de privilèges suffisants. Les enregistrements simplement enregistrés
+      sans tentative d’envoi ne sont pas inclus.</para>
+
+      <para role="TEXT">Cliquez dans la colonne <guilabel
+      moreinfo="none">Identifiant Système</guilabel><guilabel moreinfo="none">
+      </guilabel>colonne pour ouvrir l’enregistrement dans un mode non
+      modifiable, afin d’examiner les données et d’exécuter l’envoi. Lorsque
+      vous cliquez dessus, l’icône <emphasis role="bold">Piste
+      d’audit</emphasis> l’icône affichera l’utilisateur ayant créé la
+      transaction et tous les utilisateurs qui l’ayant modifiée, autorisée ou
+      vérifiée.</para>
+
+      <para role="TEXT">Si vous avez une autorisation suffisante dans votre
+      profil, vous pouvez envoyer plusieurs enregistrements en une seule
+      opération directement à partir de la liste. Chaque enregistrement dans
+      la liste a une case que vous devez cocher pour le sélectionner. Un
+      bouton à la fin de la page envoie tous les enregistrements
+      sélectionnés.</para>
+
+      <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+      liste d’enregistrements qui ont été correctement transmis aux clients,
+      ainsi qu’une liste d’enregistrements dont la validation a de nouveau
+      échoué. La liste actualisée des enregistrements non signés est également
+      affichée à ce moment.</para>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <title>IC en attente</title>
+
+    <para role="TEXT">Cette fonction affiche une liste de tous les dossiers de
+    message à la banque qui n’ont pas été approuvés par la banque. Ceux-ci
+    peuvent être modifiés ou soumis conformément aux exigences de tout
+    utilisateur dûment habilité.</para>
+
+    <para role="TEXT">La liste peut être recherchée en saisissant les critères
+    de recherche dans le champ<emphasis role="bold"> Entité, ID système
+    </emphasis>ou <guilabel moreinfo="none">Tireur</guilabel> .</para>
+
+    <para role="TEXT">La liste n’est pas affichée jusqu’à ce que vous ayez
+    entré les critères de recherche et cliqué <emphasis
+    role="bold">Recherche</emphasis>. Pour Afficher tous les dossiers, entrez
+    un astérisque dans l’un des champs de critères.</para>
+
+    <para role="TEXT">Les colonnes renvoyées dans la liste d’IC en attente
+    sont les suivantes:<informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+              Système</guilabel> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+              quand il a été initié.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Entité</guilabel> </para></entry>
+
+              <entry valign="top"><para>Entité à laquelle le modèle est
+              associé.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Type</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le type d’enregistrement. (Nouveau,
+              etc.)</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Statut</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le statut de l’IC. (incomplètes,
+              ébauches, etc.).</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Tireur</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le nom du tireur.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Entrée</guilabel> </para></entry>
+
+              <entry valign="top"><para>La date de création ou de dernière
+              modification. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Utilisateurs</guilabel> </para></entry>
+
+              <entry valign="top"><para>Utilisateurs associés (approbateurs,
+              auteurs, etc.)</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>Seules les entrées incomplètes et les ébauches (non
+    autorisées) peuvent être modifiées en cliquant sur l’icône <emphasis
+    role="bold">Editer</emphasis> <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_edit.gif"/>
+        </imageobject>
+      </inlinemediaobject> sur la colonne de gauche de chaque entrée.</para>
+
+    <para role="TEXT">Les entrées soumises ne peuvent qu’être
+    visualisées.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Recherche d’IC</title>
+
+    <para role="TEXT">Cette fonction affiche une liste de tous les dossiers de
+    message à la banque qui ont été approuvés par la banque. Ceux-ci peuvent
+    être modifiés ou soumis conformément aux exigences de tout utilisateur
+    dûment habilité.</para>
+
+    <para role="TEXT">La liste peut être recherchée en saisissant les critères
+    de recherche dans le champ <guilabel moreinfo="none">Identifiant
+    Système</guilabel>, <emphasis role="bold">Entité</emphasis>, <guilabel
+    moreinfo="none">Référence bancaire, Tireur</guilabel> ou <guilabel
+    moreinfo="none">Devise</guilabel> .</para>
+
+    <para role="TEXT">La liste n’est pas affichée jusqu’à ce que vous ayez
+    entré les critères de recherche et cliqué <emphasis
+    role="bold">Recherche</emphasis>. Pour Afficher tous les dossiers, entrez
+    un astérisque dans l’un des champs de critères.</para>
+
+    <para role="TEXT">Les colonnes retournées dans la liste des dépôts à terme
+    sont les suivantes :<informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c2" colwidth="8.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para>Champ</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Identifiant
+              Système</guilabel> </para></entry>
+
+              <entry valign="top"><para>Numéro de référence unique généré par
+              <xi:include href="../entities_fr.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+              quand il a été initié.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Entité</guilabel> </para></entry>
+
+              <entry valign="top"><para>Entité à laquelle le modèle est
+              associé.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Tireur</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le nom du tireur.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel moreinfo="none">Réf.
+              bancaire </guilabel> </para></entry>
+
+              <entry valign="top"><para>Référence attribuée par les services
+              administratifs de la banque à cette remise documentaire import
+              lorsque la banque a créé l’IC.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">DEV.</guilabel> </para></entry>
+
+              <entry valign="top"><para>La devise de la remise documentaire
+              import.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Montant</guilabel> </para></entry>
+
+              <entry valign="top"><para>le montant de l’IC.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para> <guilabel
+              moreinfo="none">Statut</guilabel> </para></entry>
+
+              <entry valign="top"><para>Le statut de l’IC. (incomplètes,
+              ébauches, etc.).</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT">Cliquez sur les icônes d’affichage <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_popup.gif"/>
+        </imageobject>
+      </inlinemediaobject> et d’historique <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_file.gif"/>
+        </imageobject>
+      </inlinemediaobject> à gauche de chaque entrée pour afficher les
+    détails. Les entrées soumises ne peuvent qu’être visualisées.</para>
+  </section>
+
+  <section condition="TITLE=IC Maintenance;PERM=ic_access;ACCESS=IC_17"
+           role="TOPIC">
+    <title>Maintenance IC</title>
+
+    <para role="TEXT">Cette fonction permet de tenir des registres de remise
+    documentaire import qui ont été créés, mais qui ne sont plus nécessaires
+    dans le système.</para>
+
+    <section role="ITEM">
+      <title>Maintenance IC - Affectation d’entité</title>
+
+      <para role="TEXT">Répertorier tous les IC et y associer une entité.
+      Cliquez sur le bouton <emphasis role="bold">Options de
+      recherche</emphasis> lien pour afficher les champs qui peuvent être
+      utilisés pour filtrer la liste. Ne remplissez que les champs requis pour
+      le filtre.</para>
+
+      <para role="TEXT">Cliquer <guimenu>Définir une entité</guimenu> puis
+      sélectionner <guilabel>Identifiant Système</guilabel>. Afin d’associer
+      une entité pour la LC, cliquez sur l’icône de
+      recherche.<inlinemediaobject>
+          <imageobject>
+            <imagedata fileref="../images/icon_glass.gif"/>
+          </imageobject>
+        </inlinemediaobject> à partir du champ Entité. Cliquez sur le bouton
+      <guibutton>Soumettre</guibutton> pour terminer les modifications.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance IC - Affectation de référence</title>
+
+      <para role="TEXT">Attribuer une référence client à un dossier d’IC qui
+      n’en a actuellement aucune.</para>
+
+      <para role="TEXT">Lorsque vous sélectionnez cette option, une liste
+      d’enregistrements qui n’ont pas de référence attribuée vous est
+      présentée. Cliquez dans la colonne <emphasis role="bold">Identifiant
+      Système</emphasis> pour ouvrir un formulaire qui permet d’attribuer une
+      référence à l’enregistrement.</para>
+
+      <para role="TEXT">À noter que cette action n’est pas validée par rapport
+      à la matrice de compétence. Toutes les transactions de fichiers actuels
+      sont mises à jour.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance IC - IC à valider</title>
+
+      <para>Répertorier et éventuellement supprimer les transactions de remise
+      documentaire import à valider (non autorisées).</para>
+
+      <para>Lorsque vous sélectionnez cette option, une liste
+      d’enregistrements qui n’ont pas été contrôlés (non autorisés) vous est
+      présentée. Vous ne pouvez initier d’autres amendements ou messages sur
+      une telle transaction et ne pouvez utiliser ses données qu’à des fins de
+      demande.</para>
+
+      <para>Vous pouvez supprimer un ou plusieurs enregistrements en une seule
+      opération en cochant la case à gauche de l’entrée, puis en cliquant sur
+      le bouton <emphasis role="bold">Supprimer les opérations
+      sélectionnées</emphasis> en bas de la page.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Maintenance IC - IC purgées</title>
+
+      <para role="TEXT">Répertorier et éventuellement supprimer les registres
+      de remise documentaire import marqués <type>Purgées</type> par l’équipe
+      des Services commerciaux de la banque émettrice. Vous ne pouvez initier
+      d’autres amendements ou messages sur une telle transaction et ne pouvez
+      utiliser ses données qu’à des fins de demande.</para>
+
+      <para role="TEXT">Vous pouvez supprimer un ou plusieurs enregistrements
+      en une seule opération en cochant la case à gauche de l’entrée, puis en
+      cliquant sur le bouton <emphasis role="bold">Supprimer les opérations
+      sélectionnées</emphasis> en bas de la page.</para>
+    </section>
+  </section>
+</section>

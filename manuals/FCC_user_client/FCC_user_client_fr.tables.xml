@@ -1,0 +1,766 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title>Tableaux</title>
+
+  <para>Dans ce chapitre, nous proposons des tableaux auxquels la description
+  de champs fait référence dans certains chapitres.</para>
+
+  <section>
+    <title>Tableau 1 - Convention de décompte de jours</title>
+
+    <informaltable frame="all">
+      <tgroup cols="3">
+        <colspec colname="column-1" colwidth="2005*"/>
+
+        <colspec colname="column-2" colwidth="6678*"/>
+
+        <colspec colname="column-3" colwidth="2133*"/>
+
+        <tbody>
+          <row>
+            <entry colsep="1" rowsep="1"><para><emphasis
+            role="bold">Code</emphasis></para></entry>
+
+            <entry colsep="1" rowsep="1"><para><emphasis
+            role="bold">Description</emphasis></para></entry>
+
+            <entry colsep="1" rowsep="1"><para><emphasis role="bold">Fraction
+            Équivalente au Décompte des Jours dans les Définitions
+            ISDA 2006</emphasis></para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>30/360</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Nombre de jours de la période
+            d’intérêts sur la base d’une année de 360 jours composée de 12
+            mois de 30 jours, divisé par 360. Par exemple, si la période
+            d’intérêts s’étend du 18 mai au 18 août, le nombre de jours de la
+            période d’intérêts est de 3 x 30 = 90.</para><para><emphasis
+            role="bold">Remarque :</emphasis> Si la fin de la période
+            d’intérêts tombe le 31 du mois, mais que le début n’est pas le 30e
+            ou le 31e jour du mois, alors le dernier mois ne sera pas
+            considéré comme raccourci à 30 jours. Lorsque la période est
+            longue d’un mois et trois jours, le mois en question est censé
+            avoir 30 jours (sans tenir compte du fait qu’il pourrait en avoir
+            plus), plus les trois jours, ce qui donne une période de 33
+            jours.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Sect
+            4.16(f)</para><para>30/360</para><para>360/360</para><para>Base
+            d’obligations</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>30/360E</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Nombre de jours calculés sur la
+            base de 12 mois de trente jours sur 360 jours. Le 31e jour d’un
+            mois est ignoré.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Sect
+            4.16(g)</para><para>30E/360</para><para>Base
+            d’Euro-obligations</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>30/365</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Le nombre de jours d’une
+            période d’intérêt est calculé en se basant sur une année de 365
+            jours composée de 12 mois de 30 jours. Cela est similaire à la
+            <emphasis role="bold">30/360</emphasis> base, excepté que le
+            nombre annuel de jours est de 365 au lieu de 360.</para></entry>
+
+            <entry colsep="1" rowsep="1"/>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>30/RÉEL</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>30/Réel. Le nombre de jours
+            d’une période d’intérêt est calculé en se basant sur le nombre
+            réel de jours dans une année composée de 12 mois de 30 jours. Si
+            la période d’intérêt chevauche une année bissextile, la portion
+            d’une année non bissextile est basée sur une année de 365 jours et
+            la portion de l’année bissextile est basée sur une année de 366
+            jours. Cela est similaire à la <emphasis
+            role="bold">Réel</emphasis> base, exception faite que le mois a 30
+            jours.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para/></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>A360</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Nombre réel de jours de la
+            période d’intérêts, divisé par 360.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Sect.
+            4.16(e)</para><para>Réel/360</para><para>Réel/360</para><para>A/360</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>A364</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Nombre réel de jours de la
+            période d’intérêt annualisé sur une année de 364
+            jours</para></entry>
+
+            <entry colsep="1" rowsep="1"><para> </para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>A365 Fixe</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Nombre réel de jours de la
+            période d’intérêts, divisé par 365.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Sect.
+            4.16(d)</para><para>Réel/365 (Fixe)</para><para>Réel/365
+            (Fixe)</para><para>A/365 (Fixe)</para><para>A/365F</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>A365/EXC29</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Nombre réel de jours entre le
+            début et la fin de la période, exception faite du 29 février, sur
+            365 jours.</para></entry>
+
+            <entry colsep="1" rowsep="1"/>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>A365RR</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Réel/365RR. Cette base utilise
+            la même fraction du nombre de jours que la base A365F pour une
+            période donnée avec quantité de valeur et arrondi spécifique à la
+            fraction Réel/365RR appliquée au cours du calcul des
+            liquidités.</para></entry>
+
+            <entry colsep="1" rowsep="1"/>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>ACTR</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Réel Russie. Le nombre réel de
+            jours de la période d’intérêts est divisé par le nombre réel de
+            jours dans une année. Cela est similaire à la <emphasis
+            role="bold">Réel</emphasis> base soutenant la norme ISDA. La
+            différence entre <emphasis role="bold">ACTR</emphasis> et
+            <emphasis role="bold">Réel</emphasis> est <emphasis
+            role="bold">ACTR</emphasis> exclut le premier jour de la période
+            d’intérêts et inclut le dernier jour, tandis que <emphasis
+            role="bold">Réel</emphasis> se comporte de la manière
+            opposée.</para><para>Le montant des intérêts calculé est similaire
+            pour les deux bases, excepté lorsque la période d’intérêts
+            chevauche une année bissextile. Dans ce cas, le nombre de jours de
+            chaque portion a un impact sur le calcul car la portion d’année
+            non-bissextile est annualisée sur 365 jours, tandis que la portion
+            d’année bissextile est annualisée sur 366 jours. Le nombre de
+            jours pour la <emphasis role="bold">ACTR</emphasis> base de la
+            première portion de la période d’intérêt comporte un jour de moins
+            que la <emphasis role="bold">Réel</emphasis> base, tandis que la
+            seconde portion en a un de plus.</para></entry>
+
+            <entry colsep="1" rowsep="1"/>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Réel</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Nombre réel de jours de la
+            période d’intérêts, divisé par le nombre réel de jours dans une
+            année. Si la période d’intérêts saute une année bissextile, la
+            portion d’intérêts des années non-bissextiles est divisée par 365
+            et la portion de l’année bissextile par 366.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Sect.
+            4.16(b)</para><para>Réel/Réel</para><para>Réel/Réel
+            (ISDA)</para><para>Réel/Réel</para><para>Réel/Réel
+            (ISDA)</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Réel 29 fév.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Une variante de la <emphasis
+            role="bold">Réel</emphasis> méthode, dans laquelle 366 est utilisé
+            uniquement si le 29 février tombe effectivement dans la période
+            d’intérêts.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para/></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>ACTVA</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Réel/182-183. Le nombre de
+            jours d’une période d’intérêts est calculé en se basant sur une
+            année de 365 jours dans laquelle la première, ainsi que toutes les
+            périodes impaires, possède 182 jours tandis que toutes les
+            périodes paires en possèdent 183.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para/></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Commerce 252</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Le nombre réel de jours
+            ouvrables entre le début et la fin de la période sur 252
+            jours.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para/></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Déb. Calc. 366</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Nombre réel de jours entre le
+            début et la fin de la période, divisé par 365, si la période ne
+            commence pas par une année bissextile. Si la période commence
+            effectivement par une année bissextile, le nombre de jours est
+            divisé par 366.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para/></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Fin Calc. 366</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Nombre réel de jours entre le
+            début et la fin de la période, divisé par 365, si la période ne
+            finit pas par une année bissextile. Si la période finit
+            effectivement par une année bissextile, le nombre de jours est
+            divisé par 366.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para/></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Coupon</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Le taux d’intérêt fait
+            référence au montant annuel (c’est-à-dire que le taux est divisé
+            par le nombre de paiements sur une année) et le nombre de jours
+            correspond au nombre réel de jours de la période d’intérêts divisé
+            par le nombre de jours en une année pour la période de paiement.
+            Par exemple, un échange de 1 000 000 sur la base Coupons a été
+            réinitialisé à 8 %. Les intérêts sont reversés semestriellement.
+            Les liquidités du 30/08/2007 au 28/02/2008 seront calculées comme
+            suit :</para><para>1 000 000 x 0,08/2 x 182/184 = 39
+            565,22</para><para>où</para><para>0,08 est le taux de
+            réinitialisation</para><para>2 est le nombre de versements des
+            intérêts en un an</para><para>182 est le nombre réel de jours du
+            30/08/2007 au 28/02/2008</para><para>184 est le nombre de jours
+            pour la période semestrielle</para></entry>
+
+            <entry colsep="1" rowsep="1"><para/></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>D360</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Escompté, en se basant sur le
+            nombre réel de jours de la période d’intérêts divisé par 360. Pour
+            un principe de <emphasis role="bold">P</emphasis>, un taux
+            d’escompte de <emphasis role="bold">R</emphasis>, et une période
+            de <emphasis role="bold">d</emphasis> jours, le calcul des
+            intérêts est :</para><para><emphasis role="bold">P * (d/360) * R *
+            (1 - R/100)</emphasis>.</para></entry>
+
+            <entry colsep="1" rowsep="1"/>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Prix D360</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Nombre réel de jours entre le
+            début et la fin de la période sur 360 jours.</para></entry>
+
+            <entry colsep="1" rowsep="1"/>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>D365</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Escompté, en se basant sur le
+            nombre réel de jours de la période d’intérêts divisé par 365. Pour
+            un principe de <emphasis role="bold">P</emphasis>, un taux
+            d’escompte de <emphasis role="bold">R</emphasis>, et une période
+            de <emphasis role="bold">d</emphasis> jours, le calcul des
+            intérêts est :</para><para><emphasis role="bold">P * (d/365) * R *
+            (1 - R/100)</emphasis>.</para></entry>
+
+            <entry colsep="1" rowsep="1"/>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Prix D365</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Nombre réel de jours entre le
+            début et la fin de la période sur 365 jours.</para></entry>
+
+            <entry colsep="1" rowsep="1"/>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Prix Quotidien</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Le théorique est exprimé en
+            unités par jour, utilisées pour les marchandises. Il s’agit d’une
+            version modifiée de la <emphasis role="bold">Prix</emphasis>
+            méthode. Lorsque cette option est utilisée, le prix pour la
+            journée est multiplié par le théorique chaque jour de la période,
+            puis les montants quotidiens sont rapportés nets.</para><para>Par
+            exemple, un échange de pétrole se paie habituellement au quotidien
+            comme suit : si la période est longue de 3 jours, le théorique est
+            1 000 b et le prix est de 20 le premier jour, 21 le deuxième et 22
+            le troisième. Ensuite, le paiement à l’issue des trois jours sera
+            :</para><para><emphasis role="bold">20 * 1 000 + 21 * 1 000 + 22 *
+            1 000 = 63 000</emphasis>.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para/></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>DRV 360/360</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Ce calcul met en pratique la
+            base DRV allemande. Elle diffère de l’ <emphasis
+            role="bold">Euro-obligation</emphasis> ci-dessus par un seul
+            aspect : si la date de cessation de la période finale correspond
+            au dernier jour de février, alors février est considéré comme
+            ayant 30 jours.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para/></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Euro-obligation</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Le calcul de cette base est
+            similaire à celui de <emphasis role="bold">30/360E</emphasis>, à
+            une différence notable. Pour la base Euro-obligation, tous les
+            mois sont considérés comme ayant 30 jours, quelle que soit leur
+            véritable durée calendaire. Cependant, si la date de cessation de
+            la période finale correspond au dernier jour de février, le nombre
+            réel de jours dans le mois (28 ou 29) est utilisé pour cette
+            période.</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Sect.
+            4.16(h)</para><para>30E/360 (ISDA)</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>JGB</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Similaire à <emphasis
+            role="bold">Coupon</emphasis> méthode. Cependant, le premier et le
+            dernier coupons peuvent ne pas être ÉGAUX à cause des périodes
+            tampons. Tous les coupons (complets et partiels) sont arrondis
+            vers le bas à 7 chiffres après la virgule. </para></entry>
+
+            <entry colsep="1" rowsep="1"/>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Performances</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Utilisé pour le swap de
+            créances, le paiement est calculé comme étant le changement du
+            prix multiplié par le théorique. Par exemple, si le théorique du
+            segment est de 10 000 actions (unités) IBM, il se réinitialise
+            chaque mois. Si le prix de l’action était de 135 au début de la
+            période et de 140 à la fin, le paiement est calculé ainsi
+            :</para><para><emphasis role="bold">(140 - 135) * 10 000 = 50 000
+            USD</emphasis>. </para></entry>
+
+            <entry colsep="1" rowsep="1"/>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Prix</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Le paiement est calculé comme
+            étant le prix * par le théorique.</para><para><emphasis
+            role="bold">Remarque :</emphasis> Pour les réinitialisations en
+            avance, le prix représente le début de la période ; pour les
+            réinitialisations en arriérés, il représente la fin de la
+            période.</para></entry>
+
+            <entry colsep="1" rowsep="1"/>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+
+  <section>
+    <title>Tableau 2 - Jambe Flottante</title>
+
+    <informaltable frame="all">
+      <tgroup cols="2">
+        <colspec colname="column-1" colwidth="2357*"/>
+
+        <colspec colname="column-2" colwidth="6499*"/>
+
+        <tbody>
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Option</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Implications</emphasis> </para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para>Aucune</para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Non déterminé</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis role="bold">Non
+            décapitalisé</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Les taux à terme appliqués
+            pendant la période tampon seront générés en ajoutant <emphasis
+            role="bold">Durée</emphasis> spécifié dans la fenêtre d’échange à
+            la date de début de la période d’application anticipée pour en
+            tirer la date de fin. Veuillez noter que cette sélection peut
+            produire des écarts ou des chevauchements dans les périodes
+            d’application anticipées.</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Décapitalisation</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Les taux à terme appliqués
+            pendant la période tampon seront générés de date à date
+            (c’est-à-dire de la date de début de la période d’application
+            tampon à la date de fin de la période d’application, en calculant
+            le nombre exact de jours.)</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Décapitalisation Simple</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Les paiements tampons seront
+            calculés sur la base du taux effectif entre le débit et les jours
+            de paiement.</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Fréquence de Décapitalisation</emphasis>
+            </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Le taux est décapitalisé en se
+            basant sur la fréquence de paiement. Actuellement, seule la
+            décapitalisation du taux annuel capitalisé convention du marché
+            brésilien est supportée.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+
+  <section>
+    <title>Tableau 3 - Jambe Fixe</title>
+
+    <informaltable frame="all">
+      <tgroup cols="2">
+        <colspec colname="column-1" colwidth="1979*"/>
+
+        <colspec colname="column-2" colwidth="8116*"/>
+
+        <tbody>
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Aucune</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Non déterminé</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis role="bold">Non
+            décapitalisé</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Si le taux tampon est défini,
+            il est simplement utilisé tel qu’il est défini.</para><para>Si le
+            taux tampon n’est pas défini, le taux de l’actif est utilisé
+            malgré le réglage de décapitalisation de l’actif</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Décapitalisation</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Les taux sont décapitalisés
+            selon la formule suivante :</para><figure>
+                <mediaobject>
+                  <imageobject>
+                    <imagedata depth="57.75pt"
+                               fileref="../images/pic_decompound.gif"
+                               width="137.25pt"/>
+                  </imageobject>
+                </mediaobject>
+              </figure><para>où</para><para>Rd : taux
+            décapitalisé</para><para>Rf : taux de l’actif fixe</para><para>D :
+            nombre de jours d’intérêts dans la période de couverture du
+            taux</para><para>B : nombre de jours de base de
+            l’actif</para><para>n : nombre de périodes de paiement dans
+            l’année (fréquence de paiement)</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Décapitalisation Simple</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Si le taux tampon est défini,
+            la décapitalisation est basée sur le taux tampon et sur le nombre
+            de jours de la période tampon.</para><para>Si le taux tampon n’est
+            pas défini, la décapitalisation est basée sur le taux de l’actif
+            et sur le nombre de jours de la période tampon.</para><para>Le
+            taux fixe (capitalisé) est converti en un taux simple pour chaque
+            période de paiement. Le nombre de jours d’intérêts dans les
+            périodes de paiement est calculé selon le nombre de jours de base
+            de l’actif. Les extrémités de l’actif sont des périodes de
+            paiement séparées.</para><para>Les taux sont décapitalisés selon
+            la formule suivante :</para><figure>
+                <info/>
+
+                <mediaobject>
+                  <imageobject>
+                    <imagedata depth="57.75pt"
+                               fileref="../images/pic_decompound.gif"
+                               width="137.25pt"/>
+                  </imageobject>
+                </mediaobject>
+              </figure><para>où</para><para>Rd : taux
+            décapitalisé</para><para>Rf : taux de l’actif fixe</para><para>D :
+            nombre de jours d’intérêts dans la période de couverture du
+            taux</para><para>B : nombre de jours de base de
+            l’actif</para><para>n : nombre de périodes de paiement dans
+            l’année (fréquence de paiement)</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Fréquence de Décapitalisation</emphasis>
+            </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Le taux est décapitalisé en se
+            basant sur la fréquence de paiement. Actuellement, seule la
+            décapitalisation du taux annuel capitalisé convention du marché
+            brésilien est supportée.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+
+  <section>
+    <title>Tableau 4 - Convention sur les jours de roulement
+    d’activité</title>
+
+    <informaltable frame="all">
+      <tgroup cols="2">
+        <colspec colname="column-1" colwidth="1979*"/>
+
+        <colspec colname="column-2" colwidth="8116*"/>
+
+        <tbody>
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Nom</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><emphasis
+            role="bold">Description</emphasis></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><emphasis
+            role="bold">Suivant</emphasis></entry>
+
+            <entry colsep="1" rowsep="1">Ajuste le calendrier au jour ouvrable
+            suivant. Par exemple, si le 10/1 est un dimanche, faites défiler
+            jusqu’au 11/1, qui est un lundi.</entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Précédent</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1">Ajuste le calendrier au jour ouvrable
+            précédent. Par exemple, si le 10/1 est un dimanche, revenez au
+            8/1, qui est un vendredi.</entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis role="bold">Suivant
+            Modifié</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1">Ajuste le calendrier au jour ouvrable
+            suivant à moins que cette date ne tombe le mois suivant, auquel
+            cas vous devez ajuster au jour ouvrable précédent. Par exemple; si
+            le 10/1 est un dimanche, faites défiler jusqu’au 11/1, qui est un
+            lundi, à moins que le 31/1 ne soit un dimanche, revenez alors au
+            29/1, qui est un vendredi.</entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Précédent Modifié</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Ajuste le calendrier au jour
+            ouvrable précédent à moins que cette date ne tombe le mois
+            précédent, auquel cas vous devez ajuster au jour ouvrable suivant.
+            Par exemple; si le 10/1 est un samedi, revenez jusqu’au 9/1, qui
+            est un vendredi, à moins que le 1/2 ne soit un samedi, faites
+            alors défiler jusqu’au 3/2, qui est un lundi.</para></entry>
+          </row>
+
+          <row>
+            <entry><emphasis role="bold">Convention
+            Eurodollar</emphasis></entry>
+
+            <entry>Est identique à <emphasis role="bold">la méthode
+            </emphasis><emphasis role="bold">Suivant</emphasis> modifiée,
+            excepté qu’il règle la date de révision pour qu’elle soit le
+            lendemain. Par exemple, si un calendrier est réglé pour une
+            révision trimestrielle le 15 de chaque mois, le calendrier passera
+            du 15 d’un mois au 15 du mois ultérieur. Si le 15 du mois
+            ultérieur n’est pas un jour ouvrable, cette date passera (Suivant
+            Modifié) au 16. Le calendrier continuera alors à passer au 16 du
+            mois ultérieur, et ainsi de suite. Finalement, la date repère
+            continuera jusqu’à la fin du mois, point auquel le 31 deviendra
+            cette date repère (fin du mois).</entry>
+          </row>
+
+          <row>
+            <entry><emphasis role="bold">Afrique du Sud</emphasis></entry>
+
+            <entry>Prend en charge les Obligations sud-africaines utilisant la
+            méthode prix/rendement SAJSE. Pour la génération d’un calendrier,
+            le 28/2 est reconnu à la fin du mois même pendant les années
+            bissextiles, le 29/2. Pour les calculs réels, année bissextile, le
+            29/2 est reconnu comme tel.</entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+
+  <section>
+    <title>Tableau 5 - Types de Supplément</title>
+
+    <informaltable frame="all">
+      <tgroup cols="2">
+        <colspec colname="column-1" colwidth="1979*"/>
+
+        <colspec colname="column-2" colwidth="8116*"/>
+
+        <tbody>
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Nom</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><emphasis
+            role="bold">Description</emphasis></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><emphasis role="bold">Pourcentage
+            principal</emphasis></entry>
+
+            <entry colsep="1" rowsep="1"><para>Sélectionner cette option pour
+            consulter <emphasis role="bold">Établissement du pourcentage du
+            supplément</emphasis>du <emphasis role="bold">Montant notationnel
+            </emphasis>dans la Devise Principale. Par exemple, quand la
+            <emphasis role="bold">combinaison de devises</emphasis> est
+            USD/JPY, le <emphasis role="bold">Établissement du pourcentage du
+            supplément</emphasis> apparaît dans la devise USD. Le calcul du
+            supplément en liquide est : Supplément en Liquide = Théorique dans
+            la Devise Principale * Pourcentage Supplément.</para><para>Si vous
+            modifiez le champ <emphasis role="bold">Devise
+            Supplément</emphasis> dans la section Devise Principale (USD) en
+            Devise Argent (JPY), le mode Offre se met automatiquement par
+            défaut sur <emphasis role="bold">Pourcentage
+            Argent</emphasis>.</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Pourcentage Argent</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Sélectionner cette option pour
+            consulter <emphasis role="bold">Établissement du pourcentage du
+            supplément</emphasis> du <emphasis role="bold">Montant notationnel
+            </emphasis>dans Devise Argent. Par exemple, quand la <emphasis
+            role="bold">combinaison de devises</emphasis> est USD/JPY, le
+            <emphasis role="bold">Établissement du pourcentage du
+            supplément</emphasis> apparaît en devise JPY. Le calcul du
+            supplément en liquide est : Supplément en Liquide = Théorique dans
+            la Devise Argent * Pourcentage Supplément.</para><para>Si vous
+            modifiez le champ <emphasis role="bold">Montant
+            Supplément</emphasis> champ Devise dans la section Devise Argent
+            (JPY) en Devise Principale (USD), le mode Offre se met
+            automatiquement par défaut sur <emphasis
+            role="bold">%</emphasis><emphasis
+            role="bold">Principale</emphasis>.</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis
+            role="bold">Principale / Pourcentage Argent</emphasis>
+            </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Sélectionner cette option pour
+            consulter <emphasis role="bold">Établissement du pourcentage du
+            supplément</emphasis>du <emphasis role="bold">Montant notationnel
+            </emphasis>dans la Devise Principale. Ici le <emphasis
+            role="bold">Établissement du pourcentage du supplément</emphasis>
+            apparaît dans la devise USD. Le calcul du supplément en liquide
+            est : Supplément en Liquide = Théorique dans la Devise Argent *
+            Pourcentage Supplément.</para><para>Si vous modifiez le champ
+            <emphasis role="bold">Devise Supplément</emphasis> dans la section
+            Devise Principale (USD) en Devise Argent (JPY), le mode Offre se
+            met automatiquement par défaut sur <emphasis role="bold">Argent /
+            Pourcentage </emphasis><emphasis
+            role="bold">Principale</emphasis>.</para></entry>
+          </row>
+
+          <row>
+            <entry colsep="1" rowsep="1"><para> <emphasis role="bold">Argent /
+            Pourcentage Principal</emphasis> </para></entry>
+
+            <entry colsep="1" rowsep="1"><para>Sélectionner cette option pour
+            consulter <emphasis role="bold">Établissement du pourcentage du
+            supplément</emphasis>du <emphasis role="bold">Montant notationnel
+            </emphasis>dans Devise Argent. Ici le <emphasis
+            role="bold">Établissement du pourcentage du supplément</emphasis>
+            apparaît en devise JPY. Le calcul du supplément en liquide est :
+            Supplément en Liquide = Théorique dans la Devise Principale *
+            Pourcentage Supplément.</para><para>Si vous modifiez le champ
+            <emphasis role="bold">Devise Supplément</emphasis> champ dans la
+            section Devise Argent (JPY) en Devise Principale (USD), le mode
+            Offre se met automatiquement par défaut sur <emphasis
+            role="bold">Principale / Pourcentage
+            Argent</emphasis>.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+</chapter>

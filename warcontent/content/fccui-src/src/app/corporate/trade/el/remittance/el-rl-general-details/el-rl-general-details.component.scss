@@ -1,0 +1,57 @@
+@import '../../../ec/initiation/ec-document-details/ec-document-details.component.scss';
+:host ::ng-deep .ui-dropdown {
+    width: 80% !important;
+}
+:host ::ng-deep .ui-table {
+    margin-left: 0.4em;
+    width: 80%;
+}
+
+.Amt .fcc-field-message {
+    margin-top: -2em;
+}
+  
+.Amt {
+    padding-right: 0.7em !important;
+}
+  
+.Amt > div {
+    padding-left: 0em;
+    margin-left: -1.3em;
+    padding-right: 0em;
+}
+
+.fcc-field-message {
+    font-size: 0.8em;
+    color: $RED-100;
+    height: 0.875em;
+    width: 12.375em;
+    font-size: 0.9em;
+    font-weight: 300;
+    letter-spacing: 0.00625em;
+    line-height: 5em;
+}
+ :host ::ng-deep .ui-message.ui-widget.ui-corner-all.ui-message-error.ng-star-inserted {
+    margin-left: 0.37em;
+}
+
+:host ::ng-deep .ui-table .ui-table-tbody > tr > .actionscol {
+    text-align: right !important;
+    color: aqua;
+  }
+
+/*Overriding here since the style in ec-document-details.component.scss, doesn't work for both*/
+:host ::ng-deep .ui-table .ui-table-thead > tr > th {
+    padding: 0px 0.857em;
+    padding-top: 1.875em;
+    padding-bottom: 0.3125em;
+    border: 0px solid $uiTableBorderBorder;
+    font-weight: bold;
+    background-color: transparent;
+    color: $uiTableColor;
+    line-height: 0.875em;
+    text-align: left;
+    font-size: 0.75em;
+    width: 18em;
+  }
+

@@ -1,0 +1,1013 @@
+{
+  "screen": "LetterOfCreditScreen",
+  "isAccordionView": "true",
+  "lcgeneralDetails": {
+    "channelsId": {
+      "name": "channelsId",
+      "type": "text",
+      "layoutClassd": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "referenceIDStyle"
+      ],
+      "rendered": true,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin"
+        }
+      ]
+    },
+    "parentReference": {
+      "name": "parentReference",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16,
+      "rendered": false,
+      "previewScreen": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "03",
+          "mode": "edit",
+          "rendered": false
+        }
+      ]
+    },
+    "lcCardDetails": {
+      "name": "lcCardDetails",
+      "type": "mat-card",
+      "layoutClass": "p-col-8 p-md-8 p-lg-8 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "parentStyleClass": "p-col-12",
+      "fields" : ["bo_ref_id", "applicant_name",  "ref_id", "iss_date", "exp_date", "last_ship_date", "lc_cur_code", "lc_amt", "lc_available_amt"],
+      "currencyCodeList": [
+				"lc_cur_code"
+			],
+      "clubbedFieldsList" : [
+       {
+          "clubbedHeaderText": "lc_amt",
+          "clubbedFields": ["lc_cur_code", "lc_amt"]
+        },
+        {
+          "clubbedHeaderText": "lc_available_amt",
+          "clubbedFields": ["lc_cur_code", "lc_available_amt"]
+        }
+      ],
+      "rendered": false,
+      "dynamicCriteria": {
+        "dependControl": "backToBackLCToggle",
+        "dependSection": "lcgeneralDetails",
+        "requiredValue": "Y",
+        "presentSection": "lcgeneralDetails"
+      },
+      "previewScreen": true,
+      "showViewLink": true
+    },
+    "bankReference": {
+      "name": "bankReference",
+      "type": "text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+      "styleClass": [
+        "bankReference"
+      ],
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper viewModeMargin"
+        }
+      ]
+    },
+    
+    "issueDate": {
+      "name": "issueDate",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 29,
+      "required": true,
+      "type": "text",
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+        }
+      ]
+    },
+    "expiryDate": {
+      "name": "expiryDate",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+      "styleClass": [
+        "expiryDateStyle"
+      ],
+      "required": true,
+      "type": "text",
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+        }
+      ]
+    },
+    "lcBeneficiaryName": {
+      "name": "lcBeneficiaryName",
+      "type": "text",
+      "layoutClass": "p-md-6 p-lg-6 p-sm-12 rightwrapper applicant_bene_add2_style",
+      "styleClass": [
+        "margin-all-side"
+      ],
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+        }
+      ]
+    },
+     "boReleaseDate":{
+         "name":"boReleaseDate",
+         "layoutClass":"p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+         "required":false,
+         "type":"text",
+         "rendered":false,
+		 "hidden": true
+      },
+     "boReleaseDateValue":{
+         "name":"boReleaseDateValue",
+         "layoutClass":"p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+         "required":false,
+         "type":"text",
+         "rendered":false,
+         "applicableScreens":[
+            {
+               "tnxTypeCode":"13",
+               "mode":"view",
+               "fieldValueType":"view-mode",
+               "layout":"p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+            }
+         ]
+      },
+    "claimPresentationDate":{
+         "name":"claimPresentationDate",
+         "layoutClass":"p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+         "required":true,
+         "type":"text",
+         "applicableScreens":[
+            {
+               "tnxTypeCode":"13",
+               "mode":"view",
+               "fieldValueType":"view-mode",
+               "layout":"p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+            }
+         ]
+      },
+    "imp_bill_ref_id": {
+      "name": "imp_bill_ref_id",
+      "type": "text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+      "styleClass": [
+        "imp_bill_ref_id"
+      ],
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper viewModeMargin"
+        }
+      ]
+    },
+    "claimReference":{
+         "name":"claimReference",
+         "type":"text",
+         "layoutClass":"p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+         "rendered":false,
+         "applicableScreens":[
+            {
+               "tnxTypeCode":"13",
+               "mode":"view",
+               "fieldValueType":"view-mode",
+               "layout":"p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper viewModeMargin"
+            }
+         ]
+      },
+      "documentRef": {
+      "name": "documentRef",
+      "type": "text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+      "styleClass": [
+        "documentRef"
+      ],
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper viewModeMargin"
+        }
+      ]
+    },
+    "docAmount":{
+         "name":"docAmount",
+         "layoutClass":"p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+         "required":false,
+         "type":"text",
+         "rendered":false,
+		 "hidden": true
+      },
+      "docCurCode":{
+         "name":"docCurCode",
+         "layoutClass":"p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+         "required":false,
+         "type":"text",
+         "rendered":false,
+		 "hidden": true
+      },
+    "docAmountValue":{
+         "name":"docAmountValue",
+         "layoutClass":"p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+         "required":false,
+         "type":"text",
+         "rendered":false,
+         "applicableScreens":[
+            {
+               "tnxTypeCode":"13",
+               "mode":"view",
+               "fieldValueType":"view-mode",
+               "layout":"p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+            }
+         ]
+      },
+      "claimAmount":{
+         "name":"claimAmount",
+         "layoutClass":"p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+         "required":false,
+         "type":"text",
+         "rendered":false,
+		 "hidden": true
+      },
+      "claimCurrencyCode":{
+         "name":"claimCurrencyCode",
+         "layoutClass":"p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+         "required":false,
+         "type":"text",
+         "rendered":false,
+		 "hidden": true
+      },
+      "claimAmountValue":{
+         "name":"claimAmountValue",
+         "layoutClass":"p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+         "required":false,
+         "type":"text",
+         "rendered":false,
+         "hideIfEmpty": true,
+         "applicableScreens":[
+            {
+               "tnxTypeCode":"13",
+               "mode":"view",
+               "fieldValueType":"view-mode",
+               "layout":"p-col-6 p-md-6 p-lg-6 p-sm-12 viewModeMargin"
+            }
+         ]
+      },
+      "eventReference": {
+        "name": "eventReference",
+        "type": "text",
+        "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+        "styleClass": [
+          "eventReference"
+        ],
+        "hideIfEmpty": true,
+        "applicableScreens": [
+          {
+            "tnxTypeCode": "13",
+            "mode": "view",
+            "fieldValueType": "view-mode",
+            "layout": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper viewModeMargin"
+          }
+        ]
+      },
+      "crossRefParentTnxId":{
+         "name":"crossRefParentTnxId",
+         "type":"input-text",
+         "layoutClass":"p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+         "styleClass":"crossRefParentTnxId",
+         "hidden":true
+      },
+      "bankComments": {
+      "name": "bankComments",
+      "type": "text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero pre-wrappper",
+      "styleClass": [
+        "margin-all-side"
+      ],
+      "fullWidthView": true,
+      "multiSpaceAlignment":true,
+      "applicableScreens": [
+        {
+         "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "rendered": true,
+          "layout": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero  pre-wrappper"
+        }
+      ]
+    },
+    "parentBankComment":{
+		 "name":"parentBankComment",
+		 "type":"text",
+		 "hidden": true
+	},
+    "bankAttachments": {
+      "name": "bankAttachments",
+      "type": "text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": [
+        "margin-all-side"
+      ],
+      "rendered": false,
+      "previewScreen": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "rendered": true,
+          "previewScreen": false
+        }
+      ]
+    },
+    "bankAttachmentTable": {
+      "name": "fileAttachmentTable",
+      "columns": [],
+      "label": "hideControl",
+      "defaultValue": "specialPayment",
+      "type": "input-table",
+      "rendered": false,
+      "bankAttachmentPreview": true,
+      "data": [],
+      "styleClass": [
+        "fileAttachmentTable"
+      ],
+      "layoutClass": "p-col-12",
+      "showLabelView" : true,
+      "applicableScreens": [
+        {
+          "tnxOption": "ACTION_REQUIRED",
+          "tnxMode": "DISCREPANT",
+          "rendered": true,
+          "mode": "edit"
+        }
+      ]
+    },
+    "bankAttachmentType": {
+      "name": "bankAttachmentType",
+      "type": "input-text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": "bankAttachmentType",
+      "hidden": true,
+      "previewScreen": false
+    },
+    "applicantMessageEntity": {
+      "name": "applicantMessageEntity",
+      "type": "input-text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": "applicantMessageEntity",
+      "hidden": true,
+      "previewScreen": false
+    },
+	"settlementAmountWithCurrency": {
+      "name": "settlementAmountWithCurrency",
+      "type": "input-text",
+      "layoutClass": "p-col-5 p-md-5 p-lg-5 p-sm-12 Amt",
+      "styleClass": [
+        "amt"
+      ],
+      "rendered": true,
+      "previewScreen": false,
+      "readonly": true
+    },
+    
+    "settlementAmount": {
+      "name": "settlementAmount",
+      "type": "text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": [
+        "subheader-title"
+      ],
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "rendered": true
+        }
+      ],
+      "groupChildren": [
+        "currency",
+        "amt"
+      ]
+    },
+    "currency": {
+      "name": "currency",
+      "type": "input-text",
+      "layoutClass": "p-col-4 p-md-4 p-lg-4 p-sm-12 leftwrapper widthForCur",
+      "styleClass": [
+        "ccy"
+      ],
+      "rendered": false,
+       "readonly": true,
+      "grouphead": "settlementAmount",
+      "clubbedHeaderText": "settlementAmount",
+      "clubbedList": [
+        "currency",
+        "amt"
+      ],
+      "clubbed": true,
+      "previewScreen": true,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "layout": "p-col-1 p-lg-1 p-md-1 p-sm-12 currencyView",
+          "showViewModeLabel": false,
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "showLabel": false,
+          "rendered": true
+        }
+      ]
+    },
+    "amt": {
+      "name": "amt",
+      "type": "input-text",
+      "grouphead": "settlementAmount",
+      "layoutClass": "p-col-5 p-md-5 p-lg-5 p-sm-12 Amt",
+      "styleClass": [
+        "Amt"
+      ],
+      "rendered": false,
+      "required": false,
+      "clubbed": true,
+      "previewScreen": true,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "rendered": true,
+          "required": true
+        }
+      ]
+    },
+    "tnxAmt": {
+      "name": "amount",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+      "styleClass": "newLCAmtStyle",
+      "hidden": true
+    },
+    "settlementTnxAmt": {
+      "name": "tnxAmt",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper",
+      "styleClass": "settlementTnxAmt",
+      "hidden": true,
+      "previewScreen": false
+    },
+    "forwardContract": {
+      "name": "forwardContract",
+      "type": "input-text",
+      "layoutClass": "p-md-6 p-lg-6 p-sm-12 rightwrapper applicant_bene_add2_style",
+      "styleClass": [
+        "forwardContract"
+      ],
+      "rendered": false,
+      "maxlength": 34,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "rendered": true
+        }
+      ]
+    },
+    "principalAct": {
+      "name": "principalAct",
+      "grouphead": "customerInstructions",
+       "type": "input-dropdown-filter",
+      "accountLookup": true,
+      "options": [],
+      "defaultValue": "",
+      "layoutClass": "p-md-6 p-lg-6 p-sm-12 leftwrapper",
+      "styleClass": "principalAct applicant_bene_entity_class",
+      "filterBy": "label,value.label,value.info,value.description",
+      "infoClass": "p-col-2",
+      "labelClass": "p-col-5",
+      "valueClass": "p-col-5",
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "style": "principalAct applicant_bene_entity_class",
+          "rendered": true
+        }
+      ]
+    },
+    "feeAct": {
+      "name": "feeAct",
+      "grouphead": "customerInstructions",
+      "type": "input-dropdown-filter",
+      "accountLookup": true,
+      "options": [],
+      "defaultValue": "",
+      "layoutClass": "p-md-6 p-lg-6 p-sm-12 rightwrapper applicant_bene_add2_style",
+      "styleClass": "feeAct applicant_bene_entity_class",
+      "filterBy": "label,value.label,value.info,value.description",
+      "infoClass": "p-col-2",
+      "labelClass": "p-col-5",
+      "valueClass": "p-col-5",
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "style": "feeAct applicant_bene_entity_class",
+          "rendered": true
+        }
+      ]
+    },
+    "settlementAmountGrid1": {
+      "name": "settlementAmountGrid1",
+      "type": "text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": [
+        "subheader-title mb-0"
+      ],
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "rendered": true
+        }
+      ],
+      "groupChildren": [
+        "currencyGrid1",
+        "amtGrid1"
+      ]
+    },
+    "currencyGrid1": {
+      "name": "currencyGrid1",
+      "type": "input-dropdown-filter",
+      "options": {},
+      "layoutClass": "p-col-4 p-md-4 p-lg-4 p-sm-12 leftwrapper chargeAmt",
+      "styleClass": [
+        "no-margin-multiselect"
+      ],
+      "grouphead": "settlementAmountGrid1",
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "rendered": true
+        }
+      ],
+      "clubbedHeaderText": "settlementAmountGrid1",
+      "clubbedList": [
+        "currencyGrid1",
+        "amtGrid1"
+      ],
+      "previewValueAttr": "shortName"
+    },
+    "amtGrid1": {
+      "name": "amtGrid1",
+      "type": "fcc-currency",
+      "layoutClass": "p-col-3 p-md-3 p-lg-3 p-sm-12 leftwrapper",
+      "styleClass": [
+        "amt"
+      ],
+      "grouphead": "settlementAmountGrid1",
+      "maxlength": 15,
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "rendered": true
+        }
+      ]
+    },
+    "principalActGrid1": {
+      "name": "principalActGrid1",
+      "grouphead": "settlementAmountGrid1",
+      "type": "input-dropdown-filter",
+      "accountLookup": true,
+      "options": [],
+      "defaultValue": "",
+      "layoutClass": "p-col-5 p-md-5 p-lg-5 p-sm-12 leftwrapper",
+      "styleClass": "principalAct applicant_bene_entity_class",
+      "filterBy": "label,value.label,value.info,value.description",
+      "infoClass": "p-col-2",
+      "labelClass": "p-col-5",
+      "valueClass": "p-col-5",
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "style": "principalAct applicant_bene_entity_class",
+          "rendered": true
+        }
+      ]
+    },
+    "settlementAmountGrid2": {
+      "name": "settlementAmountGrid2",
+      "type": "text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": [
+        "subheader-title mb-0"
+      ],
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "rendered": true
+        }
+      ],
+      "groupChildren": [
+        "currencyGrid2",
+        "amtGrid2"
+      ]
+    },
+    "currencyGrid2": {
+      "name": "currencyGrid2",
+      "type": "input-dropdown-filter",
+      "options": {},
+      "layoutClass": "p-col-4 p-md-4 p-lg-4 p-sm-12 leftwrapper chargeAmt",
+      "styleClass": [
+        "no-margin-multiselect"
+      ],
+      "grouphead": "settlementAmountGrid2",
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "rendered": true
+        }
+      ],
+      "clubbedHeaderText": "settlementAmountGrid2",
+      "clubbedList": [
+        "currencyGrid2",
+        "amtGrid2"
+      ],
+      "previewValueAttr": "shortName"
+    },
+    "amtGrid2": {
+      "name": "amtGrid2",
+      "type": "fcc-currency",
+      "layoutClass": "p-col-3 p-md-3 p-lg-3 p-sm-12 leftwrapper",
+      "styleClass": [
+        "amt"
+      ],
+      "grouphead": "settlementAmountGrid2",
+      "maxlength": 15,
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "rendered": true
+        }
+      ]
+    },
+    "principalActGrid2": {
+      "name": "principalActGrid2",
+      "grouphead": "settlementAmountGrid2",
+      "type": "input-dropdown-filter",
+      "accountLookup": true,
+      "options": [],
+      "defaultValue": "",
+      "layoutClass": "p-col-5 p-md-5 p-lg-5 p-sm-12 leftwrapper",
+      "styleClass": "principalAct applicant_bene_entity_class",
+      "filterBy": "label,value.label,value.info,value.description",
+      "infoClass": "p-col-2",
+      "labelClass": "p-col-5",
+      "valueClass": "p-col-5",
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "style": "principalAct applicant_bene_entity_class",
+          "rendered": true
+        }
+      ]
+    },
+    "settlementAmountGrid3": {
+      "name": "settlementAmountGrid3",
+      "type": "text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": [
+        "subheader-title mb-0"
+      ],
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "rendered": true
+        }
+      ],
+      "groupChildren": [
+        "currencyGrid3",
+        "amtGrid3"
+      ]
+    },
+    "currencyGrid3": {
+      "name": "currencyGrid3",
+      "type": "input-dropdown-filter",
+      "options": {},
+      "layoutClass": "p-col-4 p-md-4 p-lg-4 p-sm-12 leftwrapper chargeAmt",
+      "styleClass": [
+        "no-margin-multiselect"
+      ],
+      "grouphead": "settlementAmountGrid3",
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "rendered": true
+        }
+      ],
+      "clubbedHeaderText": "settlementAmountGrid3",
+      "clubbedList": [
+        "currencyGrid3",
+        "amtGrid3"
+      ],
+      "previewValueAttr": "shortName"
+    },
+    "amtGrid3": {
+      "name": "amtGrid3",
+      "type": "fcc-currency",
+      "layoutClass": "p-col-3 p-md-3 p-lg-3 p-sm-12 leftwrapper",
+      "styleClass": [
+        "amt"
+      ],
+      "grouphead": "settlementAmountGrid3",
+      "maxlength": 15,
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "rendered": true
+        }
+      ]
+    },
+    "principalActGrid3": {
+      "name": "principalActGrid3",
+      "grouphead": "settlementAmountGrid3",
+      "type": "input-dropdown-filter",
+      "accountLookup": true,
+      "options": [],
+      "defaultValue": "",
+      "layoutClass": "p-col-5 p-md-5 p-lg-5 p-sm-12 leftwrapper",
+      "styleClass": "principalAct applicant_bene_entity_class",
+      "filterBy": "label,value.label,value.info,value.description",
+      "infoClass": "p-col-2",
+      "labelClass": "p-col-5",
+      "valueClass": "p-col-5",
+      "rendered": false,
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "13",
+          "subTnxTypeCode": "25",
+          "tnxOption": "EXISTING",
+          "mode": "edit",
+          "style": "principalAct applicant_bene_entity_class",
+          "rendered": true
+        }
+      ]
+    },
+    "customerInstructionPreview": {
+      "name": "customerInstructions",
+      "type": "text",
+      "layoutClass": "p-col-12",
+      "styleClass": [
+        "customerInstruction"
+      ],
+      "hidden": true,
+      "groupChildren": [
+        "consentResponsevalue",
+        "disposalInstructionsvalue",
+        "customerInstructionText"
+      ]
+    },
+    "disposalInstructions": {
+      "name": "disposalInstructions",
+      "type": "text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": [
+        "partialshipment"
+      ],
+      "rendered": false,
+      "previewScreen": false,
+      "applicableScreens": [
+        {
+          "tnxMode": "DISCREPANT",
+          "mode": "edit",
+          "rendered": true
+        }
+      ]
+    },
+    "disposalInstructionsvalue": {
+      "name": "disposalInstructionsvalue",
+      "grouphead": "customerInstructions",
+      "source": "codeData",
+      "required": true,
+      "options": [
+        {
+          "value": "08",
+          "valueStyleClass": "p-col-6 p-lg-6 p-md-6 p-sm-6 leftwrapper padding_zero"
+        },
+        {
+          "value": "09",
+          "valueStyleClass": "p-col-6 p-lg-6 p-md-6 p-sm-6 rightwrapper padding_zero"
+        }
+      ],
+      "defautValue": "08",
+      "type": "input-radio",
+      "styleClass": [
+        "radiocontainer p-grid"
+      ],
+      "rendered": false,
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "applicableScreens": [
+        {
+          "tnxMode": "DISCREPANT",
+          "mode": "edit",
+          "rendered": true,
+          "layout": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+          "style": "disposalInstructionsvalue"
+        }
+      ]
+    },
+    "consentResponse": {
+      "name": "consentResponse",
+      "type": "text",
+      "layoutClass": "p-col-12 leftwrapper",
+      "styleClass": [
+        "consentResponse"
+      ],
+      "rendered": false,
+      "previewScreen": false,
+      "applicableScreens": [
+        {
+          "tnxOption": "ACTION_REQUIRED",
+          "mode": "edit",
+          "rendered": true
+        }
+      ]
+    },
+    "consentResponsevalue": {
+      "name": "consentResponsevalue",
+      "source": "codeData",
+      "required": true,
+      "grouphead": "customerInstructions",
+      "options": [
+        {
+          "value": "46",
+          "valueStyleClass": "p-col-6 p-lg-6 p-md-6 p-sm-6 leftwrapper padding_zero"
+        },
+        {
+          "value": "47",
+          "valueStyleClass": "p-col-6 rightwrapper"
+        }
+      ],
+      "defautValue": "46",
+      "type": "input-radio",
+      "styleClass": [
+        "common_radio p-grid"
+      ],
+      "rendered": false,
+      "layoutClass": "p-col-12 leftwrapper",
+      "applicableScreens": [
+        {
+          "tnxOption": "ACTION_REQUIRED",
+          "mode": "edit",
+          "rendered": true
+        }
+      ]
+    },
+	
+	
+    "customerInstructions": {
+      "name": "customerInstruction",
+      "type": "text",
+      "layoutClass": "p-col-12",
+      "styleClass": [
+        "customerInstruction"
+      ],
+      "previewScreen": false
+    },
+    "customerInstructionText": {
+      "name": "customerInstructionText",
+      "grouphead": "customerInstructions",
+      "type": "narrative-textarea",
+      "swift": false,
+      "rows": 5,
+      "enteredCharCount": 0,
+      "rowCount": 0,
+      "fullWidthView": true,
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "required": true,
+      "styleClass": "messageStyle",
+      "phraseEnabled": true
+    },
+    "subTnxTypeCode": {
+      "name": "subTnxTypeCode",
+      "type": "input-text",
+      "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+      "styleClass": "subTnxTypeCode",
+      "hidden": true
+    },
+    "transmissionMode": {
+      "name": "transmissionMode",
+      "type": "input-text",
+      "hidden": true
+    },
+    "reportingStatus": {
+      "name": "reportingStatus",
+      "type": "input-text",
+      "hidden": true
+    },
+    "actionRequired": {
+        "name": "actionRequired",
+        "type": "input-text",
+        "layoutClass": "p-col-12 p-md-12 p-lg-12 p-sm-12 padding_zero",
+        "styleClass": "actionRequired",
+        "hidden": true,
+        "previewScreen": false
+      },
+    "id": "lcGeneralDetailsComponent",
+    "helpId": "GD"
+  },
+  "fileUploadDetails": {
+    "fileUploadModel": {
+		"sectionType": "fileUploadModel"
+	},
+    "id": "fileUploadDetailsComponent",
+    "helpId": "AT"
+  }
+}

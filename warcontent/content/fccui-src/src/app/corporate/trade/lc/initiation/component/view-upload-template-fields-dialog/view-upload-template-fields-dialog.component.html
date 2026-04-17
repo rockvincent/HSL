@@ -1,0 +1,53 @@
+<div>
+    <div>
+      <span class="noteStyle">{{'Note' | translate}}: </span>
+      <span class="noteMessage">{{listOfFieldsNote | translate}}</span>
+    </div>
+    <div class="uploadColumnHeader" style="margin-left: 0.2em;"><br></div>
+    <div  class="p-grid" style="margin-bottom: 1em;">
+      <div class="tableContainer" *ngIf = "headerFields && headerFields.length > 0">
+        <div class="ui-table" class = "left-table width80" [ngStyle]="dir === 'rtl' ? {'float': 'none'} : {'float': 'left'}">
+            <p-table  id="header"  [columns]="headerColumns"
+            [value]="headerFields" class="fcc-ui-table">
+            <ng-template pTemplate="header">
+              <tr>
+                  <th scope="col" id="header" tabindex="0" *ngFor="let cols of headerColumns" [ngStyle]="dir === 'rtl' ? {'text-align': 'right'} : {'text-align': 'left'}" class="width30">
+                    {{ cols | translate }}
+                  </th>
+              </tr>
+            </ng-template>
+            <ng-template pTemplate="body" let-product>
+              <tr>
+                <td>
+                  <span>{{ product.localizationKey  | translate  }}</span>
+                  <span *ngIf="product.mandatory == 'Y'" class="mandatory-filed">*</span>
+                </td>
+              </tr>
+            </ng-template>
+            </p-table>
+        </div>
+      </div>
+      <div class="tableContainer" [ngStyle]="headerFields && headerFields.length == 0 ? {'width': '100%'} : {'width': '50%'}" *ngIf = "transactionFields && transactionFields.length > 0">
+        <div class="ui-table" class = "right-table width80">
+            <p-table  id="header"  [columns]="transactioncolumns"
+            [value]="transactionFields" class="fcc-ui-table">
+            <ng-template pTemplate="header">
+              <tr>
+                  <th scope="col" id="header" tabindex="0" *ngFor="let cols of transactioncolumns" [ngStyle]="dir === 'rtl' ? {'text-align': 'right'} : {'text-align': 'left'}" class="width30">
+                    {{ cols | translate }}
+                  </th>
+              </tr>
+            </ng-template>
+            <ng-template pTemplate="body" let-product>
+              <tr>
+                <td>
+                  <span>{{ product.localizationKey  | translate  }}</span>
+                  <span *ngIf="product.mandatory == 'Y'" class="mandatory-filed">*</span>
+                </td>
+              </tr>
+            </ng-template>
+            </p-table>
+        </div>
+      </div>
+    </div>
+  </div>

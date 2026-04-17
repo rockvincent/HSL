@@ -1,0 +1,51 @@
+@import './../../../../../styles/variables.scss';
+
+
+
+@media screen and (min-width: 770px) {
+    :host ::ng-deep .bene-field-style-class {
+        width: 70%;
+    }
+    
+    :host ::ng-deep .bene-description-field-style-class{
+        width: 85%;
+    }
+
+    :host ::ng-deep .icon-style-BM{
+        position: relative;
+        top: 0.8em;
+        margin-left: -8em;
+        height: 0em;
+    }
+
+    :host ::ng-deep .icon-style-BM[dir="rtl"] {
+        position: relative;
+        top: 0.8em;
+        height: 0em;
+        margin-right: -15.5em;
+      }
+  }
+
+  :host ::ng-deep [dir="rtl"] .mat-checkbox-inner-container {
+    margin-left: 8px !important;
+    margin-right: auto !important;
+  }
+
+  :host ::ng-deep fcc-input-dropdown-filter .hideDropdown .ui-inputtext{
+    color: $GREY-06;
+  }
+
+  .mat-tab-group .mat-tab-label:not(.mat-tab-label-active):not(.mat-tab-disabled):hover {
+    background-color: $Ui-tabmenu-nav-item-DisableHover-BackgroundColor !important;
+  border: $Ui-tabmenu-nav-item-DisableHover-Border !important;
+  cursor: pointer;
+  }
+
+  :host ::ng-deep fcc-input-dropdown-filter .hideDropdown .ui-inputtext{
+    cursor: default;
+}
+
+  :host ::ng-deep .accountNo{
+    margin-top: 0.5em;
+}
+

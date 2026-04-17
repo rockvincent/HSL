@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <listdef ordered="y" default_order="bankAccount@initiationDate" 
+	default_order_type="d" page="10" hideSearch="true" source="GenericInputSource" category="fcm"
+	parentNodePath="allTabsList/data" customInterfaceService="beneficiaryListing" customComponentName="getAllTab" data_key="id" actionListName="LIST_WIDGET_ACTIONS_ON_BENE_STATUS">
+
+	<column name="bankAccount@initiationDate" align="left" width="12%" loca_key="initiationDate" columnFilterType="input-multiselect"/>
+
+	<column name="client@clientId" align="left" width="12%" loca_key="clientCode"/>
+	<column name="client@name" align="left" width="12%" loca_key="clientName"/>
+	<column name="beneficiaryId" align="left" width="12%" loca_key="beneficiaryId" showFavIcon="y"/>
+	<column name="beneficiaryName" align="left" width="12%" loca_key="beneficiaryName" isColumnSortDisabled="y"/>
+	
+	<column name="fileName" align="left" width="12%" isColumnSortDisabled="y" loca_key="fileName" columnFilterType="input-multiselect"/>
+	
+	<column name="bankAccount@benificiaryBank@otherId" align="left" width="12%" loca_key="ifscCode" columnFilterType="input-multiselect"/>
+	<column name="bankAccount@account@id@other@id" align="left" width="15%" loca_key="bankAccount" columnFilterType="input-multiselect"/>
+	<column name="bankAccount@isDefaultAccount" align="left" width="12%" loca_key="defaultAccount" isColumnSortDisabled="y" isCodeField="y" codeId="defaultAccount" columnFilterType="input-multiselect"/>
+	<column name="bankAccount@beneficiaryStatus" align="left" width="12%" loca_key="beneficiaryStatus" isColumnSortDisabled="y" showColorCodeColumn="bankAccount@beneficiaryStatus"
+	 remarkValueColumn="checkerRemarks" remarkApplicabilityList="New Rejected,Suspend Request Rejected,Modified Rejected,Enable Request Rejected,New" columnFilterType="input-multiselect"/>
+	
+	<column name="client@legalEntity" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="bankAccount@paymentType" align="left" width="12%" loca_key="" hidden="y"/>
+
+	<column name="makerName" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="beneficiaryType" align="left" width="12%" loca_key="" hidden="y"/>
+	<!-- <column name="leiCode" align="left" width="12%" loca_key=""/> -->
+	<column name="bankAccount@isFavoriteAccount" align="left" width="12%" loca_key="isFavoriteAccount" hidden="y"/>
+	<column name="bankAccount@associationId" align="left" width="12%" loca_key="bankAccount"  hidden="y"/>
+	<column name="beneficiaryStatus" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="action" align="right" width="12%" loca_key="ACTIONS">
+    <url fcmAction="y" actionName="ACTIONS_LIST">
+    	   	<parameter name="BENEFICIARY_STATUS" column="bankAccount@beneficiaryStatus"/>
+    	   	<parameter name="ASSOCIATION_ID" column="bankAccount@associationId"/>
+    </url>
+	</column>
+	
+	
+	
+	<column name="makerRemarks" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="checkerRemarks" align="left" width="12%" loca_key="" hidden="y"/>
+	
+	<parameter name="bankAccount@account@id@other@id" size="35"
+	max_length="35" loca_key="ACCOUNT_ID" input="y" default=""
+	multiple="y" type="Beneficiary" />
+	<parameter name="beneficiaryId"  input="y" loca_key="BENEFICIARY_ID" type="input-dropdown-filter" multiple="y" />
+	<parameter name="client@clientId"  input="y" loca_key="clientCodeAndName" type="input-dropdown-filter" multiple="y" />
+	<parameter name="bankAccount@beneficiaryStatus" size="35" max_length="35" 
+	loca_key="Status" input="y" default="" type="Beneficiary" multiple="y" />
+	<parameter name="fileName" input="y" loca_key="fileName" max_length="80"/>
+	<parameter
+		name="bankAccount@initiationDate"
+		type="range"
+		loca_key="DATE"
+		input="y"
+		default="blank"/>
+		
+		
+	<candidate name="fcmbeneficiary">
+		<filter>
+			<criteria>
+				<column name="bankAccount@account@id@other@id" />
+				<operator type="like" />
+				<value type="parameter">
+					bankAccount@account@id@other@id
+				</value>
+			</criteria>
+			<criteria>
+				<column name="beneficiaryId" />
+				<operator type="like" />
+				<value type="parameter">
+					beneficiaryId
+				</value>
+			</criteria>
+			<criteria>
+				<column name="client@clientId" />
+				<operator type="like" />
+				<value type="parameter">
+					client@clientId
+				</value>
+			</criteria>
+			<criteria>
+				<column name="bankAccount@beneficiaryStatus" />
+				<operator type="like" />
+				<value type="parameter">
+					bankAccount@beneficiaryStatus
+				</value>
+			</criteria>
+			<criteria>
+				<column name="fileName" />
+				<operator type="like" />
+				<value type="parameter">
+					fileName
+				</value>
+			</criteria>
+			<criteria>
+			<column name="bankAccount@initiationDate"/>
+			<operator type="supOrEqual"/>
+			<value type="parameter">
+				bankAccount@initiationDate@from
+			</value>
+		</criteria>
+		<criteria>
+			<column name="bankAccount@initiationDate"/>
+			<operator type="infOrEqual"/>
+			<value type="parameter">
+				bankAccount@initiationDate@to
+			</value>
+		</criteria>
+			
+		</filter>
+	</candidate>	
+		
+</listdef>

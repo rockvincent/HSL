@@ -1,0 +1,41 @@
+@import './../../../../styles/variables.scss';
+
+.eventsListingCalendar {
+    padding-top: 5em;
+    padding-left: 2em;
+}
+
+[dir='rtl'] .eventsListingCalendar {
+    padding-top: 5em;
+    padding-left: 0;
+    padding-right: 2em;
+}
+
+.pageTitle {
+    font-size: 1.2em;
+    font-weight: 500;
+    color: $primaryColor;
+  }
+
+  @media only screen and  (max-width: 980px) and  (min-width: 700px) {
+    :host ::ng-deep [dir~="ltr"] fcc-common-productlisting .entity-container {
+      width: 44em;
+      left: 2em;
+      top: 1em;
+    }
+  
+    :host ::ng-deep [dir~="rtl"] fcc-common-productlisting  .entity-container {
+        width: 44em;
+        right:2em;
+        top: 1em;
+    }
+    :host ::ng-deep [dir~="rtl"] fcc-common-calendar-events .calander-event {
+        top: 5em;
+        height: 27em;
+      }
+
+    :host ::ng-deep [dir~="ltr"]  fcc-common-calendar-events .calander-event{
+        top: 5em;
+        height: 27em;
+      }
+}

@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter>
+  <title><xi:include href="../entities_fr.xml" xpointer="ent_Received_LOI"
+  xmlns:xi="http://www.w3.org/2001/XInclude"/> Module</title>
+
+  <para>La fonction <xi:include href="../entities_fr.xml"
+  xpointer="ent_Received_LOI" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+  module vous permet, au nom de votre société (le bénéficiaire) de recevoir
+  des notifications de Lettres d’Indemnité, ainsi que des mises à jour
+  ultérieures, de la part de la Banque Émettrice. Vous pouvez également
+  adresser des messages à la banque pour des événements qui nécessitent votre
+  approbation ou acceptation dans le flux de la transaction en cours.</para>
+
+  <section>
+    <title>Fonctions</title>
+
+    <para>Le menu de ce module présente les groupes de fonctions suivants.
+    Elles sont toutes présentées essentiellement telles que décrites dans le
+    chapitre <emphasis>Fonctions</emphasis>.</para>
+
+    <variablelist>
+      <varlistentry>
+        <term><guimenuitem moreinfo="none">Message à l’attention de la
+        banque</guimenuitem></term>
+
+        <listitem>
+          <para>Envoyer un message à format libre à la Banque Émettrice
+          concernant une Lettre d’Indemnité Reçue dont la banque vous a
+          notifié.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+
+    <para>La fonction <emphasis role="bold">RI en attente</emphasis>,
+    <emphasis role="bold">Demande de RI</emphasis>et <emphasis
+    role="bold">Maintenance RI</emphasis> parties du menu telles que décrites
+    dans le chapitre <emphasis>Fonctions</emphasis>.</para>
+  </section>
+
+  <section>
+    <title>Message à l’attention de la banque</title>
+
+    <para>Cette section porte sur les <guimenuitem>Message à l’attention de la
+    banque</guimenuitem> parties du menu et les formulaires qu’il
+    utilise.</para>
+
+    <section>
+      <title>Fonctions Message à la banque</title>
+
+      <para>Cette partie du menu contient plusieurs options de transmission
+      d’un message à format libre destiné à la Banque Émettrice.</para>
+
+      <section>
+        <title>À Partir d’une RI Existante</title>
+
+        <para>Comme décrit au chapitre <emphasis>Fonctions</emphasis>, excepté
+        que cette fonction affiche une liste de Lettres d’Indemnité Reçues
+        existantes, c’est-à-dire des Lettres d’Indemnité pour lesquelles votre
+        société (le bénéficiaire) a reçu une notification de la part de la
+        Banque Émettrice.</para>
+      </section>
+
+      <section>
+        <title>Récupérer la version préliminaire</title>
+
+        <para>Comme décrit au chapitre <emphasis>Fonctions</emphasis>.</para>
+      </section>
+
+      <section>
+        <title>Récupérer les éléments non contrôlés</title>
+
+        <para>Comme décrit au chapitre <emphasis>Fonctions</emphasis>.</para>
+      </section>
+    </section>
+
+    <section condition="TITLE=Lettre d'Indemnité Reçue - Message Libre;PERM=ri_access;ACCESS=RI_02"
+             role="TOPIC">
+      <title>Formulaire de message à la banque</title>
+
+      <para>Le formulaire de saisie des détails du message à format libre se
+      présente comme suit:</para>
+
+      <section role="ITEM">
+        <title>Détails Généraux</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                complets de la transaction</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(Bouton à droite de la ligne de
+                titre Détails généraux.) Ouvrir une fenêtre contextuelle pour
+                afficher tous les détails de la lettre d’Indemnité Reçue
+                actuelle.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant Système</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique ayant été
+                généré par <xi:include href="../entities_fr.xml"
+                xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cette Lettre
+                d’Indemnité lors de sa création par la banque.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif"
+                                 role="CHAR_INFO" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Référence assignée par les services
+                administratifs de la banque à cette Lettre d’Indemnité lors de
+                sa création par la banque.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Message à format libre</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="5.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Message à
+                format libre</guilabel> </para></entry>
+
+                <entry valign="top"><para/></entry>
+
+                <entry valign="top"><para>Texte de votre message à l’attention
+                de la banque.</para><para>Jusqu’à 100 lignes de 65 caractères
+                chacune.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+
+      <section role="ITEM">
+        <title>Informations relatives au téléversement de fichier</title>
+
+        <informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="3.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel
+                moreinfo="none">Informations relatives au téléversement de
+                fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Facultativement, une liste de
+                fichiers issus de votre disque dur local, donnant des détails
+                supplémentaires à propos de cette Lettre d’Indemnité. Cliquer
+                <guibutton>Ajouter un fichier</guibutton> pour ajouter un
+                fichier.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+  </section>
+
+  <section>
+    <title>Demande et maintenance</title>
+
+    <para>La fonction <emphasis role="bold">RI en attente</emphasis>,
+    <emphasis role="bold">Demande de RI</emphasis>et <emphasis
+    role="bold">Maintenance RI</emphasis> parties du menu telles que décrites
+    dans le chapitre <emphasis>Fonctions</emphasis>.</para>
+  </section>
+</chapter>

@@ -1,0 +1,1195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE section PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Middle-Office Trade: Dossiers en Attente" id="PR"
+         role="TOPIC">
+  <title>Enregistrements en attente</title>
+
+  <para role="TEXT">Cette action et ses articles de sous-menu permettent à un
+  utilisateur agissant au nom de la Banque notificatrice, de répondre aux et
+  de traiter les transactions soumises par les clients de la banque. Les
+  enregistrements en attente affichés sont les événements de la transaction
+  soumis à la banque par ses clients. Ils sont en attente de confirmation des
+  services commerciaux de la banque , qui doivent décider d’approuver ou non
+  les demandes concernées et de les traiter dans les transactions back-office
+  de la banque.<indexterm>
+      <primary>Enregistrements en attente</primary>
+    </indexterm></para>
+
+  <para role="TEXT">Tant qu’un enregistrement en attente n’a pas été approuvé
+  par la banque via cette option, il ne s’affichera pas pour le client sous le
+  statut <type>Existant</type> (s’il s’agit de la création d’une transaction),
+  <type>Amendé</type> ou <type>Mis à jour</type>. En d’autres termes, les
+  informations nouvelles ou mises à jour ne sont pas soumises à
+  l’enregistrement principal de cette transaction tant que la confirmation n’a
+  pas été appliquée.</para>
+
+  <section role="ITEM">
+    <title>Enregistrements en attente - Flux des processus</title>
+
+    <para role="TEXT">La méthode de création de la demande et le flux de
+    travail associé de <glossterm>l’utilisateur</glossterm> sont les
+    suivants:</para>
+
+    <orderedlist continuation="restarts" inheritnum="ignore"
+                 numeration="arabic" role="TEXT">
+      <listitem>
+        <para>Examiner la liste des enregistrements en attente, soit à partir
+        de la page d’accueil soit à partir de la liste consolidée.</para>
+      </listitem>
+
+      <listitem>
+        <para>Sélectionner un enregistrement en cliquant sur son numéro de
+        référence attribué <xi:include href="../entities_en.xml"
+        xpointer="ent_appli" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+        (<xi:include href="../entities_en.xml" xpointer="System_ID"
+        xmlns:xi="http://www.w3.org/2001/XInclude"/>) pour afficher d’autres
+        informations que celles affichées dans le récapitulatif de la
+        liste.</para>
+      </listitem>
+
+      <listitem>
+        <para>Un formulaire de saisie s’affiche avec les capacités
+        suivantes:</para>
+
+        <itemizedlist>
+          <listitem>
+            <para>Les détails de l’événement s’affichent ainsi que les détails
+            complets de la transaction elle-même. Ces détails peuvent être
+            imprimés ou exportés au format PDF. Vous pouvez mettre le
+            formulaire de côté et y retourner plus tard, si un processus/une
+            validation est nécessaire dans le back-office avant la création
+            d’un message de confirmation .</para>
+          </listitem>
+
+          <listitem>
+            <para>Après analyse des informations, et après que le back-office
+            ait traité la demande, la première partie du formulaire de
+            reporting peut être utilisée pour saisir les détails de texte du
+            message qui sera envoyé comme confirmation au client ainsi qu’avec
+            les pièces jointes.</para>
+          </listitem>
+        </itemizedlist>
+      </listitem>
+    </orderedlist>
+
+    <note role="TEXT">
+      <para>Si les détails de l’enregistrement de la transaction doivent être
+      modifiés suite au traitement du back-office (par exemple si certaines
+      modifications ont été apportées par l’utilisateur par téléphone), il est
+      conseillé de transmettre ces modifications dans un message de reporting
+      ultérieur (envoyées depuis l’élément de menu <guimenuitem
+      moreinfo="none">Enregistrements existants</guimenuitem>). Cela permettra
+      de maintenir la cohérence entre les données du back-office et le fichier
+      qui sera présenté au client dans le cadre de ce<glossterm>
+      rapport.</glossterm> Et puisqu’il s’agit d’un message de rapports
+      supplémentaire, le client a toujours la possibilité d’accéder, via
+      l’historique de la transaction, aux détails originaux ainsi qu’aux
+      détails mis à jour.</para>
+    </note>
+  </section>
+
+  <section role="ITEM">
+    <title>Enregistrements en attente - Navigation</title>
+
+    <para role="TEXT">Après avoir sélectionné l’option <emphasis
+    role="bold">Middle Office commercial</emphasis> depuis la liste de
+    l’Administrateur sur la page d’accueil, la fonction <emphasis
+    role="bold">Enregistrements en attente</emphasis> peut être sélectionnée
+    sur le côté gauche du menu de navigation.<indexterm>
+        <primary>Enregistrements en attente</primary>
+
+        <secondary>Navigation</secondary>
+      </indexterm><indexterm>
+        <primary>Navigation</primary>
+
+        <secondary>Enregistrements en attente</secondary>
+      </indexterm><graphic fileref="./images/BUG_MidOff_pending_nav.jpg"
+    width="160mm"/></para>
+  </section>
+
+  <section role="ITEM">
+    <title>Options des enregistrements en attente</title>
+
+    <para role="TEXT">Lorsque la fonction <emphasis
+    role="bold">Enregistrements en attente</emphasis> est sélectionnée dans le
+    menu de navigation latéral du module Administration commerciale, plusieurs
+    options s’affichent.</para>
+
+    <para role="TEXT"><inlinegraphic align="center" contentwidth="50mm"
+    fileref="./images/BUG_MidOff_pending_options.jpg" width="100mm"/></para>
+
+    <para role="TEXT">Les options suivantes sont disponibles :<indexterm>
+        <primary>Enregistrements en attente</primary>
+
+        <secondary>Options</secondary>
+      </indexterm><indexterm>
+        <primary>Options</primary>
+
+        <secondary>Enregistrements en attente</secondary>
+      </indexterm><variablelist role="TEXT">
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Liste des
+          Enregistrements</guimenuitem></term>
+
+          <listitem>
+            <para>Afficher (et répondre à) une liste d’enregistrements qui ont
+            été soumis à la banque mais qui n’ont pas encore été pris en
+            compte.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Modifier des
+          transactions</guimenuitem></term>
+
+          <listitem>
+            <para>Passer en revue, compléter et soumettre des réponses à des
+            Enregistrements en attente que vous ou un autre utilisateur avez
+            déjà créées à partir d’un enregistrement existant et
+            sauvegardées.</para>
+          </listitem>
+        </varlistentry>
+
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Récupérer des éléments non
+          signés</guimenuitem></term>
+
+          <listitem>
+            <para>Passer en revue et soumettre les réponses à des
+            Enregistrements en attente que vous ou tout autre utilisateur avez
+            créées, mais pas encore soumises, faute de privilèges
+            suffisants.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+  </section>
+
+  <section condition="TITLE=Dossiers en Attente: List des Dossiers;PERM=tradeadmin_product_access;ACCESS=PR_01"
+           id="PR_List" role="ITEM">
+    <title>Enregistrements en attente - Liste des enregistrements</title>
+
+    <para role="TEXT">Afficher une liste des enregistrements en
+    attente.<indexterm>
+        <primary>Enregistrements en attente</primary>
+
+        <secondary>Liste</secondary>
+      </indexterm></para>
+
+    <note role="TEXT">
+      <itemizedlist>
+        <listitem>
+          <para>Puisque ces <glossterm>messages</glossterm> transactionnels
+          représentent les données les plus urgentes qu’un utilisateur doit
+          prendre en compte pour proposer au client une réponse rapide à ses
+          demandes commerciales, la page d’accueil affiche une liste des
+          transactions les plus récemment reçues, portant l’en-tête
+          Applications récentes. Pour éviter un affichage trop long, la liste
+          se limite par défaut à 10 éléments. Ce nombre peut être modifié via
+          un fichier de propriétés. Cliquez sur une entrée de la liste pour
+          ouvrir rapidement le formulaire de rapports et afficher ses
+          informations complètes.</para>
+        </listitem>
+      </itemizedlist>
+    </note>
+
+    <para role="TEXT">Lorsque cette option est sélectionnée, une liste de
+    demandes de clients non satisfaites s’affiche . Dès qu’un utilisateur de
+    la banque a commencé à traiter un enregistrement en attente et l’a
+    sauvegardé ou essayé de le soumettre, cet enregistrement ne s’affichera
+    pas dans cette liste mais dans la liste affichée par les
+    <guisubmenu>Modifier les Transactions </guisubmenu> ou
+    <guisubmenu>Récupérer des éléments non signés</guisubmenu> .</para>
+
+    <para role="TEXT"><graphic fileref="./images/BUG_MidOff_pending_list.jpg"
+    width="160mm"/>Cliquez sur le lien <emphasis role="bold">Options de
+    recherche</emphasis> pour afficher les champs pouvant être utilisés pour
+    filtrer la liste. Ces champs sont <xi:include href="../entities_en.xml"
+    xpointer="System_ID" xmlns:xi="http://www.w3.org/2001/XInclude"/>,
+    <guilabel moreinfo="none">Société</guilabel> (qui a envoyé la demande),
+    et/ou <guilabel moreinfo="none">Produit</guilabel>. (Le produit peut faire
+    partie de ceux qui permettent à un client d’envoyer une demande à la
+    banque.)</para>
+
+    <para role="TEXT">Il existe également un bouton <inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="../images/icon_download.jpg" role="CHAR_ACTION"
+                     width="20mm"/>
+        </imageobject>
+      </inlinemediaobject> permettant la sauvegarde des résultats sous forme
+    de fichier sur l’ordinateur utilisé. Cliquez sur ce bouton et sélectionnez
+    l’option nécessaire dans la liste affichée. Les options sont les suivantes
+    :</para>
+
+    <itemizedlist role="TEXT">
+      <listitem>
+        <para><type>CSV</type> télécharge la liste sur votre appareil au
+        format de fichier .csv (Comma-Separated Values).</para>
+      </listitem>
+
+      <listitem>
+        <para><type>Tableur</type> télécharge le rapport sur votre ordinateur
+        sous forme<productname class="trade"> de fichier compatible Microsoft
+        Excel</productname> .</para>
+      </listitem>
+    </itemizedlist>
+
+    <para role="TEXT">Vous devez en principe utiliser l’option
+    <guilabel>CSV</guilabel> ou <guilabel>Tableur</guilabel> si vous souhaitez
+    exporter la liste sous forme de rapport pour l’utiliser ou la
+    personnaliser davantage à l’aide de vos outils de productivité de bureau).
+    Lorsque le navigateur affiche l’invite de <literal
+    moreinfo="none">téléchargement de fichiers</literal>, vous pourrez choisir
+    d’enregistrer le fichier (dont le nom par défaut est <filename
+    moreinfo="none">pendingEL.xxx</filename>) ou de l’ouvrir directement ce
+    qui lancera <productname>Excel</productname> si ce dernier est disponible
+    sur votre poste de travail.</para>
+
+    <para role="TEXT">Les colonnes retournées dans la liste d’enregistrements
+    en attente sont les suivantes :</para>
+
+    <informaltable role="TEXT">
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="2.0*"/>
+
+        <colspec colname="c2" colwidth="8.0*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para>Champ</para></entry>
+
+            <entry valign="top"><para>Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="top"><para> <xi:include href="../entities_en.xml"
+            xpointer="System_ID" xmlns:xi="http://www.w3.org/2001/XInclude"/>
+            </para></entry>
+
+            <entry valign="top"><para>Numéro de référence unique généré par
+            <xi:include href="../entities_en.xml" xpointer="ent_appli"
+            xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+            lorsqu’il a été initié par le client.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Société</guilabel> </para></entry>
+
+            <entry valign="top"><para>Nom abrégé de la société cliente qui a
+            envoyé la transaction.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Type</guilabel> </para></entry>
+
+            <entry valign="top"><para>Type de la transaction. Les valeurs
+            possibles sont :</para> <itemizedlist>
+                <listitem>
+                  <para><type>Nouveau</type> (pour une initiation, comme la
+                  création d’une émission de Lettre de crédit, une nouvelle
+                  Garantie d’expédition, une Demande de financement, une
+                  Garantie bancaire, un Transfert de fonds, des Instructions
+                  relatives à l’encaissement documentaire à l’exportation, une
+                  Remise interne)</para>
+                </listitem>
+
+                <listitem>
+                  <para><type>Amender</type> (pour l’amendement d’une Lettre
+                  de crédit d’importation (Commerciale ou Stand-by) ou
+                  Garantie bancaire, soit <type>Inc</type> pour augmenter,
+                  <type>Dec</type> pour réduire ou<type>
+                  </type>Conditions)</para>
+                </listitem>
+
+                <listitem>
+                  <para><type>Message</type> (pour un message format libre/une
+                  mise à jour sur l’un des produits)</para>
+                </listitem>
+              </itemizedlist></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Devise</guilabel> </para></entry>
+
+            <entry valign="top"><para>Devise de la transaction.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel
+            moreinfo="none">Montant</guilabel> </para></entry>
+
+            <entry valign="top"><para>Montant de la transaction.</para>
+            <para>Pour la création d’un nouveau fichier, le montant total
+            s’affiche. Pour l’amendement d’une Lettre de crédit d’importation
+            ou une Garantie bancaire, pour laquelle une augmentation ou une
+            réduction du montant a été saisie par le client, la différence
+            dans le montant est présentée. Dans tous les autres cas, notamment
+            les messages format libre/mise à jour de tous les produits, rien
+            ne s’affiche dans la colonne car aucun montant n’est directement
+            lié à l’événement de la transaction.</para></entry>
+          </row>
+
+          <row>
+            <entry valign="top"><para> <guilabel moreinfo="none">Soumission
+            </guilabel> </para></entry>
+
+            <entry valign="top"><para>Date à laquelle la transaction a été
+            envoyée depuis le site du client. Pour éviter tout problème de
+            cohérence entre les divers fuseaux horaires de la banque et de ses
+            clients (et même au sein de la société d’un client donné), cette
+            date de soumission est configurée selon le fuseau horaire du
+            serveur.</para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+
+    <para role="TEXT">Sélectionner le <emphasis role="bold"> <xi:include
+    href="../entities_en.xml" xpointer="System_ID"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></emphasis> en double-cliquant
+    dessus, permettra au rapport d’être mis en oeuvre par rapport à cette
+    transaction. Pour des informations supplémentaires, voir le chapitre
+    sur<emphasis role="bold"> Rapports de Formulaire d’enregistrements en
+    attente</emphasis>.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Enregistrements en attente - Rapports</title>
+
+    <para role="TEXT">Sélectionner un Enregistrement en attente en
+    double-cliquant sur <emphasis role="bold"><xi:include
+    href="../entities_en.xml" xpointer="System_ID"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></emphasis>, vous permettra
+    (un utilisateur de banque) de créer un message apportant une réponse à une
+    transaction envoyée d’un client. Le formulaire utilisé pour cette fonction
+    comprend<graphic fileref="./images/BUG_MidOff_pending_reporting.jpg"
+    width="160mm"/> les sections suivantes. <indexterm>
+        <primary>Enregistrements en attente</primary>
+
+        <secondary>Rapports</secondary>
+      </indexterm><indexterm>
+        <primary>Rapports</primary>
+
+        <secondary>Enregistrements en attente</secondary>
+      </indexterm></para>
+
+    <section role="ITEM">
+      <title>Formulaire d’enregistrements en attente - Détails de
+      transaction</title>
+
+      <para role="TEXT">Cette section du formulaire récapitule les
+      informations clés de la transaction. Pour tous les produits, elle
+      contient les champs suivants : <informaltable>
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Détails
+                Complets</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>(<inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_details.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> Icône à droite de la ligne de titre
+                <emphasis role="bold">Détails généraux</emphasis>.) Ouvrir une
+                fenêtre contextuelle pour afficher tous les détails de la
+                transaction actuelle . Le contenu de cette fenêtre
+                contextuelle est spécifique à chaque produit. Elle contient
+                deux sections :</para><itemizedlist>
+                    <listitem>
+                      <para>La première affiche les détails spécifiques à
+                      l’événement de transaction actuel et pourrait par
+                      exemple inclure tout détail supplémentaire ou fichier
+                      téléversé par le client lors de la création d’un
+                      <type>Message</type>.</para>
+                    </listitem>
+
+                    <listitem>
+                      <para>La seconde affiche les détails de base actuels et
+                      complets de l’enregistrement de la transaction.</para>
+                    </listitem>
+                  </itemizedlist></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Nom de la
+                société</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Nom abrégé de la société qui a
+                envoyé la transaction.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Code
+                produit</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Type de produit concerné par la
+                transaction , soit Lettre de crédit d’importation, Garantie
+                d’expédition ou Demande de financement.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <xi:include
+                href="../entities_en.xml" xpointer="System_ID"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour ce fichier,
+                lorsqu’il a été initié par le client.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Identifiant de la transaction</guilabel>
+                </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Numéro de référence unique généré
+                par <xi:include href="../entities_en.xml" xpointer="ent_appli"
+                xmlns:xi="http://www.w3.org/2001/XInclude"/> pour cet
+                événement que vous associez à cette transaction. Ce champ ne
+                s’affiche que si la transaction a précédemment été exécutée
+                par la banque</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para> Référence attribuée par le
+                back-office de votre banque pour cette transaction. Maximum de
+                20 caractères alphanumériques . Ce champ ne s’affiche que si
+                la transaction a précédemment été exécutée par la
+                banque</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Type de
+                transaction</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Type de transaction. Les valeurs
+                possibles sont :</para><itemizedlist>
+                    <listitem>
+                      <para><type>Nouveau</type> (pour une initiation, comme
+                      la création d’une émission de Lettre de crédit, une
+                      nouvelle Garantie d’expédition, une Demande de
+                      financement, une Garantie bancaire, un Transfert de
+                      fonds, des Instructions relatives à l’encaissement
+                      documentaire à l’exportation, une Remise interne)</para>
+                    </listitem>
+
+                    <listitem>
+                      <para><type>Amender</type> (pour l’amendement d’une
+                      Lettre de crédit d’importation (Commerciale ou Stand-by)
+                      ou Garantie bancaire, soit <type>Inc</type> pour
+                      augmenter, <type>Dec</type> pour réduire ou
+                      <type>Conditions</type>)</para>
+                    </listitem>
+
+                    <listitem>
+                      <para><type>Message</type> (pour un message format
+                      libre/une mise à jour sur l’un des produits)</para>
+                    </listitem>
+                  </itemizedlist></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Date/Heure de soumission</guilabel>
+                </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_info.gif" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Date à laquelle la transaction a été
+                envoyée depuis le site du client. Pour éviter tout problème de
+                cohérence entre les divers fuseaux horaires de la banque et de
+                ses clients (et même au sein de la société d’un client donné),
+                cette date de soumission est configurée selon le fuseau
+                horaire du serveur. </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’émission</guilabel> </para></entry>
+
+                <entry valign="top"><para>(<inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject>)</para></entry>
+
+                <entry valign="top"><para>Date d’émission de la transaction.
+                Vous devez la saisir lorsque vous approuvez la demande.
+                Nécessaire uniquement pour <glossterm>Lettre de
+                crédit</glossterm>, <glossterm>Lettre de crédit
+                stand-by</glossterm>, <glossterm>Garantie
+                d’expédition</glossterm> et <glossterm>Garantie
+                bancaire</glossterm>, et uniquement lorsque la Banque du
+                destinataire est également la Banque émettrice.</para><para>Le
+                cas échéant, la date saisie doit être une date valide et sera
+                vérifiée en conformité avec la date <guilabel>d’expiration
+                </guilabel>. Le champ n’est pas rempli si la banque n’accepte
+                pas l’initiation du client.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Numéro
+                d’amendement</guilabel> </para></entry>
+
+                <entry valign="top"><para>(<inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject>)</para></entry>
+
+                <entry valign="top"><para>Numéro d’amendement par défaut. Vous
+                devez le configurer pour un amendement de <glossterm>Lettre de
+                crédit</glossterm> ou Garantie bancaire. La seule restriction
+                <glossterm>imposée par le système est </glossterm>de
+                représenter le champ par un nombre valide entre 0 et 999. Ce
+                champ s’affiche uniquement si le Type de transaction est «
+                amender ».</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Date
+                d’amendement</guilabel> </para></entry>
+
+                <entry valign="top"><para>(<inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject>)</para></entry>
+
+                <entry valign="top"><para>Dans le cas d’un amendement de
+                <glossterm>Lettre de crédit ou </glossterm>Garantie
+                bancaire<glossterm>, la </glossterm>date précisée par le
+                client peut être modifiée par le banquier dans la confirmation
+                bancaire. Le système vérifie que la date est valide et
+                postérieure à la date d’émission, le cas échéant (Lettre de
+                crédit uniquement). Ce champ s’affiche uniquement si le Type
+                de transaction est « amender ».</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire d’enregistrement en attente - Détails du message des
+      rapports</title>
+
+      <para role="TEXT">Cette section renferme les champs de saisie suivants
+      pour le message de rapports et les ajustements du statut à appliquer à
+      la transaction. Il permet de modifier le statut de la transaction et
+      d’envoyer un message au créateur à l’origine de la transaction. Les
+      champs des détails du Message des rapports sont décrits ci-dessous
+      :<informaltable>
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Statut
+                des rapports</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Le configurer dans la liste
+                déroulante sur <type>Approuvée</type> pour indiquer au client
+                que la demande a été approuvée par la banque ou <type>Rejetée
+                </type>pour indiquer que celle-ci a été
+                rejetée.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Référence
+                bancaire</guilabel> </para></entry>
+
+                <entry valign="top"><para>(<inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject>)</para></entry>
+
+                <entry valign="top"><para>Ce champ est disponible uniquement
+                lorsque l’événement de la transaction est une création d’un
+                fichier. Référence attribuée par le back-office de votre
+                banque pour cette transaction. Maximum de 20 caractères
+                alphanumériques.</para><para>Si la transaction est rejetée,
+                saisissez toute chaîne qui pourrait être interprétée comme une
+                non-référence par le client (par exemple, le mot
+                <literal>Aucune</literal>).</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel moreinfo="none">Joindre
+                une lettre d’accompagnement</guilabel> </para></entry>
+
+                <entry valign="top"><para>(<inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject>)</para></entry>
+
+                <entry valign="top"><para>Cochez ici si une lettre
+                d’accompagnement est nécessaire. Ce champ est disponible
+                seulement pour Direct
+                <glossterm>EC</glossterm>.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Commentaire</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Toute explication ou tout détail que
+                vous devez fournir pour indiquer les caractéristiques
+                d’achèvement des rapports. Maximum de 30 lignes de 65
+                caractères. Par exemple, pour une transaction approuvée, vous
+                pouvez fournir un message générique de confirmation suivi par
+                la liste des frais et commissions recueillis dans le cadre de
+                la transaction. Pour indiquer un rejet, saisissez du texte
+                expliquant la raison du refus.</para><para>Cliquez sur l’icône
+                <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_list.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> de la liste à droite du champ pour
+                sélectionner parmi une liste de phrases
+                communes.</para></entry>
+              </row>
+
+              <row>
+                <entry><guilabel>Demande du client à
+                valider</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry>Indiquez l’action à prendre par le client en répondant
+                à ce message. Sélectionnez dans la liste déroulante :
+                <literal>Instructions client</literal>, <literal>Réponse à une
+                irrégularité</literal>, <literal>Réponse de
+                consentement</literal>, <literal>Réponse
+                d’amendement</literal>.</entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire d’enregistrement en attente – Ajouter des
+      frais</title>
+
+      <para role="TEXT">Cliquer sur le bouton <emphasis role="bold">Ajouter un
+      frais</emphasis> dans cette section du formulaire permet au client
+      d’être débité pour le traitement de la transaction. Il contient les
+      champs suivants :<informaltable>
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Frais</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Type de frais. Sélectionnez dans la
+                liste déroulante : <type>Frais d’émission</type>,
+                <type>Commission</type>, ou <type>Autre</type>.
+                </para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Description</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Description du frais. Cliquez sur
+                l’icône <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_list.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> de la liste à droite du champ pour
+                sélectionner parmi une liste de phrases
+                communes.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Montant</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Montant du frais. Cliquez sur
+                l’icône Loupe <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/icon_fieldopts.jpg"
+                                 role="ICON_LOCK" width="4mm"/>
+                    </imageobject>
+                  </inlinemediaobject> sur la droite du champ, pour
+                sélectionner la devise.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Statut</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Statut du frais Sélectionnez dans la
+                liste déroulante : <type>Réglé</type>, <type>Annulé</type>, ou
+                <type>Différé</type>.</para></entry>
+              </row>
+
+              <row>
+                <entry><guilabel> Date de règlement</guilabel></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_arrow.gif"
+                                 role="CHAR_ARROW" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry><para>Date à laquelle le frais doit être
+                payé.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire d’enregistrement en attente – Détails de téléversement
+      du fichier</title>
+
+      <para role="TEXT">Cliquez sur le bouton <emphasis role="bold">Ajouter un
+      fichier</emphasis> dans cette section du formulaire. Permet de
+      téléverser des fichiers et de les joindre à cette transaction (Max 5
+      fichiers de 1 Mo chacun). Il contient les champs suivants
+      :<informaltable role="TEXT">
+          <tgroup cols="3">
+            <colspec colname="c1" colwidth="2.0*"/>
+
+            <colspec colname="c2" colwidth="1.0*"/>
+
+            <colspec colname="c3" colwidth="6.0*"/>
+
+            <thead>
+              <row>
+                <entry valign="top"><para>Champ</para></entry>
+
+                <entry valign="top"><para>Type</para></entry>
+
+                <entry valign="top"><para>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">Ajouter un
+                fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 role="CHAR_ACTION" width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Optionnellement, la liste de
+                fichiers dans votre disque dur local fournit des détails
+                supplémentaires relatifs à cette notification. Cliquez sur
+                <guibutton>Ajouter un fichier</guibutton> pour afficher un
+                formulaire déroulant pour ajouter un fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para><guilabel moreinfo="none">
+                Titre</guilabel> </para></entry>
+
+                <entry valign="top"><para><inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_excla.gif"
+                                 role="CHAR_EXCLA" width="2mm"/>
+                    </imageobject>
+                  </inlinemediaobject></para></entry>
+
+                <entry valign="top"><para>Titre du fichier téléversé. Jusqu’à
+                255 caractères. Cela s’affichera sur le serveur de
+                l’utilisateur client comme lien pour télécharger le
+                fichier.</para></entry>
+              </row>
+
+              <row>
+                <entry valign="top"><para> <guilabel
+                moreinfo="none">Fichier</guilabel> </para></entry>
+
+                <entry valign="top"><para> <inlinemediaobject>
+                    <imageobject>
+                      <imagedata fileref="../images/char_action.gif"
+                                 width="3mm"/>
+                    </imageobject>
+                  </inlinemediaobject> </para></entry>
+
+                <entry valign="top"><para>Champ de texte et bouton
+                <guibutton>Naviguer</guibutton>, pour joindre le fichier
+                depuis le disque dur local.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable></para>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire d’enregistrement en attente – Modifier/Masquer les
+      détails de transaction</title>
+
+      <para role="TEXT">Notez que si vous répondez à un message transactionnel
+      , vous pouvez également modifier les détails complets de
+      l’enregistrement actuel. Dans un tel cas, aucune instruction client ne
+      peut être substituée car celui-ci peut utiliser uniquement un champ de
+      saisie à format libre, et il n’existe par conséquent aucun risque pour
+      la banque de modifier les détails de la transaction dans le cadre du
+      même événement de transaction . Cette fonctionnalité est expliquée en
+      détail dans la section <emphasis>Formulaires spécifiques aux
+      produits</emphasis> dans ce Guide.</para>
+    </section>
+
+    <section role="ITEM">
+      <title>Formulaire d’enregistrement en attente – Boutons d’action</title>
+
+      <para role="TEXT">Les opérations qui peuvent être effectuées à partir
+      des pages d’enregistrements en attente sont énumérées ci-dessous. Elles
+      s’affichent en haut de chaque page Web appropriée . Pour chacune
+      d’elles, une fenêtre contextuelle vous demande de confirmer votre
+      choix.</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry nameend="c2" namest="c1"
+              valign="top"><para>Opération</para></entry>
+
+              <entry valign="top"><para>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Sauvegarder</guiicon> </para></entry>
+
+              <entry valign="top"><para>Sauvegarder les détails de la
+              transaction (y compris le statut, la référence back-office
+              possible, et toutes les modifications facultatives des détails
+              de la transaction) comme ébauche. Le message reste en tant
+              qu’enregistrement en attente sans être envoyé au client. Aucun
+              champ obligatoire n’est validé à ce stade .</para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Soumettre</guiicon> </para></entry>
+
+              <entry valign="top"><para>Envoyer le message au client.
+              Effectuez cette transaction lorsque toutes les données de la
+              transaction demandées (et obligatoires) ont été saisies et que
+              l’enregistrement qui en résulte est prêt pour envoi. </para>
+              <para>Selon votre profil de compétence (en particulier le
+              montant que vous êtes autorisé à valider sans signature
+              supplémentaire), l’amendement sera soit envoyé ou restera dans
+              l’espace de travail client sous le statut « non signé ».
+              </para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Annuler</guiicon> </para></entry>
+
+              <entry valign="top"><para>Quitter la page en cours et retourner
+              au menu principal <xi:include href="../entities_en.xml"
+              xpointer="ent_Trade_MO"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/> .</para></entry>
+            </row>
+
+            <row>
+              <entry valign="middle"><para> <guiicon
+              moreinfo="none">Aide</guiicon> </para></entry>
+
+              <entry valign="top"><para>Ouvrir une fenêtre contextuelle
+              affichant les pages d’aide en ligne.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <title>Enregistrements en attente – Modifier les transactions</title>
+
+    <para role="TEXT">Cette option est utilisée pour soumettre un Message de
+    rapports qu’un utilisateur a déjà entamé et sauvegardé, mais pas encore
+    achevé.<indexterm>
+        <primary>Récupérer</primary>
+
+        <secondary>Ébauche d’enregistrements en attente</secondary>
+      </indexterm><indexterm>
+        <primary>Enregistrements en attente</primary>
+
+        <secondary>Modifier des transactions</secondary>
+      </indexterm><indexterm>
+        <primary>Modifier des transactions</primary>
+
+        <secondary>Enregistrements en attente</secondary>
+      </indexterm></para>
+
+    <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+    visualiser une liste de Messages de rapports établis et sauvegardés par
+    des utilisateurs de la banque, n’ayant pas encore été soumis aux clients,
+    soit parce que l’utilisateur à l’origine de la saisie n’a pas tenté de les
+    soumettre, soit parce qu’il ne disposait pas des privilèges
+    suffisants.</para>
+
+    <para role="TEXT"><graphic fileref="./images/BUG_MidOff_pending_edit.jpg"
+    width="160mm"/>Cliquez sur le lien <emphasis role="bold">Options de
+    recherche</emphasis> pour afficher les champs pouvant être utilisés pour
+    filtrer la liste. Ne remplissez que les champs requis pour le filtre. Les
+    colonnes de la liste qui en résulte affichent les champs <xi:include
+    href="../entities_en.xml" xpointer="System_ID"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/>, <guilabel
+    moreinfo="none">Société, Devise</guilabel>, <guilabel
+    moreinfo="none">Montant, Nom de l’utilisateur</guilabel> (de la personne à
+    l’origine de la création du message), <guilabel
+    moreinfo="none">Saisie</guilabel>et <emphasis
+    role="bold">Statut</emphasis> de chaque message.</para>
+
+    <para role="TEXT">Cliquez sur la colonne <emphasis role="bold">
+    <xi:include href="../entities_en.xml" xpointer="System_ID"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></emphasis> de l’entrée
+    nécessaire pour l’ouvrir aux fins d’autres modifications.</para>
+  </section>
+
+  <section role="ITEM">
+    <title>Enregistrements en attente – Récupérer les éléments non
+    signés</title>
+
+    <para role="TEXT">Cette option permet à l’utilisateur de compléter un
+    message de rapports qu’un utilisateur a déjà commencé sans avoir pu le
+    soumettre, pour le soumettre par un utilisateur autorisé.<indexterm>
+        <primary>Récupérer</primary>
+
+        <secondary>Enregistrements en attente non signés</secondary>
+      </indexterm><indexterm>
+        <primary>Enregistrements en attente</primary>
+
+        <secondary>Récupérer des éléments non signés</secondary>
+      </indexterm><indexterm>
+        <primary>Récupérer des éléments non signés</primary>
+
+        <secondary>Enregistrements en attente</secondary>
+      </indexterm></para>
+
+    <para role="TEXT">Une fois cette option sélectionnée, vous pourrez
+    visualiser une liste de messages de rapports établis et sauvegardés par
+    des utilisateurs de la banque, n’ayant pu les soumettre aux clients parce
+    qu’ils ne disposaient pas des privilèges suffisants. Les enregistrements
+    simplement sauvegardés sans tentative d’envoi ne sont pas inclus.</para>
+
+    <para role="TEXT"><graphic
+    fileref="./images/BUG_MidOff_pending_unsigned.jpg" width="160mm"/></para>
+
+    <para role="TEXT">Cliquez sur le lien <emphasis role="bold">Options de
+    recherche</emphasis> pour afficher les champs pouvant être utilisés pour
+    filtrer la liste. Ne remplissez que les champs requis pour le
+    filtre.</para>
+
+    <para role="TEXT">Cliquez sur la colonne <emphasis role="bold">
+    <xi:include href="../entities_en.xml" xpointer="System_ID"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/></emphasis> de l’entrée
+    nécessaire pour l’ouvrir dans un mode non modifiable, afin de consulter
+    les données et d’effectuer la soumission. Si l’habilitation suffisante est
+    attribuée dans le profil des utilisateurs, plusieurs enregistrements
+    peuvent être soumis en une seule opération directement à partir de la
+    liste. Chaque enregistrement dans la liste présente une case qui doit être
+    cochée pour le sélectionner. Un bouton <emphasis
+    role="bold">Soumettre</emphasis> à la fin de la page soumet tous les
+    enregistrements sélectionnés.</para>
+
+    <para role="TEXT">Le résultat de l’action est alors renvoyé, avec une
+    liste d’enregistrements qui a convenablement été transmise aux clients,
+    ainsi qu’une liste d’enregistrements dont la validation a à nouveau
+    échoué. La liste actualisée des enregistrements non signés s’affiche à
+    nouveau.</para>
+  </section>
+</section>

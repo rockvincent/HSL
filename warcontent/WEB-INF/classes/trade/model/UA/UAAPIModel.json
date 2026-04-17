@@ -1,0 +1,1495 @@
+{
+	"channelsId": {
+		"read_api_field": "ref_id"
+	},
+	"channelReference": "ref_id",
+	"beneficiaryReference": "beneficiary_reference",
+	"tnxAmt": "tnx_amt",
+	"confirmationBankName": {
+		"write_api_field": "confirming_bank_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "confirming_bank",
+			"field": "name"
+		}
+	},
+	"confirmationBankAbbvName": {
+		"write_api_field": "confirming_bank_abbv_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "confirming_bank",
+			"field": "abbv_name"
+		}
+	},
+	"confirmationPartySwiftCode": {
+		"write_api_field": "confirming_bank_iso_code",
+		"read_api_field": {
+			"type": "complex",
+			"section": "confirming_bank",
+			"field": "iso_code"
+		}
+	},
+	"confirmationBankFirstAddress": {
+		"write_api_field": "confirming_bank_address_line_1",
+		"read_api_field": {
+			"type": "complex",
+			"section": "confirming_bank",
+			"field": "address_line_1"
+		}
+	},
+	"confirmationBankSecondAddress": {
+		"write_api_field": "confirming_bank_address_line_2",
+		"read_api_field": {
+			"type": "complex",
+			"section": "confirming_bank",
+			"field": "address_line_2"
+		}
+	},
+	"confirmationBankThirdAddress": {
+		"write_api_field": "confirming_bank_dom",
+		"read_api_field": {
+			"type": "complex",
+			"section": "confirming_bank",
+			"field": "dom"
+		}
+	},
+	"confirmationBankFourthAddress": {
+		"write_api_field": "confirming_bank_address_line_4",
+		"read_api_field": {
+			"type": "complex",
+			"section": "confirming_bank",
+			"field": "address_line_4"
+		}
+	},
+	"returnComments": {
+	"write_api_field": "return_comments",
+    "read_api_field": {
+      "type": "complex",
+      "section": "return_comments",
+      "field": "text"
+    }
+   },
+	"applicantDom": "applicant_dom",
+	"bgTypeDetails": "bg_type_details",
+	"inpDttm": "inp_dttm",
+	"beneficiaryName": "beneficiary_name",
+	"releaseDttm": "release_dttm",
+	"bankComments": "bo_comment",
+	"boInpDttm": "bo_inp_dttm",
+	"subProductCode": "sub_product_code",
+	"issuingBankTypeCode": "issuing_bank_type_code",
+	"beneficiaryEntity": "beneficiary_name",
+	"beneficiaryFirstAddress": "beneficiary_address_line_1",
+	"beneficiarySecondAddress": "beneficiary_address_line_2",
+	"beneficiaryThirdAddress": "beneficiary_dom",
+	"beneficiaryFourthAddress": "beneficiary_address_line_4",
+	"brCurCode": "bg_cur_code",
+	"brCurDisplay":{
+  	 "read_api_field":"bg_cur_code"
+  	},
+	"brAvailCurCode": "bg_cur_code",
+	"brAmt": "bg_amt",
+	"brLiabAmt": "bg_liab_amt",
+	"brAvailableAmt": "bg_available_amt",
+	"advSendMode": "adv_send_mode",
+	"advSendModeText": "adv_send_mode_text",
+	"inpUserId": "inp_user_id",
+	"brIssDateTypeCode": "iss_date_type_code",
+	"bgIssDateTypeDetails": "iss_date_type_details",
+	"feesAndCharges": {
+    "read_api_field": {
+      "type": "array",
+      "section": "charges",
+      "field": {
+        "type": "array",
+        "section": "charge",
+        "fieldsMap": {
+			"feesChargeType": {"name": "chrg_code", "codeId": "N006"},
+			"description": "additional_comment",
+			"cur": "cur_code",
+			"amount": "amt",
+			"Status": {"name": "status", "codeId": "N057"}
+			}
+	      }
+	    }
+	  },
+	"linkedLicenses": {
+		"write_api_field": {
+			"type": "complex",
+			"field": "linked_licenses"
+		},
+		"read_api_field": {
+			"type": "json",
+			"field": "linked_licenses"
+		}
+	},
+	"brTolerancePositivePct": "tolerance_positive_pct",
+	"brToleranceNegativePct": "tolerance_negative_pct",
+	"bgTypeCode": "bg_type_code",
+	"companyName": {
+		"write_api_field":"company_name",
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "company_full_name"
+		}
+	},
+	"releaseDate": "release_dttm",
+	"parentReference": {
+		"write_api_field": "parent_ref_id",
+		"read_api_field": {
+			"type": "complex",
+			"section": "cross_references",
+			"field": {
+				"type": "complex",
+				"section": "cross_reference",
+				"field": "ref_id"
+			}
+		}
+	},
+	"applicantEntity": "entity",
+	"applicantName": "applicant_name",
+	"applicantFirstAddress": "applicant_address_line_1",
+	"applicantSecondAddress": "applicant_address_line_2",
+	"applicantThirdAddress": "applicant_dom",
+	"applicantFourthAddress": "applicant_address_line_4",
+	"boReleaseUserId": "bo_release_user_id",
+	"issDate": "iss_date",
+	"reportingStatus": "prod_stat_code",
+	"bgAvailableAmt": "bg_available_amt",
+	"advisingBankName": {
+		"write_api_field": "advising_bank_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advising_bank",
+			"field": "name"
+		}
+	},
+	"advisingBankAbbvName": {
+		"write_api_field": {
+			"type": "complex",
+			"section": "advising_bank",
+			"field": "abbv_name"
+		}
+	},
+	"advisingBankFirstAddress": {
+		"write_api_field": "advising_bank_address_line_1",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advising_bank",
+			"field": "address_line_1"
+		}
+	},
+	"advisingBankSecondAddress": {
+		"write_api_field": "advising_bank_address_line_2",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advising_bank",
+			"field": "address_line_2"
+		}
+	},
+	"advisingBankThirdAddress": {
+		"write_api_field": "advising_bank_dom",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advising_bank",
+			"field": "dom"
+		}
+	},
+	"advisingBankFourthAddress": {
+		"write_api_field": "advising_bank_address_line_4",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advising_bank",
+			"field": "address_line_4"
+		}
+	},
+	"advisingswiftCode": {
+		"write_api_field": "advising_bank_iso_code",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advising_bank",
+			"field": "iso_code"
+		}
+	},
+	"bgExpEvent": "exp_event",
+	"beneficiaryAbbvName": "beneficiary_abbv_name",
+	"issuingBankName": {
+		"write_api_field": "issuing_bank_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "name"
+		}
+	},
+	"issuingBankAbbvName": {
+		"write_api_field": "issuing_bank_abbv_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "abbv_name"
+		}
+	},
+	"issuingBankSwiftCode": {
+		"write_api_field": "issuing_bank_iso_code",
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "iso_code"
+		}
+	},
+	"issuingBankFirstAddress": {
+		"write_api_field": "issuing_bank_address_line_1",
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "address_line_1"
+		}
+	},
+	"issuingBankSecondAddress": {
+		"write_api_field": "issuing_bank_address_line_2",
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "address_line_2"
+		}
+	},
+	"issuingBankThirdAddress": {
+		"write_api_field": "issuing_bank_dom",
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "dom"
+		}
+	},
+	"issuingBankFourthAddress": {
+		"write_api_field": "issuing_bank_address_line_4",
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "address_line_4"
+		}
+	},
+	"adviceThroughswiftCode": {
+		"write_api_field": "advisethru_bank_iso_code",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advisethru_bank",
+			"field": "iso_code"
+		}
+	},
+	"adviceThroughName": {
+		"write_api_field": "advisethru_bank_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advisethru_bank",
+			"field": "name"
+		}
+	},
+	"adviceThroughAbbvName": {
+		"write_api_field": "advisethru_bank_abbv_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advisethru_bank",
+			"field": "abbv_name"
+		}
+	},
+	"adviceThroughFirstAddress": {
+		"write_api_field": "advisethru_bank_address_line_1",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advisethru_bank",
+			"field": "address_line_1"
+		}
+	},
+	"adviceThroughSecondAddress": {
+		"write_api_field": "advisethru_bank_address_line_2",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advisethru_bank",
+			"field": "address_line_2"
+		}
+	},
+	"adviceThroughThirdAddress": {
+		"write_api_field": "advisethru_bank_dom",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advisethru_bank",
+			"field": "dom"
+		}
+	},
+	"adviceThroughFourthAddress": {
+		"write_api_field": "advisethru_bank_address_line_4",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advisethru_bank",
+			"field": "address_line_4"
+		}
+	},
+	"advisingBankReference": {
+		"write_api_field": "advising_bank_reference",
+		"read_api_field": {
+			"type": "complex",
+			"section": "advising_bank",
+			"field": "reference"
+		}
+	},
+	
+	"counterPartyList": "req_conf_party",
+	"shipmentForm": "ship_from",
+	"shipmentTo": "ship_to",
+	"shipmentPlaceOfLoading": "ship_loading",
+	"shipmentPlaceOfDischarge": "ship_discharge",
+	"shipmentLastDate": "last_ship_date",
+	"partialshipmentvalue": "part_ship_detl",
+	"transhipmentvalue": "tran_ship_detl",
+	"shipmentPeriodvalue": "ship_period",
+    "shipmentName": "ship_name",
+    "shipmentEarliestDate": "earliest_ship_date",
+	"incoTermsRules": "inco_term_year",
+	"purchaseTermsValue": "inco_term",
+	"namedPlace": "inco_place",
+	"creditAvailableOptions": "cr_avl_by_code",
+	"contractReference": "contract_ref",
+	"contractDate": "contract_date",
+	"contractAmt": "contract_amt",
+	"contractCurCode": "contract_cur_code",
+	"contractPct": "contract_pct",
+	"UaPaymentDetailsBankEntity": {
+		"write_api_field": "credit_available_with_bank_type",
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "credit_available_with_bank_type"
+		}
+	},
+	"UaPaymentDetailsBankName": {
+		"write_api_field": "credit_available_with_bank_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "credit_available_with_bank",
+			"field": "name"
+		}
+	},
+	"UaPaymentDetailsBankAbbvName": {
+		"write_api_field": "credit_available_with_bank_abbv_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "credit_available_with_bank",
+			"field": "abbv_name"
+		}
+	},
+	"UaPaymentDetailsBankFirstAddress": {
+		"write_api_field": "credit_available_with_bank_address_line_1",
+		"read_api_field": {
+			"type": "complex",
+			"section": "credit_available_with_bank",
+			"field": "address_line_1"
+		}
+	},
+	"UaPaymentDetailsBankSecondAddress": {
+		"write_api_field": "credit_available_with_bank_address_line_2",
+		"read_api_field": {
+			"type": "complex",
+			"section": "credit_available_with_bank",
+			"field": "address_line_2"
+		}
+	},
+	"UaPaymentDetailsBankThirdAddress": {
+		"write_api_field": "credit_available_with_bank_dom",
+		"read_api_field": {
+			"type": "complex",
+			"section": "credit_available_with_bank",
+			"field": "dom"
+		}
+	},
+	"UaPaymentDetailsBankFourthAddress": {
+		"write_api_field": "credit_available_with_bank_address_line_4",
+		"read_api_field": {
+			"type": "complex",
+			"section": "credit_available_with_bank",
+			"field": "address_line_4"
+		}
+	},
+	"bgExpDate": "exp_date",
+	"transmissionMode": "adv_send_mode",
+	"requestedDate": "appl_date",
+	"bgAmdDetails": "amd_details",
+	"bgNarrativeAdditionalAmount": "narrative_additional_amount",
+	"bgNarrativeCancellation":  "narrative_cancellation",
+	"narrativeTransferConditions": "narrative_transfer_conditions",
+	"bgNarrativeUnderlyingTransactionDetails": "narrative_underlying_transaction_details",
+	"shipmentPeriodText": "narrative_shipment_period",
+	"bgNarrativePresentationInstructions":"narrative_presentation_instructions",
+	"bgNarrativeTextUndertaking": "narrative_text_undertaking",
+	"bgNarrativeUndertakingTermsAndConditions":"narrative_undertaking_terms_and_conditions",
+	"amendmentNo":"amd_no",
+	"recipientBankAbbvName": {
+		"write_api_field": "recipient_bank_abbv_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "recipient_bank",
+			"field": "abbv_name"
+		}
+	},
+	"recipientBankName": {
+		"write_api_field": "recipient_bank_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "recipient_bank",
+			"field": "name"
+		}
+	},
+	"issuingBankCharges": "open_chrg_brn_by_code",
+	"bankReferenceView": "bo_ref_id",
+	"bgExpDateTypeCode": "exp_date_type_code",
+	"issuerReferenceList": "applicant_reference",
+	"issuserBankRef": "issuing_bank_reference",
+	"AdviseDate": "advise_date",
+	"customerReference": "cust_ref_id",
+	"productCode": "product_code",
+	"formOfUndertaking": "sub_product_code",
+	"contractNarrative": "contract_narrative",
+	"expiryDate": "exp_date",
+	"entity": "entity",
+	"applicantReference": "applicant_reference",
+	"applicationDate": "appl_date",
+	"purposeUI": "purpose",
+	"customerInstructionText": "free_format_text",
+	"bgAmt": "bg_amt",
+	"confCharges": "conf_chrg_brn_by_code",
+	"corrCharges": "corr_chrg_brn_by_code",
+	"additionalCustRef": "additional_cust_ref",
+	"uaExpDateTypeCode": "exp_date_type_code",
+	"applicantname": "applicant_name",
+	"companyId": "company_id",
+	"systemID": "ref_id",
+	"reauthPerform": "reauth_perform",
+	"reauthPwd": "reauth_password",
+	"bgSubProductCode": "sub_product_code",
+	"amount": "bg_amt",
+	"currency": "bg_cur_code",
+	"bankReference": "bo_ref_id",
+	"transactionStatus": "transactionStatus",
+	"attids": "attids",
+	"attachmentsAvailable": "attachmentsAvailable",
+	"clientSideEnc": "clientSideEncryption",
+	"attachments": "attachments",
+	"actionRequired": "action_req_code",
+	"consentResponseValue": "sub_tnx_type_code",
+	"prodStatCode": "prod_stat_code",
+	"bgGovernCountry": "bg_govern_country",
+	"bgGovernCountrySubdiv":"bg_govern_country_subdiv",
+	"bgGovernText": "bg_govern_text",
+		"bgNarrativeSupplementAmount": {
+	"read_api_field": "narrative_additional_amount"
+	},
+	"bgDemandIndicator": "bg_demand_indicator",
+	"bgTransferIndicator": "ntrf_flag",
+	"bgRule": "bg_rule",
+	"bgRuleOther": "bg_rule_other",
+	"bg_text_type_code": "bgTextTypeCode",
+	"bgTextTypeDetails": "bg_text_type_details",
+	"bgTextLanguage": "text_language",
+	"bgTextLanguageOther": "text_language_other",
+	"bgTextDetailsCode": "bg_text_details_code",
+	"bgRenewalType": "renewal_type",
+	"bgRenewOnCode": "renew_on_code",
+	"bgRenewalCalendarDate": "renewal_calendar_date",
+	"bgRenewForNb": "renew_for_nb",
+	"bgRenewForPeriod": "renew_for_period",
+	"bgRollingDayInMonth": "rolling_day_in_month",
+	"bgRollingRenewOnCode": "rolling_renew_on_code",
+	"bgRollingRenewForNb": "rolling_renew_for_nb",
+	"bgRollingRenewForPeriod": "rolling_renew_for_period",
+	"bgRollingRenewalNb": "rolling_renewal_nb",
+	"bgFinalExpiryDate": "final_expiry_date",
+	"bgAdviseRenewalDaysNb": "advise_renewal_days_nb",
+	"bgRenewAmtCode": "renew_amt_code",
+	"bgRollingCancellationDays": "rolling_cancellation_days",
+	"parentTnxId": "parent_tnx_id",
+	"tenderExpiryDate": "tender_expiry_date",
+	"bgVariationType": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "type"
+		}
+	},
+	"crossRefParentTnxId": {
+  	"read_api_field": {
+  	  "type": "complex",
+      "section": "cross_references",
+      "field": {
+      	"type": "complex",
+        "section": "cross_reference",
+        "field": "tnx_id"
+      }
+  	}
+  },
+	"bgOperationType": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "type"
+		}
+	},
+	"bgVariationFirstDate": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "first_date"
+		}
+	},
+	"bgAdviseDaysSwitch": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "advise_flag"
+		}
+	},	
+	"bgAdviseDaysPriorNb": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "advise_reduction_days"
+		}
+	},
+	"bgVariationFrequency": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "frequency"
+		}
+	},
+	"bgVariationPeriod": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "period"
+		}
+	},
+	"bgMaximumNbVariation": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "maximum_nb_days"
+		}
+	},
+	"bgVariationDayInMonth": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "day_in_month"
+		}
+	},
+	"bgVariationPct": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "percentage"
+		}
+	},
+	"bgVariationCurCode": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "cur_code"
+		}
+	},
+	"bgVariationAmt": {
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "amount"
+		}
+	},
+   "irregularVariations":{
+   		"read_api_field": {
+			"type": "array",
+			"section": "variation",
+			"field": {
+				"type": "array",
+				"section": "variation_line_item",
+				"field": [
+					"operation",
+					"first_date",
+					"percentage",
+					"cur_code",
+					"amount",
+					"type",
+					"advise_flag",
+					"advise_reduction_days",
+					"maximum_nb_days",
+					"frequency",
+					"period",
+					"day_in_month"
+				]
+			}
+		}
+   },
+	"transactionType": "tnx_type_code",
+	"bgDeliveryTo": "delivery_to",
+	"bgDeliveryToOther": "delivery_to_other",
+	"bgDelvOrgUndertaking": "delv_org_undertaking",
+	"bgDelvOrgUndertakingText": "delv_org_undertaking_text",
+	"expiryEvent" : "exp_event",
+	"bgApproxExpiryDate": "approx_expiry_date",
+	"bgProjectedExpiryDate": "projected_expiry_date",
+	"cfmInstCode": "cfm_inst_code",
+	"subTransactionType": "sub_tnx_type_code",
+	"subTnxTypeCode":"sub_tnx_type_code",
+	"customerInstruction": "free_format_text",
+	"documentRef": "doc_ref_no",
+	"maturityDate": "maturity_date",
+	"lastAnswerDate": "latest_response_date",
+	"documentAmount": {
+  		"read_api_field": "tnx_amt"
+ 	 },
+	"docAmount": {
+  		"read_api_field": "tnx_amt"
+  	},
+	"docCurCode": "bg_cur_code",
+  	"documentCurrency": "bg_cur_code",
+  	"customerReleaseDate": "release_dttm",
+  	"boReleaseDate":"bo_release_dttm",
+  	"actualReleaseDate": {
+  		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "bo_release_dttm"
+		}
+ 	},
+	"customerInstructions":"free_format_text",
+	"disposalInstructions": "sub_tnx_type_code",
+       "consentResponse": {
+	  	"read_api_field": "sub_tnx_type_code"
+	  },
+	"fileUploadTable": {
+    "read_api_field": "attachments"
+  	},
+  "bankAttachmentTable": {
+  	"read_api_field": "attachments"
+  },
+  "TnxTypeCode": "tnx_type_code",
+  "liabAmount": "bg_outstanding_amt",
+  "increaseAmount": "tnx_amt",
+  "decreaseAmount": "tnx_amt",
+  "decreaseCurrency": "bg_cur_code",
+  "increaseCurrency": "bg_cur_code",
+   "confirmationBankdepartment": {
+    "write_api_field": "confirming_bank_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "department"
+    }
+  },
+  "confirmationBanksubDepartment": {
+    "write_api_field": "confirming_bank_sub_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "sub_department"
+    }
+  },
+  "confirmationBankdistrictName": {
+    "write_api_field": "confirming_bank_district_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "district_name"
+    }
+  },
+  "confirmationBankstreetName": {
+    "write_api_field": "confirming_bank_street_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "street_name"
+    }
+  },
+  "confirmationBankbuildingNumber": {
+    "write_api_field": "confirming_bank_building_number",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "building_number"
+    }
+  },
+  "confirmationBankbuildingName": {
+    "write_api_field": "confirming_bank_building_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "building_name"
+    }
+  },
+  "confirmationBankfloor": {
+    "write_api_field": "confirming_bank_floor",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "floor"
+    }
+  },
+  "confirmationBankpostBox": {
+    "write_api_field": "confirming_bank_post_box",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "post_box"
+    }
+  },
+  "confirmationBankroom": {
+    "write_api_field": "confirming_bank_room",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "room"
+    }
+  },
+  "confirmationBankpostCode": {
+    "write_api_field": "confirming_bank_post_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "post_code"
+    }
+  },
+  "confirmationBanktownName": {
+    "write_api_field": "confirming_bank_town_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "town_name"
+    }
+  },
+  "confirmationBanktownLocation": {
+    "write_api_field": "confirming_bank_town_location_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "town_location_name"
+    }
+  },
+  "confirmationBankcountrySubDiv": {
+    "write_api_field": "confirming_bank_country_sub_division",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "country_sub_division"
+    }
+  },
+  "confirmationBankLEI": {
+    "write_api_field": "confirming_bank_lei_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "lei_code"
+    }
+  },
+  "confirmationBankcountry": {
+    "write_api_field": "confirming_bank_country",
+    "read_api_field": {
+      "type": "complex",
+      "section": "confirming_bank",
+      "field": "country"
+    }
+  },
+   "advisingBankdepartment": {
+    "write_api_field": "advising_bank_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "department"
+    }
+  },
+  "advisingBanksubDepartment": {
+    "write_api_field": "advising_bank_sub_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "sub_department"
+    }
+  },
+  "advisingBankdistrictName": {
+    "write_api_field": "advising_bank_district_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "district_name"
+    }
+  },
+  "advisingBankstreetName": {
+    "write_api_field": "advising_bank_street_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "street_name"
+    }
+  },
+  "advisingBankbuildingNumber": {
+    "write_api_field": "advising_bank_building_number",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "building_number"
+    }
+  },
+  "advisingBankbuildingName": {
+    "write_api_field": "advising_bank_building_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "building_name"
+    }
+  },
+  "advisingBankfloor": {
+    "write_api_field": "advising_bank_floor",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "floor"
+    }
+  },
+  "advisingBankpostBox": {
+    "write_api_field": "advising_bank_post_box",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "post_box"
+    }
+  },
+  "advisingBankroom": {
+    "write_api_field": "advising_bank_room",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "room"
+    }
+  },
+  "advisingBankpostCode": {
+    "write_api_field": "advising_bank_post_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "post_code"
+    }
+  },
+  "advisingBanktownName": {
+    "write_api_field": "advising_bank_town_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "town_name"
+    }
+  },
+  "advisingBanktownLocation": {
+    "write_api_field": "advising_bank_town_location_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "town_location_name"
+    }
+  },
+  "advisingBankcountrySubDiv": {
+    "write_api_field": "advising_bank_country_sub_division",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "country_sub_division"
+    }
+  },
+  "advisingBankLEI": {
+    "write_api_field": "advising_bank_lei_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "lei_code"
+    }
+  },
+  "advisingBankcountry": {
+    "write_api_field": "advising_bank_country",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advising_bank",
+      "field": "country"
+    }
+  },
+  "issuingBankdepartment": {
+    "write_api_field": "issuing_bank_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "department"
+    }
+  },
+  "issuingBanksubDepartment": {
+    "write_api_field": "issuing_bank_sub_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "sub_department"
+    }
+  },
+  "issuingBankdistrictName": {
+    "write_api_field": "issuing_bank_district_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "district_name"
+    }
+  },
+  "issuingBankstreetName": {
+    "write_api_field": "issuing_bank_street_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "street_name"
+    }
+  },
+  "issuingBankbuildingNumber": {
+    "write_api_field": "issuing_bank_building_number",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "building_number"
+    }
+  },
+  "issuingBankbuildingName": {
+    "write_api_field": "issuing_bank_building_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "building_name"
+    }
+  },
+  "issuingBankfloor": {
+    "write_api_field": "issuing_bank_floor",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "floor"
+    }
+  },
+  "issuingBankpostBox": {
+    "write_api_field": "issuing_bank_post_box",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "post_box"
+    }
+  },
+  "issuingBankroom": {
+    "write_api_field": "issuing_bank_room",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "room"
+    }
+  },
+  "issuingBankpostCode": {
+    "write_api_field": "issuing_bank_post_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "post_code"
+    }
+  },
+  "issuingBanktownName": {
+    "write_api_field": "issuing_bank_town_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "town_name"
+    }
+  },
+  "issuingBanktownLocation": {
+    "write_api_field": "issuing_bank_town_location_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "town_location_name"
+    }
+  },
+  "issuingBankcountrySubDiv": {
+    "write_api_field": "issuing_bank_country_sub_division",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "country_sub_division"
+    }
+  },
+  "issuingBankLEI": {
+    "write_api_field": "issuing_bank_lei_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "lei_code"
+    }
+  },
+  "issuingBankcountry": {
+    "write_api_field": "issuing_bank_country",
+    "read_api_field": {
+      "type": "complex",
+      "section": "issuing_bank",
+      "field": "country"
+    }
+  },
+   "adviceThroughdepartment": {
+    "write_api_field": "advisethru_bank_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "department"
+    }
+  },
+  "adviceThroughsubDepartment": {
+    "write_api_field": "advisethru_bank_sub_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "sub_department"
+    }
+  },
+  "adviceThroughdistrictName": {
+    "write_api_field": "advisethru_bank_district_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "district_name"
+    }
+  },
+  "adviceThroughstreetName": {
+    "write_api_field": "advisethru_bank_street_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "street_name"
+    }
+  },
+  "adviceThroughbuildingNumber": {
+    "write_api_field": "advisethru_bank_building_number",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "building_number"
+    }
+  },
+  "adviceThroughbuildingName": {
+    "write_api_field": "advisethru_bank_building_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "building_name"
+    }
+  },
+  "adviceThroughfloor": {
+    "write_api_field": "advisethru_bank_floor",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "floor"
+    }
+  },
+  "adviceThroughpostBox": {
+    "write_api_field": "advisethru_bank_post_box",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "post_box"
+    }
+  },
+  "adviceThroughroom": {
+    "write_api_field": "advisethru_bank_room",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "room"
+    }
+  },
+  "adviceThroughpostCode": {
+    "write_api_field": "advisethru_bank_post_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "post_code"
+    }
+  },
+  "adviceThroughtownName": {
+    "write_api_field": "advisethru_bank_town_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "town_name"
+    }
+  },
+  "adviceThroughtownLocation": {
+    "write_api_field": "advisethru_bank_town_location_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "town_location_name"
+    }
+  },
+  "adviceThroughcountrySubDiv": {
+    "write_api_field": "advisethru_bank_country_sub_division",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "country_sub_division"
+    }
+  },
+  "adviceThroughLEI": {
+    "write_api_field": "advisethru_bank_lei_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "lei_code"
+    }
+  },
+  "adviceThroughcountry": {
+    "write_api_field": "advisethru_bank_country",
+    "read_api_field": {
+      "type": "complex",
+      "section": "advisethru_bank",
+      "field": "country"
+    }
+  },
+   "applicantLEI": "applicant_lei",
+  "applicanttownName": {
+    "write_api_field": "applicant_address_town_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "town_name"
+    }
+  },
+  "applicantstreetName": {
+    "write_api_field": "applicant_address_street_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "street_name"
+    }
+  },
+  "applicantpostCode": {
+    "write_api_field": "applicant_address_post_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "post_code"
+    }
+  },
+  "applicantdistrictName": {
+    "write_api_field": "applicant_address_district_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "district_name"
+    }
+  },
+  "applicantcountrySubDiv": {
+    "write_api_field": "applicant_address_country_sub_division",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "country_sub_division"
+    }
+  },
+  "applicantdepartment": {
+    "write_api_field": "applicant_address_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "department"
+    }
+  },
+  "applicantcountry": "applicant_country",
+  "applicantsubDepartment": {
+    "write_api_field": "applicant_address_sub_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "sub_department"
+    }
+  },
+  "applicantbuildingNumber": {
+    "write_api_field": "applicant_address_building_number",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "building_number"
+    }
+  },
+  "applicantbuildingName": {
+    "write_api_field": "applicant_address_building_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "building_name"
+    }
+  },
+  "applicantfloor": {
+    "write_api_field": "applicant_address_floor",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "floor"
+    }
+  },
+  "applicantpostBox": {
+    "write_api_field": "applicant_address_post_box",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "post_box"
+    }
+  },
+  "applicantroom": {
+    "write_api_field": "applicant_address_room",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "room"
+    }
+  },
+  "applicanttownLocation": {
+    "write_api_field": "applicant_address_town_location_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "applicant_address",
+      "field": "town_location_name"
+    }
+  },
+   "beneficiaryLEI": "beneficiary_lei",
+  "beneficiarytownName": {
+    "write_api_field": "beneficiary_address_town_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "town_name"
+    }
+  },
+  "beneficiarystreetName": {
+    "write_api_field": "beneficiary_address_street_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "street_name"
+    }
+  },
+  "beneficiarypostCode": {
+    "write_api_field": "beneficiary_address_post_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "post_code"
+    }
+  },
+  "beneficiarydistrictName": {
+    "write_api_field": "beneficiary_address_district_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "district_name"
+    }
+  },
+  "beneficiarycountrySubDiv": {
+    "write_api_field": "beneficiary_address_country_sub_division",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "country_sub_division"
+    }
+  },
+  "beneficiarydepartment": {
+    "write_api_field": "beneficiary_address_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "department"
+    }
+  },
+  "beneficiarysubDepartment": {
+    "write_api_field": "beneficiary_address_sub_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "sub_department"
+    }
+  },
+  "beneficiarybuildingNumber": {
+    "write_api_field": "beneficiary_address_building_number",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "building_number"
+    }
+  },
+  "beneficiarybuildingName": {
+    "write_api_field": "beneficiary_address_building_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "building_name"
+    }
+  },
+  "beneficiaryfloor": {
+    "write_api_field": "beneficiary_address_floor",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "floor"
+    }
+  },
+  "beneficiarypostBox": {
+    "write_api_field": "beneficiary_address_post_box",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "post_box"
+    }
+  },
+  "beneficiaryroom": {
+    "write_api_field": "beneficiary_address_room",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "room"
+    }
+  },
+  "beneficiarytownLocation": {
+    "write_api_field": "beneficiary_address_town_location_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "beneficiary_address",
+      "field": "town_location_name"
+    }
+  },
+  "beneficiarycountry": "beneficiary_country",
+  
+ 
+ "UaPaymentDetailsBankdepartment": {
+    "write_api_field": "credit_available_with_bank_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "department"
+    }
+  },
+  "UaPaymentDetailsBanksubDepartment": {
+    "write_api_field": "credit_available_with_bank_sub_department",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "sub_department"
+    }
+  },
+  "UaPaymentDetailsBankdistrictName": {
+    "write_api_field": "credit_available_with_bank_district_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "district_name"
+    }
+  },
+  "UaPaymentDetailsBankstreetName": {
+    "write_api_field": "credit_available_with_bank_street_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "street_name"
+    }
+  },
+  "UaPaymentDetailsBankbuildingNumber": {
+    "write_api_field": "credit_available_with_bank_building_number",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "building_number"
+    }
+  },
+  "UaPaymentDetailsBankbuildingName": {
+    "write_api_field": "credit_available_with_bank_building_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "building_name"
+    }
+  },
+  "UaPaymentDetailsBankfloor": {
+    "write_api_field": "credit_available_with_bank_floor",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "floor"
+    }
+  },
+  "UaPaymentDetailsBankpostBox": {
+    "write_api_field": "credit_available_with_bank_post_box",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "post_box"
+    }
+  },
+  "UaPaymentDetailsBankroom": {
+    "write_api_field": "credit_available_with_bank_room",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "room"
+    }
+  },
+  "UaPaymentDetailsBankpostCode": {
+    "write_api_field": "credit_available_with_bank_post_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "post_code"
+    }
+  },
+  "UaPaymentDetailsBanktownName": {
+    "write_api_field": "credit_available_with_bank_town_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "town_name"
+    }
+  },
+  "UaPaymentDetailsBanktownLocation": {
+    "write_api_field": "credit_available_with_bank_town_location_name",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "town_location_name"
+    }
+  },
+  "UaPaymentDetailsBankcountrySubDiv": {
+    "write_api_field": "credit_available_with_bank_country_sub_division",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "country_sub_division"
+    }
+  },
+  "UaPaymentDetailsBankLEI": {
+    "write_api_field": "credit_available_with_bank_lei_code",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "lei_code"
+    }
+  },
+  "UaPaymentDetailsBankcountry": {
+    "write_api_field": "credit_available_with_bank_country",
+    "read_api_field": {
+      "type": "complex",
+      "section": "credit_available_with_bank",
+      "field": "country"
+    }
+  }
+ 
+}

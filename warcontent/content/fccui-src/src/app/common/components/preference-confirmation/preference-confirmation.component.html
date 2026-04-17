@@ -1,0 +1,42 @@
+<ng-container class="flex-container">
+  <button role="button"  
+  mat-icon-button class="close-button" 
+  tabindex="-1">
+  <mat-icon class="close-icon" role="img"
+  (click)="onCancel()"
+  (keypress)="onCancel()" tabindex="0" 
+  aria-label="{{ 'close' | translate }}" 
+  aria-hidden="false"
+  title="{{ 'close' | translate }}" >close</mat-icon>
+  </button>
+  <h1 mat-dialog-title class="moredetails" [ngClass]="setDirections('className', '')" [dir]="dir">
+  {{filterPreferenceTitle | translate}}</h1>
+  <mat-dialog-content class="mat-typography no-scrollbar" [dir]="dir">
+    <!-- <div class=""> -->
+      <!-- <span aria-hidden="true">{{ filterPreferenceTitle | translate}}</span> -->
+      <span class="base-label" role="text" tabindex="0" name="rate" >{{ filterPreferenceTitle | translate}}</span>
+    <!-- </div> -->
+    <form [formGroup]="filterPreferenceForm" (ngSubmit)="submitDashboardName()" >
+          <span class="ui-float-label implementation">
+          <input role="textbox" id="float-input" type="text" 
+          attr.aria-label="{{'filterPreferenceName' | translate}}"
+          OnFocusInput="true" (ngModelChange)="onKeyUpInput($event)"
+          [maxlength]="preferenceValidationMaxLen"
+          [minlength]="preferenceValidationMinLen" formControlName="filterPreferenceName" 
+          (focus)="onFocusInput()"
+           pInputText >
+          </span>
+      <div class="chk-box" role="checkbox">
+        <mat-checkbox name = "group2" formControlName="PreferenceCheckBox"> {{'defaultPreference' | translate}} </mat-checkbox> 
+      </div>
+      <div *ngIf="errorState" class="chk-box">
+        <p class="fcc-error-message">{{errorMessage}}</p>
+      </div>
+      <br>
+      <div class="p-justify-end buttonDisplay" attr.aria-label="{{'saveBtn' | translate}}">
+        <button role="button"  styleClass="saveBtn" tabindex="0" pButton type="submit" class="ui-button-rounded"
+        label="{{'saveBtn' | translate}}" ></button>
+      </div>
+      </form>
+  </mat-dialog-content>
+  </ng-container>

@@ -1,0 +1,16 @@
+<div class ="dialogContainer" dir = {{dir}}>
+  <div class ="title">
+    <h2 mat-dialog-title aria-live="polite" >{{data.title}}</h2>
+    <button role="button"  mat-icon-button class="close-button" class ="closeIcon" (click)="onClickclose()" attr.aria-label="{{'close' | translate}}" title="{{'close' | translate}}">
+      <mat-icon class="close-icon">close</mat-icon>
+  </button>
+  </div>
+  <div class ="message">
+    <mat-dialog-content aria-live="polite" class = "form-header deleteConfirmationMsg">{{data.message}}</mat-dialog-content>
+  </div>
+  <div class ="buttonSection" [ngClass]= "this.isRtl ? 'rtlStyle':'ltrStyle'">
+    <mat-dialog-actions>
+      <button mat-button class = "primaryButton"  [ngClass] = "this.isRtl ? 'rtlButton':'ltrButton'" *ngFor="let button of data.buttons" (click) = "onClick(button)">{{button | translate}}</button>
+    </mat-dialog-actions>
+  </div>
+</div>

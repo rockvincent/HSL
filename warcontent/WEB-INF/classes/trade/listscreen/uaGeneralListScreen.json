@@ -1,0 +1,108 @@
+{
+	"productcode": "N001_RU",
+	"tabs": [
+		{
+			"tabName": "uaAdvised",
+			"listdefName": "/trade/listdef/customer/UA/customerLiveUAList",
+			"permission": "br_access",
+			"index": 0,
+			"selected": "true"
+		},
+		{
+			"tabName": "draft",
+			"listdefName": "/trade/listdef/customer/UA/customerDraftUAList",
+			"permission": "br_access",
+			"index": 1,
+			"selected": "",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission":"br_save",
+			        "localizationKey": "discard"
+		      	}
+		      	]
+		},
+		{
+			"tabName": "uaPendingActions",
+			"listdefName": "/trade/listdef/customer/UA/customerPendingActionUAList",
+			"permission": "br_save",
+			"index": 2,
+			"selected": ""
+		},
+		{
+			"tabName": "uaPendingApproval",
+			"listdefName": "/trade/listdef/customer/UA/customerPendingClientUAList",
+			"permission": "br_access",
+			"index": 3,
+			"selected": "true",
+			"commentsRequired": "true",
+			"buttonList": [
+			{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "secondaryButton deleteHard",
+			        "permission":"br_unsigned_maintain",
+			        "localizationKey": "discard"
+		      	},
+				{
+			        "name": "return",
+			        "type": "submit",
+			        "styleClass": "secondaryButton rejectButton",
+			        "permission":"br_approve",
+			        "localizationKey": "return"
+		      	},
+		      	{
+			        "name": "approve",
+			        "type": "submit",
+			        "styleClass": "primaryButton approveButton",
+			        "permission":"br_approve",
+			        "localizationKey": "approve"
+		      	}
+			]
+		},
+		{
+			"tabName": "uaPendingBankApproval",
+			"listdefName": "/trade/listdef/customer/UA/customerPendingBankUAList",
+			"permission": "br_access",
+			"index": 4,
+			"selected": ""
+		},
+		{
+			"tabName": "rejected",
+			"listdefName": "/trade/listdef/customer/UA/customerRejectedUAList",
+			"permission": "br_access",
+			"index": 5,
+			"selected": "",
+			"commentsRequired": "false",
+			"buttonList": [
+				{
+			        "name": "deleteClear",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission": "br_rejected_maintain",
+			        "localizationKey": "deleteClear"
+		      	}
+		]
+		},
+		{
+			"tabName": "closed",
+			"listdefName": "/trade/listdef/customer/UA/customerOthersUAList",
+			"permission": "br_access",
+			"index": 6,
+			"selected": "",
+			"commentsRequired": "false",
+			"buttonList": [
+				{
+			        "name": "delete",
+			        "type": "submit",
+			        "styleClass": "primaryButton deleteButton",
+			        "permission":"br_purged_maintain",
+			        "localizationKey": "delete"
+		      	}
+			]
+			
+		}
+		]
+}

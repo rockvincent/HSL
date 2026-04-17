@@ -1,0 +1,1927 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<chapter condition="TITLE=Administration: Alert Maintenance;PERM=sy_alert_save;ACCESS=SY_ALERT"
+         role="TOPIC">
+  <?xxe-sn 5d3imi1n1l9 796n4wbk0jfm?>
+
+  <title><?xxe-sn 5d3imi1n1l9 796n4wbk0jfn?>Alerts Maintenance</title>
+
+  <section role="ITEM">
+    <?xxe-sn 5d3imi1n1l9 796n4wbk0jfo?>
+
+    <title><?xxe-sn 5d3imi1n1l9 796n4wbk0jfp?>Overview</title>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jfq?><xi:include
+    href="../entities_en.xml" xpointer="ent_appli"
+    xmlns:xi="http://www.w3.org/2001/XInclude"/> can send email's to specified
+    users to alert them when your company receives notifications from the
+    bank; for instance when the bank has accepted your company's Import Letter
+    of Credit request, or has advised your company as an exporter about a new
+    Export Letter of Credit. Alerts can also be sent at chosen milestones, for
+    instance Expiry date or Last Shipment date.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jfr?>As an administrator
+    at a client company, you use the <application moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jfs?>Alerts</application>
+    module to specify, for a given product and transaction type or milestone
+    date, the users who are to receive alerts. You can specify that an alert
+    be sent to the user who played a specific part in handling the
+    transaction: input, control or release. In this case the email address and
+    the language to use (English or French) are taken from the user's data in
+    the system. Alternatively, you can enter an email address and select the
+    language explicitly. You cannot enter wording for the email. Standard
+    wording is used.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jft?>The set of actions
+    for which alerts can be sent is configured by the bank in a system
+    configuration file.</para>
+
+    <note role="TEXT">
+      <?xxe-sn 5d3imi1n1l9 796n4wbk0jfu?>
+
+      <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jfv?>Additional custom
+      types of alerts (for example, SMS messages) may also be available and
+      configured in this module.</para>
+    </note>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5d3imi1n1l9 796n4wbk0jfw?>
+
+    <title><?xxe-sn 5d3imi1n1l9 796n4wbk0jfx?>Alerts Maintenance -
+    Navigation</title>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jfy?>To navigate to the
+    Alerts Maintenance function, from the toolbar, select <emphasis><?xxe-sn 5d3imi1n1l9 796n4wbk0jfz?>Administration</emphasis>
+    &gt; <emphasis><?xxe-sn 5d3imi1n1l9 796n4wbk0jg0?>Alerts
+    Maintenance</emphasis>.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jg1?>Alternatively,
+    depending on the Administration function already selected, there may be a
+    link to the Alerts Maintenance function in the left hand side navigation
+    menu.</para>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5d3imi1n1l9 796n4wbk0jg2?>
+
+    <title><?xxe-sn 5d3imi1n1l9 796n4wbk0jg3?>Alerts Maintenance
+    Options</title>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jg4?>After selecting
+    <emphasis><?xxe-sn 5d3imi1n1l9 796n4wbk0jg5?>Administration</emphasis>
+    &gt; <emphasis><?xxe-sn 5d3imi1n1l9 796n4wbk0jg6?>Alerts
+    Maintenance</emphasis> from the toolbar, a number of options are provided
+    for Alerts Maintenance in the left side navigation menu. They are as
+    follows:</para>
+
+    <variablelist role="TEXT">
+      <?xxe-sn 5d3imi1n1l9 796n4wbk0jg7?>
+
+      <varlistentry>
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jg8?>
+
+        <term><?xxe-sn 5d3imi1n1l9 796n4wbk0jg9?><guimenuitem
+        moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jga?>Submission</guimenuitem>:</term>
+
+        <listitem>
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jgb?>
+
+          <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jgc?>Define alerts
+          to be sent when notifications are received from the bank.</para>
+        </listitem>
+      </varlistentry>
+
+      <varlistentry>
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jgd?>
+
+        <term><?xxe-sn 5d3imi1n1l9 796n4wbk0jge?><guimenuitem
+        moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jgf?>Calendar</guimenuitem>:</term>
+
+        <listitem>
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jgg?>
+
+          <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jgh?>Define alerts
+          to be sent when specific milestone dates are reached, passed, or
+          approaching.</para>
+        </listitem>
+      </varlistentry>
+    </variablelist>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5d3imi1n1l9 796n4wbk0jgi?>
+
+    <title><?xxe-sn 5d3imi1n1l9 796n4wbk0jgj?>Alerts Maintenance -
+    Submission</title>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jgk?>Define alerts to be
+    sent when notifications are received from the bank. When this option is
+    selected, your company details are displayed at the top of the page along
+    with a list of existing Alerts defined for that company.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jgl?>The list of existing
+    Alerts has the following columns: (Masking character "*" may be used to
+    define all options) <informaltable role="TEXT">
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jgm?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jgn?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jgo?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jgp?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jgq?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jgr?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jgs?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jgt?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jgu?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jgv?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jgw?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jgx?>
+
+              <entry><?xxe-sn 5d3imi1n1l9 796n4wbk0jgy?><para><?xxe-sn 5g3om60ihgj nz18ij6eklql?><guilabel
+              moreinfo="none"><?xxe-sn 5g3om60ihgj nz18ij6eklqm?>
+              Entity</guilabel></para></entry>
+
+              <entry><?xxe-sn 5d3imi1n1l9 796n4wbk0jh0?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jh1?>Entity within
+              your company that this bank counterparty is available to.
+              </para><note>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jh2?>
+
+                  <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jh3?>This
+                  field is present if your company has entities.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jh4?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jh5?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jh6?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jh7?>Product</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jh8?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jh9?>Products for
+              which the alert is to be sent. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jha?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhb?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhc?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhd?>Sub
+              product</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhe?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhf?>Sub Product for
+              the selected product.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jhg?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhh?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhi?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhj?>Type</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhk?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhl?>Transaction types
+              for which the alert is to be sent. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jhm?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhn?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jho?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhp?>Product
+              Status</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhq?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhr?>Status of the
+              product transaction when an alert is to be sent.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jhs?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jht?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhu?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhv?>Amount</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhw?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhx?>currency and
+              amount greater than or less than conditions that will trigger an
+              alert.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jhy?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jhz?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0ji0?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0ji1?>Email
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0ji2?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0ji3?>The person that
+              should receive the alert. </para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0ji4?>You can modify an
+    entry by clicking the <guiicon moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0ji5?>Edit</guiicon>
+    <inlinemediaobject>
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0ji6?>
+
+        <imageobject>
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0ji7?>
+
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0ji8?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon in the right-hand column, or delete it by
+    clicking the <guibutton moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0ji9?>Delete</guibutton>
+    <inlinemediaobject>
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jia?>
+
+        <imageobject>
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jib?>
+
+          <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                     width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jic?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jid?>Click the <guibutton
+    moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jie?>Add Alert
+    </guibutton>button at the bottom of the list to add a new alert. The
+    change alert and new alert screens are the same except the fields in the
+    change alert screen are per-populated.</para>
+
+    <section role="Item">
+      <?xxe-sn 5d3imi1n1l9 796n4wbk0jif?>
+
+      <title><?xxe-sn 5d3imi1n1l9 796n4wbk0jig?>Add Alert Form</title>
+
+      <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jih?>When you edit an
+      existing alert, or add a new one, you are presented with the following
+      sub form. After entering the details, click <emphasis
+      role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jii?>Save</emphasis> at the
+      bottom of the form.</para>
+
+      <note role="TEXT">
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jij?>
+
+        <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jik?>Be careful not to
+        forget to click <emphasis role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jil?>Save</emphasis>
+        when you have made your changes. If you simply navigate away from the
+        page, your changes will be lost, even though you have clicked
+        <emphasis role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jim?>OK</emphasis>
+        on the sub-form(s) where you made the changes and they are shown on
+        the list within the form..</para>
+      </note>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jin?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jio?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jip?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jiq?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jir?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jis?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jit?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jiu?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jiv?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jiw?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jix?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jiy?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jiz?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jj0?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jj1?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jj2?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jj3?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jj4?>Product</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jj5?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jj6?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jj7?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jj8?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jj9?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jja?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjb?>Products for
+              which the alert is to be sent. Select from the drop-down list.
+              Select wildcard to mean all products.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jjc?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjd?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jje?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjf?>Sub
+              Product</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjg?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjh?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jji?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jjj?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjk?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjl?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjm?>Sub Products of
+              the selected Product, for which the alert is to be sent. Select
+              from the drop-down list. Select wildcard to mean all Sub
+              products. </para><note>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jjn?>
+
+                  <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjo?>This
+                  drop-down is displayed only for applicable products.</para>
+                </note></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jjp?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjq?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjr?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjs?>Type</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjt?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jju?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jjv?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jjw?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjx?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjy?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jjz?>Transaction types
+              for which the alert is to be sent. Select from the drop-down
+              list.: <literal><?xxe-sn 5d3imi1n1l9 796n4wbk0jk0?>New</literal>,
+              <literal><?xxe-sn 5d3imi1n1l9 796n4wbk0jk1?>Amend</literal>,
+              <literal><?xxe-sn 5d3imi1n1l9 796n4wbk0jk2?>Message</literal>,
+              <literal><?xxe-sn 5d3imi1n1l9 796n4wbk0jk3?>Reporting</literal>.
+              Select wildcard to mean all types.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jk4?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jk5?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jk6?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jk7?>Product
+              Status</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jk8?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jk9?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jka?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jkb?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jkc?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jkd?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jke?>The current
+              status of the product for which the alert is to be sent. Select
+              from the drop-down list (for example, Rejected, Pending New, and
+              so on). Select wildcard to mean all statuses.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jkf?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jkg?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jkh?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jki?>Entity</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jkj?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jkk?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jkl?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jkm?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jkn?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jko?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jkp?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jkq?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jkr?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jks?>Entity for which
+              the alert is to be sent. Click the magnifying glass icon to
+              select. Mandatory field if present. Select wildcard to mean all
+              entities.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jkt?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jku?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jkv?> <emphasis
+              role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jkw?><guilabel><?xxe-sn 5d3imi1n1l9 796n4wbk0jkx?>Amount</guilabel></emphasis>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jky?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jkz?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jl0?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jl1?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jl2?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jl3?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jl4?>Select :
+              <literal><?xxe-sn 5d3imi1n1l9 796n4wbk0jl5?>Less Than</literal>,
+              or <literal><?xxe-sn 5d3imi1n1l9 796n4wbk0jl6?>Greater
+              Than</literal>, and the currency and amount to determine the
+              conditions under which an alert should be sent. Select asterisk
+              if you want to send an alert regardless of the
+              amount.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jl7?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jl8?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jl9?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jla?>Recipient</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlb?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlc?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jld?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jle?>
+
+                    <imagedata fileref="../images/char_radio.gif"
+                               role="CHAR_RADIO" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlf?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlg?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlh?>Select the
+              recipient to receive the alert. The available options
+              are:<programlisting format="linespecific"><?xxe-sn 5d3imi1n1l9 796n4wbk0jli?><guilabel
+                    moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlj?>Input User</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlk?>Control User</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jll?>Release User</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlm?>Custom Recipient</guilabel> - (When selected Language/Locale and Email address are made available)
+<guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jln?>Contact Person</guilabel> - (When selected Contact Person and Email field are made available)
+</programlisting></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jlo?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlp?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlq?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlr?>Language/Locale</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jls?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlt?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jlu?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jlv?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlw?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jlx?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jly?>Select the
+              recipients Language/Locale from the drop-down list. Only
+              available if Custom Recipient is selected as
+              Recipient.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jlz?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jm0?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jm1?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jm2?>Email
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jm3?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jm4?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jm5?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jm6?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jm7?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jm8?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jm9?>Enter the
+              recipients Email address. Only available if Custom Recipient is
+              selected as Recipient.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jma?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmb?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmc?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmd?>Contact
+              Person </guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jme?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmf?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jmg?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jmh?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmi?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmj?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmk?>Contact Person's
+              Name. Only available if Contact Person is selected as
+              Recipient.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jml?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmm?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmn?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmo?>Contact Email
+              </guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmp?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmq?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jmr?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jms?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmt?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmu?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmv?>Email address of
+              the Contact Person. Only available if Contact Person is selected
+              as Recipient.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jmw?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmx?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmy?> <guibutton
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jmz?>Ok</guibutton>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jn0?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jn1?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jn2?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jn3?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jn4?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jn5?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jn6?>Click to add the
+              new alert to the list.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jn7?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jn8?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jn9?> <guibutton
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jna?>Cancel</guibutton>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jnb?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jnc?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jnd?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jne?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jnf?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jng?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jnh?>Click to abandon
+              creating the alert, and close the sub-form.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jni?>In the list of
+      existing alerts within the above form, you can modify an alert by
+      clicking the <guiicon moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jnj?>Edit</guiicon>
+      <inlinemediaobject>
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jnk?>
+
+          <imageobject>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jnl?>
+
+            <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                       width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jnm?></imagedata>
+          </imageobject>
+        </inlinemediaobject> icon in the right-hand column, or delete it by
+      clicking the <guibutton moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jnn?>Delete</guibutton>
+      <inlinemediaobject>
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jno?>
+
+          <imageobject>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jnp?>
+
+            <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                       width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jnq?></imagedata>
+          </imageobject>
+        </inlinemediaobject> icon.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3imi1n1l9 796n4wbk0jnr?>
+
+      <title><?xxe-sn 5d3imi1n1l9 796n4wbk0jns?>Add Alert Form - Action
+      Buttons</title>
+
+      <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jnt?>The operations that
+      can be performed from this form are listed below. They appear at the
+      bottom of the page. For each of them, a pop-up window will appear to
+      confirm the choice.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jnu?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jnv?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jnw?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jnx?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jny?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jnz?>
+
+              <entry namest="c1" valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jo0?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jo1?>Operation</para></entry>
+
+              <entry nameend="c2" valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jo2?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jo3?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jo4?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jo5?>
+
+              <entry valign="middle"><?xxe-sn 5d3imi1n1l9 796n4wbk0jo6?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jo7?> <guiicon
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jo8?>Save</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jo9?><para><?xxe-sn 5fnz1j5k0kj nz18ij6eklj5?>Save
+              the new alert definition. <note role="TEXT">
+                  <?xxe-sn 5fnz1j5k0kj nz18ij6eklj6?>
+
+                  <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0job?>Remember
+                  to click <emphasis role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0joc?>Save</emphasis>
+                  when the changes have been made. Navigating away from the
+                  page will lose the changes, even if the <emphasis
+                  role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jod?>OK</emphasis>
+                  on the sub-form(s) where the changes were made, has been
+                  clicked, and they are shown on the list within the
+                  form.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0joe?>
+
+              <entry valign="middle"><?xxe-sn 5d3imi1n1l9 796n4wbk0jof?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jog?> <guiicon
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0joh?>Cancel</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0joi?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0joj?>Leave the current
+              page and return to the Administration menu.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jok?>
+
+              <entry valign="middle"><?xxe-sn 5d3imi1n1l9 796n4wbk0jol?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jom?> <guiicon
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jon?>Help</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0joo?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jop?>Open a pop-up
+              window displaying the online help pages.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5d3imi1n1l9 796n4wbk0joq?>
+
+    <title><?xxe-sn 5d3imi1n1l9 796n4wbk0jor?>Alerts Maintenance -
+    Calendar</title>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jos?>Define alerts to be
+    sent when specific milestone dates are reached, passed, or approaching.
+    When this option is selected, your company details are displayed at the
+    top of the page along with a list of existing Calendar Alerts defined for
+    that company.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jot?>The list of existing
+    Alerts has the following columns: (Masking character "*" may be used to
+    define all options) <informaltable role="TEXT">
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jou?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jov?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jow?></colspec>
+
+          <colspec colname="c2" colwidth="8.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jox?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0joy?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0joz?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jp0?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jp1?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jp2?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jp3?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jp4?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jp5?>
+
+              <entry><?xxe-sn 5d3imi1n1l9 796n4wbk0jp6?><para><?xxe-sn 5g3om60ihgj nz18ij6eklqn?><guilabel
+              moreinfo="none"><?xxe-sn 5g3om60ihgj nz18ij6eklqo?>
+              Entity</guilabel></para></entry>
+
+              <entry><?xxe-sn 5d3imi1n1l9 796n4wbk0jp8?><para><?xxe-sn 5fnz1j5k0kj nz18ij6eklja?>Entity
+              within your company that this bank counterparty is available to.
+              (Field is present if your company has entities.)</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jp9?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpa?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpb?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpc?>Product</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpd?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpe?>Products for
+              which the alert is to be sent. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jpf?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpg?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jph?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpi?>Date</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpj?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpk?>The description
+              of the alert date relative to the transaction. </para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jpl?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpm?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpn?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpo?>E-Mail
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpp?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpq?>The Email address
+              or person that should receive the alert. </para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpr?>You can modify an
+    entry by clicking the <guiicon moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jps?>Edit</guiicon>
+    <inlinemediaobject>
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jpt?>
+
+        <imageobject>
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jpu?>
+
+          <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                     width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpv?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon in the right-hand column, or delete it by
+    clicking the <guibutton moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpw?>Delete</guibutton>
+    <inlinemediaobject>
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jpx?>
+
+        <imageobject>
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jpy?>
+
+          <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                     width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jpz?></imagedata>
+        </imageobject>
+      </inlinemediaobject> icon.</para>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jq0?>Click the <guibutton
+    moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jq1?>Add Alert
+    </guibutton>button at the bottom of the list to add a new alert. The
+    change alert and new alert screens are the same except the fields in the
+    change alert screen are per-populated.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3imi1n1l9 796n4wbk0jq2?>
+
+      <title><?xxe-sn 5d3imi1n1l9 796n4wbk0jq3?>Calendar Form</title>
+
+      <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jq4?>When this option is
+      selected, your company details are displayed at the top of the page
+      along with a list of existing Calendar alerts defined for that company
+      you are presented with the following form. After entering the details,
+      click <emphasis role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jq5?>Save</emphasis>
+      at the bottom of the form.</para>
+
+      <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jq6?>When you edit an
+      existing alert, or add a new one, you are presented with the following
+      sub form. After entering the details, click <emphasis
+      role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jq7?>Save</emphasis> at the
+      bottom of the form.</para>
+
+      <note role="TEXT">
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jq8?>
+
+        <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jq9?>Be careful not to
+        forget to click <emphasis role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqa?>Save</emphasis>
+        when you have made your changes. If you simply navigate away from the
+        page, your changes will be lost, even though you have clicked
+        <emphasis role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqb?>OK</emphasis>
+        on the sub-form(s) where you made the changes and they are shown on
+        the list within the form.</para>
+      </note>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jqc?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jqd?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqe?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqf?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqg?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jqh?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jqi?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqj?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqk?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jql?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqm?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqn?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqo?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jqp?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jqq?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqr?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqs?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqt?>Product</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqu?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqv?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jqw?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jqx?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqy?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jqz?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jr0?>Products for
+              which the alert is to be sent. Select from the drop-down list.
+              Select wildcard to mean all products.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jr1?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jr2?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jr3?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jr4?>Date</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jr5?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jr6?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jr7?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jr8?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jr9?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jra?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrb?>Milestone date,
+              relative to which the alert is to be sent. Select from the
+              drop-down list. The dates available depend on the <emphasis
+              role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrc?>Product</emphasis>
+              selected.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jrd?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jre?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrf?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrg?>Entity</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrh?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jri?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jrj?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jrk?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrl?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jrm?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jrn?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jro?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrp?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrq?>Entity for which
+              the alert is to be sent. Click the magnifying glass icon to
+              select. Mandatory field, if present. Select wildcard to mean all
+              entities.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jrr?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrs?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrt?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jru?>Offset
+              (nb.days)</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrv?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrw?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jrx?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jry?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jrz?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0js0?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0js1?>Number of days
+              before or after <emphasis role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0js2?>Date</emphasis>,
+              that the alert is to be sent. Blank to have it sent on the date
+              itself. Mandatory if you have selected <emphasis
+              role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0js3?>Before</emphasis>
+              or <emphasis role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0js4?>After</emphasis>.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0js5?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0js6?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0js7?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0js8?>Before/After</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0js9?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsa?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jsb?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jsc?>
+
+                    <imagedata fileref="../images/char_radio.gif"
+                               role="CHAR_RADIO" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsd?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jse?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsf?>Pair of option
+              buttons for you to show whether the value in <emphasis
+              role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsg?>Offset</emphasis>
+              is days before or after the date in <emphasis
+              role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsh?>Date</emphasis>.
+              Mandatory if you have entered a value in <emphasis
+              role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsi?>Offset</emphasis>.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jsj?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsk?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsl?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsm?>Recipient</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsn?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jso?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jsp?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jsq?>
+
+                    <imagedata fileref="../images/char_radio.gif"
+                               role="CHAR_RADIO" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsr?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jss?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jst?>Select the
+              recipient to receive the alert. The available options
+              are:<programlisting format="linespecific"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsu?><guilabel
+                    moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsv?>Input User</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsw?>Control User</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsx?>Release User</guilabel>
+<guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jsy?>Custom Recipient</guilabel> - (When selected Language/Locale and Email address are made available)
+</programlisting></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jsz?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jt0?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jt1?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jt2?>Language/Locale</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jt3?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jt4?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jt5?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jt6?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jt7?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jt8?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jt9?>Select the
+              recipients Language/Locale from the drop-down list. Only
+              available if Custom Recipient is selected as
+              Recipient.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jta?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtb?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtc?> <guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtd?>Email
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jte?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtf?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jtg?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jth?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jti?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtj?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtk?>Enter the
+              recipients Email address. Only available if Custom Recipient is
+              selected as Recipient.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jtl?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtm?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtn?> <guibutton
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jto?>Ok</guibutton>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtp?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtq?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jtr?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jts?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtt?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtu?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtv?>Click to add the
+              new alert to the list.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jtw?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtx?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jty?> <guibutton
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jtz?>Cancel</guibutton>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0ju0?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0ju1?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0ju2?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0ju3?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0ju4?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0ju5?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0ju6?>Click to abandon
+              creating the alert, and close the sub-form.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0ju7?>In the list of
+      existing alerts within the above form, you can modify an alert by
+      clicking the <guiicon moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0ju8?>Edit</guiicon>
+      <inlinemediaobject>
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0ju9?>
+
+          <imageobject>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jua?>
+
+            <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                       width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jub?></imagedata>
+          </imageobject>
+        </inlinemediaobject> icon in the right-hand column, or delete it by
+      clicking the <guibutton moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0juc?>Delete</guibutton>
+      <inlinemediaobject>
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jud?>
+
+          <imageobject>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jue?>
+
+            <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                       width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0juf?></imagedata>
+          </imageobject>
+        </inlinemediaobject> icon.</para>
+    </section>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3imi1n1l9 796n4wbk0jug?>
+
+      <title><?xxe-sn 5d3imi1n1l9 796n4wbk0juh?>Calendar Form - Action
+      Buttons</title>
+
+      <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jui?>The operations that
+      can be performed from this form are listed below. They appear at the
+      bottom of the page. For each of them, a pop-up window will appear to
+      confirm the choice.</para>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0juj?>
+
+        <tgroup cols="2">
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0juk?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jul?></colspec>
+
+          <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jum?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jun?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0juo?>
+
+              <entry namest="c1" valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jup?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0juq?>Operation</para></entry>
+
+              <entry nameend="c2" valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jur?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jus?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jut?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0juu?>
+
+              <entry valign="middle"><?xxe-sn 5d3imi1n1l9 796n4wbk0juv?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0juw?> <guiicon
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jux?>Save</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0juy?><para><?xxe-sn 5fnz1j5k0kj nz18ij6ekljb?>Save
+              the new alert definition. <note role="TEXT">
+                  <?xxe-sn 5fnz1j5k0kj nz18ij6ekljc?>
+
+                  <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jv0?>Remember
+                  to click <emphasis role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jv1?>Save</emphasis>
+                  when the changes have been made. Navigating away from the
+                  page will lose the changes, even if the <emphasis
+                  role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jv2?>OK</emphasis>
+                  on the sub-form(s) where the changes were made, has been
+                  clicked, and they are shown on the list within the
+                  form.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jv3?>
+
+              <entry valign="middle"><?xxe-sn 5d3imi1n1l9 796n4wbk0jv4?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jv5?> <guiicon
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jv6?>Cancel</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jv7?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jv8?>Leave the current
+              page and return to the Administration menu.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jv9?>
+
+              <entry valign="middle"><?xxe-sn 5d3imi1n1l9 796n4wbk0jva?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvb?> <guiicon
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvc?>Help</guiicon>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvd?><para
+              role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jve?>Open a pop-up
+              window displaying the online help pages.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section role="ITEM">
+    <?xxe-sn 5d3imi1n1l9 796n4wbk0jvf?>
+
+    <title><?xxe-sn 5d3imi1n1l9 796n4wbk0jvg?>Alerts Maintenance -
+    Balance</title>
+
+    <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvh?>This option allows
+    the bank administrator to display and define alerts to be sent, when
+    balance reaches specific threshold amount. Bank details are displayed at
+    the top of the page along with a list of existing balance alerts defined
+    for that company.</para>
+
+    <section role="ITEM">
+      <?xxe-sn 5d3imi1n1l9 796n4wbk0jvi?>
+
+      <title><?xxe-sn 5d3imi1n1l9 796n4wbk0jvj?>Balance Form</title>
+
+      <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvk?>When you select
+      this option, you are presented with the following form. After entering
+      the details, click <emphasis role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvl?>Save</emphasis>
+      at the bottom of the form.</para>
+
+      <note role="TEXT">
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jvm?>
+
+        <para><?xxe-sn 5d3imi1n1l9 796n4wbk0jvn?>Click <emphasis
+        role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvo?>Save</emphasis> when
+        you have made your changes. If you simply navigate away from the page,
+        your changes will be lost, even though you have clicked <emphasis
+        role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvp?>OK</emphasis> on the
+        sub-form(s) where you made the changes and they are shown on the list
+        within the form.</para>
+      </note>
+
+      <informaltable role="TEXT">
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0jvq?>
+
+        <tgroup cols="3">
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0jvr?>
+
+          <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvs?></colspec>
+
+          <colspec colname="c2" colwidth="1.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvt?></colspec>
+
+          <colspec colname="c3" colwidth="6.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvu?></colspec>
+
+          <thead>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jvv?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jvw?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvx?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jvy?>Field</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jvz?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jw0?>Type</para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jw1?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jw2?>Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0jw3?>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jw4?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jw5?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jw6?>
+              <guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jw7?>Abbreviated
+              Name</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jw8?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jw9?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jwa?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jwb?>
+
+                    <imagedata fileref="../images/char_info.gif"
+                               role="CHAR_INFO" width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jwc?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jwd?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jwe?>Bank's
+              abbreviated name that is part of the user identification in
+              <xi:include href="../entities_en.xml" xpointer="ent_appli"
+              xmlns:xi="http://www.w3.org/2001/XInclude"/>.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jwf?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jwg?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jwh?>
+              <guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jwi?>Name</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jwj?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jwk?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jwl?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jwm?>
+
+                    <imagedata fileref="../images/char_info.gif"
+                               role="CHAR_INFO" width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jwn?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jwo?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jwp?>Name
+              of the bank.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jwq?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jwr?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jws?>
+              <guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jwt?>Address</guilabel>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jwu?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jwv?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jww?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jwx?>
+
+                    <imagedata fileref="../images/char_info.gif"
+                               role="CHAR_INFO" width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jwy?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jwz?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jx0?>Address
+              of the bank.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jx1?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jx2?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jx3?><guilabel
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jx4?>Contact
+              Name</guilabel></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jx5?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jx6?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jx7?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jx8?>
+
+                    <imagedata fileref="../images/char_info.gif"
+                               role="CHAR_INFO" width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jx9?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jxa?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jxb?>Name
+              of the contact person from the company.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jxc?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jxd?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jxe?>
+              <guimenu moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jxf?>Entity</guimenu>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jxg?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jxh?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jxi?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jxj?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jxk?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jxl?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jxm?>The
+              entity for which balance alert is to be being configured. This
+              field is only present if the client company has entities
+              defined.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jxn?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jxo?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jxp?>
+              <guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jxq?>Account
+              number</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jxr?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jxs?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jxt?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jxu?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jxv?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jxw?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jxx?>The
+              account number for which the balance alert is to be
+              configured.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jxy?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jxz?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jy0?>
+              <guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jy1?>Amount
+              Threshold</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jy2?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jy3?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jy4?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jy5?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jy6?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jy7?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jy8?>Enter
+              the threshold amount. This field defines the threshold for the
+              account balance alert notification to be triggered. Use the
+              magnifying glass icon to select the currency.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jy9?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jya?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jyb?>
+              <guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jyc?>Correspondence
+              Language </guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jyd?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jye?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jyf?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jyg?>
+
+                    <imagedata fileref="../images/char_arrow.gif"
+                               role="CHAR_ARROW" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jyh?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jyi?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jyj?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jyk?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jyl?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jym?>The
+              language of correspondence, this field decides the language in
+              which the alerts will be sent.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jyn?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jyo?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jyp?>
+              <guilabel moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jyq?>Email
+              Address</guilabel> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jyr?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jys?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jyt?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jyu?>
+
+                    <imagedata fileref="../images/char_excla.gif"
+                               role="CHAR_EXCLA" width="2mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jyv?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jyw?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jyx?>Email
+              address to send the alert to. Select from the drop-down list:
+              <literal><?xxe-sn 5d3imi1n1l9 796n4wbk0jyy?>English</literal> or
+              <literal><?xxe-sn 5d3imi1n1l9 796n4wbk0jyz?>French</literal>. If
+              you selected anything other than blank for <emphasis
+              role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0jz0?>Recipient</emphasis>,
+              you cannot set this (it remains blank).</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jz1?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jz2?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jz3?>
+              <guibutton moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jz4?>Online</guibutton>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jz5?></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jz6?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jz7?>This
+              alert is displayed on the home page if
+              configured.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jz8?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jz9?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jza?>
+              <guibutton moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jzb?>Entity</guibutton>
+              </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jzc?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jzd?>
+              <inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jze?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jzf?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jzg?></imagedata>
+                  </imageobject>
+                </inlinemediaobject> </para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jzh?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jzi?>The
+              entity for which balance alert is to be being configured. This
+              field is only present if the client company has entities
+              defined.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jzj?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jzk?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jzl?><guibutton
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jzm?>Account
+              number</guibutton></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jzn?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jzo?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0jzp?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0jzq?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0jzr?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jzs?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jzt?>The
+              account number for which the balance alert is to be
+              configured.</para></entry>
+            </row>
+
+            <row>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0jzu?>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jzv?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jzw?><guibutton
+              moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0jzx?>Amount
+              Threshold</guibutton></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0jzy?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0jzz?><inlinemediaobject>
+                  <?xxe-sn 5d3imi1n1l9 796n4wbk0k00?>
+
+                  <imageobject>
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0k01?>
+
+                    <imagedata fileref="../images/char_action.gif"
+                               role="CHAR_ACTION" width="3mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0k02?></imagedata>
+                  </imageobject>
+                </inlinemediaobject></para></entry>
+
+              <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0k03?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0k04?>Enter
+              the threshold amount. This field defines the threshold for the
+              account balance alert notification to be triggered. Use the
+              magnifying glass icon to select the currency.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+
+      <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0k05?>In the list of
+      existing alerts within the above form, you can modify an alert by
+      clicking the <guiicon moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0k06?>Edit</guiicon>
+      <inlinemediaobject>
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0k07?>
+
+          <imageobject>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0k08?>
+
+            <imagedata fileref="../images/icon_edit.gif" role="ICON_EDIT"
+                       width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0k09?></imagedata>
+          </imageobject>
+        </inlinemediaobject> icon in the right-hand column, or delete it by
+      clicking the <guibutton moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0k0a?>Delete</guibutton>
+      <inlinemediaobject>
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0k0b?>
+
+          <imageobject>
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0k0c?>
+
+            <imagedata fileref="../images/icon_trash.gif" role="ICON_TRASH"
+                       width="4mm"><?xxe-sn 5d3imi1n1l9 796n4wbk0k0d?></imagedata>
+          </imageobject>
+        </inlinemediaobject> icon.</para>
+
+      <section role="ITEM">
+        <?xxe-sn 5d3imi1n1l9 796n4wbk0k0e?>
+
+        <title><?xxe-sn 5d3imi1n1l9 796n4wbk0k0f?>Calendar Form - Action
+        Buttons</title>
+
+        <para role="TEXT"><?xxe-sn 5d3imi1n1l9 796n4wbk0k0g?>The operations
+        that can be performed from this form are listed below. They appear at
+        the bottom of the page. For each of them, a pop-up window will appear
+        to confirm the choice.</para>
+
+        <informaltable role="TEXT">
+          <?xxe-sn 5d3imi1n1l9 796n4wbk0k0h?>
+
+          <tgroup cols="2">
+            <?xxe-sn 5d3imi1n1l9 796n4wbk0k0i?>
+
+            <colspec colname="c1" colwidth="2.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0k0j?></colspec>
+
+            <colspec colname="c2" colwidth="6.0*"><?xxe-sn 5d3imi1n1l9 796n4wbk0k0k?></colspec>
+
+            <thead>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0k0l?>
+
+              <row>
+                <?xxe-sn 5d3imi1n1l9 796n4wbk0k0m?>
+
+                <entry namest="c1" valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0k0n?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0k0o?>Operation</para></entry>
+
+                <entry nameend="c2" valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0k0p?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0k0q?>Description</para></entry>
+              </row>
+            </thead>
+
+            <tbody>
+              <?xxe-sn 5d3imi1n1l9 796n4wbk0k0r?>
+
+              <row>
+                <?xxe-sn 5d3imi1n1l9 796n4wbk0k0s?>
+
+                <entry valign="middle"><?xxe-sn 5d3imi1n1l9 796n4wbk0k0t?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0k0u?>
+                <guiicon moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0k0v?>Save</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0k0w?><para><?xxe-sn 5fnz1j5k0kj nz18ij6ekljg?>Save
+                the new alert definition. <note role="TEXT">
+                    <?xxe-sn 5d3imi1n1l9 796n4wbk0k0x?>
+
+                    <para><?xxe-sn 5d3imi1n1l9 796n4wbk0k0y?>Remember to click
+                    <emphasis role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0k0z?>Save</emphasis>
+                    when the changes have been made. Navigating away from the
+                    page will lose the changes, even if the <emphasis
+                    role="bold"><?xxe-sn 5d3imi1n1l9 796n4wbk0k10?>OK</emphasis>
+                    on the sub-form(s) where the changes were made, has been
+                    clicked, and they are shown on the list within the
+                    form.</para>
+                  </note></para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3imi1n1l9 796n4wbk0k11?>
+
+                <entry valign="middle"><?xxe-sn 5d3imi1n1l9 796n4wbk0k12?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0k13?>
+                <guiicon moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0k14?>Cancel</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0k15?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0k16?>Leave
+                the current page and return to the System Features
+                menu.</para></entry>
+              </row>
+
+              <row>
+                <?xxe-sn 5d3imi1n1l9 796n4wbk0k17?>
+
+                <entry valign="middle"><?xxe-sn 5d3imi1n1l9 796n4wbk0k18?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0k19?>
+                <guiicon moreinfo="none"><?xxe-sn 5d3imi1n1l9 796n4wbk0k1a?>Help</guiicon>
+                </para></entry>
+
+                <entry valign="top"><?xxe-sn 5d3imi1n1l9 796n4wbk0k1b?><para><?xxe-sn 5d3imi1n1l9 796n4wbk0k1c?>Open
+                a pop-up window displaying the online help
+                pages.</para></entry>
+              </row>
+            </tbody>
+          </tgroup>
+        </informaltable>
+      </section>
+    </section>
+  </section>
+</chapter>
+<?xxe-revisions
+#3 2024-09-18T08:08:09Z msiripur
+#2 2024-08-12T07:00:49Z anpande2
+1sPEAAABhIlkAD2EiQAAAh4WZ3Bzq0ojOaMTFBMOYyFjgb9PkzkBAUMEgxSTDjOCnAYAgf4GgYh7
+rDKpKZJlS6iBlR4yqZkp
+
+#1 2024-07-26T10:22:11Z anpande2
+1sPEAAABhIc4AB2EhzIABA0FU2Nlc3OBEgEBEwQBAxOEhhgAgzWBIA==
+?>

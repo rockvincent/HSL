@@ -1,0 +1,26 @@
+<div class="popup-container" dir="{{ dir }}">
+  <div class="template-names scrollable lightBordered" dir="{{ dir }}">
+    <mat-form-field appearance="fill" class="search-box" dir="{{ dir }}">
+      <input matInput [(ngModel)]="searchTerm" placeholder="{{'search' | translate}}" dir="{{ dir }}" class="input-with-icon">
+      <mat-icon matSuffix aria-hidden="false" aria-label="" fontIcon="search" id="idSearchIcon" dir="{{ dir }}">search</mat-icon>
+    </mat-form-field>
+    <div class="templateNameHeight" *ngFor="let template of filterTemplates()" (click)="selectTemplate(template)"  [class.selected]="template === selectedTemplate" tabindex="0" (keydown.enter)="selectTemplate(template)" 
+    (keydown.space)="selectTemplate(template)" dir="{{ dir }}">
+    <div>
+      <p class="namesStyling" dir="{{ dir }}">{{template.templateName}}</p>
+    </div>
+    </div>
+    <div *ngIf="filterTemplates().length === 0" dir="{{ dir }}">
+      <p class="noRecordsMessage">{{'noRecordsFound' | translate}}</p>
+    </div>
+  </div>
+  <div class="selected-template-details" dir="{{ dir }}">
+    <app-alert-selected-template-details class="scrollable leftPadding" [template]="templateSelected | async"></app-alert-selected-template-details>
+  </div>
+</div>
+<div dir="{{ dir }}">
+  <div class="buttonAlign" dir="{{ dir }}">
+  <button role="button" pButton type="button" label="{{'cancel' | translate}}" class="ui-button-rounded secondaryButton buttonSpace" (click)="onCancelClick()" dir="{{ dir }}"></button>
+  <button role="button" pButton type="button" label="{{'apply' | translate}}" class="ui-button-rounded primaryButton buttonSpace" (click)="onApplyClick()" dir="{{ dir }}"></button>
+</div>
+</div>

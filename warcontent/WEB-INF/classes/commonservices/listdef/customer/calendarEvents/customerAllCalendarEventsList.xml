@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" default_order="inp_dttm" default_order_type="d" page="10" source="calendar_events_list">
+
+		<column name="ref_id" align="left" width="15%" loca_key="REFERENCEID"/>
+	<column name="date" align="left" width="15%" loca_key="EVENTDATE"/>
+	<column name="entity" align="left" width="14%" loca_key="ENTITY" columnFilterType="input-multiselect"/> <!-- Applicant Name -->
+	<column name="product_code" align="left" width="8%" loca_key="PRODUCT_CODE"/>
+	<column name="title" align="left" width="15%" loca_key="TITLE"/>
+	
+	<parameter name="ref_id" size="20" max_length="20" loca_key="REFERENCEID" default="" input="y"/>
+	<parameter name="entity" size="35" max_length="35" loca_key="ENTITY" input="y" default="" multiple="y" type="Entity"/>
+	<parameter name="parameter1" type="AvailableProducts" size="" max_length="" loca_key="PRODUCTCODE" input="y" />
+	<parameter name="date" type="range" range_from_label="BO_RELEASE_DATE_FROM" range_to_label="BO_RELEASE_DATE_TO" input="y"  default="blank"/>
+</listdef>

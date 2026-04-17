@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef parentNodePath="accountList/data" ordered="y" default_order="HEADER_BENEFICIARY_ACCOUNT" default_order_type="d" 
+page="10" source="StaticGenericInputSource">
+
+	<column name="HEADER_BENEFICIARY_NAME" align="left" width="12%" loca_key="benificiaryName" columnFilterType="input-multiselect">
+		<js-pass-back keyName="column">
+    		<array-element index="0" column="HEADER_BENEFICIARY_NAME"/>
+    		<array-element index="1" column="HEADER_BENEFICIARY_ACCOUNT"/>
+    		<array-element index="2" column="HEADER_BENEFICIARY_ACCOUNT_CURRENCY"/>
+    		<array-element index="3" column="HEADER_BENEFICIARY_PRE_APPROVED"/>
+    		<array-element index="4" column="ACCOUNT_ID"/>
+    		<array-element index="5" column="EMAIL_ID_1"/>
+    		<array-element index="6" column="EMAIL_ID_2"/>
+    		<array-element index="7" column="BRANCHCODE"/>
+    		<array-element index="8" column="BRANCHNAME"/>
+    		<array-element index="9" column="BANKCODE"/>
+    		<array-element index="10" column="BANKNAME"/>
+		</js-pass-back>
+	</column>
+	<column name="HEADER_BENEFICIARY_ACCOUNT" align="left" width="10%" loca_key="ftBeneficiaryAccount" columnFilterType="input-multiselect"/> 
+	<column name="HEADER_BENEFICIARY_ACCOUNT_CURRENCY" align="left" width="12%" loca_key="currency" columnFilterType="input-multiselect"/>
+	<column name="HEADER_BENEFICIARY_ADDRESS" align="left" width="12%" loca_key="address" columnFilterType="input-multiselect"/>
+	<column name="HEADER_BENEFICIARY_PRE_APPROVED" align="left" width="12%" loca_key="PAB" columnFilterType="input-multiselect"/>
+	<column name="ACCOUNT_ID" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="EMAIL_ID_1" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="EMAIL_ID_2" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="BRANCHCODE" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="BRANCHNAME" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="BANKCODE" align="left" width="12%" loca_key="" hidden="y"/>
+	<column name="BANKNAME" align="left" width="12%" loca_key="" hidden="y"/>
+
+	<!-- parameters -->
+	<parameter
+		name="HEADER_BENEFICIARY_NAME"
+		loca_key="benificiaryName"
+		input="y"
+		default=""/>
+	<parameter
+		name="cur_code"
+		input="y"
+		size="3"
+		max_length="3"
+		loca_key="currency"
+		default=""
+		multiple="y"
+		type="Currency"/>	
+	<parameter
+		name="HEADER_BENEFICIARY_ACCOUNT"
+		loca_key="ftBeneficiaryAccount"
+		input="y"
+		default=""/>
+	<parameter
+		name="HEADER_BENEFICIARY_ADDRESS"
+		loca_key="address"
+		input="y"
+		default=""/>
+	<parameter
+		name="HEADER_BENEFICIARY_PRE_APPROVED"
+		input="y"
+		size="3"
+		max_length="3"
+		loca_key="PAB"
+		default=""
+		multiple="y"
+		type="PAB"/>
+
+	<!-- Candidates -->	
+	<candidate name="Accounts">
+		<filter>
+		<criteria>
+				<column name="HEADER_BENEFICIARY_NAME"/>
+				<operator type="like"/>
+				<value type="parameter">
+					HEADER_BENEFICIARY_NAME
+				</value>
+		</criteria>
+		<criteria>
+				<column name="HEADER_BENEFICIARY_ACCOUNT_CURRENCY"/>
+				<operator type="in"/>
+				<value type="parameter">
+					cur_code
+				</value>
+		</criteria>
+		<criteria>
+				<column name="HEADER_BENEFICIARY_ACCOUNT"/>
+				<operator type="like"/>
+				<value type="parameter">
+					HEADER_BENEFICIARY_ACCOUNT
+				</value>
+		</criteria>
+		<criteria>
+				<column name="HEADER_BENEFICIARY_ADDRESS"/>
+				<operator type="like"/>
+				<value type="parameter">
+					HEADER_BENEFICIARY_ADDRESS
+				</value>
+		</criteria>
+		<criteria>
+				<column name="HEADER_BENEFICIARY_PRE_APPROVED"/>
+				<operator type="like"/>
+				<value type="parameter">
+					HEADER_BENEFICIARY_PRE_APPROVED
+				</value>
+		</criteria>
+		
+		</filter>
+	</candidate>
+</listdef>

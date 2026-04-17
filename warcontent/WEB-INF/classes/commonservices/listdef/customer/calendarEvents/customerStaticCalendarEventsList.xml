@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" default_order="inp_dttm" default_order_type="d" page="10" source="calendar_events_list">
+
+	<column name="date" align="left" width="20%" loca_key="CAL_EVENT_DATE"/>
+	<column name="title" align="left" width="20%" loca_key="TITLE"/>
+	<column name="type" align="left" width="20%" loca_key="EVENT_TYPE" isColumnSortDisabled="y" />
+<!-- 	TODO
+	<column name="action" align="right" width="10%" loca_key="ACTIONS">
+		<url action="y">
+			<parameter name="ACTION_FILTER" value="VED"/>
+			<parameter name="EVENT_TYPE" value="STATIC"/>
+		</url>
+	</column> -->
+	<column name="eventid" hidden="y"/>
+	<column name="occurrenceid" hidden="y"/>
+	
+	<parameter name="title" size="64" loca_key="TITLE" default="" input="y"/>
+	<parameter name="type" loca_key="EVENT_TYPE" type="AvaliableEventType" input="y"  multiple="y" default=""/>
+	<parameter name="date" loca_key="CAL_EVENT_DATE" type="range" range_from_label="BO_RELEASE_DATE_FROM" range_to_label="BO_RELEASE_DATE_TO" input="y" default="blank"/>
+	
+	<candidate name="calendar_event">
+		<filter>
+			<criteria>
+				<column name="title"/>
+				<operator type="equal"/>
+				<value type="parameter">
+					title
+				</value>
+			</criteria>
+			<criteria>
+				<column name="type"/>
+				<operator type="like"/>
+				<value type="parameter">
+					type
+				</value>
+			</criteria>
+			<criteria>
+				<column name="date"/>
+				<operator type="supOrEqual"/>
+				<value type="parameter">
+					date@from
+				</value>
+			</criteria>
+			<criteria>
+				<column name="date"/>
+				<operator type="infOrEqual"/>
+				<value type="parameter">
+					date@to
+				</value>
+			</criteria>
+		</filter>
+	</candidate>
+</listdef>

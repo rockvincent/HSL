@@ -1,0 +1,202 @@
+@import '../../../../styles/variables.scss';
+.mat-icons-step {
+  margin-left: -11px !important;
+  margin-top: -9px !important;
+}
+
+div {
+  display: inline-block;
+}
+
+.horizontal-pane {
+  width: 100%;
+  margin-top: 3em;
+  // overflow-x: scroll;
+  // scroll-behavior: smooth;
+  // display: flex;
+  // // height: 100vh;
+  // justify-content: space-around;
+  // align-items: center;
+  // color: #fff;
+  // animation: expand .8s ease forwards;
+  // background-color: var(--secondary-color);
+  // position: relative;
+  // position:fixed; 
+  //   width: 100%;
+  //   min-height: 100vh;
+  //   transform: translate3d(100%, 0, 0);
+  //   opacity: 0;
+    // transition: transform 0.5s ease-in, opacity 0.5s ease-in; 
+  //   /*
+  //   left: 100%;
+  //   transition: left 1.0s ease-in; 
+  //   */
+  //   z-index: 10; 
+}
+// .horizontal-pane .active{
+//   transform: translate3d(0, 0, 0);
+//   opacity: 1;
+//   /**
+//   left: 0;
+//   **/
+//   z-index: 100;
+// }
+
+div.emptyDiv{
+  border-bottom: 1px solid $VIOLET-07;
+  width: 100%;
+  position: absolute;
+  bottom: 48%;
+  left: 15%;
+  text-align: center;
+}
+
+.node-style {
+  width: 19%;
+  // transform: translate3  
+}
+
+.vertical-line {
+  border-left: 2px solid $VIOLET-07;
+  position: absolute;
+  top: 56%;
+  right: 91%;
+  height: 5.5em;
+}
+
+div.boxItem {
+  display: flex;
+  position: relative;
+}
+
+.arrow-right-icon{
+  background-color: $VIOLET-F100 !important;
+}
+
+.more_horiz-icon{
+  background-color: $GREEN-01 !important;
+}
+
+.error_outline-icon{
+  background-color: $RED-100 !important;
+}
+.refDetailsClass{
+  font-weight: bold;
+  color: $FUCHSIA-A01 !important;
+  font-size: 12px;
+  padding-top: 0px;
+  margin-top: 0px;
+}
+
+.expiryDetailsClass{
+  font-weight: bold;
+  color: $BLACK_03 !important;
+  font-size: 12px;
+  padding-top: 0px;
+  margin-top: 0px;
+}
+
+.nameClass {
+  color: #707070 !important;
+  font-size: 13px;
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+}
+.nonClickable{
+  pointer-events: none;
+}
+
+.nameClass:hover{
+  color: $VIOLET-F100-dark!important;
+  font-size: 13px;
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.expiry-icon, .closed-icon {
+  background-color: $GREY-A0 !important;
+  pointer-events:none;
+}
+
+.metorline-direction-button-left {
+  float: left;
+  margin-top: 3.75%;
+  width: 5%;
+}
+
+.metorline-direction-button-right {
+  float: right;
+  width: 3.75%;
+  margin-top: 3%;
+}
+
+.metroline-cards-primary {
+  background-color: $WHITE-10;
+  width: 88%;
+  align-items: center;
+  padding-top: 1em;
+  padding-bottom: 1em;
+  padding-left: 2.5em;
+}
+
+.content{
+  width: 2.5em;
+  height: 2.5em;
+  position: absolute;
+  // background-color: $WHITE !important;
+  border: 2px solid $VIOLET-F100-dark;
+  border-radius: 81% !important;
+}
+:host ::ng-deep .metrolineIcon {
+  display: inline-block;
+  color: $VIOLET-F100;
+  background-color: $VIOLET-F30 !important;
+  margin-left: 1em;
+  font-size: 14px;
+}
+.mat-icons-left{
+  margin-left: 0.15em !important;
+  margin-top: 0.19em !important;
+}
+.hideArrows{
+  visibility:hidden;
+}
+
+.current-card-shadow-animate {
+  box-shadow: 3px 3px 3px 3px;
+  animation: shadows 2s infinite;
+}
+
+@keyframes shadows {
+  50% {
+    box-shadow: 0px 0px 10px 5px $VIOLET-F75;
+    ;
+  }
+}
+
+button.mat-focus-indicator {
+  z-index: 1;
+}
+
+[dir="rtl"] {
+  :host ::ng-deep .vertical-line {
+    right: 8%;
+  } 
+  div.emptyDiv {
+    left: 0%;
+  }
+  :host ::ng-deep .mat-icons-step {
+    margin-right: -11px !important;
+  }
+  :host ::ng-deep .metroline-cards-primary {
+    padding-right: 2.5em; 
+  }
+  :host ::ng-deep .metorline-direction-button-right {
+    width: 5.75%;
+  }
+  :host ::ng-deep .mat-icons-left {
+    margin-right: 0.15em !important;
+  }
+}

@@ -1,0 +1,69 @@
+{
+	"NAVIGATION_MODEL": {
+		"headerText": {
+	      "name": "accountSummary",
+	      "type": "view-mode",
+	      "showLabel": true,
+	      "layoutClass": "p-col-9 p-md-7 p-lg-9 p-sm-12 padding_zero accountSummaryipadStyle",
+	      "styleClass": ["subheader-title"],
+	      "previewScreen": false
+	    },
+	    "downloadIcons": {
+          "name": "downloadIcon",
+          "type": "icon",
+          "iconName": "file_download",
+          "rendered": true,
+          "nudgeKey": true,
+          "styleClass": ["downloadicon"],
+          "parentStyleClass": "parentIconStyle"
+        },
+  		"buttonList": {
+		    "name": "buttonList",
+		    "type": "threeDots-button",
+		    "required": true
+		},
+	    "entity": {
+	      "itemId": "entity",
+	      "name": "entity",
+	      "localizationkey": "entity",
+	      "type": "input-multiselect",
+	      "layoutClass": "p-grid p-col-3 p-md-3 p-lg-3 p-sm-6 browse-button-margin select-entity-margin",
+	      "styleClass": [
+	        "browseButton"
+	      ],
+	      "options": [],
+	      "rendered": true
+	    },
+	    "bank": {
+	      "itemId": "bank",
+	      "name": "bank",
+	      "localizationkey": "bankLabel",
+	      "type": "input-multiselect",
+	      "layoutClass": "p-grid p-col-3 p-md-3 p-lg-3 p-sm-6 browse-button-margin select-entity-margin",
+	      "styleClass": [
+	        "browseButton"
+	      ],
+	      "options": [],
+	      "rendered": true
+	    },
+	    "equiCurCode": {
+	      "itemId": "equiCurCode",
+	      "name": "equiCurCode",
+	      "type": "input-dropdown-filter",
+	      "options": [],
+	      "layoutClass": "p-grid p-col-3 p-md-3 p-lg-3 p-sm-6 browse-button-margin cur-code-margin",
+	      "styleClass": [
+	        ""
+	      ],
+	      "rendered": true,
+	      "changeEventFlag": true
+	    },
+		 "accountList": {
+		    "name": "accountList",
+		    "type": "carousel-view",
+		    "required": true,
+		    "listdefName": "cash/listdef/customer/AB/listWidgetAccountSummary",
+		    "layoutClass": "p-grid p-col-12 p-md-12 p-lg-12 p-sm-12 browse-button-margin"
+		}
+	}
+}

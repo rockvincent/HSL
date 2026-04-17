@@ -1,0 +1,264 @@
+{
+  "screen": "InwardRemittanceScreen",
+  "isAccordionView": "true",
+  "generalDetails": {
+    "channelsId": {
+      "name": "channelsId",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 29
+    },
+    "remittanceDate": {
+      "name": "remittanceDate",
+      "type": "input-date",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 29
+    },
+    "bankReference": {
+      "name": "bankReference",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16
+    },
+     "customerReference":{
+         "name":"customerReference",
+         "type":"input-text",
+         "layoutClass":"p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+         "styleClass":[
+            "margin-side"
+         ],
+         "maxlength":16
+      },
+    "remittanceType": {
+      "name": "remittanceType",
+      "type": "input-dropdown",
+      "source": "codeData",
+      "options": [],
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 29
+    },
+    "customerReference": {
+      "name": "customerReference",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "applicableScreens": [
+        {
+          "tnxTypeCode": "03",
+          "mode": "view",
+          "fieldValueType": "view-mode",
+          "showLabel": false
+        }
+      ]
+    },
+    "id": "generalDetailsComponent"
+  },
+  "beneficiaryDetails": {
+    "beneficiary": {
+      "prefix": "irBeneficiary",
+      "sectionType": "beneficiarySNAModel",
+      "hideFields": [      
+        "fullAddress"
+      ]      
+    },
+     "irBeneficiaryLEI": {
+      "name": "irBeneficiaryLEI",
+      "type": "input-text",
+      "maxlength": 20,
+      "layoutClass": "p-md-6 p-lg-6 p-sm-12 leftwrapper",
+      "styleClass": [
+        "margin-all-side"
+      ],
+		"dynamicCriteria": {       
+	            "dependControl": "irBeneficiaryLEI",   
+	            "dependSection": "beneficiaryDetails",   
+	            "hideIfEmpty": true,
+	            "presentSection": "beneficiaryDetails"   
+	       }     
+    },
+    "id": "beneficiaryDetailsComponent"
+  },
+  "remitterDetails": {
+    "remitter": {
+      "prefix": "remitter",
+      "sectionType": "applicantSNAModel",
+      "hideFields": [
+        "fullAddress"
+      ],
+      "fieldsNotApplicable": [
+        "entity"
+      ],
+      "hideGrpHeaderInView": true
+    },
+     "remitterLEI": {
+      "name": "remitterLEI",
+      "type": "input-text",
+      "maxlength": 20,
+      "layoutClass": "p-md-6 p-lg-6 p-sm-12 leftwrapper",
+      "styleClass": [
+        "margin-all-side"
+      ],
+		"dynamicCriteria": {       
+	            "dependControl": "remitterLEI",   
+	            "dependSection": "remitterDetails",   
+	            "hideIfEmpty": true,
+	            "presentSection": "remitterDetails"   
+	       }     
+    },
+    "remitterReference": {
+      "name": "remitterReference",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 rightwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ]
+    },
+    "id": "remitterrDetailsComponent"
+  },
+  "amountDetails": {
+    "collectionAmountCurrency": {
+      "name": "collectionAmountCurrency",
+      "type": "input-dropdown-filter",
+      "options": [],
+      "layoutClass": "p-col-12",
+      "styleClass": [
+        "no-margin-multiselect"
+      ],
+      "clubbedHeaderText": "collectionAmount",
+      "clubbedList": [
+        "collectionAmountCurrency",
+        "collectionAmount"
+      ]
+    },
+    "collectionAmount": {
+      "name": "collectionAmount",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16,
+      "clubbed": true
+    },
+    "outstandingCurrency": {
+      "name": "outstandingCurrency",
+      "type": "input-dropdown-filter",
+      "options": [],
+      "layoutClass": "p-col-12",
+      "styleClass": [
+        "no-margin-multiselect"
+      ],
+      "clubbedHeaderText": "outstandingAmount",
+      "clubbedList": [
+        "outstandingCurrency",
+        "outstandingAmount"
+      ]
+    },
+    "outstandingAmount": {
+      "name": "outstandingAmount",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16,
+      "clubbed": true
+    },
+    "id": "amountDetailsComponent"
+  },
+  "bankDetails": {
+     "bankDetails": {
+      "prefix": "irBank",
+      "sectionType": "applicantSNAModel",
+      "hideFields": [
+        "header",
+        "entity",
+        "fullAddress"       
+      ]
+    },
+    "remitBicCode": {
+      "name": "remitBicCode",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 16
+    },
+     "irBankLEI": {
+      "name": "irBankLEI",
+      "type": "input-text",
+      "maxlength": 20,
+      "layoutClass": "p-md-6 p-lg-6 p-sm-12 leftwrapper",
+      "styleClass": [
+        "margin-all-side"
+      ],
+     "dynamicCriteria": {       
+	            "dependControl": "irBankLEI",   
+	            "dependSection": "bankDetails",   
+	            "hideIfEmpty": true,
+	            "presentSection": "bankDetails"   
+	       }     
+    },
+    "id": "bankDetailsComponent"
+  },
+  "settlementPaymentDetails": {
+    "accountNumber": {
+      "name": "accountNumber",
+      "type": "input-text",
+      "layoutClass": "p-grid p-col-5 p-md-5 p-lg-5 p-sm-5 leftwrapper",
+      "styleClass": [
+        "principalAct"
+      ],
+      "rendered": true,
+      "maxlength": 35
+    },
+    "forwardContract": {
+      "name": "forwardContract",
+      "type": "input-text",
+      "layoutClass": "p-grid p-col-5 p-md-5 p-lg-5 p-sm-5 leftwrapper",
+      "styleClass": [
+        "forwardContract"
+      ],
+      "rendered": true,
+      "maxlength": 35
+    },
+    "narrativePaymentDetails": {
+      "name": "narrativePaymentDetails",
+      "type": "input-text",
+      "layoutClass": "p-col-6 p-md-6 p-lg-6 p-sm-12 leftwrapper padding_zero",
+      "styleClass": [
+        "margin-side"
+      ],
+      "maxlength": 13500
+    },
+    "id": "settlementDetailsComponent"
+  },
+  "fileUploadDetails": {  
+    "applicableSections": [
+		{
+		  "productCode": "IR",
+		  "tnxTypeCode": "01"
+		}
+	],
+   "fileUploadModel": {
+		"sectionType": "fileUploadModel"
+	},
+    "id": "fileUploadDetailsComponent",
+    "helpId": "AT"
+  }
+}

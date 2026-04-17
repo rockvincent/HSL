@@ -1,0 +1,128 @@
+{
+	"companyName": {
+		"write_api_field": "company_name",
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "company_full_name"
+		}
+	},
+	"transactionType": "tnx_type_code",
+	"channelsId": {
+		"read_api_field": "ref_id"
+	},
+	"issuingBankName": {
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "name"
+		}
+	},
+	"applicationDate": "appl_date",
+	"applicantEntity": "entity",
+	"applicantName": "applicant_name",
+	"fileType": {
+    	"write_api_field":"upload_file_type",
+    	"read_api_field": {
+      		"type": "additionalFields",
+      		"section": "additionalFields",
+      		"field": "file_type"
+    	}
+  	},
+	"marginAct": "applicant_act_no",
+	"transactionStatus": "transactionStatus",
+	"TnxTypeCode": "tnx_type_code",
+	"accountNumber": "applicant_act_no",
+	"systemID": "ref_id",
+	"Entity": "entity",
+	"seBankNameList": {
+		"write_api_field": "issuing_bank_abbv_name",
+		"read_api_field": {
+			"type": "complex",
+			"section": "issuing_bank",
+			"field": "abbv_name"
+		}
+	},
+	"issuerReferenceList": "applicant_reference",
+	"customerInstructionText": {
+		"write_api_field": "free_format_text",
+		"read_api_field": {
+			"type": "complex",
+			"section": "free_format_text",
+			"field": "text"
+		}
+	},
+	"attachments": "attachments",
+	"fileUploadTable": {
+		"read_api_field": "attachments"
+	},
+	"attachmentsList": {
+		"read_api_field": {
+			"type": "json",
+			"field": "attachments"
+		}
+	},
+	"bankComments": {
+    "read_api_field": {
+      "type": "complex",
+      "section": "bo_comment",
+      "field": "text"
+    }
+  },
+  "returnComments": {
+	"write_api_field": "return_comments",
+    "read_api_field": {
+      "type": "complex",
+      "section": "return_comments",
+      "field": "text"
+    }
+  },
+  "applicantMessageEntity": {
+      "read_api_field": "entity"
+  },
+  "feesAndCharges": {
+		"read_api_field": {
+			"type": "array",
+			"section": "charges",
+			"field": {
+				"type": "array",
+				"section": "charge",
+				"fieldsMap": {
+					"feesChargeType": {
+						"name": "chrg_code", "codeId": "N006"
+					},
+					"description": "additional_comment",
+					"cur": "cur_code",
+					"amount": "amt",
+					"Status": {
+						"name": "status", "codeId": "N057"
+					}
+				}
+			}
+		}
+	},
+  "subProdCode": "sub_product_code",
+  "otherSubProductText": {
+		"write_api_field": "sub_product_code_text",
+		"read_api_field": {
+			"type": "additionalFields",
+			"section": "additionalFields",
+			"field": "sub_product_code_text"
+		}
+	},
+	"issueDate": "iss_date",
+	"bankReferenceView": "bo_ref_id",
+	"boReleaseDate": "bo_release_dttm",
+	"boInpDttm": "bo_inp_dttm",
+	"releaseDate": "release_dttm",
+	"customerReference": "cust_ref_id",
+	"reportingStatus": "prod_stat_code",
+	"inpDttm": "inp_dttm",
+	"issuingBankApproveName": {
+	    "read_api_field": {
+	      "type": "complexSuccess",
+	      "section": "issuing_bank",
+	      "field": "name"
+	    }
+	  }
+  }

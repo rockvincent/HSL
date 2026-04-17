@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" default_order="ref_id" default_order_type="d" page="20" identifier="ref_id">
+	<batch type="submit">
+		<parameter name="SCREEN" value="BK_SCREEN"/>
+		<parameter name="OPERATION_CODE" binding_code="OPERATION_MULTIPLE_SUBMIT"/>
+		<parameter name="OPTION_CODE" binding_code="OPTION_REBUILD_LIST_PENDING"/>
+		<parameter name="TRANSACTION_TYPE_CODE" business_code="N002_CANCEL"/>
+		<parameter name="PRODUCT_CODE" column="product_code"/>
+		<parameter name="MODE_CODE" binding_code="OPTION_CANCEL"/>
+		<parameter name="REFERENCE_ID" column="ref_id"/>
+		<parameter name="TRANSACTION_ID" column="tnx_id"/>
+		<parameter name="VERSION" column="version"/>
+	</batch>
+	<column name="ref_id" align="left" width="14%" loca_key="REFERENCEID">
+		<js-pass-back keyName="column">
+			<array-element index="0" column="ref_id"/>
+			<array-element index="1" column="tnx_id"/>
+			<array-element index="2" column="tnx_stat_code"/>
+		</js-pass-back>
+	</column>
+	<column name="entity" align="left" width="10%" loca_key="Entity" />
+	<column name="MainBank@abbv_name" align="left" width="12%" loca_key="BANK_NAME" />
+	<column name="upload_file_id" align="left" width="15%" loca_key="FILE_REF_ID"/>
+	<column name="cust_ref_id" align="left" width="20%" loca_key="BULK_CUSTOMER_REFERENCE"/>
+	<column name="value_date" align="left" width="15%" loca_key="TRANSFER_DATE"/>
+	<column name="bulk_ref_id" hidden="y"/>
+	<column name="bulk_tnx_id" hidden="y"/>
+	<column name="tnx_type_code" hidden="y"/>
+	<column name="sub_tnx_type_code" hidden="y"/>
+	<column name="product_code" hidden="y"/>
+	<column name="tnx_stat_code" hidden="y"/>
+	<column name="tnx_id" hidden="y"/>
+	<parameter
+		name="ref_id"
+		size="20"
+		max_length="20"
+		loca_key="REFERENCEID"
+		hidden="false"
+		input="y"
+		default=""/>
+	<parameter 
+		name="bank_abbv_name" 
+		loca_key="BANK_NAME" 
+		size="20"
+		max_length="65" 
+		input="y"
+		multiple="y"
+		type='Bank'
+		default=""
+		hidden="true"/>
+	<parameter 
+	    name="FILE_REF_ID"
+	    loca_key="FILE_REF_ID"
+	    size = "30"
+	    max_length = "65"
+	    input = "y"
+	    multiple = "y"
+	    default = "" />
+	<parameter 
+	    name="BULK_CUSTOMER_REFERENCE"
+	    loca_key="BULK_CUSTOMER_REFERENCE"
+	    size = "30"
+	    max_length = "65"
+	    input = "y"
+	    multiple = "y"
+	    default = "" />
+	<parameter
+		name="value_date"
+		type="range"
+		loca_key="TRANSFER_DATE"
+		input="y"
+		default="blank"
+		hidden="true"/>
+    <parameter 
+    	name="applicant_account_name"
+    	hidden="true"/>
+    <parameter name="bk_type"
+    	hidden="true" />
+	<parameter 
+		name="payroll_type"
+		hidden="true" />
+	<parameter 
+		name="child_sub_product_code"
+		hidden="true"/>
+	<parameter 
+		name="applicant_act_no"
+		hidden="true"/>
+	<parameter 
+		name="current_bulk_ref_id"
+		hidden="true"/>
+	<parameter
+		name="entity"
+		hidden="true"/>
+	
+	<candidate name="bulk">
+		<filter>
+			<criteria>
+				<column name="ref_id"/>
+				<operator type="like"/>
+				<value type="parameter">ref_id</value>
+			</criteria>
+			<criteria>
+				<column name="entity"/>
+				<operator type="equal"/>
+				<value type="parameter">
+					entity
+				</value>
+			</criteria>
+			<criteria>
+				<column name="MainBank@abbv_name"/>
+				<operator type="equal"/>
+				<value type="parameter">
+					bank_abbv_name
+				</value>
+			</criteria>
+			<criteria>
+				<column name="upload_file_id"/>
+				<operator type="like"/>
+				<value type="parameter">FILE_REF_ID</value>
+			</criteria>
+			<criteria>
+				<column name="cust_ref_id"/>
+				<operator type="like"/>
+				<value type="parameter">BULK_CUSTOMER_REFERENCE</value>
+			</criteria>
+			<criteria>
+				<column name="bk_type"/>
+				<operator type="equal"/>
+				<value type="parameter">bk_type</value>
+			</criteria>
+			<criteria>
+				<column name="applicant_act_name"/>
+				<operator type="equal"/>
+				<value type="parameter">applicant_account_name</value>
+			</criteria>
+			<criteria>
+				<column name="child_sub_product_code"/>
+				<operator type="equal"/>
+				<value type="parameter">child_sub_product_code</value>
+			</criteria>
+			<criteria>
+				<column name="applicant_act_no"/>
+				<operator type="equal"/>
+				<value type="parameter">applicant_act_no</value>
+			</criteria>
+			<criteria>
+			   <column name="ref_id"/>
+			   <operator type="different"/>
+			   <value type="parameter">current_bulk_ref_id</value>
+			</criteria>
+			<criteria>
+			   <column name="value_date"/>
+			   <operator type="equal"/>
+			   <value type="parameter">value_date</value>
+			</criteria>
+		</filter>
+	</candidate>
+	<filter>
+	    <criteria>
+	      <column name="tnx_stat_code"/>
+	      <operator type="equal"/>
+	      <value type="code">
+	        N004_INCOMPLETE
+	      </value>
+	    </criteria>
+ 	</filter>
+	
+</listdef>

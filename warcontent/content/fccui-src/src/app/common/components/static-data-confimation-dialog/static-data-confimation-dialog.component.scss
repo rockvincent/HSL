@@ -1,0 +1,33 @@
+@import './../../../../styles/variables.scss';
+:host ::ng-deep .staticDataConfirmationMsg {
+    font-size: 1.275em ;
+    padding: 0em;
+    margin: 0em;
+}
+
+:host ::ng-deep [dir="ltr"] .tertiaryButton {
+    float: right;
+}
+
+:host ::ng-deep .ConfirmButton {
+    color: $primaryButtonColor;
+    border-radius: 1.125em;
+    padding: 0 1.5em;
+    min-width: 5em;
+    line-height: 2.25em;
+    font-size: 0.875em;
+    font-weight: 500;
+    cursor: pointer;
+    outline: 0;
+    border: none;
+    display: inline-block;
+    text-decoration: none;
+    vertical-align: baseline;
+    text-align: center;
+    background-color: $secondaryColor;
+    width: auto;
+    }
+
+    :host ::ng-deep [dir="rtl"] .tertiaryButton {
+        float: left;
+    }   

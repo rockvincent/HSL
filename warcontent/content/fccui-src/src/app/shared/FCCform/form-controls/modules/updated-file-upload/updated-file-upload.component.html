@@ -1,0 +1,12 @@
+<ng-container [formGroup]="form">
+    <div  class="p-col-12">
+      <div class="{{control.params.styleClass}}" dir={{dir}}>
+        <p-fileUpload name="myfile[]" customUpload="true" id="{{control.key}}" [auto]="true"
+        (uploadHandler)="onuploadHandler($event,control.type)" (onSelect)="onEventRaised($event,control.key)"
+        (onClear)="onClearHandler($event)" chooseLabel="{{control.params.chooseLabel}}" url=""
+        maxFileSize="{{control.params.maxFileSize}}" accept="{{control.params.accept}}">
+        </p-fileUpload>
+      </div>
+    </div>
+    <!-- <p-fileUpload mode="basic" name="demo[]" url="https://www.primefaces.org/cdn/api/upload.php" accept="image/*" maxFileSize="1000000" (onUpload)="onBasicUploadAuto($event)" [auto]="true" chooseLabel="Browse"></p-fileUpload> -->
+  </ng-container>

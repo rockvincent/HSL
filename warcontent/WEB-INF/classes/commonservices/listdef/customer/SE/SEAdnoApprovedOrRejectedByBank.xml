@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<listdef ordered="y" default_order="bo_release_dttm" default_order_type="d" page="50" permission="se_advno_access">
+
+	<column name="tnx_type_code" isCodeField="y" columnFilterType="input-multiselect" showCode="y" codeId="N002"/>
+	<column name="bo_release_dttm"/>
+	<column name="bo_tnx_id"/>
+	<column alias="amount" loca_key="amount" isClubbedField="y" clubbedFieldsList="tnx_cur_code, tnx_amt"/>
+	<column name="linked_event_reference"/>
+	<column name="prod_stat_code" isCodeField="y" columnFilterType="input-multiselect" showCode="y" codeId="N005"/>
+	<column name="ref_id" hidden="y"/>
+	<column name="tnx_id" hidden="y"/>
+	<column name="sub_tnx_type_code" hidden="y" isCodeField="y" columnFilterType="input-multiselect" showCode="y" codeId="N003"/>
+	<column name="tnx_stat_code" hidden="y" isCodeField="y" columnFilterType="input-multiselect" showCode="y" codeId="N004"/>
+	<column name="amd_no" hidden="y" />
+	<column name="tnx_cur_code" columnFilterType="input-multiselect" hidden="y"/>
+	<column name="tnx_amt" hidden="y"/>
+	<column name="product_code" hidden="y" isCodeField="y" columnFilterType="input-multiselect" showCode="y" codeId="N001"/>
+	<column name="sub_product_code" hidden="y" isCodeField="y" showCode="y" codeId="N047"/>
+	<column name="action_req_code" hidden="y" showCode="y"/>
+	<column name="CrossReference@child_tnx_id" hidden="y"/>
+
+
+	--><!-- parameters -->
+	<parameter name="tnx_type_code" size="12" max_length="20" loca_key="TRANSACTION_TYPE_CODE" multiple="y" default="" isCodeField="y" codeId="N002"/>
+	<parameter name="prod_stat_code" size="35" max_length="35" loca_key="STATUS" input="y" default="" multiple="y" isCodeField="y" codeId="N005"/>
+	<parameter name="bo_release_dttm" type="range" range_from_label="BO_RELEASE_DATE_FROM" range_to_label="BO_RELEASE_DATE_TO" default="blank"/>
+	<parameter name="ref_id" size="14" max_length="20" loca_key="REFERENCEID" input="y" hidden="true" default=""/>
+	<parameter name="sub_product_code" loca_key="PRODUCT_SUBTYPE" type="AvaliableSubProductType" hidden="true"  input="y" multiple_values="LCSTD"/>
+	<parameter name="bo_tnx_id" loca_key="BO_TNX_ID" input="y" default="" hidden="true"/>
+
+	
+	<!-- candidates -->	
+	<candidate name="secure_email">
+		<filter>
+			<criteria>
+				<column name="ref_id"/>
+				<operator type="like"/>
+				<value type="parameter">
+					ref_id
+				</value>
+			</criteria>
+			<criteria>
+				<column name="bo_tnx_id"/>
+				<operator type="like"/>
+				<value type="parameter">
+					bo_tnx_id
+				</value>
+			</criteria>
+			<criteria>
+				<column name="tnx_type_code"/>
+				<operator type="in"/>
+				<value type="parameter">
+					tnx_type_code
+				</value>
+			</criteria> 
+			<criteria>
+				<column name="prod_stat_code"/>
+				<operator type="like"/>
+				<value type="parameter">
+					prod_stat_code
+				</value>
+			</criteria>
+			<criteria>
+				<column name="sub_product_code"/>
+				<operator type="like"/>
+				<value type="parameter">
+					sub_product_code
+				</value>
+			</criteria>
+			<criteria>
+				<column name="tnx_cur_code"/>
+				<operator type="in"/>
+				<value type="parameter">
+					tnx_cur_code
+				</value>
+			</criteria>
+			<criteria>
+				<column name="bo_release_dttm"/>
+				<operator type="supOrEqual"/>
+				<value type="parameter">
+					bo_release_dttm@from
+				</value>
+			</criteria>	
+			<criteria>
+				<column name="bo_release_dttm"/>
+				<operator type="infOrEqual"/>
+				<value type="parameter">
+					bo_release_dttm@to
+				</value>
+			</criteria>	
+		</filter>	
+	</candidate>
+	
+		<filter or="y">
+			<criteria>
+				<column name="tnx_stat_code"/>
+				<operator type="equal"/>
+				<value type="code">
+					N004_ACKNOWLEDGED
+				</value>
+			</criteria>
+			<criteria>
+				<column name="tnx_stat_code"/>
+				<operator type="equal"/>
+				<value type="code">
+					N004_ERROR
+				</value>
+			</criteria>
+	</filter> 
+	
+	 <filter or="y">		
+		<criteria>
+			<column name="action_req_code"/>
+			<operator type="isNotNull"/>
+		</criteria>
+		<criteria>
+			<column name="CrossReference@child_tnx_id"/>
+			<operator type="isNull"/>
+		</criteria>
+		<criteria>
+			<column name="CrossReference@type_code"/>
+			<operator type="equal"/>
+			<value type="code">
+				N043_ACTION_REQUIRED
+			</value>
+		</criteria>
+		<criteria>
+      		<column name="tnx_stat_code"/>
+      		<operator type="different"/>
+      		<value type="code">
+        		N004_CONTROLLED
+      		</value>
+    	</criteria>
+     	<criteria>
+      		<column name="tnx_stat_code"/>
+      		<operator type="different"/>
+      		<value type="code">
+        		N004_UNCONTROLLED
+      		</value>
+    	</criteria> 
+	</filter> 
+</listdef>

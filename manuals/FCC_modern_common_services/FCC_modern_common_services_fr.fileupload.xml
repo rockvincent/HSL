@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE chapter PUBLIC "-//OASIS//DTD DocBook XML V4.3//EN"
+"http://www.oasis-open.org/docbook/xml/4.3/docbookx.dtd">
+<section condition="TITLE=Common Services: Generic File Upload"
+         id="SE_ULOAD_GENERIC_FILE_UPLOAD" role="TOPIC">
+  <title>Téléchargement de Fichiers Génériques</title>
+
+  <para role="TEXT">Alors que d'autres fonctions du portail permettront de
+  télécharger des types de fichiers spécifiques, l'option de téléchargement de
+  fichiers est une option générique, permettant de télécharger tous les types
+  de fichiers valides. Lorsque cette option est sélectionnée depuis la page
+  <emphasis>Services communs</emphasis> &gt; <emphasis>Téléchargement de
+  fichiers génériques</emphasis>, le système affiche une page d'accueil de
+  téléchargement de fichiers génériques.</para>
+
+  <section condition="TITLE=Generic File Upload Landing Page;ACCESS=SE_ULOAD_GENERIC_FI"
+           id="SE_ULOAD_GENERIC_FI" role="TOPIC">
+    <title>Page d’atterrissage de téléchargement de fichiers
+    génériques</title>
+
+    <para role="TEXT">La page d'accueil de téléchargement de fichiers
+    génériques affiche une liste de transactions, les transactions sont
+    affichées dans plusieurs onglets en fonction de l'état actuel de la
+    transaction. La vue de la page d'accueil est personnalisable en fonction
+    de vos besoins.<note>
+        <para>Vous pouvez personnaliser la liste des colonnes affichées via le
+        SDK.</para>
+      </note></para>
+
+    <para role="">L'image suivante illustre la page d'accueil de
+    téléchargement de fichiers génériques:</para>
+
+    <para role=""><inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="images/fileupload.png" width="165mm"/>
+        </imageobject>
+      </inlinemediaobject></para>
+
+    <para><variablelist role="TEXT">
+        <varlistentry>
+          <term><guimenuitem moreinfo="none">Initier le téléchargement de
+          fichiers</guimenuitem></term>
+
+          <listitem>
+            <para role="TEXT">Utilisez cette option pour initier un nouveau
+            téléchargement de fichier. Les fichiers peuvent être téléchargés
+            en tant que références numériques, approbations, instructions pour
+            des transactions ou en tant que documents officiels tels que des
+            factures, etc.</para>
+          </listitem>
+        </varlistentry>
+      </variablelist></para>
+
+    <para role="TEXT">La page de liste de téléchargement de fichiers
+    génériques segmente les transactions en fonction de leur statut actuel,
+    comme Brouillon, En attente d'approbation, En attente à la banque ou
+    Enquête. Les éléments du ruban suivants vous permettent d'effectuer
+    diverses actions sur chaque transaction en fonction de l'onglet sur lequel
+    vous vous trouvez. Les onglets individuels et les fonctionnalités
+    associées sont décrits ci-dessous:</para>
+
+    <para><inlinemediaobject>
+        <imageobject>
+          <imagedata fileref="images/fileupload_ribbon.png" width="120mm"/>
+        </imageobject>
+      </inlinemediaobject></para>
+
+    <para role="TEXT"><note>
+        <para>Reportez-vous à la section <emphasis role="bold">Informations
+        sur l'action</emphasis> pour plus de détails sur les actions
+        disponibles pour chacun des éléments du ruban listés.</para>
+      </note><informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Onglet</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Brouillon</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Liste toutes les
+              transactions de téléchargement de fichiers génériques à l'état
+              de brouillon ainsi que les transactions que le vérificateur a
+              renvoyées pour amélioration.<note>
+                  <para><guimenuitem moreinfo="none">L'onglet
+                  Brouillon</guimenuitem> est disponible uniquement pour
+                  l'utilisateur créateur.</para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel role="bold">En
+              attente d’approbation</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Liste toutes les
+              transactions de téléchargement de fichiers génériques existantes
+              qui sont en attente d'approbation par un second utilisateur au
+              sein de l'entreprise.<note>
+                  <para><itemizedlist>
+                      <listitem>
+                        <para>L’option <emphasis role="bold">Autoriser
+                        l’action</emphasis> n’est disponible que pour un
+                        utilisateur verificateur.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para>Un utilisateur avec la permission de soumission
+                        par lot peut sélectionner plusieurs transactions à
+                        <emphasis role="bold">Approuver</emphasis> ou
+                        <emphasis role="bold">Retourner</emphasis> via la case
+                        à cocher fournie pour chaque transaction répertoriée
+                        dans cet onglet.</para>
+                      </listitem>
+
+                      <listitem>
+                        <para>Il est obligatoire de fournir des commentaires
+                        pour retourner une transaction.</para>
+                      </listitem>
+                    </itemizedlist></para>
+                </note></para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel role="bold">En attente à la
+              Banque</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Répertorie toutes les
+              transactions de téléchargement de fichiers génériques existantes
+              en attente d’approbation par la banque.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Enquête</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Répertorie toutes les
+              transactions de téléchargement de fichiers génériques en statut
+              d’enquête.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable></para>
+
+    <para role="TEXT">Le <guiicon>Filtre Avancé</guiicon> vous présente
+    diverses options de filtre telles que <emphasis role="bold">Référence de
+    Canal</emphasis>, <emphasis role="bold">Entité</emphasis>, <emphasis
+    role="bold">Type de Fichier</emphasis>, <emphasis role="bold">Numéro de
+    Compte</emphasis> et <emphasis role="bold">Date de Dernière
+    Modification</emphasis>. Entrez le critère de recherche pertinent et
+    appliquez le filtre pour répertorier tous les enregistrements de
+    téléchargement de fichiers pertinents. Vous pouvez également sélectionner
+    la période pour laquelle les données doivent être récupérées.</para>
+
+    <para role="TEXT">Vous pouvez effectuer les actions suivantes sur les
+    enregistrements de prêt répertoriés:<itemizedlist>
+        <listitem>
+          <para><emphasis role="bold">Recherche</emphasis> : Entrez l’un des
+          critères de recherche du <guiicon>Filtre Avancé</guiicon> dans la
+          boîte de recherche pour afficher la liste requise des transactions
+          de paiement de frais.</para>
+        </listitem>
+
+        <listitem>
+          <para><emphasis role="bold">Téléchargement CSV</emphasis> :
+          Téléchargez la liste des transactions de paiement de frais affichées
+          sur le tableau de bord.</para>
+        </listitem>
+
+        <listitem>
+          <para><emphasis role="bold">Filtre de Colonne</emphasis> : Ajoutez
+          la valeur du filtre de colonne pour affiner le critère de recherche
+          des transactions de paiement de frais répertoriées.</para>
+        </listitem>
+      </itemizedlist></para>
+
+    <section role="TEXT">
+      <title>Informations sur les Actions</title>
+
+      <para>Cette section décrit toutes les actions que vous pouvez effectuer
+      sur les transactions de téléchargement de fichiers génériques. Les
+      actions sont disponibles dans les onglets pertinents en fonction du
+      ruban sur lequel vous vous trouvez.</para>
+
+      <note>
+        <itemizedlist>
+          <listitem>
+            <para>Les actions sont basées sur le profil de l’utilisateur. Par
+            exemple, un utilisateur créateur aura les actions suivantes :
+            <guilabel moreinfo="none">Modifier</guilabel> (mettre à jour une
+            transaction existante), <guilabel role="bold">Afficher</guilabel>
+            (voir les détails des transactions individuelles), <guilabel
+            role="bold">Détails</guilabel> (voir les détails complets des
+            transactions), <guilabel role="bold">Supprimer</guilabel>
+            (supprimer une transaction brouillon existante).</para>
+          </listitem>
+        </itemizedlist>
+      </note>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para><guilabel
+              moreinfo="none">Éditer</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/edit_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour modifier la
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              role="bold">Visualiser</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/view_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour afficher les détails d’une
+              transaction individuelle.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para><guilabel
+              role="bold">Détails</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/detail_action.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour afficher les détails de la
+              transaction sélectionnée. Pour plus d’informations,
+              reportez-vous à la section Détails de la
+              transaction.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Autoriser</guilabel></para></entry>
+
+              <entry valign="top"><para>Cliquez sur cette icône
+              <inlinemediaobject>
+                  <imageobject>
+                    <imagedata fileref="images/authorize.png" width="5mm"/>
+                  </imageobject>
+                </inlinemediaobject> pour autoriser la transaction
+              sélectionnée. Vous pouvez choisir de <guilabel
+              moreinfo="none">Approuver</guilabel> ou <guilabel
+              moreinfo="none">Retourner</guilabel> la transaction.</para><note>
+                  <itemizedlist>
+                    <listitem>
+                      <para>L’option <emphasis
+                      role="bold">Autoriser</emphasis> une transaction n’est
+                      disponible que pour un utilisateur vérificateur.</para>
+                    </listitem>
+
+                    <listitem>
+                      <para>Il est obligatoire de fournir les commentaires, si
+                      vous choisissez de retourner la transaction.</para>
+                    </listitem>
+                  </itemizedlist>
+                </note></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+  </section>
+
+  <section condition="TITLE=Transaction Details;ACCESS=SE_ULOAD_DETAIL_UX"
+           id="SE_ULOAD_DETAIL_UX" role="Topic">
+    <title>Détails de la transaction</title>
+
+    <para>Cette section décrit les informations présentées en cliquant sur le
+    bouton de détails pour une transaction donnée :</para>
+
+    <informaltable role="TEXT">
+      <tgroup cols="2">
+        <colspec colname="c1" colwidth="2.0*"/>
+
+        <colspec colname="c3" colwidth="6.0*"/>
+
+        <thead>
+          <row>
+            <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+            <entry valign="top"><para role="TEXT">Description</para></entry>
+          </row>
+        </thead>
+
+        <tbody>
+          <row>
+            <entry valign="top"><para><guilabel
+            role="bold">Détails</guilabel></para></entry>
+
+            <entry valign="top"><para>Affiche les détails de la
+            <guimenu>transaction</guimenu> et <guimenu>les informations
+            supplémentaires</guimenu>, qui indiquent les pièces jointes du
+            client, le cas échéant. Les informations sont réparties sur deux
+            onglets, les onglets individuels sont décrits
+            ci-dessous:<itemizedlist>
+                <listitem>
+                  <para><emphasis role="bold">Détails</emphasis> de la
+                  transaction : Affiche les détails de la transaction de
+                  téléchargement de fichier générique ouverte à partir de la
+                  page de liste. L’onglet ouvre les détails en mode lecture
+                  seule.</para>
+                </listitem>
+
+                <listitem>
+                  <para><emphasis role="bold">Événements</emphasis> : Affiche
+                  l’historique des événements par lesquels la transaction est
+                  passée. Les transactions sont soit reconnues par la banque,
+                  soit un événement de déclaration est initié par la banque
+                  qui nécessite qu’une action soit effectuée par une
+                  entreprise utilisatrice. Vous pouvez rechercher un événement
+                  exécuté lors d’une transaction, appliquer un filtre et trier
+                  les événements en fonction de vos besoins.</para>
+
+                  <para><inlinemediaobject>
+                      <imageobject>
+                        <imagedata fileref="images/Events.png" width="100mm"/>
+                      </imageobject>
+                    </inlinemediaobject><note>
+                      <para>Dans le cas où une action est en attente sur
+                      l’utilisateur d’entreprise, un bouton <emphasis
+                      role="bold">Répondre</emphasis> est présent à côté de
+                      l’événement indiqué, qui permet à l’utilisateur
+                      d’accéder à l’écran pour effectuer l’action
+                      correspondante.</para>
+                    </note></para>
+                </listitem>
+
+                <listitem>
+                  <para><emphasis role="bold">Informations
+                  supplémentaires</emphasis> : Répertorie les 'Pièces jointes
+                  client' ajoutées dans le cadre de cette transaction.</para>
+                </listitem>
+              </itemizedlist></para><para>Vous pouvez effectuer les actions
+            suivantes sur les transactions ouvertes :<itemizedlist>
+                <listitem>
+                  <para><guimenu>Parcours</guimenu> : vous pouvez afficher
+                  l’historique des événements subis par la transaction.</para>
+                </listitem>
+              </itemizedlist></para></entry>
+          </row>
+        </tbody>
+      </tgroup>
+    </informaltable>
+  </section>
+
+  <section role="Topic">
+    <title>Lancer le téléchargement de fichiers génériques</title>
+
+    <para>Cette section fournit des détails sur le lancement du téléchargement
+    de fichiers génériques.</para>
+
+    <section condition="TITLE=General Details;ACCESS=SE_ULOAD_GD_UX"
+             id="SE_ULOAD_GD_UX" role="ITEM">
+      <title>Détails Généraux</title>
+
+      <para role="TEXT">L’écran Détails généraux pour l’initiation du
+      téléchargement de fichiers génériques comprend les champs
+      suivants:</para>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="3.0*"/>
+
+          <colspec colname="c3" colwidth="5.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Entité</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Sélectionnez le nom de
+              l’entité pour laquelle le fichier doit être
+              téléchargé.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Type de Fichier</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Sélectionnez le type de
+              fichier que vous allez télécharger.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Compte</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Sélectionnez le compte
+              associé au téléchargement du fichier. </para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Nom de la Banque</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Sélectionnez le nom de la
+              banque dans le menu déroulant.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Référence de
+              l’émettrice</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Sélectionnez le numéro de
+              référence de l’émettrice.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Instructions</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">L’entité (informations sur
+              la juridiction) associée au demandeur de prêt.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Attachments;ACCESS=SE_ULOAD_AT_UX"
+             id="SE_ULOAD_AT_UX" role="TOPIC">
+      <title>Pièces Jointes</title>
+
+      <informaltable role="TEXT">
+        <tgroup cols="2">
+          <colspec colname="c1" colwidth="2.0*"/>
+
+          <colspec colname="c3" colwidth="6.0*"/>
+
+          <thead>
+            <row>
+              <entry valign="top"><para role="TEXT">Champ</para></entry>
+
+              <entry valign="top"><para role="TEXT">Description</para></entry>
+            </row>
+          </thead>
+
+          <tbody>
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Téléversement de
+              fichiers</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Téléversez les fichiers de
+              prise en charge soit par la méthode « Glisser-déposer », soit
+              par « Navigation » vers l’emplacement du fichier. Vous pouvez
+              joindre jusqu’à 5 pièces justificatives de taille 1 méga octet
+              chacune. Les types de fichiers pris en charge sont
+              <emphasis>PNG, JPEG, JPG, RTF, CSV, XLS, XLSX, DOCX, TXT, DOC,
+              PDF, GIF, ZIP</emphasis>.</para></entry>
+            </row>
+
+            <row>
+              <entry valign="top"><para role="TEXT"><guilabel
+              moreinfo="none">Parcourir</guilabel></para></entry>
+
+              <entry valign="top"><para role="TEXT">Bouton Parcourir et champ
+              Glisser-déposer, que vous pouvez éventuellement utiliser pour
+              joindre un fichier à partir de votre disque dur local afin de
+              donner des détails supplémentaires relatifs à ce
+              prélèvement.</para></entry>
+            </row>
+          </tbody>
+        </tgroup>
+      </informaltable>
+    </section>
+
+    <section condition="TITLE=Preview;ACCESS=SE_ULOAD_PV_UX"
+             id="SE_ULOAD_PV_UX" role="Topic">
+      <title>Aperçu</title>
+
+      <para role="TEXT">Cette section s’ouvre en mode lecture seule et affiche
+      tous les détails que vous avez remplis dans le formulaire de demande et
+      vous permet également d’enregistrer ou de soumettre la demande.</para>
+    </section>
+  </section>
+</section>

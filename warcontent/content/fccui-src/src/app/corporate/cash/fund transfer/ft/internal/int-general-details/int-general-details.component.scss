@@ -1,0 +1,143 @@
+@import './../../../../../../../styles/variables.scss';
+
+:host ::ng-deep fcc-input-dropdown-filter .hideDropdown .ui-inputtext{
+    color: $GREY-06;
+}
+
+:host ::ng-deep.fetchedRefValueStyle {
+        max-width: 13em;
+        pointer-events: none;
+        left: 4.7em;
+        right: -8.7em;
+}
+[dir=rtl].fetchedRefValueStyle {
+    max-width: 11em;
+    pointer-events: none;
+    right: -21em;
+    left: 4.7em;
+}
+:host ::ng-deep.removeLabelStyle{
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.75em;
+    margin: 0.40em 0 0 -12em;
+    max-width: 5em;
+    z-index: 2;
+    text-align: left;
+    position: relative;
+
+}
+:host ::ng-deep[dir=rtl] .removeLabelStyle{
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.75em;
+    margin: 0.40em -15em 0 0;
+    max-width: 5em;
+    z-index: 2;
+    text-align: left;
+    position: absolute;
+    padding-left: 13em;
+}
+:host ::ng-deep .removeLabelStyle{
+    position: relative !important;
+    margin: 0.40em 0 0 -14em !important;
+}
+:host ::ng-deep #fetchedRefValue {
+    max-width: 15em;
+    border: none;
+    font-size: 0.75em !important;
+    position: relative;
+    right: 9em;
+    bottom: 2em;
+    z-index: 1;
+    text-align: left;                                                   
+}
+:host ::ng-deep.referenceSelectedStyle {
+    color: $refrenceSelectedStyleColor !important;
+    font-size: 0.75em;
+    position: relative;
+    left: 1em;
+    margin-top: 0.40em;
+    font-weight: normal;
+    z-index: 0;
+    text-align: left;
+}
+:host ::ng-deep[dir=rtl] .referenceSelectedStyle {
+    color: $refrenceSelectedStyleColor !important;
+    font-size: 0.75em;
+    position: relative;
+    left: 1em;
+    margin-top: 0.40em;
+    font-weight: normal;
+    z-index: 0;
+    text-align: right;
+    right: 0.2em;
+}
+:host ::ng-deep.removeLabelTemplateStyle {
+    text-decoration: underline;
+    cursor: pointer;
+    font-size: 0.75em;
+    margin: 0.40em 0 0 -14em;
+    max-width: 5em;
+    position: relative;
+    z-index: 2;
+    text-align: left;
+    right: 0.5em;
+    left: 18em;
+}
+:host ::ng-deep #fetchedTemplate {
+    bottom: 2.2em;
+}
+:host ::ng-deep .create-options {
+    position: relative;
+    bottom: 1em;
+}
+:host ::ng-deep .height-alignment {
+    max-height: 3em;
+}
+:host ::ng-deep .mat-radio-group{
+    margin-top: -1.75em;
+  }
+
+:host ::ng-deep .exchangeRateDetails {
+    margin : 1em 0em;
+}
+
+:host ::ng-deep .attachment-details-button{
+    margin-bottom : 2em;
+    color: $FUCHSIA-F100;
+    padding: 0 1em;
+    min-width: 5em;
+    line-height: $font-size-29;
+    font-size: $font-size-14;
+    font-weight: $fontWeight-500;
+    cursor: pointer;
+    outline: 0;
+    border: 0.0625em solid $FUCHSIA-F100;
+    border-color: $FUCHSIA-F100;
+    display: inline-block;
+    text-decoration: none;
+    vertical-align: baseline;
+    text-align: center;
+    background-color: $WHITE;
+    margin-left: 0.5em;
+}
+:host::ng-deep .browseButton.mat-button-disabled{
+    border : 1px solid $selectButtonDisabledBorder !important; 
+    border-color : $selectButtonDisabledBorder !important;
+}
+:host::ng-deep .fileMaxLimits {
+    margin-bottom: 0em;
+    padding-top: 0em!important;
+}
+:host::ng-deep .transfer-date{
+    margin-top : -0.5em;
+}
+
+:host ::ng-deep #ftBeneficiaryName {
+    color: $BLACK;
+    width: 90%;
+}
+:host::ng-deep #totalAmountToUtilise{
+    margin-bottom: 0.5em;
+}
